@@ -121,5 +121,12 @@
     "Blackened seasoning had no amount; 10 g is an estimate.",
     "Avocado oil had no amount; treated as 1 g cooking spray."
   ],
-  "image": "https://designgrappler.github.io/recipes/blackened-chicken-tenders-canes-sauce/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/blackened-chicken-tenders-canes-sauce/photo.jpg",
+  "macros_per_serving": {
+    "calories": 186,
+    "protein_g": 31,
+    "carbs_g": 4,
+    "fat_g": 5,
+    "basis": "best estimate from ingredients; Paprika's listed values were per-component and not plausible per serving"
+  }
 }
