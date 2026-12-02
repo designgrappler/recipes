@@ -1,0 +1,142 @@
+{
+  "slug": "chicken-blt-pasta-salad",
+  "name": "Chicken BLT Pasta Salad (453 Cal)",
+  "paprika_uid": "A366D476-163F-43C4-B7F5-337DA9206FB1",
+  "servings": 5,
+  "servings_label": "5",
+  "ingredients": [
+    {
+      "line": "227 g farfalle (bowtie) pasta, dry",
+      "grams": 227,
+      "name": "farfalle (bowtie) pasta, dry",
+      "original": "8oz Bowtie Pasta"
+    },
+    {
+      "line": "141 g romaine lettuce",
+      "grams": 141,
+      "name": "romaine lettuce",
+      "original": "3 Cups Romaine Lettuce"
+    },
+    {
+      "line": "304 g grape tomatoes",
+      "grams": 304,
+      "name": "grape tomatoes",
+      "original": "1 Pint Grape Tomatoes Halved"
+    },
+    {
+      "line": "40 g center-cut bacon",
+      "grams": 40,
+      "name": "center-cut bacon",
+      "original": "5 Slices Center Cut Bacon"
+    },
+    {
+      "line": "907 g chicken breast, raw",
+      "grams": 907,
+      "name": "chicken breast, raw",
+      "original": "2lbs Chicken Breast"
+    },
+    {
+      "line": "15 g parmesan cheese",
+      "grams": 15,
+      "name": "parmesan cheese",
+      "original": "15g Parmesan Cheese"
+    },
+    {
+      "line": "1 g crushed red pepper flakes",
+      "grams": 1,
+      "name": "crushed red pepper flakes",
+      "original": "Red Pepper Flakes"
+    },
+    {
+      "line": "128 g avocado",
+      "grams": 128,
+      "name": "avocado",
+      "original": "1 Medium Avocado (4.5oz)"
+    },
+    {
+      "line": "113 g plain nonfat Greek yogurt",
+      "grams": 113,
+      "name": "nonfat Greek yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "60 g water",
+      "grams": 60,
+      "name": "water",
+      "original": "1/4 Cup Water"
+    },
+    {
+      "line": "2 g sea salt",
+      "grams": 2,
+      "name": "sea salt",
+      "original": "2g Sea Salt"
+    },
+    {
+      "line": "9 g garlic",
+      "grams": 9,
+      "name": "garlic",
+      "original": "3 Cloves Garlic"
+    },
+    {
+      "line": "15 g fresh cilantro",
+      "grams": 15,
+      "name": "fresh cilantro",
+      "original": "Handful Fresh Cilantro"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 453,
+      "protein_g": 54,
+      "carbs_g": 39,
+      "fat_g": 9
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 503,
+      "protein_g": 53.8,
+      "carbs_g": 41.2,
+      "fat_g": 12.9
+    },
+    "total": {
+      "calories": 2515,
+      "protein_g": 268.9,
+      "carbs_g": 206.0,
+      "fat_g": 64.5
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 11.0,
+      "protein_g": -0.4,
+      "carbs_g": 5.6,
+      "fat_g": 43.3
+    },
+    "flagged_over_15_percent": true
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/453-cal-meal-prep-chicken-blt-pasta-salad/"
+  },
+  "assumptions": [
+    "8 oz dry bowtie pasta → 227 g.",
+    "3 cups romaine treated as shredded; USDA 1 cup shredded romaine = 47 g, so 141 g.",
+    "1 pint grape tomatoes treated as 2 cups; USDA 1 cup grape tomatoes = 152 g, so 304 g.",
+    "5 slices center-cut bacon → 40 g, using a common label weight of 8 g per slice (2 slices = 16 g).",
+    "2 lb chicken breast → 907 g, raw.",
+    "1 medium avocado listed as 4.5 oz → 128 g.",
+    "1/4 cup water → 60 g.",
+    "3 garlic cloves → 9 g (3 g each).",
+    "Unquantified 'handful' of cilantro set to 15 g, matching the handful weight in the burrito bowl recipe.",
+    "Unquantified red pepper flakes set to 1 g.",
+    "Bacon macros use a center-cut style label (~375 kcal / 25 g protein / 31 g fat per 100 g)."
+  ],
+  "unconverted": [
+    "Red pepper flakes had no amount; 1 g is an estimate.",
+    "Cilantro was a 'handful' with no weight; 15 g is an estimate.",
+    "Center-cut bacon slice weight varies by brand; 8 g/slice follows a common 2-slice (16 g) label and may be light if slices are thicker."
+  ]
+}

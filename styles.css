@@ -1,0 +1,56 @@
+:root {
+  --paper: #f4efe6;
+  --ink: #1c1915;
+  --muted: #5e574d;
+  --line: #d9d0c3;
+  --accent: #8a3d28;
+  --card: #fffaf3;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+a { color: var(--accent); }
+a:hover { color: #6c2c1c; }
+header, main, footer { width: min(760px, calc(100% - 2.4rem)); margin-inline: auto; }
+header { padding: 1.6rem 0 1rem; border-bottom: 1px solid var(--line); }
+header a.home { color: var(--muted); text-decoration: none; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.78rem; }
+h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.2; margin: 0.4rem 0 0.3rem; }
+.lede, .meta, footer { color: var(--muted); }
+.meta { margin: 0 0 1.2rem; }
+main { padding: 1.4rem 0 3rem; }
+h2 { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 1.25rem; margin: 1.8rem 0 0.6rem; }
+ul.ingredients, ol.steps { padding-left: 1.2rem; }
+ul.ingredients li, ol.steps li { margin: 0.3rem 0; }
+.nutrition {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+}
+.nutrition dl { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; margin: 0.4rem 0 0; }
+.nutrition dt { color: var(--muted); }
+.nutrition dd { margin: 0; font-variant-numeric: tabular-nums; text-align: right; }
+.note { font-size: 0.95rem; color: var(--muted); }
+.source { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+footer { padding: 0 0 2.5rem; font-size: 0.88rem; }
+.cards { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.75rem; }
+.cards a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.95rem 1.1rem;
+  text-decoration: none;
+  color: inherit;
+}
+.cards a:hover { border-color: var(--accent); }
+.cards h2 { margin: 0 0 0.2rem; font-size: 1.2rem; }
+.cards p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.test-link { margin-top: 2rem; }

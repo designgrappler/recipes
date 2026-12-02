@@ -1,0 +1,120 @@
+{
+  "slug": "egg-white-bites",
+  "name": "Egg white bites",
+  "paprika_uid": "01A22573-03DC-7000-A65B-E607E8F7CFBF",
+  "servings": 20,
+  "servings_label": "20 (about 80 g each)",
+  "ingredients": [
+    {
+      "line": "1000 g egg whites",
+      "grams": 1000,
+      "name": "egg whites",
+      "original": "1000 g egg whites"
+    },
+    {
+      "line": "200 g whole egg (4 large)",
+      "grams": 200,
+      "name": "whole egg",
+      "original": "4 large eggs"
+    },
+    {
+      "line": "250 g 2% cottage cheese",
+      "grams": 250,
+      "name": "2% cottage cheese",
+      "original": "250 g 2% cottage cheese"
+    },
+    {
+      "line": "85 g mushrooms, chopped",
+      "grams": 85,
+      "name": "mushrooms",
+      "original": "3 oz mushrooms, chopped"
+    },
+    {
+      "line": "13 g jalapeños, minced",
+      "grams": 13,
+      "name": "jalapeños",
+      "original": "0.45 oz jalapeños, minced"
+    },
+    {
+      "line": "85 g red onion, diced",
+      "grams": 85,
+      "name": "red onion",
+      "original": "3 oz red onion, diced"
+    },
+    {
+      "line": "71 g carrots, diced",
+      "grams": 71,
+      "name": "carrots",
+      "original": "2.5 oz carrots, diced"
+    },
+    {
+      "line": "85 g cherry tomatoes, chopped",
+      "grams": 85,
+      "name": "cherry tomatoes",
+      "original": "3 oz cherry tomatoes, chopped"
+    },
+    {
+      "line": "56 g part-skim mozzarella, shredded",
+      "grams": 56,
+      "name": "part-skim mozzarella, shredded",
+      "original": "1/2 cup shredded part-skim mozzarella"
+    },
+    {
+      "line": "14 g avocado oil",
+      "grams": 14,
+      "name": "avocado oil",
+      "original": "1 tbsp avocado oil"
+    },
+    {
+      "line": "14 g everything bagel seasoning",
+      "grams": 14,
+      "name": "everything bagel seasoning",
+      "original": "1 1/2 tbsp Everything Bagel seasoning"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 73,
+      "protein_g": 9.1,
+      "carbs_g": 2.4,
+      "fat_g": 2.8
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 73,
+      "protein_g": 9.0,
+      "carbs_g": 2.4,
+      "fat_g": 2.8
+    },
+    "total": {
+      "calories": 1462,
+      "protein_g": 180.8,
+      "carbs_g": 48.4,
+      "fat_g": 55.6
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 0.0,
+      "protein_g": -1.1,
+      "carbs_g": 0.0,
+      "fat_g": 0.0
+    },
+    "flagged_over_15_percent": false
+  },
+  "source": {
+    "name": "recipeextractor.com",
+    "url": "https://recipeextractor.com/recipe/busy-chick-egg-white-bites"
+  },
+  "assumptions": [
+    "4 large eggs → 200 g (50 g each, shelled), per USDA.",
+    "Ounce amounts rounded to the nearest gram (3 oz = 85 g, 0.45 oz = 13 g, 2.5 oz = 71 g).",
+    "1/2 cup shredded part-skim mozzarella → 56 g (USDA 1 cup shredded cheese ≈ 113 g).",
+    "1 tbsp avocado oil → 14 g.",
+    "1 1/2 tbsp everything bagel seasoning → 14 g, with about 65 cal in that amount as noted in Paprika (mostly from sesame seeds)."
+  ],
+  "unconverted": []
+}

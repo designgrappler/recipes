@@ -1,0 +1,162 @@
+{
+  "slug": "chipotle-ranch-chicken-salad",
+  "name": "Chipotle Ranch Chicken Salad (531 Cal)",
+  "paprika_uid": "890DA32D-A15F-40FD-A947-8BECFD1E6510",
+  "servings": 4,
+  "servings_label": "4",
+  "ingredients": [
+    {
+      "line": "400 g romaine lettuce",
+      "grams": 400,
+      "name": "romaine lettuce",
+      "original": "400g Romaine"
+    },
+    {
+      "line": "200 g lettuce",
+      "grams": 200,
+      "name": "lettuce",
+      "original": "200g Lettuce"
+    },
+    {
+      "line": "400 g kidney beans, canned",
+      "grams": 400,
+      "name": "kidney beans, canned",
+      "original": "1 Can (400g) Kidney Beans"
+    },
+    {
+      "line": "400 g black beans, canned",
+      "grams": 400,
+      "name": "black beans, canned",
+      "original": "1 Can (400g) Black Beans"
+    },
+    {
+      "line": "340 g frozen corn",
+      "grams": 340,
+      "name": "frozen corn",
+      "original": "1 Bag Frozen Corn (12oz)"
+    },
+    {
+      "line": "150 g red bell pepper",
+      "grams": 150,
+      "name": "red bell pepper",
+      "original": "150g Red Bell Pepper"
+    },
+    {
+      "line": "150 g orange bell pepper",
+      "grams": 150,
+      "name": "orange bell pepper",
+      "original": "150g Orange Bell Pepper"
+    },
+    {
+      "line": "150 g red onion",
+      "grams": 150,
+      "name": "red onion",
+      "original": "150g Red Onion"
+    },
+    {
+      "line": "10 g fresh cilantro, chopped",
+      "grams": 10,
+      "name": "fresh cilantro",
+      "original": "10g Chopped Cilantro"
+    },
+    {
+      "line": "3 g chili powder",
+      "grams": 3,
+      "name": "chili powder",
+      "original": "1 tsp Chili Powder"
+    },
+    {
+      "line": "3 g kosher salt",
+      "grams": 3,
+      "name": "kosher salt",
+      "original": "1/2 tsp Kosher Salt"
+    },
+    {
+      "line": "2 g garlic powder",
+      "grams": 2,
+      "name": "garlic powder",
+      "original": "1/2 tsp Garlic Powder"
+    },
+    {
+      "line": "680 g chicken breast, raw",
+      "grams": 680,
+      "name": "chicken breast, raw",
+      "original": "1.5 lb Chicken Breast"
+    },
+    {
+      "line": "120 g Bolthouse Farms yogurt ranch",
+      "grams": 120,
+      "name": "Bolthouse Farms yogurt ranch",
+      "original": "120g Low Cal Ranch (I used Bolthouse Farms)"
+    },
+    {
+      "line": "120 g plain nonfat Greek yogurt",
+      "grams": 120,
+      "name": "nonfat Greek yogurt",
+      "original": "120g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "90 g chipotle peppers in adobo",
+      "grams": 90,
+      "name": "chipotle peppers in adobo",
+      "original": "6 Chipotle Peppers in Adobo"
+    },
+    {
+      "line": "30 g water",
+      "grams": 30,
+      "name": "water",
+      "original": "30g Water"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 531,
+      "protein_g": 58,
+      "carbs_g": 59,
+      "fat_g": 7
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 640,
+      "protein_g": 63.3,
+      "carbs_g": 73.8,
+      "fat_g": 10.1
+    },
+    "total": {
+      "calories": 2561,
+      "protein_g": 253.3,
+      "carbs_g": 295.4,
+      "fat_g": 40.4
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 20.5,
+      "protein_g": 9.1,
+      "carbs_g": 25.1,
+      "fat_g": 44.3
+    },
+    "flagged_over_15_percent": true
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/531-cal-chipotle-ranch-chicken-salad-meal-prep/"
+  },
+  "assumptions": [
+    "1.5 lb chicken breast → 680 g, raw.",
+    "12 oz frozen corn → 340 g.",
+    "Each 400 g can of beans is entered as 400 g canned beans, as written. If 400 g is the full can including liquid, drained solids are often closer to 240–260 g, which would lower carbs and calories.",
+    "Bean estimates use USDA canned drained-solids profiles, which may overstate nutrition if the 400 g includes liquid.",
+    "6 chipotle peppers in adobo estimated at 15 g each (90 g), including some sauce. Pepper size varies.",
+    "Bolthouse Farms yogurt ranch macros use the common 45 cal / 3 g fat / 3 g carb / 1 g protein per 30 g label (some bottles say 50 cal / 4 g fat).",
+    "1 tsp chili powder ≈ 3 g; 1/2 tsp kosher salt ≈ 3 g; 1/2 tsp garlic powder ≈ 2 g.",
+    "'200 g lettuce' is unspecified; treated as generic leaf lettuce."
+  ],
+  "unconverted": [
+    "6 chipotle peppers had no weight; 90 g (15 g each) is an estimate.",
+    "Whether the 400 g cans are drained weight or the full can (with liquid) is unclear."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "blackened-chicken-tenders-canes-sauce",
+  "name": "Blackened Chicken Tenders with Raising Cane's Sauce",
+  "paprika_uid": "01A1E14F-12C4-7000-9A33-9F9B2248DE6E",
+  "servings": 6,
+  "servings_label": "6",
+  "ingredients": [
+    {
+      "line": "680 g chicken breast tenders, raw",
+      "grams": 680,
+      "name": "chicken breast tenders, raw",
+      "original": "24 oz Chicken strips"
+    },
+    {
+      "line": "170 g plain nonfat Greek yogurt",
+      "grams": 170,
+      "name": "nonfat Greek yogurt",
+      "original": "170g Plain non-fat Greek yogurt"
+    },
+    {
+      "line": "113 g 2% cottage cheese",
+      "grams": 113,
+      "name": "2% cottage cheese",
+      "original": "113g 2% Cottage cheese"
+    },
+    {
+      "line": "40 g sugar-free ketchup",
+      "grams": 40,
+      "name": "sugar-free ketchup",
+      "original": "40g Sugar-free ketchup"
+    },
+    {
+      "line": "10 g light mayonnaise",
+      "grams": 10,
+      "name": "light mayonnaise",
+      "original": "10g Light mayo"
+    },
+    {
+      "line": "10 g Worcestershire sauce",
+      "grams": 10,
+      "name": "Worcestershire sauce",
+      "original": "10g Worcestershire sauce"
+    },
+    {
+      "line": "2 g black pepper, ground",
+      "grams": 2,
+      "name": "black pepper, ground",
+      "original": "1 tsp Black pepper"
+    },
+    {
+      "line": "3 g garlic powder",
+      "grams": 3,
+      "name": "garlic powder",
+      "original": "1 tsp Garlic powder"
+    },
+    {
+      "line": "1 g onion powder",
+      "grams": 1,
+      "name": "onion powder",
+      "original": "1/2 tsp Onion powder"
+    },
+    {
+      "line": "2 g sea salt",
+      "grams": 2,
+      "name": "sea salt",
+      "original": "1/4 tsp Sea salt"
+    },
+    {
+      "line": "1 g smoked paprika",
+      "grams": 1,
+      "name": "smoked paprika",
+      "original": "1/8 tsp Smoked paprika"
+    },
+    {
+      "line": "10 g blackened seasoning",
+      "grams": 10,
+      "name": "blackened seasoning",
+      "original": "Blackened seasoning of choice"
+    },
+    {
+      "line": "1 g avocado oil cooking spray",
+      "grams": 1,
+      "name": "avocado oil cooking spray",
+      "original": "Avocado oil (spray)"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": null,
+    "parseable": false,
+    "note": "Paprika listed two blocks that could not be turned into a coherent per-serving total: 'Chicken Tenders (6 oz serving)' at 45 cal, 0 g carbs, 0.5 g fat, 10 g protein (not plausible for 6 oz of chicken) and 'Cane Sauce' at 23 cal, 2 g carbs, 0.5 g fat, 2.5 g protein. JSON-LD nutrition is omitted for this recipe."
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 184,
+      "protein_g": 30.7,
+      "carbs_g": 4.3,
+      "fat_g": 4.2
+    },
+    "total": {
+      "calories": 1106,
+      "protein_g": 184.3,
+      "carbs_g": 25.8,
+      "fat_g": 25.2
+    },
+    "delta_pct_vs_paprika": null,
+    "flagged_over_15_percent": false
+  },
+  "source": {
+    "name": "mealclip.com",
+    "url": "https://mealclip.com/recipe/blackened-chicken-tenders-with-raising-canes-sauce"
+  },
+  "assumptions": [
+    "24 oz chicken strips → 680 g (1 oz = 28.35 g), listed as chicken breast tenders, raw.",
+    "Spice teaspoons rounded to whole grams (1 tsp pepper ≈ 2 g, 1 tsp garlic powder ≈ 3 g, 1/2 tsp onion powder ≈ 1 g, 1/4 tsp salt ≈ 2 g, 1/8 tsp smoked paprika ≈ 0.3 g listed as 1 g).",
+    "Unquantified 'blackened seasoning of choice' estimated at 10 g for 680 g of chicken.",
+    "Unquantified avocado oil listed as 1 g avocado oil cooking spray (a light air-fryer spray)."
+  ],
+  "unconverted": [
+    "Blackened seasoning had no amount; 10 g is an estimate.",
+    "Avocado oil had no amount; treated as 1 g cooking spray."
+  ]
+}

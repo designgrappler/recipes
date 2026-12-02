@@ -1,0 +1,113 @@
+{
+  "slug": "citrus-herb-cod-sweet-potato-wedges",
+  "name": "Citrus-Herb Cod with Sweet Potato Wedges",
+  "paprika_uid": "49029A35-1283-4B0E-A0C1-1BA4510708E8",
+  "servings": 1,
+  "servings_label": "1",
+  "ingredients": [
+    {
+      "line": "250 g cod fillet, raw",
+      "grams": 250,
+      "name": "cod, raw",
+      "original": "250g Cod fillet"
+    },
+    {
+      "line": "210 g sweet potato, raw",
+      "grams": 210,
+      "name": "sweet potato, raw",
+      "original": "210g Sweet potato, cut into wedges"
+    },
+    {
+      "line": "9 g extra virgin olive oil",
+      "grams": 9,
+      "name": "extra virgin olive oil",
+      "original": "2 tsp Extra virgin olive oil"
+    },
+    {
+      "line": "15 g fresh lemon juice",
+      "grams": 15,
+      "name": "lemon juice",
+      "original": "1 tbsp Fresh lemon juice"
+    },
+    {
+      "line": "2 g lemon zest",
+      "grams": 2,
+      "name": "lemon zest",
+      "original": "1 tsp Lemon zest"
+    },
+    {
+      "line": "3 g garlic",
+      "grams": 3,
+      "name": "garlic",
+      "original": "1 Garlic clove, minced"
+    },
+    {
+      "line": "4 g fresh parsley",
+      "grams": 4,
+      "name": "fresh parsley",
+      "original": "1 tbsp Fresh parsley, chopped"
+    },
+    {
+      "line": "0.5 g dried thyme",
+      "grams": 0.5,
+      "name": "dried thyme",
+      "original": "1/2 tsp Dried thyme"
+    },
+    {
+      "line": "0.3 g sea salt",
+      "grams": 0.3,
+      "name": "sea salt",
+      "original": "1 pinch Sea salt and black pepper"
+    },
+    {
+      "line": "0.1 g black pepper, ground",
+      "grams": 0.1,
+      "name": "black pepper, ground",
+      "original": "1 pinch Sea salt and black pepper"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 474,
+      "protein_g": 50,
+      "carbs_g": 44,
+      "fat_g": 10.5
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 477,
+      "protein_g": 48.3,
+      "carbs_g": 45.2,
+      "fat_g": 10.9
+    },
+    "total": {
+      "calories": 477,
+      "protein_g": 48.3,
+      "carbs_g": 45.2,
+      "fat_g": 10.9
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 0.6,
+      "protein_g": -3.4,
+      "carbs_g": 2.7,
+      "fat_g": 3.8
+    },
+    "flagged_over_15_percent": false
+  },
+  "source": {
+    "name": "app.berrystreet.com",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/7/lunch"
+  },
+  "assumptions": [
+    "2 tsp olive oil → 9 g (1 tsp oil ≈ 4.5 g).",
+    "1 tbsp lemon juice → 15 g; 1 tsp lemon zest → 2 g; 1 garlic clove → 3 g; 1 tbsp chopped parsley → 4 g.",
+    "1/2 tsp dried thyme → 0.5 g.",
+    "A pinch of salt and pepper split as 0.3 g salt and 0.1 g pepper."
+  ],
+  "unconverted": []
+}

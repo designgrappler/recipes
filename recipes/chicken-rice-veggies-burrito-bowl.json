@@ -1,0 +1,134 @@
+{
+  "slug": "chicken-rice-veggies-burrito-bowl",
+  "name": "Chicken, Rice & Veggies Burrito Bowl (486 Cal)",
+  "paprika_uid": "2626B78A-95AA-48E1-B6A4-FC306AF52711",
+  "servings": 6,
+  "servings_label": "6",
+  "ingredients": [
+    {
+      "line": "1134 g chicken breast, raw",
+      "grams": 1134,
+      "name": "chicken breast, raw",
+      "original": "4 10oz Chicken Breasts"
+    },
+    {
+      "line": "12 g blackened seasoning",
+      "grams": 12,
+      "name": "blackened seasoning",
+      "original": "Blackened Seasoning or similar"
+    },
+    {
+      "line": "128 g avocado",
+      "grams": 128,
+      "name": "avocado",
+      "original": "1 Medium Avocado (4.5oz)"
+    },
+    {
+      "line": "30 g lime juice",
+      "grams": 30,
+      "name": "lime juice",
+      "original": "Juice from 1 Small Lime"
+    },
+    {
+      "line": "60 g water",
+      "grams": 60,
+      "name": "water",
+      "original": "1/4 Cup Water"
+    },
+    {
+      "line": "2 g sea salt",
+      "grams": 2,
+      "name": "sea salt",
+      "original": "2g Sea Salt"
+    },
+    {
+      "line": "2 g garlic powder",
+      "grams": 2,
+      "name": "garlic powder",
+      "original": "2g Garlic Powder"
+    },
+    {
+      "line": "15 g fresh cilantro",
+      "grams": 15,
+      "name": "fresh cilantro",
+      "original": "Handful (15g) Fresh Cilantro"
+    },
+    {
+      "line": "1422 g jasmine rice, cooked",
+      "grams": 1422,
+      "name": "jasmine rice, cooked",
+      "original": "1.5 Cup Cooked Jasmine Rice (per bowl × 6)"
+    },
+    {
+      "line": "120 g black beans, canned",
+      "grams": 120,
+      "name": "black beans, canned",
+      "original": "20g Black Beans (per bowl × 6)"
+    },
+    {
+      "line": "300 g sauteed mixed vegetables",
+      "grams": 300,
+      "name": "sauteed mixed vegetables",
+      "original": "50g Sauteed Mixed Veggies (per bowl × 6)"
+    },
+    {
+      "line": "6 g toasted sesame seeds",
+      "grams": 6,
+      "name": "toasted sesame seeds",
+      "original": "Pinch of Toasted Sesame Seeds (per bowl × 6)"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 486,
+      "protein_g": 46,
+      "carbs_g": 62,
+      "fat_g": 6
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 633,
+      "protein_g": 52.5,
+      "carbs_g": 80.4,
+      "fat_g": 9.5
+    },
+    "total": {
+      "calories": 3800,
+      "protein_g": 314.8,
+      "carbs_g": 482.6,
+      "fat_g": 57.1
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 30.2,
+      "protein_g": 14.1,
+      "carbs_g": 29.7,
+      "fat_g": 58.3
+    },
+    "flagged_over_15_percent": true
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/486-cal-chicken-rice-veggies-burrito-bowl/"
+  },
+  "assumptions": [
+    "Original servings were '6-7'. This page uses 6, which better matches the 46 g protein listing with a 4×10 oz chicken batch.",
+    "4 × 10 oz chicken breasts → 1134 g raw (the batch). The '6 oz chicken' line is treated as the per-bowl assembly amount, not added on top.",
+    "Per-bowl rice, beans, vegetables, and sesame seeds were multiplied by 6.",
+    "1.5 cups cooked jasmine rice × 6, at USDA 158 g per cup cooked white rice, → 1422 g cooked rice.",
+    "Dressing is included as the full batch (avocado, lime, water, salt, garlic powder, cilantro), not scaled to the 31 g per-bowl assembly amount. The batch weighs about 237 g; 31 g × 6 is 186 g, so a little dressing may be left over.",
+    "Juice of 1 small lime → 30 g.",
+    "Unquantified blackened seasoning estimated at 12 g for the batch.",
+    "A pinch of sesame seeds per bowl estimated at 1 g, so 6 g for 6 bowls.",
+    "Sauteed mixed vegetables use a cooked mixed-vegetable profile; any extra oil used to saute is not listed separately."
+  ],
+  "unconverted": [
+    "Blackened seasoning had no amount; 12 g is an estimate.",
+    "Sesame seeds were a 'pinch' per bowl; 1 g each is an estimate.",
+    "The original recipe allows 6 or 7 servings; published here as 6."
+  ]
+}

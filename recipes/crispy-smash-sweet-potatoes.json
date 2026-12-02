@@ -1,0 +1,78 @@
+{
+  "slug": "crispy-smash-sweet-potatoes",
+  "name": "Crispy SMASH Sweet Potatoes (234 Cals)",
+  "paprika_uid": "DE813ABB-7BE8-4B1F-88A6-78C400881105",
+  "servings": 4,
+  "servings_label": "4",
+  "ingredients": [
+    {
+      "line": "1000 g sweet potato, raw",
+      "grams": 1000,
+      "name": "sweet potato, raw",
+      "original": "2 Large Sweet Potatoes (about 500g each)"
+    },
+    {
+      "line": "8 g olive oil cooking spray",
+      "grams": 8,
+      "name": "olive oil cooking spray",
+      "original": "Non Stick Olive Oil Cooking Spray (used in three steps)"
+    },
+    {
+      "line": "2 g sea salt",
+      "grams": 2,
+      "name": "sea salt",
+      "original": "Sea Salt (season generously, then again after smashing)"
+    },
+    {
+      "line": "2 g garlic powder",
+      "grams": 2,
+      "name": "garlic powder",
+      "original": "Garlic Powder (season generously)"
+    }
+  ],
+  "macros": {
+    "source": "paprika",
+    "per_serving": {
+      "calories": 234,
+      "protein_g": 4,
+      "carbs_g": 50,
+      "fat_g": 2
+    },
+    "parseable": true,
+    "note": null
+  },
+  "estimated_macros": {
+    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "per_serving": {
+      "calories": 234,
+      "protein_g": 4.0,
+      "carbs_g": 50.7,
+      "fat_g": 2.1
+    },
+    "total": {
+      "calories": 937,
+      "protein_g": 16.0,
+      "carbs_g": 202.7,
+      "fat_g": 8.5
+    },
+    "delta_pct_vs_paprika": {
+      "calories": 0.0,
+      "protein_g": 0.0,
+      "carbs_g": 1.4,
+      "fat_g": 5.0
+    },
+    "flagged_over_15_percent": false
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/234-cals-crispy-smash-sweet-potatoes/"
+  },
+  "assumptions": [
+    "Two large sweet potatoes at about 500 g each → 1000 g raw.",
+    "The recipe sprays oil three times (toss, pan, and tops). A single 1 g spray would understate fat; 8 g for the batch matches Paprika's 2 g fat per serving (sweet potato itself has almost none).",
+    "Unquantified 'season generously' salt and garlic powder estimated at 2 g each (calories are negligible)."
+  ],
+  "unconverted": [
+    "Cooking spray and seasoning amounts were not weighed; 8 g spray and 2 g each of salt and garlic powder are estimates."
+  ]
+}
