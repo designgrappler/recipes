@@ -86,9 +86,16 @@
   ],
   "macros": {
     "source": "paprika",
-    "per_serving": null,
-    "parseable": false,
-    "note": "Paprika listed two blocks that could not be turned into a coherent per-serving total: 'Chicken Tenders (6 oz serving)' at 45 cal, 0 g carbs, 0.5 g fat, 10 g protein (not plausible for 6 oz of chicken) and 'Cane Sauce' at 23 cal, 2 g carbs, 0.5 g fat, 2.5 g protein. JSON-LD nutrition is omitted for this recipe."
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 186,
+      "fat_g": 5,
+      "carbs_g": 4,
+      "protein_g": 31
+    },
+    "parseable": true,
+    "estimate": true,
+    "note": "Best estimate from the gram ingredient lines; the original Paprika blocks were per-component and not plausible per serving."
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
@@ -121,12 +128,5 @@
     "Blackened seasoning had no amount; 10 g is an estimate.",
     "Avocado oil had no amount; treated as 1 g cooking spray."
   ],
-  "image": "https://designgrappler.github.io/recipes/blackened-chicken-tenders-canes-sauce/photo.jpg",
-  "macros_per_serving": {
-    "calories": 186,
-    "protein_g": 31,
-    "carbs_g": 4,
-    "fat_g": 5,
-    "basis": "best estimate from ingredients; Paprika's listed values were per-component and not plausible per serving"
-  }
+  "image": "https://designgrappler.github.io/recipes/blackened-chicken-tenders-canes-sauce/photo.jpg"
 }

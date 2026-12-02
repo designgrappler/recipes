@@ -18,16 +18,16 @@
       "original": "200g Lettuce"
     },
     {
-      "line": "400 g kidney beans, canned",
-      "grams": 400,
+      "line": "250 g kidney beans, canned, drained",
+      "grams": 250,
       "name": "kidney beans, canned",
-      "original": "1 Can (400g) Kidney Beans"
+      "original": "1 Can (400g) Kidney Beans (drained weight, about 250 g)"
     },
     {
-      "line": "400 g black beans, canned",
-      "grams": 400,
+      "line": "250 g black beans, canned, drained",
+      "grams": 250,
       "name": "black beans, canned",
-      "original": "1 Can (400g) Black Beans"
+      "original": "1 Can (400g) Black Beans (drained weight, about 250 g)"
     },
     {
       "line": "340 g frozen corn",
@@ -110,34 +110,36 @@
   ],
   "macros": {
     "source": "paprika",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
       "calories": 531,
-      "protein_g": 58,
+      "fat_g": 7,
       "carbs_g": 59,
-      "fat_g": 7
+      "protein_g": 58
     },
     "parseable": true,
+    "estimate": false,
     "note": null
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
     "per_serving": {
-      "calories": 640,
-      "protein_g": 63.3,
-      "carbs_g": 73.8,
-      "fat_g": 10.1
+      "calories": 558,
+      "protein_g": 57.8,
+      "carbs_g": 59.6,
+      "fat_g": 9.8
     },
     "total": {
-      "calories": 2561,
-      "protein_g": 253.3,
-      "carbs_g": 295.4,
-      "fat_g": 40.4
+      "calories": 2234,
+      "protein_g": 231.2,
+      "carbs_g": 238.3,
+      "fat_g": 39.2
     },
     "delta_pct_vs_paprika": {
-      "calories": 20.5,
-      "protein_g": 9.1,
-      "carbs_g": 25.1,
-      "fat_g": 44.3
+      "calories": 5.1,
+      "protein_g": -0.3,
+      "carbs_g": 1.0,
+      "fat_g": 40.0
     },
     "flagged_over_15_percent": true
   },
@@ -148,8 +150,7 @@
   "assumptions": [
     "1.5 lb chicken breast → 680 g, raw.",
     "12 oz frozen corn → 340 g.",
-    "Each 400 g can of beans is entered as 400 g canned beans, as written. If 400 g is the full can including liquid, drained solids are often closer to 240–260 g, which would lower carbs and calories.",
-    "Bean estimates use USDA canned drained-solids profiles, which may overstate nutrition if the 400 g includes liquid.",
+    "Each can of beans is entered at drained weight, about 250 g (a 400 g can is mostly beans plus liquid). The Paprika line keeps the original 'can (400 g)' in parentheses.",
     "6 chipotle peppers in adobo estimated at 15 g each (90 g), including some sauce. Pepper size varies.",
     "Bolthouse Farms yogurt ranch macros use the common 45 cal / 3 g fat / 3 g carb / 1 g protein per 30 g label (some bottles say 50 cal / 4 g fat).",
     "1 tsp chili powder ≈ 3 g; 1/2 tsp kosher salt ≈ 3 g; 1/2 tsp garlic powder ≈ 2 g.",
@@ -157,7 +158,7 @@
   ],
   "unconverted": [
     "6 chipotle peppers had no weight; 90 g (15 g each) is an estimate.",
-    "Whether the 400 g cans are drained weight or the full can (with liquid) is unclear."
+    "Drained bean weight (250 g per can) is an estimate; brands vary."
   ],
   "image": "https://designgrappler.github.io/recipes/chipotle-ranch-chicken-salad/photo.jpg"
 }

@@ -15,6 +15,6 @@ Ingredient lines are written in grams with clear food names, one item per line, 
 - [recipes/](recipes/) — machine-readable JSON for each recipe (`name`, servings, gram ingredients, Paprika macros, source, plus conversion notes)
 - [test/](test/) — dummy importer test page (left unchanged)
 
-JSON-LD nutrition, when present, comes from Paprika’s listed per-serving macros. Instructions are short original summaries, not copies of the source. Each page credits the original URL.
+Nutrition is per serving in MyFitnessPal’s order (calories, fat, carbs, protein), copied from Paprika’s nutritional_info field (one standard block per recipe); the blackened chicken tenders use a best estimate from the ingredients. JSON-LD nutrition comes from the same values, but MyFitnessPal ignores it. Instructions are short original summaries, not copies of the source. Each page credits the original URL.
 
 These pages currently cover the eight recipes in the Paprika category **Tim meal plan**.

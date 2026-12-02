@@ -80,13 +80,15 @@
   ],
   "macros": {
     "source": "paprika",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
       "calories": 486,
-      "protein_g": 46,
+      "fat_g": 6,
       "carbs_g": 62,
-      "fat_g": 6
+      "protein_g": 46
     },
     "parseable": true,
+    "estimate": false,
     "note": null
   },
   "estimated_macros": {
