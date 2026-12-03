@@ -90,3 +90,5 @@ figure.photo figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0
   .recipes-table td.ph img { width: 36px; height: 36px; }
   .recipes-table td a { overflow-wrap: anywhere; }
 }
+
+.recipes-table th, .recipes-table td.n { white-space: nowrap; }

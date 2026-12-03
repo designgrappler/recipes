@@ -21,7 +21,7 @@
     <table id="tbl" class="recipes-table">
       <thead><tr>
         <th class="ph"></th><th data-k="name" aria-sort="ascending">Recipe</th>
-        <th data-k="cal" class="n">Cal</th><th data-k="fat" class="n">Fat g</th><th data-k="carbs" class="n">Carbs g</th><th data-k="protein" class="n">Protein g</th>
+        <th data-k="cal" class="n">Cal</th><th data-k="fat" class="n">Fat</th><th data-k="carbs" class="n">Carbs</th><th data-k="protein" class="n">Protein</th>
       </tr></thead>
       <tbody></tbody>
     </table>
@@ -41,6 +41,7 @@
     Object.keys(cats).sort().forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=c;cat.appendChild(o)});
     var key='name',dir=1;
     function v(x){return x==null?'—':String(x)}
+    function g(x){return x==null?'—':String(x)+'g'}
     function render(){
       var s=q.value.trim().toLowerCase(),c=cat.value;
       var rows=D.filter(function(r){return (!s||r.name.toLowerCase().indexOf(s)>-1)&&(!c||(c==='Meal plan'?r.meal_plan:(r.cats||[]).indexOf(c)>-1))});
@@ -50,7 +51,7 @@
       cnt.textContent=rows.length+' of '+D.length;
       var h=[];rows.forEach(function(r){
         var img=r.photo?'<img src="'+encodeURI(r.slug)+'/thumb.jpg" alt="" width="48" height="48" loading="lazy">':'';
-        h.push('<tr><td class="ph">'+img+'</td><td><a href="'+encodeURI(r.slug)+'/">'+r.name.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a></td><td class="n">'+v(r.cal)+'</td><td class="n">'+v(r.fat)+'</td><td class="n">'+v(r.carbs)+'</td><td class="n">'+v(r.protein)+'</td></tr>')});
+        h.push('<tr><td class="ph">'+img+'</td><td><a href="'+encodeURI(r.slug)+'/">'+r.name.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a></td><td class="n">'+v(r.cal)+'</td><td class="n">'+g(r.fat)+'</td><td class="n">'+g(r.carbs)+'</td><td class="n">'+g(r.protein)+'</td></tr>')});
       tb.innerHTML=h.join('');
     }
     ths.forEach(function(th){th.addEventListener('click',function(){
