@@ -1,0 +1,92 @@
+{
+ "slug": "36-cal-crispy-halibut-nuggets",
+ "name": "36 Cal Crispy Halibut Nuggets",
+ "paprika_uid": "8C3BECEF-38B6-4F73-810F-480ED0A02F0C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 30.0,
+ "servings_label": "30 Nuggets",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for ~30 nuggets"
+  },
+  {
+   "line": "680 g Fresh Halibut (24 oz)",
+   "original": "24oz Fresh Halibut"
+  },
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "25g Egg Whites",
+   "original": "25g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "75g Panko",
+   "original": "75g Panko"
+  },
+  {
+   "line": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)",
+   "original": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Chili Powder",
+   "original": "Chili Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "season",
+   "cover",
+   "air fry"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 35.0,
+   "fat_g": 0.5,
+   "carbs_g": 3.0,
+   "protein_g": 4.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/36-cal-crispy-halibut-nuggets/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "171-cal-peanut-butter-cup-frozen-protein-rice-cakes",
+ "name": "171 Cal Peanut Butter Cup Frozen Protein Rice Cakes",
+ "paprika_uid": "3ADE5657-DC88-4DD9-84A1-320C66D7C9FC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients (makes 4)"
+  },
+  {
+   "line": "4 Plain Rice Cakes",
+   "original": "4 Plain Rice Cakes"
+  },
+  {
+   "heading": "✳️ Protein Whipped Frosting"
+  },
+  {
+   "line": "90g Fat Free Whipped Cream",
+   "original": "90g Fat Free Whipped Cream"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "heading": "✳️ Protein PB Layer"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "2g Zero Cal Sweetener",
+   "original": "2g Zero Cal Sweetener"
+  },
+  {
+   "line": "Unsweetened Almond Milk",
+   "original": "Unsweetened Almond Milk"
+  },
+  {
+   "heading": "✳️ Chocolate Drizzle"
+  },
+  {
+   "line": "30g Mini Chocolate Chips",
+   "original": "30g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "layer",
+   "melt",
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 171.0,
+   "fat_g": 3.5,
+   "carbs_g": 22.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/171-cal-peanut-butter-cup-frozen-protein-rice-cakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

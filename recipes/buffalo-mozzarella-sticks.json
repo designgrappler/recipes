@@ -1,0 +1,71 @@
+{
+ "slug": "buffalo-mozzarella-sticks",
+ "name": "Buffalo Mozzarella Sticks",
+ "paprika_uid": "F16FDE22-CC60-426B-900F-77A35F78961E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "24 Light Mozzarella Sticks (mine were 2.5g Fat per)",
+   "original": "24 Light Mozzarella Sticks (mine were 2.5g Fat per)"
+  },
+  {
+   "line": "100g All-Purpose Flour",
+   "original": "100g All-Purpose Flour"
+  },
+  {
+   "line": "4g Garlic Powder",
+   "original": "4g Garlic Powder"
+  },
+  {
+   "line": "4g Sea Salt",
+   "original": "4g Sea Salt"
+  },
+  {
+   "line": "120g Panko Bread Crumbs",
+   "original": "120g Panko Bread Crumbs"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce",
+   "original": "Franks Red Hot Buffalo Sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "coat",
+   "line",
+   "dip",
+   "coat",
+   "air fry",
+   "spray",
+   "rest"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 85.0,
+   "fat_g": 3.0,
+   "carbs_g": 7.5,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/buffalo-mozzarella-sticks-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

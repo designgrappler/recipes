@@ -1,0 +1,68 @@
+{
+ "slug": "air-fryer-crunch-wrap-burger-415-cals",
+ "name": "Air Fryer Crunch Wrap Burger (415 Cals)",
+ "paprika_uid": "7CE03A85-2E3D-4D16-A1F0-A666DE4ABA01",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Large Tortilla (Mine are usually 30-37g Carbs Per)",
+   "original": "1 Large Tortilla (Mine are usually 30-37g Carbs Per)"
+  },
+  {
+   "line": "142 g 96/4 Lean Ground Beef (weighed raw) (5 oz)",
+   "original": "5oz 96/4 Lean Ground Beef (weighed raw)"
+  },
+  {
+   "line": "14g Light Shredded Mozzarella",
+   "original": "14g Light Shredded Mozzarella"
+  },
+  {
+   "line": "28g (1oz) Fresh Avocado",
+   "original": "28g (1oz) Fresh Avocado"
+  },
+  {
+   "line": "5g Egg Whites for Egg Wash",
+   "original": "5g Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "season",
+   "mix",
+   "top",
+   "preheat",
+   "cook",
+   "wrap",
+   "mash",
+   "wrap",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3-4",
+   "3",
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 415.0,
+   "fat_g": 15.0,
+   "carbs_g": 36.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-crunch-wrap-burger-415-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

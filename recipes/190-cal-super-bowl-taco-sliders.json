@@ -1,0 +1,110 @@
+{
+ "slug": "190-cal-super-bowl-taco-sliders",
+ "name": "190 Cal Super Bowl Taco Sliders",
+ "paprika_uid": "D02540EB-3B01-41B2-AA6C-4401185DF40D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Ingredients for Taco filling (You’ll use 3/4th of this mixture for sliders)",
+   "original": "Ingredients for Taco filling (You’ll use 3/4th of this mixture for sliders)"
+  },
+  {
+   "line": "907 g (32oz) 96/4 Lean Ground Beef (2 lbs)",
+   "original": "2lbs (32oz) 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "2 Packets Taco Seasoning",
+   "original": "2 Packets Taco Seasoning"
+  },
+  {
+   "line": "56g 2% Mexican Cheese",
+   "original": "56g 2% Mexican Cheese"
+  },
+  {
+   "line": "4 Light Laughing Cow Cheese Wedges",
+   "original": "4 Light Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "160g (ml) Reduced Sodium Chicken Broth",
+   "original": "160g (ml) Reduced Sodium Chicken Broth"
+  },
+  {
+   "heading": "Rest of ingredients"
+  },
+  {
+   "line": "1 Pack Hawaiian Rolls",
+   "original": "1 Pack Hawaiian Rolls"
+  },
+  {
+   "line": "42 2% Mexican Cheese",
+   "original": "42 2% Mexican Cheese"
+  },
+  {
+   "line": "Olive Oil Spray",
+   "original": "Olive Oil Spray"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "heading": "Low Cal Avocado Lime Dipping Station"
+  },
+  {
+   "line": "1 Medium Avocado (about 4.5 oz)",
+   "original": "1 Medium Avocado (about 4.5 oz)"
+  },
+  {
+   "line": "Juice from 1 Lime",
+   "original": "Juice from 1 Lime"
+  },
+  {
+   "line": "½ Cup Water (add more if still too thick)",
+   "original": "½ Cup Water (add more if still too thick)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Cumin",
+   "original": "Cumin"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "brown",
+   "heat",
+   "mix",
+   "slice",
+   "spray",
+   "dip"
+  ],
+  "oven_temp_f": "400",
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 190.0,
+   "fat_g": 6.0,
+   "carbs_g": 18.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/190-cal-super-bowl-taco-sliders/",
+  "exact_page": true
+ },
+ "photo": true
+}

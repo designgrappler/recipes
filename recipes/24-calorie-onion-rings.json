@@ -1,0 +1,68 @@
+{
+ "slug": "24-calorie-onion-rings",
+ "name": "24 Calorie Onion Rings",
+ "paprika_uid": "0AB75FDE-0C6B-4F0B-B39E-769E543EA2F9",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Large Onion (about 300g of Onion I used after slicing into rings)",
+   "original": "1 Large Onion (about 300g of Onion I used after slicing into rings)"
+  },
+  {
+   "line": "60g All Purpose Flour (only used 30g of it but like to have more in the bowl to make it easier to coat)",
+   "original": "60g All Purpose Flour (only used 30g of it but like to have more in the bowl to make it easier to coat)"
+  },
+  {
+   "line": "Salt, Pepper, Garlic Powder",
+   "original": "Salt, Pepper, Garlic Powder"
+  },
+  {
+   "line": "100g Panko Bread Crumbs (only used 75g but like to have more in the bowl to make it easier to coat)",
+   "original": "100g Panko Bread Crumbs (only used 75g but like to have more in the bowl to make it easier to coat)"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "layer",
+   "mix",
+   "whisk",
+   "coat",
+   "spray",
+   "cook",
+   "spray"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "7-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 24.0,
+   "fat_g": 0.2,
+   "carbs_g": 4.5,
+   "protein_g": 1.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/24-calorie-onion-rings/",
+  "exact_page": true
+ },
+ "photo": true
+}

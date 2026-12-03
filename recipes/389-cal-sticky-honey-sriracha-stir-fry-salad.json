@@ -1,0 +1,101 @@
+{
+ "slug": "389-cal-sticky-honey-sriracha-stir-fry-salad",
+ "name": "389 Cal Sticky Honey Sriracha Stir Fry Salad",
+ "paprika_uid": "D00A4EFF-69BB-49C1-A004-BFD973A87DB6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Sticky Honey Sriracha Sauce"
+  },
+  {
+   "line": "50g Sriracha",
+   "original": "50g Sriracha"
+  },
+  {
+   "line": "50g Honey",
+   "original": "50g Honey"
+  },
+  {
+   "line": "28g Soy Sauce",
+   "original": "28g Soy Sauce"
+  },
+  {
+   "line": "14g Rice Vinegar",
+   "original": "14g Rice Vinegar"
+  },
+  {
+   "line": "7g Sesame Oil",
+   "original": "7g Sesame Oil"
+  },
+  {
+   "line": "7g Corn Starch",
+   "original": "7g Corn Starch"
+  },
+  {
+   "heading": "Rest of Ingredients"
+  },
+  {
+   "line": "680 g Chicken Breast (1.5 lb)",
+   "original": "1.5lb Chicken Breast"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "350g Frozen Stir Fry Veggies",
+   "original": "350g Frozen Stir Fry Veggies"
+  },
+  {
+   "line": "50g Green Onion",
+   "original": "50g Green Onion"
+  },
+  {
+   "line": "4 Cloves Minced Garlic",
+   "original": "4 Cloves Minced Garlic"
+  },
+  {
+   "line": "250g Lettuce",
+   "original": "250g Lettuce"
+  },
+  {
+   "line": "250g Romaine",
+   "original": "250g Romaine"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "combine",
+   "heat",
+   "toss",
+   "prep"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 389.0,
+   "fat_g": 5.5,
+   "carbs_g": 30.0,
+   "protein_g": 55.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/389-cal-sticky-honey-sriracha-stir-fry-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

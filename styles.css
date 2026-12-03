@@ -54,3 +54,21 @@ footer { padding: 0 0 2.5rem; font-size: 0.88rem; }
 .cards h2 { margin: 0 0 0.2rem; font-size: 1.2rem; }
 .cards p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .test-link { margin-top: 2rem; }
+main.wide { width: min(1000px, calc(100% - 2.4rem)); }
+.controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.8rem; }
+.controls input, .controls select { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.controls input { flex: 1 1 14rem; }
+.recipes-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.recipes-table th, .recipes-table td { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.recipes-table th { cursor: pointer; user-select: none; position: sticky; top: 0; background: var(--paper); }
+.recipes-table th[aria-sort]::after { content: " \25B4"; }
+.recipes-table th[aria-sort="descending"]::after { content: " \25BE"; }
+.recipes-table .n { text-align: right; font-variant-numeric: tabular-nums; }
+.recipes-table small { color: var(--muted); }
+h3 { font-size: 1.05rem; margin: 1.2rem 0 0.2rem; }
+
+figure.photo { margin: 0.8rem 0 1rem; }
+figure.photo img { max-width: 100%; height: auto; border-radius: 8px; display: block; }
+figure.photo figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.35rem; }
+.recipes-table td.ph, .recipes-table th.ph { width: 56px; padding-right: 0.3rem; }
+.recipes-table td.ph img { width: 48px; height: 48px; object-fit: cover; border-radius: 6px; background: var(--line); display: block; }

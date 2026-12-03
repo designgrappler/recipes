@@ -1,0 +1,80 @@
+{
+ "slug": "392-cal-air-fryer-protein-mac-cheese",
+ "name": "392 Cal Air Fryer Protein Mac & Cheese",
+ "paprika_uid": "3E23D2CC-E849-403D-8024-AEB3A4A06C34",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 1)"
+  },
+  {
+   "line": "56g Macaroni of your choice",
+   "original": "56g Macaroni of your choice"
+  },
+  {
+   "line": "120g Water",
+   "original": "120g Water"
+  },
+  {
+   "line": "120g Fairlife Fat Free Milk",
+   "original": "120g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "15g Yellow Mustard (you won’t taste it)",
+   "original": "15g Yellow Mustard (you won’t taste it)"
+  },
+  {
+   "line": "10g All Purpose Flour",
+   "original": "10g All Purpose Flour"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "28g 2% Colby Jack Cheese",
+   "original": "28g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "14g Light Mozzarella (Trader Joe’s Brand)",
+   "original": "14g Light Mozzarella (Trader Joe’s Brand)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "air fry",
+   "mix"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "20",
+   "8",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 392.0,
+   "fat_g": 8.0,
+   "carbs_g": 54.0,
+   "protein_g": 26.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/392-cal-air-fryer-protein-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

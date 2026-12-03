@@ -1,0 +1,108 @@
+{
+ "slug": "111-cal-crispy-mozzarella-sticks",
+ "name": "111 Cal Crispy Mozzarella Sticks",
+ "paprika_uid": "03D7AEB2-BE81-47C8-86A9-52A50074B021",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 15.0,
+ "servings_label": "15 Mozzarella Sticks",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "15 Light Mozzarella Sticks (mine were 2.5g fat per)",
+   "original": "15 Light Mozzarella Sticks (mine were 2.5g fat per)"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "15g Corn Starch",
+   "original": "15g Corn Starch"
+  },
+  {
+   "line": "150g Panko",
+   "original": "150g Panko"
+  },
+  {
+   "line": "10g Parmesan",
+   "original": "10g Parmesan"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Seasoning Mix"
+  },
+  {
+   "line": "3 Tsp Dried Oregano",
+   "original": "3 Tsp Dried Oregano"
+  },
+  {
+   "line": "1.5 Tsp Dried Basil",
+   "original": "1.5 Tsp Dried Basil"
+  },
+  {
+   "line": "1 Tsp Garlic Powder",
+   "original": "1 Tsp Garlic Powder"
+  },
+  {
+   "line": "1 Tsp Onion Powder",
+   "original": "1 Tsp Onion Powder"
+  },
+  {
+   "line": "1 Tsp Sea Salt",
+   "original": "1 Tsp Sea Salt"
+  },
+  {
+   "line": "1 Tsp Paprika",
+   "original": "1 Tsp Paprika"
+  },
+  {
+   "line": "1 Tsp Thyme",
+   "original": "1 Tsp Thyme"
+  },
+  {
+   "line": "½ Tsp Black Pepper",
+   "original": "½ Tsp Black Pepper"
+  },
+  {
+   "line": "½ Tsp Red Pepper Flakes",
+   "original": "½ Tsp Red Pepper Flakes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "coat",
+   "season",
+   "coat",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30-60",
+   "5-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 111.0,
+   "fat_g": 3.0,
+   "carbs_g": 12.5,
+   "protein_g": 8.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/111-cal-crispy-mozzarella-sticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

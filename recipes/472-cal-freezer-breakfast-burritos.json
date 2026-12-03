@@ -1,0 +1,98 @@
+{
+ "slug": "472-cal-freezer-breakfast-burritos",
+ "name": "472 Cal Freezer Breakfast Burritos",
+ "paprika_uid": "353A298E-AE1E-47FB-832A-3EC9ED672E29",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 6)"
+  },
+  {
+   "line": "1 Bag Frozen Fajita Vegetables (about 450g)",
+   "original": "1 Bag Frozen Fajita Vegetables (about 450g)"
+  },
+  {
+   "line": "227 g 99/1 Lean Ground Turkey (8 oz)",
+   "original": "8oz 99/1 Lean Ground Turkey"
+  },
+  {
+   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+   "original": "8oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Packet Taco Seasoning",
+   "original": "1 Packet Taco Seasoning"
+  },
+  {
+   "line": "450g 2% Cottage Cheese (highly recommend Good Culture brand)",
+   "original": "450g 2% Cottage Cheese (highly recommend Good Culture brand)"
+  },
+  {
+   "line": "8g Nutritional Yeast",
+   "original": "8g Nutritional Yeast"
+  },
+  {
+   "line": "400g Egg Whites",
+   "original": "400g Egg Whites"
+  },
+  {
+   "line": "6 Large Eggs",
+   "original": "6 Large Eggs"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "6 Burrito Tortillas",
+   "original": "6 Burrito Tortillas"
+  },
+  {
+   "heading": "Low Cal Maple Buffalo Sauce (game changer)"
+  },
+  {
+   "line": "30g Franks Red Hot",
+   "original": "30g Franks Red Hot"
+  },
+  {
+   "line": "30g Sugar Free Pancake Syrup",
+   "original": "30g Sugar Free Pancake Syrup"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "saute",
+   "brown",
+   "combine",
+   "mix",
+   "cool",
+   "wrap",
+   "air fry"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 472.0,
+   "fat_g": 12.0,
+   "carbs_g": 44.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/472-cal-freezer-breakfast-burritos/",
+  "exact_page": true
+ },
+ "photo": true
+}

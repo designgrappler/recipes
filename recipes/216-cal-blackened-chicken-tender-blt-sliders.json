@@ -1,0 +1,106 @@
+{
+ "slug": "216-cal-blackened-chicken-tender-blt-sliders",
+ "name": "216 Cal Blackened Chicken Tender BLT Sliders",
+ "paprika_uid": "EA565F7B-FAAC-426B-BE6D-31B92467AA00",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 12 sliders)"
+  },
+  {
+   "line": "1 Package 12 Slider Rolls of your choice (I used Natures Own Brioche Slider Rolls)",
+   "original": "1 Package 12 Slider Rolls of your choice (I used Natures Own Brioche Slider Rolls)"
+  },
+  {
+   "line": "680 g Chicken Tenders (24 oz)",
+   "original": "24oz Chicken Tenders"
+  },
+  {
+   "line": "Blackened Seasoning (I used HEB Brand)",
+   "original": "Blackened Seasoning (I used HEB Brand)"
+  },
+  {
+   "line": "12 Slices Center Cut Bacon",
+   "original": "12 Slices Center Cut Bacon"
+  },
+  {
+   "line": "6 Slices 2% Colby Jack Cheese",
+   "original": "6 Slices 2% Colby Jack Cheese"
+  },
+  {
+   "line": "96g Low Fat Mayo",
+   "original": "96g Low Fat Mayo"
+  },
+  {
+   "line": "96g Honey Mustard",
+   "original": "96g Honey Mustard"
+  },
+  {
+   "line": "Lettuce",
+   "original": "Lettuce"
+  },
+  {
+   "line": "Tomato",
+   "original": "Tomato"
+  },
+  {
+   "line": "Red Onion",
+   "original": "Red Onion"
+  },
+  {
+   "heading": "Garlic, Parsley, Butter Combo to Brush on top"
+  },
+  {
+   "line": "4 Cloves Minced Garlic",
+   "original": "4 Cloves Minced Garlic"
+  },
+  {
+   "line": "Handful Finely Chopped Parsley",
+   "original": "Handful Finely Chopped Parsley"
+  },
+  {
+   "line": "4 Spray of Non Stick Butter Spray",
+   "original": "4 Spray of Non Stick Butter Spray"
+  },
+  {
+   "line": "*Added 1g Fat per Slider for this combo",
+   "original": "*Added 1g Fat per Slider for this combo"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "air fry",
+   "bake",
+   "spray",
+   "bake",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9",
+   "15-18",
+   "5-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 216.0,
+   "fat_g": 8.0,
+   "carbs_g": 15.0,
+   "protein_g": 21.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/216-cal-blackened-chicken-tender-blt-sliders/",
+  "exact_page": true
+ },
+ "photo": true
+}

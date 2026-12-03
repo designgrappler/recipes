@@ -1,0 +1,92 @@
+{
+ "slug": "funfetti-birthday-cake-protein-crepes",
+ "name": "Funfetti Birthday Cake Protein Crepes",
+ "paprika_uid": "5A60900A-38B5-49C3-B506-25DE16311072",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Crepes",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crepes (makes 3 crepes)"
+  },
+  {
+   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your Choice",
+   "original": "5g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "45g Unsweetened Apple Sauce",
+   "original": "45g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredient for Protein Filling/Icing"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your Choice",
+   "original": "4g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "80g Plain Non Fat Greek Yogurt",
+   "original": "80g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "20g Sprinkles",
+   "original": "20g Sprinkles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "fold",
+   "fill",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 197.5,
+   "fat_g": 3.5,
+   "carbs_g": 12.5,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/funfetti-birthday-cake-protein-crepes-197-5-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

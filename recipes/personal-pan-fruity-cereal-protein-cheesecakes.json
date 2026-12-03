@@ -1,0 +1,97 @@
+{
+ "slug": "personal-pan-fruity-cereal-protein-cheesecakes",
+ "name": "Personal Pan Fruity Cereal Protein Cheesecakes",
+ "paprika_uid": "5A019824-5B06-4343-A2E8-2365E0E5C6CB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "Makes 3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crust (For 3 Cheesecakes)"
+  },
+  {
+   "line": "130g Fruity Pebbles",
+   "original": "130g Fruity Pebbles"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "28g Light Butter (5g fat per 14g)",
+   "original": "28g Light Butter (5g fat per 14g)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "heading": "Ingredients for 3 Cheesecakes"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "2 Whole Eggs (can sub 100g Egg Whites)",
+   "original": "2 Whole Eggs (can sub 100g Egg Whites)"
+  },
+  {
+   "line": "227g Plain Nonfat Greek Yogurt",
+   "original": "227g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Fruity Cereal Protein Cookie Butter Powder",
+   "original": "20g Fruity Cereal Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Crushed Fruity Pebbles",
+   "original": "30g Crushed Fruity Pebbles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "freeze",
+   "spray",
+   "bake",
+   "cool"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "10",
+   "25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 135.0,
+   "fat_g": 3.0,
+   "carbs_g": 15.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/personal-pan-fruity-cereal-protein-cheesecakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

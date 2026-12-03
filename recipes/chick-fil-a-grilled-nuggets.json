@@ -1,0 +1,80 @@
+{
+ "slug": "chick-fil-a-grilled-nuggets",
+ "name": "Chick Fil A Grilled Nuggets",
+ "paprika_uid": "18D4965E-E17A-40F0-92D2-F53D385FF2E0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 50.0,
+ "servings_label": "50 nuggets",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes about 50 Nuggets)"
+  },
+  {
+   "line": "907 g Chicken Breast (2 lbs)",
+   "original": "2lbs Chicken Breast"
+  },
+  {
+   "line": "1 Cup (227g) Pickle Juice",
+   "original": "1 Cup (227g) Pickle Juice"
+  },
+  {
+   "line": "½ Cup (113g) Unsweetened Almond Milk",
+   "original": "½ Cup (113g) Unsweetened Almond Milk"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "2g Zero Cal Sweetener",
+   "original": "2g Zero Cal Sweetener"
+  },
+  {
+   "line": "*Added ½ fat per serving for the cooking spray",
+   "original": "*Added ½ fat per serving for the cooking spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "cut",
+   "mix",
+   "pat",
+   "air fry"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "9"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 93.0,
+   "fat_g": 0.5,
+   "carbs_g": 0.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chick-fil-a-grilled-nuggets/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "rice-cake-pizza",
+ "name": "Rice Cake Pizza",
+ "paprika_uid": "41836B33-2232-4829-AC5D-F10CC54AE992",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "3 Plain Rice Cakes",
+   "original": "3 Plain Rice Cakes"
+  },
+  {
+   "line": "60g Pizza Sauce of Choice",
+   "original": "60g Pizza Sauce of Choice"
+  },
+  {
+   "line": "42g Light Shredded Mozzarella",
+   "original": "42g Light Shredded Mozzarella"
+  },
+  {
+   "line": "9 Turkey Pepperonis",
+   "original": "9 Turkey Pepperonis"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "heat"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 235.0,
+   "fat_g": 9.0,
+   "carbs_g": 25.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/rice-cake-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

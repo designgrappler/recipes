@@ -1,0 +1,67 @@
+{
+ "slug": "classic-cheeseburger-crunch-wrap",
+ "name": "Classic Cheeseburger Crunch Wrap",
+ "paprika_uid": "195B0014-6A58-473C-B077-521F8E95B00B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "3 Large Tortilla of Choice",
+   "original": "3 Large Tortilla of Choice"
+  },
+  {
+   "line": "510 g 96/4 Lean Ground Beef (18 oz)",
+   "original": "18oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "3 Slice Fat Free American Cheese",
+   "original": "3 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "30g Egg Whites for Egg Wash",
+   "original": "30g Egg Whites for Egg Wash"
+  },
+  {
+   "line": "Garlic Powder & Sea Salt for Seasoning",
+   "original": "Garlic Powder & Sea Salt for Seasoning"
+  },
+  {
+   "line": "Sesame Seeds",
+   "original": "Sesame Seeds"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "season",
+   "spray",
+   "cook",
+   "preheat",
+   "brush",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 374.0,
+   "fat_g": 10.0,
+   "carbs_g": 26.0,
+   "protein_g": 45.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/classic-cheeseburger-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

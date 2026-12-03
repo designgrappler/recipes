@@ -1,0 +1,93 @@
+{
+ "slug": "cheeseburger-grilled-cheese-with-homemade-flatbread",
+ "name": "Cheeseburger Grilled Cheese with Homemade Flatbread",
+ "paprika_uid": "C1703C1C-E68E-439E-AD75-B882E9160D5D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Flatbread (makes 8 Big Slices)"
+  },
+  {
+   "line": "90g All Purpose Flour",
+   "original": "90g All Purpose Flour"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "8g Baking Powder",
+   "original": "8g Baking Powder"
+  },
+  {
+   "line": "8g Garlic Powder",
+   "original": "8g Garlic Powder"
+  },
+  {
+   "line": "4g Sea Salt",
+   "original": "4g Sea Salt"
+  },
+  {
+   "line": "200g Plain NonFat Greek Yogurt",
+   "original": "200g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Ingredients (makes 4 Cheeseburger Grilled Cheese)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "8 Slices Fat Free American Cheese",
+   "original": "8 Slices Fat Free American Cheese"
+  },
+  {
+   "line": "Sea Salt/Garlic Powder to season beef",
+   "original": "Sea Salt/Garlic Powder to season beef"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "prep",
+   "preheat",
+   "combine",
+   "top",
+   "spread",
+   "preheat",
+   "season",
+   "spray",
+   "cook",
+   "grill"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "8-10",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 357,
+   "fat_g": 5.1,
+   "carbs_g": 26.8,
+   "protein_g": 45.8
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 4 servings from the directions."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cheeseburger-grilled-cheese-with-homemade-flatbread/",
+  "exact_page": true
+ },
+ "photo": true
+}

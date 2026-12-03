@@ -1,0 +1,281 @@
+{
+ "slug": "mac-cheese-stuffed-pizza",
+ "name": "Mac & Cheese Stuffed Pizza",
+ "paprika_uid": "5CFE4D79-01C5-4E6C-8FA3-0768AF83C4CE",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crust"
+  },
+  {
+   "line": "90g All Purpose Flour",
+   "original": "90g All Purpose Flour"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "4g Garlic Powder",
+   "original": "4g Garlic Powder"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "200g Plain Nonfat Greek Yogurt",
+   "original": "200g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Mac & Cheese (makes 4 servings)"
+  },
+  {
+   "line": "224g Elbow Pasta (can use gluten free)",
+   "original": "224g Elbow Pasta (can use gluten free)"
+  },
+  {
+   "line": "112 Light Shredded Mexican Cheese",
+   "original": "112 Light Shredded Mexican Cheese"
+  },
+  {
+   "line": "120g Queso (any queso with only 3g fat or less)",
+   "original": "120g Queso (any queso with only 3g fat or less)"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "120g Pizza Sauce of Choice",
+   "original": "120g Pizza Sauce of Choice"
+  },
+  {
+   "line": "56g Light Shredded Mozzarella",
+   "original": "56g Light Shredded Mozzarella"
+  },
+  {
+   "line": "10 Turkey Pepperonis",
+   "original": "10 Turkey Pepperonis"
+  },
+  {
+   "line": "1 tablespoon olive oil",
+   "original": "1 tablespoon olive oil"
+  },
+  {
+   "line": "1-inch thick piece pancetta, cut into small dice",
+   "original": "1-inch thick piece pancetta, cut into small dice"
+  },
+  {
+   "line": "3 cloves garlic, finely chopped",
+   "original": "3 cloves garlic, finely chopped"
+  },
+  {
+   "line": "3 tablespoons all-purpose flour",
+   "original": "3 tablespoons all-purpose flour"
+  },
+  {
+   "line": "6 to 7 cups whole milk, heated",
+   "original": "6 to 7 cups whole milk, heated"
+  },
+  {
+   "line": "4 large egg yolks, lightly whisked",
+   "original": "4 large egg yolks, lightly whisked"
+  },
+  {
+   "line": "2 teaspoons finely chopped fresh thyme leaves",
+   "original": "2 teaspoons finely chopped fresh thyme leaves"
+  },
+  {
+   "line": "1 teaspoon cayenne pepper",
+   "original": "1 teaspoon cayenne pepper"
+  },
+  {
+   "line": "2 cups freshly grated Asiago cheese, plus more for the top",
+   "original": "2 cups freshly grated Asiago cheese, plus more for the top"
+  },
+  {
+   "line": "1 1/2 cups Irish white Cheddar, plus more for the top",
+   "original": "1 1/2 cups Irish white Cheddar, plus more for the top"
+  },
+  {
+   "line": "1 1/2 cups Mountain Valley Cheddar, plus more for the top",
+   "original": "1 1/2 cups Mountain Valley Cheddar, plus more for the top"
+  },
+  {
+   "line": "1 cup grated Fontina cheese, plus more for the top",
+   "original": "1 cup grated Fontina cheese, plus more for the top"
+  },
+  {
+   "line": "1/2 cup freshly grated Parmigiano Reggiano, plus more for the top",
+   "original": "1/2 cup freshly grated Parmigiano Reggiano, plus more for the top"
+  },
+  {
+   "line": "Salt and freshly ground black pepper",
+   "original": "Salt and freshly ground black pepper"
+  },
+  {
+   "line": "454 g elbow macaroni, cooked just under al dente (1 lb)",
+   "original": "1 pound elbow macaroni, cooked just under al dente"
+  },
+  {
+   "line": "1/2 cup coarsely chopped flat-leaf parsley",
+   "original": "1/2 cup coarsely chopped flat-leaf parsley"
+  },
+  {
+   "line": "1 package mandu pee (dumpling skins/wrappers) (about 40 pieces)",
+   "original": "1 package mandu pee (dumpling skins/wrappers) (about 40 pieces)"
+  },
+  {
+   "line": "Filling",
+   "original": "Filling"
+  },
+  {
+   "line": "227 g ground pork (or other meat if preferred)* (1/2 lb)",
+   "original": "1/2 lb ground pork (or other meat if preferred)*"
+  },
+  {
+   "line": "113 g ground shrimp or ground beef* (1/4 lb)",
+   "original": "1/4 lb ground shrimp or ground beef*"
+  },
+  {
+   "line": "1 medium zucchini, finely chopped",
+   "original": "1 medium zucchini, finely chopped"
+  },
+  {
+   "line": "1/2 head of a small cabbage (about 1 lb), finely chopped",
+   "original": "1/2 head of a small cabbage (about 1 lb), finely chopped"
+  },
+  {
+   "line": "227 g fresh mushrooms, finely chopped (Shiitaki preferably ) (8 oz)",
+   "original": "8 oz fresh mushrooms, finely chopped (Shiitaki preferably )"
+  },
+  {
+   "line": "1 small onion, finely chopped",
+   "original": "1 small onion, finely chopped"
+  },
+  {
+   "line": "3 scallions, finely chopped",
+   "original": "3 scallions, finely chopped"
+  },
+  {
+   "line": "1 tablespoon minced garlic",
+   "original": "1 tablespoon minced garlic"
+  },
+  {
+   "line": "1 teaspoon finely minced ginger (or juiced)",
+   "original": "1 teaspoon finely minced ginger (or juiced)"
+  },
+  {
+   "line": "1 tablespoon sesame oil",
+   "original": "1 tablespoon sesame oil"
+  },
+  {
+   "line": "1 egg",
+   "original": "1 egg"
+  },
+  {
+   "line": "1 tablespoon all-purpose flour",
+   "original": "1 tablespoon all-purpose flour"
+  },
+  {
+   "line": "1/2 to 1 teaspoon salt to season the filling and more for salting vegetables",
+   "original": "1/2 to 1 teaspoon salt to season the filling and more for salting vegetables"
+  },
+  {
+   "line": "1 tablespoon soy sauce",
+   "original": "1 tablespoon soy sauce"
+  },
+  {
+   "line": "1 teaspoon vinegar",
+   "original": "1 teaspoon vinegar"
+  },
+  {
+   "line": "1 tablespoon water",
+   "original": "1 tablespoon water"
+  },
+  {
+   "line": "1/2 teaspoon sugar",
+   "original": "1/2 teaspoon sugar"
+  },
+  {
+   "line": "pinch of black pepper",
+   "original": "pinch of black pepper"
+  },
+  {
+   "line": "pinch of red pepper flakes (gochugaru)",
+   "original": "pinch of red pepper flakes (gochugaru)"
+  },
+  {
+   "line": "Sauce",
+   "original": "Sauce"
+  },
+  {
+   "line": "1 tablespoon soy sauce",
+   "original": "1 tablespoon soy sauce"
+  },
+  {
+   "line": "1 teaspoon vinegar",
+   "original": "1 teaspoon vinegar"
+  },
+  {
+   "line": "1 tablespoon water",
+   "original": "1 tablespoon water"
+  },
+  {
+   "line": "1/2 teaspoon sugar",
+   "original": "1/2 teaspoon sugar"
+  },
+  {
+   "line": "pinch of black pepper",
+   "original": "pinch of black pepper"
+  },
+  {
+   "line": "pinch of red pepper flakes (gochugaru)",
+   "original": "pinch of red pepper flakes (gochugaru)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "fill",
+   "cover",
+   "mix",
+   "cook",
+   "melt",
+   "spread",
+   "bake",
+   "spread",
+   "brush"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "4-6",
+   "8",
+   "2-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 278.0,
+   "fat_g": 9.0,
+   "carbs_g": 34.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/mac-cheese-stuffed-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

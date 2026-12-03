@@ -1,0 +1,94 @@
+{
+ "slug": "pb-j-air-fryer-proats",
+ "name": "PB&J Air Fryer Proats",
+ "paprika_uid": "354949BF-E673-40B7-8F94-B13D7D30EE0D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Air Fryer Oats"
+  },
+  {
+   "line": "60g Quick Oats (Old Fashioned works too)",
+   "original": "60g Quick Oats (Old Fashioned works too)"
+  },
+  {
+   "line": "350ml Water",
+   "original": "350ml Water"
+  },
+  {
+   "line": "30g Vegan Vanilla Protein Powder",
+   "original": "30g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "15g PB Party Protein Cookie Butter Powder",
+   "original": "15g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Dash of Cinnamon",
+   "original": "Dash of Cinnamon"
+  },
+  {
+   "line": "Dash of Nutmeg",
+   "original": "Dash of Nutmeg"
+  },
+  {
+   "line": "Toppings (not in macros)",
+   "original": "Toppings (not in macros)"
+  },
+  {
+   "line": "Red Raspberries",
+   "original": "Red Raspberries"
+  },
+  {
+   "line": "Blueberries",
+   "original": "Blueberries"
+  },
+  {
+   "line": "Cacao Nibs",
+   "original": "Cacao Nibs"
+  },
+  {
+   "line": "Sea Salt Flakes",
+   "original": "Sea Salt Flakes"
+  },
+  {
+   "line": "Melted PB Drizzle",
+   "original": "Melted PB Drizzle"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "mix",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 407.0,
+   "fat_g": 7.0,
+   "carbs_g": 47.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pbj-air-fryer-proats/",
+  "exact_page": true
+ },
+ "photo": true
+}

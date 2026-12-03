@@ -1,0 +1,82 @@
+{
+ "slug": "336-cal-xl-protein-chocolate-chip-breakfast-cookies",
+ "name": "336 Cal XL Protein Chocolate Chip Breakfast Cookies",
+ "paprika_uid": "D1C56A9B-557F-4645-8F4E-9DC431F98D0C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 XL Cookies",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (make 3 XL Cookies)"
+  },
+  {
+   "line": "140g Banana",
+   "original": "140g Banana"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "80g Oats",
+   "original": "80g Oats"
+  },
+  {
+   "line": "40g Vegan Vanilla Protein Powder",
+   "original": "40g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g PB Party Protein Cookie Butter Powder",
+   "original": "20g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "line": "4g Baking Soda",
+   "original": "4g Baking Soda"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "45g Mini Chocolate Chips",
+   "original": "45g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "5-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 336.0,
+   "fat_g": 8.0,
+   "carbs_g": 42.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/336-cal-xl-protein-chocolate-chip-breakfast-cookies/",
+  "exact_page": true
+ },
+ "photo": true
+}

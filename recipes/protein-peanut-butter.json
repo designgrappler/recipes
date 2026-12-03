@@ -1,0 +1,61 @@
+{
+ "slug": "protein-peanut-butter",
+ "name": "Protein Peanut Butter",
+ "paprika_uid": "F39B5B02-F738-47E7-B8D5-4E608AAE8631",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 20.0,
+ "servings_label": "20 servings",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Macros per 2 Tbsp (32g)"
+  },
+  {
+   "line": "60 Cals, 2g Carbs, 3.5g Fat, 5.5g Protein!",
+   "original": "60 Cals, 2g Carbs, 3.5g Fat, 5.5g Protein!"
+  },
+  {
+   "heading": "Ingredients (makes 20 servings)"
+  },
+  {
+   "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "60g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "60g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "120g Creamy Peanut Butter",
+   "original": "120g Creamy Peanut Butter"
+  },
+  {
+   "line": "400ml Unsweetened Almond Milk",
+   "original": "400ml Unsweetened Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 60.0,
+   "fat_g": 3.5,
+   "carbs_g": 2.0,
+   "protein_g": 5.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-peanut-butter-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

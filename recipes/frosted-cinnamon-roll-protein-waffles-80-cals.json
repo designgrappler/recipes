@@ -1,0 +1,94 @@
+{
+ "slug": "frosted-cinnamon-roll-protein-waffles-80-cals",
+ "name": "Frosted Cinnamon Roll Protein Waffles (80 Cals)",
+ "paprika_uid": "E5647966-98D4-4FB5-9FAC-DD41209D40BC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10.0,
+ "servings_label": "10 Waffles",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 10 waffles)"
+  },
+  {
+   "line": "100g Pancake Mix of your choice",
+   "original": "100g Pancake Mix of your choice"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "24g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "24g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "5g Ground Cinnamon",
+   "original": "5g Ground Cinnamon"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "10g Baking Powder",
+   "original": "10g Baking Powder"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Protein Icing"
+  },
+  {
+   "line": "15g PEScience Gourmet Vanilla Select Protein",
+   "original": "15g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "8g Powdered Sugar",
+   "original": "8g Powdered Sugar"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "1-2g Zero Cal Sweetener of your choice",
+   "original": "1-2g Zero Cal Sweetener of your choice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-15",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 80.0,
+   "fat_g": 0.8,
+   "carbs_g": 9.6,
+   "protein_g": 8.7
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-waffles-80-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

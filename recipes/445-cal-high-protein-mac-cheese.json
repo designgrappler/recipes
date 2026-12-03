@@ -1,0 +1,66 @@
+{
+ "slug": "445-cal-high-protein-mac-cheese",
+ "name": "445 Cal High Protein Mac & Cheese",
+ "paprika_uid": "CA54D3FD-8DBE-4693-9E95-EA1D1C1AE132",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 5 Big Servings)"
+  },
+  {
+   "line": "400g Macaroni Pasta",
+   "original": "400g Macaroni Pasta"
+  },
+  {
+   "line": "450g Fat Free Cottage Cheese",
+   "original": "450g Fat Free Cottage Cheese"
+  },
+  {
+   "line": "80g Fat Free Fairlife Milk",
+   "original": "80g Fat Free Fairlife Milk"
+  },
+  {
+   "line": "80g 2% Cheddar Cheese (I only had Colby Jack on hand)",
+   "original": "80g 2% Cheddar Cheese (I only had Colby Jack on hand)"
+  },
+  {
+   "line": "30g Cheddar Powder (same powder you find in the mac & cheese boxes)",
+   "original": "30g Cheddar Powder (same powder you find in the mac & cheese boxes)"
+  },
+  {
+   "line": "10g Nutritional Yeast",
+   "original": "10g Nutritional Yeast"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "cool",
+   "blend",
+   "heat",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 445.0,
+   "fat_g": 8.0,
+   "carbs_g": 64.0,
+   "protein_g": 30.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/445-cal-high-protein-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

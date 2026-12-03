@@ -1,0 +1,88 @@
+{
+ "slug": "tortilla-chips-dip",
+ "name": "Tortilla Chips & Dip",
+ "paprika_uid": "C7419001-8E25-431E-B8A8-0ECEA255CCD2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Chips (makes 40 Chips)"
+  },
+  {
+   "line": "10 Small Yellow Corn Tortillas",
+   "original": "10 Small Yellow Corn Tortillas"
+  },
+  {
+   "line": "Ingredients for Guac (makes 3 Small Bowls like you see in the picture):",
+   "original": "Ingredients for Guac (makes 3 Small Bowls like you see in the picture):"
+  },
+  {
+   "line": "2 Medium Size Ripe Avocados",
+   "original": "2 Medium Size Ripe Avocados"
+  },
+  {
+   "line": "2 Medium Tomatoes",
+   "original": "2 Medium Tomatoes"
+  },
+  {
+   "line": "20g Finely Chopped Red Onions",
+   "original": "20g Finely Chopped Red Onions"
+  },
+  {
+   "line": "1 Clove Garlic Minced or Super Finely Chopped",
+   "original": "1 Clove Garlic Minced or Super Finely Chopped"
+  },
+  {
+   "line": "10g Finely Chopped Fresh Cilantro Leaves",
+   "original": "10g Finely Chopped Fresh Cilantro Leaves"
+  },
+  {
+   "line": "Dash of Salt",
+   "original": "Dash of Salt"
+  },
+  {
+   "line": "Dash of Black Pepper",
+   "original": "Dash of Black Pepper"
+  },
+  {
+   "line": "Splash of Lime Juice (about 28g)",
+   "original": "Splash of Lime Juice (about 28g)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "slice",
+   "spray",
+   "air fry",
+   "cook",
+   "cool",
+   "mix",
+   "combine",
+   "mix"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 130.0,
+   "fat_g": 2.0,
+   "carbs_g": 26.0,
+   "protein_g": 2.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/tortilla-chips-dip/",
+  "exact_page": true
+ },
+ "photo": true
+}

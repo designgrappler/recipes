@@ -1,0 +1,83 @@
+{
+ "slug": "127-cal-green-goddess-salad",
+ "name": "127 Cal Green Goddess Salad",
+ "paprika_uid": "DBB18134-C10A-41A1-B0FE-4E8B0E2E1C1E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 servings",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Salad"
+  },
+  {
+   "line": "1 Small Head Green Cabbage",
+   "original": "1 Small Head Green Cabbage"
+  },
+  {
+   "line": "4 Baby Cucumbers or 1 Large",
+   "original": "4 Baby Cucumbers or 1 Large"
+  },
+  {
+   "line": "¼ cup (15g) Chives",
+   "original": "¼ cup (15g) Chives"
+  },
+  {
+   "line": "1 Bundle (8 Stalks) Green Onion",
+   "original": "1 Bundle (8 Stalks) Green Onion"
+  },
+  {
+   "heading": "Ingredients for Dressing"
+  },
+  {
+   "line": "1 Medium Avocado (4.5oz)",
+   "original": "1 Medium Avocado (4.5oz)"
+  },
+  {
+   "line": "Juice from 1 Small Lime",
+   "original": "Juice from 1 Small Lime"
+  },
+  {
+   "line": "¼ Cup Water",
+   "original": "¼ Cup Water"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "Handful (15g) Fresh Cilantro",
+   "original": "Handful (15g) Fresh Cilantro"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "chop",
+   "blend",
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 127.0,
+   "fat_g": 5.5,
+   "carbs_g": 15.0,
+   "protein_g": 4.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/127-cal-green-goddess-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "protein-fried-oreo-in-air-fryer",
+ "name": "Protein Fried Oreo in Air Fryer",
+ "paprika_uid": "C2A5A4F6-CE41-4D24-8505-B9BE76678B4F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "14 Reduced-Fat Oreos",
+   "original": "14 Reduced-Fat Oreos"
+  },
+  {
+   "line": "80g All-Purpose Flour",
+   "original": "80g All-Purpose Flour"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "30g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "6g Baking Powder",
+   "original": "6g Baking Powder"
+  },
+  {
+   "line": "20g Sprinkles (optional)",
+   "original": "20g Sprinkles (optional)"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "Unsweetened Vanilla Almond Milk till batter-like consistency.",
+   "original": "Unsweetened Vanilla Almond Milk till batter-like consistency."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cool",
+   "spray",
+   "cover",
+   "air fry",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5-10",
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 100.0,
+   "fat_g": 2.5,
+   "carbs_g": 15.0,
+   "protein_g": 4.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-fried-oreo-in-air-fryer/",
+  "exact_page": true
+ },
+ "photo": true
+}

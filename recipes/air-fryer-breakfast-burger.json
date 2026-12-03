@@ -1,0 +1,59 @@
+{
+ "slug": "air-fryer-breakfast-burger",
+ "name": "Air Fryer Breakfast Burger",
+ "paprika_uid": "851C6BDA-662D-4272-93CB-C744EAC568B5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 English Muffin",
+   "original": "1 English Muffin"
+  },
+  {
+   "line": "113 g 96/4 Lean Ground Beef (4 oz)",
+   "original": "4oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "14g Light Mexican Cheese",
+   "original": "14g Light Mexican Cheese"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "cover",
+   "spray",
+   "air fry",
+   "spray"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "4",
+   "4",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 360.0,
+   "fat_g": 12.0,
+   "carbs_g": 26.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-breakfast-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

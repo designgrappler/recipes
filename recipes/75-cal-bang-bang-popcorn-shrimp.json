@@ -1,0 +1,104 @@
+{
+ "slug": "75-cal-bang-bang-popcorn-shrimp",
+ "name": "75 Cal Bang Bang Popcorn Shrimp",
+ "paprika_uid": "F701D381-94E8-429F-9449-0690374765F3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 50.0,
+ "servings_label": "50 Popcorn Shrimps",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients (makes about 50 Popcorn Shrimp"
+  },
+  {
+   "line": "369 g Large Raw Shrimp (Peeled, Deveined, Tails Off) (13 oz)",
+   "original": "13oz Large Raw Shrimp (Peeled, Deveined, Tails Off)"
+  },
+  {
+   "line": "40g All Purpose Flour (only used 20g in recipe)",
+   "original": "40g All Purpose Flour (only used 20g in recipe)"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "80g Panko (only used 60g)",
+   "original": "80g Panko (only used 60g)"
+  },
+  {
+   "heading": "✳️ Seasoning to add to flour & panko stations"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Chili Powder",
+   "original": "Chili Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "heading": "✳️ Bang Bang Sauce"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "15g Sriracha",
+   "original": "15g Sriracha"
+  },
+  {
+   "line": "28g Honey",
+   "original": "28g Honey"
+  },
+  {
+   "line": "5g Rice Vinegar",
+   "original": "5g Rice Vinegar"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "coat",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "6-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 75.0,
+   "fat_g": 0.5,
+   "carbs_g": 9.0,
+   "protein_g": 9.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/75-cal-bang-bang-popcorn-shrimp/",
+  "exact_page": true
+ },
+ "photo": true
+}

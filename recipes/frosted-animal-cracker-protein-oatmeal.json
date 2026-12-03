@@ -1,0 +1,110 @@
+{
+ "slug": "frosted-animal-cracker-protein-oatmeal",
+ "name": "Frosted Animal Cracker Protein Oatmeal",
+ "paprika_uid": "05778DC9-D644-4B85-8F23-4E2D6C9BEE78",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "80g Quick Oats",
+   "original": "80g Quick Oats"
+  },
+  {
+   "line": "390ml Water",
+   "original": "390ml Water"
+  },
+  {
+   "line": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  },
+  {
+   "line": "3g Zero Calorie Sweetener of your choice",
+   "original": "3g Zero Calorie Sweetener of your choice"
+  },
+  {
+   "heading": "Ingredients for Protein Icing"
+  },
+  {
+   "line": "12g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)",
+   "original": "12g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)"
+  },
+  {
+   "line": "4g Coconut Flour",
+   "original": "4g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "35g Plain Non-Fat Greek Yogurt",
+   "original": "35g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "Cold Water to the consistency of icing",
+   "original": "Cold Water to the consistency of icing"
+  },
+  {
+   "heading": "Toppings: (Not included in macros)"
+  },
+  {
+   "line": "10g Fat-Free Whipped Cream",
+   "original": "10g Fat-Free Whipped Cream"
+  },
+  {
+   "line": "4 Crushed Animal Crackers",
+   "original": "4 Crushed Animal Crackers"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "stir",
+   "microwave",
+   "mix",
+   "microwave",
+   "stir",
+   "mix",
+   "freeze",
+   "cool",
+   "mix",
+   "stir"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "30",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 498.0,
+   "fat_g": 10.0,
+   "carbs_g": 63.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-protein-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

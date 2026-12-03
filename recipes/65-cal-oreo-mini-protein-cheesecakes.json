@@ -1,0 +1,81 @@
+{
+ "slug": "65-cal-oreo-mini-protein-cheesecakes",
+ "name": "65 Cal OREO Mini Protein Cheesecakes",
+ "paprika_uid": "2F639927-1938-47D6-B7AC-6354FA1D0C33",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 Servings",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (Makes 12)"
+  },
+  {
+   "line": "240g Plain Non Fat Greek Yogurt",
+   "original": "240g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "190g 2% Cottage Cheese",
+   "original": "190g 2% Cottage Cheese"
+  },
+  {
+   "line": "50g Light Cream Cheese",
+   "original": "50g Light Cream Cheese"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "50g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "50g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "124g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "124g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "10g Zero Cal Sweetener",
+   "original": "10g Zero Cal Sweetener"
+  },
+  {
+   "line": "4 Crushed OREO Thins",
+   "original": "4 Crushed OREO Thins"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "fold",
+   "bake",
+   "combine",
+   "mix",
+   "cook",
+   "cover",
+   "cool"
+  ],
+  "oven_temp_f": "300",
+  "times_min": [
+   "25",
+   "25",
+   "25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 65.0,
+   "fat_g": 2.0,
+   "carbs_g": 4.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/65-cal-oreo-mini-protein-cheesecakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

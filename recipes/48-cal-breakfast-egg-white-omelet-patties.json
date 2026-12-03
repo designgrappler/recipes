@@ -1,0 +1,69 @@
+{
+ "slug": "48-cal-breakfast-egg-white-omelet-patties",
+ "name": "48 Cal Breakfast Egg White Omelet Patties",
+ "paprika_uid": "C1C81DE1-BEF8-4337-A74B-EAAE11D590AA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 4 Patties)"
+  },
+  {
+   "line": "400g Egg Whites",
+   "original": "400g Egg Whites"
+  },
+  {
+   "line": "20g Spinach",
+   "original": "20g Spinach"
+  },
+  {
+   "line": "60g Diced Roma Tomatoes",
+   "original": "60g Diced Roma Tomatoes"
+  },
+  {
+   "line": "60g Diced Red Onion",
+   "original": "60g Diced Red Onion"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "3 Big Pinches Sea Salt",
+   "original": "3 Big Pinches Sea Salt"
+  },
+  {
+   "line": "2 Big Pinches Black Pepper",
+   "original": "2 Big Pinches Black Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "bake"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 48.0,
+   "fat_g": 0.0,
+   "carbs_g": 3.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/48-cal-breakfast-egg-white-omelet-patties/",
+  "exact_page": true
+ },
+ "photo": true
+}

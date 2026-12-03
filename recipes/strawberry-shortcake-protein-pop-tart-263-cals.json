@@ -1,0 +1,130 @@
+{
+ "slug": "strawberry-shortcake-protein-pop-tart-263-cals",
+ "name": "Strawberry Shortcake Protein Pop Tart! (263 Cals )",
+ "paprika_uid": "F58EA2EC-7E18-48BB-BE53-45CF76032DCF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Pop Tart",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pop Tart Dough"
+  },
+  {
+   "line": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Coconut Flour",
+   "original": "4g Coconut Flour"
+  },
+  {
+   "line": "4g Ultra Fine Almond Flour",
+   "original": "4g Ultra Fine Almond Flour"
+  },
+  {
+   "line": "4g All Purpose Flour",
+   "original": "4g All Purpose Flour"
+  },
+  {
+   "line": "4g Powdered PB",
+   "original": "4g Powdered PB"
+  },
+  {
+   "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
+   "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
+  },
+  {
+   "line": "11g Plain Nonfat Greek Yogurt",
+   "original": "11g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "Ingredients for Strawberry Frosting Filling",
+   "original": "Ingredients for Strawberry Frosting Filling"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "3g Coconut Flour",
+   "original": "3g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "4 Drops Natural Red Food Coloring",
+   "original": "4 Drops Natural Red Food Coloring"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting on top"
+  },
+  {
+   "line": "5g PEScience Gourmet Vanilla Select Protein",
+   "original": "5g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "20g Plain Non Fat Greek Yogurt",
+   "original": "20g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "Ingredients for Extra Topping",
+   "original": "Ingredients for Extra Topping"
+  },
+  {
+   "line": "½ Strawberry Shortcake Oreo Crumbles",
+   "original": "½ Strawberry Shortcake Oreo Crumbles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "roll",
+   "freeze",
+   "cool",
+   "mix",
+   "top",
+   "roll",
+   "cut",
+   "roll"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-15",
+   "5",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 263.0,
+   "fat_g": 7.0,
+   "carbs_g": 21.0,
+   "protein_g": 29.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/strawberry-shortcake-protein-pop-tart-263-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

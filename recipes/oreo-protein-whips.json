@@ -1,0 +1,65 @@
+{
+ "slug": "oreo-protein-whips",
+ "name": "OREO Protein Whips",
+ "paprika_uid": "694E3E6E-E1E5-4E0D-BB2B-BE736394B8E8",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10.0,
+ "servings_label": "10 whips",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 10 whips"
+  },
+  {
+   "line": "1 Container Fat Free Cool Whip",
+   "original": "1 Container Fat Free Cool Whip"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
+  },
+  {
+   "line": "12g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "12g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "12g Black Cocoa Powder",
+   "original": "12g Black Cocoa Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "heading": "Additional Toppings (not in macros)"
+  },
+  {
+   "line": "2 Crushed OREO Thins",
+   "original": "2 Crushed OREO Thins"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 52.0,
+   "fat_g": 0.5,
+   "carbs_g": 9.0,
+   "protein_g": 3.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-protein-whips/",
+  "exact_page": true
+ },
+ "photo": true
+}

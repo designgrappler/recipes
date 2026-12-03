@@ -1,0 +1,73 @@
+{
+ "slug": "crispy-waffle-hash-brown-breakfast-sandwich",
+ "name": "Crispy Waffle Hash Brown Breakfast Sandwich",
+ "paprika_uid": "FCF9B764-7763-4FC4-A21A-AE80C61BA028",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Egg White Patties"
+  },
+  {
+   "line": "150g Egg Whites Per Egg White Patty",
+   "original": "150g Egg Whites Per Egg White Patty"
+  },
+  {
+   "line": "7g 2% Colby Jack Cheese",
+   "original": "7g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Sea Salt & Black Pepper",
+   "original": "Sea Salt & Black Pepper"
+  },
+  {
+   "heading": "Ingredients for the rest of the Sandwich"
+  },
+  {
+   "line": "2 Waffle Hashbrowns",
+   "original": "2 Waffle Hashbrowns"
+  },
+  {
+   "line": "½ Slice 2% Colby Jack Cheese",
+   "original": "½ Slice 2% Colby Jack Cheese"
+  },
+  {
+   "line": "21g Avocado",
+   "original": "21g Avocado"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "line",
+   "spray",
+   "mix",
+   "prep",
+   "air fry",
+   "pat"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15",
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 317.0,
+   "fat_g": 9.0,
+   "carbs_g": 34.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/125433-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "531-cal-meal-prep-surf-turf-crunch-wraps",
+ "name": "531 Cal Meal Prep Surf & Turf Crunch Wraps",
+ "paprika_uid": "5DEDA200-84EA-4EF3-9A3E-0C334F6CE2C3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 Crunch Wraps",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 4 Crunch Wraps)"
+  },
+  {
+   "line": "4 Large Flour Tortillas (mine had 34g carbs per)",
+   "original": "4 Large Flour Tortillas (mine had 34g carbs per)"
+  },
+  {
+   "line": "1 Large Flour Tortilla cut into 4",
+   "original": "1 Large Flour Tortilla cut into 4"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "28g Large Shrimp Tails Off, Deveined (about 12oz)",
+   "original": "28g Large Shrimp Tails Off, Deveined (about 12oz)"
+  },
+  {
+   "line": "42 2% Mexican Cheese",
+   "original": "42 2% Mexican Cheese"
+  },
+  {
+   "line": "3/4th Packet Taco Seasoning",
+   "original": "3/4th Packet Taco Seasoning"
+  },
+  {
+   "line": "12 Tortilla Chips (used Santitas brand)",
+   "original": "12 Tortilla Chips (used Santitas brand)"
+  },
+  {
+   "line": "80g Plain Non Fat Greek Yogurt",
+   "original": "80g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "40g Shredded Lettuce",
+   "original": "40g Shredded Lettuce"
+  },
+  {
+   "line": "80g Pico (used my pico recipe. I’ll list it below)",
+   "original": "80g Pico (used my pico recipe. I’ll list it below)"
+  },
+  {
+   "heading": "Ingredients for Pico"
+  },
+  {
+   "line": "4 Roma Tomatoes",
+   "original": "4 Roma Tomatoes"
+  },
+  {
+   "line": "1 Jalapeno Seeded and Minced",
+   "original": "1 Jalapeno Seeded and Minced"
+  },
+  {
+   "line": "2 Limes Juiced",
+   "original": "2 Limes Juiced"
+  },
+  {
+   "line": "2 Clove Garlic Minced",
+   "original": "2 Clove Garlic Minced"
+  },
+  {
+   "line": "Pinch Sea Salt",
+   "original": "Pinch Sea Salt"
+  },
+  {
+   "line": "Pinch of Pepper",
+   "original": "Pinch of Pepper"
+  },
+  {
+   "line": "½ Red Onion Minced",
+   "original": "½ Red Onion Minced"
+  },
+  {
+   "line": "16g Cilantro Minced",
+   "original": "16g Cilantro Minced"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "cook",
+   "preheat",
+   "mix",
+   "wrap",
+   "slice",
+   "fold",
+   "rest",
+   "air fry",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3",
+   "5-6",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 531.0,
+   "fat_g": 15.0,
+   "carbs_g": 51.0,
+   "protein_g": 48.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/531-cal-meal-prep-surf-turf-crunch-wraps/",
+  "exact_page": true
+ },
+ "photo": true
+}

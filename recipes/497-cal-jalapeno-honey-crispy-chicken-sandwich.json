@@ -1,0 +1,134 @@
+{
+ "slug": "497-cal-jalapeno-honey-crispy-chicken-sandwich",
+ "name": "497 Cal Jalapeño Honey Crispy Chicken Sandwich",
+ "paprika_uid": "4FF99B97-3820-4A65-BEED-3CC7669D7B12",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 12oz Batch Jalapeño Honey"
+  },
+  {
+   "line": "300g Raw Honey",
+   "original": "300g Raw Honey"
+  },
+  {
+   "line": "3 Jalapeños",
+   "original": "3 Jalapeños"
+  },
+  {
+   "heading": "Ingredients for Crispy Chicken Sandwich Patties (makes 4)"
+  },
+  {
+   "line": "794 g Chicken Breast (7oz Per Patty) (28 oz)",
+   "original": "28oz Chicken Breast (7oz Per Patty)"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "8g Corn Starch",
+   "original": "8g Corn Starch"
+  },
+  {
+   "line": "Seasoning Mix (listed below)",
+   "original": "Seasoning Mix (listed below)"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "Cholula (don’t be shy!)",
+   "original": "Cholula (don’t be shy!)"
+  },
+  {
+   "line": "40g Panko",
+   "original": "40g Panko"
+  },
+  {
+   "heading": "Seasoning Mix (equal parts of)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "heading": "Rest of Sandwich Ingredients"
+  },
+  {
+   "line": "Brioche Bun",
+   "original": "Brioche Bun"
+  },
+  {
+   "line": "Tomato Slice",
+   "original": "Tomato Slice"
+  },
+  {
+   "line": "Green Leaf Lettuce",
+   "original": "Green Leaf Lettuce"
+  },
+  {
+   "line": "10g Jalapeño Honey",
+   "original": "10g Jalapeño Honey"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "boil",
+   "pat",
+   "season",
+   "coat",
+   "pat",
+   "spray",
+   "toast",
+   "pat",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9-10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 499.0,
+   "fat_g": 8.0,
+   "carbs_g": 51.0,
+   "protein_g": 55.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/497-cal-jalapeno-honey-crispy-chicken-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

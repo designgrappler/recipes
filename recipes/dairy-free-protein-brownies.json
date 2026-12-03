@@ -1,0 +1,78 @@
+{
+ "slug": "dairy-free-protein-brownies",
+ "name": "Dairy Free Protein Brownies",
+ "paprika_uid": "862C4256-8E19-4885-9D4C-C508EEE10BF5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 Brownies",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 brownies"
+  },
+  {
+   "line": "30g Self Rising Flour",
+   "original": "30g Self Rising Flour"
+  },
+  {
+   "line": "30g Flex Brands Vegan Chocolate Protein Powder",
+   "original": "30g Flex Brands Vegan Chocolate Protein Powder"
+  },
+  {
+   "line": "20g Protein Cookie Butter Brownie Batter",
+   "original": "20g Protein Cookie Butter Brownie Batter"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "100g Canned Pumpkin",
+   "original": "100g Canned Pumpkin"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "15g Dairy Free Chocolate Chips",
+   "original": "15g Dairy Free Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "cook",
+   "bake",
+   "microwave",
+   "spray",
+   "bake"
+  ],
+  "oven_temp_f": "275",
+  "times_min": [
+   "12-14",
+   "15-20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 106.0,
+   "fat_g": 1.75,
+   "carbs_g": 12.0,
+   "protein_g": 10.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/dairy-free-protein-brownies/",
+  "exact_page": true
+ },
+ "photo": true
+}

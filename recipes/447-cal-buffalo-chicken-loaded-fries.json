@@ -1,0 +1,109 @@
+{
+ "slug": "447-cal-buffalo-chicken-loaded-fries",
+ "name": "447 Cal Buffalo Chicken Loaded Fries",
+ "paprika_uid": "1F027A39-B5ED-48BC-A5A2-127B7BA5E1B2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "WHOLE Loaded Fries Skillet",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients for Fries"
+  },
+  {
+   "line": "1 Medium Russet Potato (about 200g)",
+   "original": "1 Medium Russet Potato (about 200g)"
+  },
+  {
+   "line": "Non Stick Cooking Spray (I used Butter Spray)",
+   "original": "Non Stick Cooking Spray (I used Butter Spray)"
+  },
+  {
+   "heading": "✳️ Meal Prep Buffalo Chicken"
+  },
+  {
+   "line": "1361 g Chicken Breast (3 lbs)",
+   "original": "3lbs Chicken Breast"
+  },
+  {
+   "line": "1.5 Cups Reduced Sodium Chicken Broth",
+   "original": "1.5 Cups Reduced Sodium Chicken Broth"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce",
+   "original": "Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "heading": "✳️ Rest of Ingredients"
+  },
+  {
+   "line": "14g 2% Colby Jack Cheese",
+   "original": "14g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Fresh Chopped Parsley",
+   "original": "Fresh Chopped Parsley"
+  },
+  {
+   "line": "14g Bolthouse Farms Ranch",
+   "original": "14g Bolthouse Farms Ranch"
+  },
+  {
+   "line": "*estimated I used 6oz chicken breast weighed raw in the recipe ????",
+   "original": "*estimated I used 6oz chicken breast weighed raw in the recipe ????"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "cook",
+   "drain",
+   "toss",
+   "shred",
+   "toss"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15-30",
+   "18",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 447.0,
+   "fat_g": 7.0,
+   "carbs_g": 47.0,
+   "protein_g": 49.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/447-cal-buffalo-chicken-loaded-fries/",
+  "exact_page": true
+ },
+ "photo": true
+}

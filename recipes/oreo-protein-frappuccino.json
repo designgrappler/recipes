@@ -1,0 +1,66 @@
+{
+ "slug": "oreo-protein-frappuccino",
+ "name": "OREO Protein Frappuccino",
+ "paprika_uid": "9DB021A3-C438-4532-B08E-1DE700914A91",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Frappuccino"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Black Cocoa Powder",
+   "original": "15g Black Cocoa Powder"
+  },
+  {
+   "line": "10g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "10g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "1 Cup Unsweetened Vanilla Almond Milk",
+   "original": "1 Cup Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "½ Cup Coffee of your choice (make sure it’s cold!)",
+   "original": "½ Cup Coffee of your choice (make sure it’s cold!)"
+  },
+  {
+   "line": "200g Ice",
+   "original": "200g Ice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 136.0,
+   "fat_g": 4.0,
+   "carbs_g": 6.0,
+   "protein_g": 19.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-protein-frappuccino/",
+  "exact_page": true
+ },
+ "photo": true
+}

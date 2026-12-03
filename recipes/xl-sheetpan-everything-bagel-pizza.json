@@ -1,0 +1,79 @@
+{
+ "slug": "xl-sheetpan-everything-bagel-pizza",
+ "name": "XL Sheetpan Everything Bagel Pizza",
+ "paprika_uid": "7C391B44-0B39-42E7-9A43-66447EE5C1C5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "135g All Purpose Flour",
+   "original": "135g All Purpose Flour"
+  },
+  {
+   "line": "24g Coconut Flour",
+   "original": "24g Coconut Flour"
+  },
+  {
+   "line": "12g Baking Powder",
+   "original": "12g Baking Powder"
+  },
+  {
+   "line": "Everything But The Bagel Seasoning and Garlic Powder",
+   "original": "Everything But The Bagel Seasoning and Garlic Powder"
+  },
+  {
+   "line": "300g Plain NonFat Greek Yogurt",
+   "original": "300g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "180g Pizza Sauce",
+   "original": "180g Pizza Sauce"
+  },
+  {
+   "line": "84g Light Shredded Mozzarella",
+   "original": "84g Light Shredded Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "3-4",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 108.0,
+   "fat_g": 1.0,
+   "carbs_g": 10.0,
+   "protein_g": 6.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/xl-sheetpan-everything-bagel-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

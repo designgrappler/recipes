@@ -1,0 +1,105 @@
+{
+ "slug": "dark-chocolate-sea-salt-protein-pop-tart-oatmeal-540",
+ "name": "Dark Chocolate Sea Salt Protein Pop Tart Oatmeal (540)",
+ "paprika_uid": "9CC79CFC-CABD-4F04-8517-82F04C60D7FE",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "Ingredients for Protein Oatmeal",
+   "original": "Ingredients for Protein Oatmeal"
+  },
+  {
+   "line": "80g Quick Oats",
+   "original": "80g Quick Oats"
+  },
+  {
+   "line": "390ml of Water",
+   "original": "390ml of Water"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "1g Vanilla Extract (optional)",
+   "original": "1g Vanilla Extract (optional)"
+  },
+  {
+   "heading": "Ingredient for Protein Filling and Icing on top"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Black Cocoa Powder (order off amazon!)",
+   "original": "15g Black Cocoa Powder (order off amazon!)"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Cold Water",
+   "original": "Cold Water"
+  },
+  {
+   "heading": "Rest of toppings"
+  },
+  {
+   "line": "10g Mini Chocolate Chips",
+   "original": "10g Mini Chocolate Chips"
+  },
+  {
+   "line": "Sea Salt Flakes",
+   "original": "Sea Salt Flakes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "stir",
+   "microwave",
+   "mix",
+   "microwave",
+   "freeze",
+   "cool",
+   "mix",
+   "blend",
+   "cut"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "30",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 540.0,
+   "fat_g": 12.0,
+   "carbs_g": 71.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/dark-chocolate-sea-salt-protein-pop-tart-oatmeal-540/",
+  "exact_page": true
+ },
+ "photo": true
+}

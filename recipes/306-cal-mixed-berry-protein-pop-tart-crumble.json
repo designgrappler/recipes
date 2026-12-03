@@ -1,0 +1,87 @@
+{
+ "slug": "306-cal-mixed-berry-protein-pop-tart-crumble",
+ "name": "306 Cal Mixed Berry Protein Pop Tart Crumble",
+ "paprika_uid": "C19F739E-3E93-4B27-9CA8-9C1D37A67917",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "170g Frozen Berries",
+   "original": "170g Frozen Berries"
+  },
+  {
+   "line": "20g Vegan Protein Powder",
+   "original": "20g Vegan Protein Powder"
+  },
+  {
+   "line": "13g Old Fashioned Oats",
+   "original": "13g Old Fashioned Oats"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Dash of Salt",
+   "original": "Dash of Salt"
+  },
+  {
+   "line": "28g Unsweetened Vanilla Almond Milk",
+   "original": "28g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "*If you use a whey protein instead of vegan, you will use like 10g of almond milk instead of 28g for the vegan. Why? Because vegan protein is MUCH more absorbent.",
+   "original": "*If you use a whey protein instead of vegan, you will use like 10g of almond milk instead of 28g for the vegan. Why? Because vegan protein is MUCH more absorbent."
+  },
+  {
+   "heading": "Protein Icing (only used half of it)"
+  },
+  {
+   "line": "15g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "15g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "7g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)",
+   "original": "7g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)"
+  },
+  {
+   "line": "Cold Water to consistency",
+   "original": "Cold Water to consistency"
+  },
+  {
+   "line": "*Be careful not to add too much water for the icing. A little bit at a time till you reach consistency.",
+   "original": "*Be careful not to add too much water for the icing. A little bit at a time till you reach consistency."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 305.0,
+   "fat_g": 2.0,
+   "carbs_g": 40.0,
+   "protein_g": 32.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/306-cal-mixed-berry-protein-pop-tart-crumble/",
+  "exact_page": true
+ },
+ "photo": true
+}

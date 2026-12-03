@@ -1,0 +1,56 @@
+{
+ "slug": "40-cal-protein-pumpkin-butter",
+ "name": "40 Cal Protein Pumpkin Butter",
+ "paprika_uid": "5B53D3AC-6E42-4B1F-80A8-AB2CECB0BF7E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 16 servings)"
+  },
+  {
+   "line": "200g Canned Pumpkin",
+   "original": "200g Canned Pumpkin"
+  },
+  {
+   "line": "200ml Unsweetened Almond Milk",
+   "original": "200ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "60g Vegan Vanilla Protein Powder",
+   "original": "60g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "60g Creamy Peanut Butter",
+   "original": "60g Creamy Peanut Butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "cut",
+   "bake"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 40.0,
+   "fat_g": 2.0,
+   "carbs_g": 2.0,
+   "protein_g": 3.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/40-cal-protein-pumpkin-butter/",
+  "exact_page": true
+ },
+ "photo": true
+}

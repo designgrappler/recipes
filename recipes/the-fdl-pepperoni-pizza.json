@@ -1,0 +1,82 @@
+{
+ "slug": "the-fdl-pepperoni-pizza",
+ "name": "The FDL Pepperoni Pizza",
+ "paprika_uid": "C96773D2-B98C-4AA5-A996-1219EFDD0734",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crust"
+  },
+  {
+   "line": "70g Self Rising Flour (can use All Purpose Flour but just sub in 4g Baking Powder)",
+   "original": "70g Self Rising Flour (can use All Purpose Flour but just sub in 4g Baking Powder)"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "Dash of Garlic Powder (be careful not to overdo it because the self rising flour already has salt in it)",
+   "original": "Dash of Garlic Powder (be careful not to overdo it because the self rising flour already has salt in it)"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Rest of Toppings"
+  },
+  {
+   "line": "120g Low Fat Marinara Sauce of your choice",
+   "original": "120g Low Fat Marinara Sauce of your choice"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "17 Turkey Pepperonis",
+   "original": "17 Turkey Pepperonis"
+  },
+  {
+   "line": "Fresh Chopped Basil & Cilantro",
+   "original": "Fresh Chopped Basil & Cilantro"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spread",
+   "bake",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 643.0,
+   "fat_g": 15.0,
+   "carbs_g": 73.0,
+   "protein_g": 54.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-fdl-pepperoni-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

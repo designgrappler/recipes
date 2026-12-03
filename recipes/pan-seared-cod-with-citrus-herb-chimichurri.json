@@ -1,0 +1,86 @@
+{
+ "slug": "pan-seared-cod-with-citrus-herb-chimichurri",
+ "name": "Pan-Seared Cod with Citrus-Herb Chimichurri",
+ "paprika_uid": "87104183-736D-4F3E-B49A-868BB5A53D7A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "170 g Cod fillet (6 oz)",
+   "original": "6 oz Cod fillet"
+  },
+  {
+   "line": "1 Sweet potato, cut into wedges",
+   "original": "1 Sweet potato, cut into wedges"
+  },
+  {
+   "line": "1 cup Asparagus spears",
+   "original": "1 cup Asparagus spears"
+  },
+  {
+   "line": "1 tbsp Olive oil (divided)",
+   "original": "1 tbsp Olive oil (divided)"
+  },
+  {
+   "line": "1 tbsp Fresh lemon juice",
+   "original": "1 tbsp Fresh lemon juice"
+  },
+  {
+   "line": "1 tbsp Fresh orange juice",
+   "original": "1 tbsp Fresh orange juice"
+  },
+  {
+   "line": "1 tbsp Chopped fresh cilantro",
+   "original": "1 tbsp Chopped fresh cilantro"
+  },
+  {
+   "line": "2 tbsp Chopped fresh parsley",
+   "original": "2 tbsp Chopped fresh parsley"
+  },
+  {
+   "line": "2 tbsp Garlic, minced",
+   "original": "2 tbsp Garlic, minced"
+  },
+  {
+   "line": "1 clove Dried oregano",
+   "original": "1 clove Dried oregano"
+  },
+  {
+   "line": "1/2 tsp Pinch of salt and black pepper",
+   "original": "1/2 tsp Pinch of salt and black pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "toss",
+   "whisk",
+   "season",
+   "heat"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "20",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 560.0,
+   "fat_g": 16.0,
+   "carbs_g": 64.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "Berry Street",
+  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/6/dinner",
+  "exact_page": true
+ },
+ "photo": true
+}

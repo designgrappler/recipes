@@ -1,0 +1,94 @@
+{
+ "slug": "mac-cheese-pizza",
+ "name": "Mac & Cheese Pizza",
+ "paprika_uid": "C9E545F3-8870-421F-9814-82C7EB3C43CE",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pizza Dough"
+  },
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)",
+   "original": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "30g Macaroni",
+   "original": "30g Macaroni"
+  },
+  {
+   "line": "21g Light Shredded Mozzarella",
+   "original": "21g Light Shredded Mozzarella"
+  },
+  {
+   "line": "14g Low Fat Queso (3g Fat per serving)",
+   "original": "14g Low Fat Queso (3g Fat per serving)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake",
+   "cook",
+   "boil",
+   "heat",
+   "drain"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "4-6",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 426.0,
+   "fat_g": 6.0,
+   "carbs_g": 59.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/mac-cheese-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

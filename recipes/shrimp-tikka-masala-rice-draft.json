@@ -1,0 +1,45 @@
+{
+ "slug": "shrimp-tikka-masala-rice-draft",
+ "name": "Shrimp Tikka Masala & Rice (DRAFT)",
+ "paprika_uid": "2B570C2B-4B84-4AFE-8F8B-4EAF9B876740",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "0.25 cup Toasty Spices & Tangy Tomato Tikka Masala Indian Simmer Sauce",
+   "original": "0.25 cup Toasty Spices & Tangy Tomato Tikka Masala Indian Simmer Sauce"
+  },
+  {
+   "line": "7 shrimp Shrimp",
+   "original": "7 shrimp Shrimp"
+  },
+  {
+   "line": "1 cup Organic Restaurant Style Basmati Rice",
+   "original": "1 cup Organic Restaurant Style Basmati Rice"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 380.0,
+   "fat_g": 9.0,
+   "carbs_g": 49.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Shrimp%20Tikka%20Masala%20%26%20Rice%20%28DRAFT%29",
+  "exact_page": false
+ },
+ "photo": false
+}

@@ -1,0 +1,107 @@
+{
+ "slug": "83-cal-honey-mustard-pretzel-chicken-tenders",
+ "name": "83 Cal Honey Mustard Pretzel Chicken Tenders",
+ "paprika_uid": "AF8D2F21-543C-4742-A408-25E7F856CE8E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 21.0,
+ "servings_label": "21",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Chicken Tenders"
+  },
+  {
+   "line": "907 g Chicken Tenders (2 lbs)",
+   "original": "2lbs Chicken Tenders"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Honey Mustard",
+   "original": "42g Honey Mustard"
+  },
+  {
+   "line": "3 Big Pinches Sea Salt",
+   "original": "3 Big Pinches Sea Salt"
+  },
+  {
+   "line": "2 Big Pinches Black Pepper",
+   "original": "2 Big Pinches Black Pepper"
+  },
+  {
+   "line": "Garlic Powder (about the same amount as the black pepper)",
+   "original": "Garlic Powder (about the same amount as the black pepper)"
+  },
+  {
+   "line": "80g Crushed Pretzels",
+   "original": "80g Crushed Pretzels"
+  },
+  {
+   "line": "Ingredients for Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings:",
+   "original": "Ingredients for Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings:"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Honey Mustard",
+   "original": "42g Honey Mustard"
+  },
+  {
+   "line": "3 Chipotle Peppers in Adobo",
+   "original": "3 Chipotle Peppers in Adobo"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "30ml Water",
+   "original": "30ml Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "marinate",
+   "coat",
+   "air fry",
+   "cook",
+   "dip"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 83.0,
+   "fat_g": 1.0,
+   "carbs_g": 4.5,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/83-cal-honey-mustard-pretzel-chicken-tenders/",
+  "exact_page": true
+ },
+ "photo": true
+}

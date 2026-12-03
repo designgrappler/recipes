@@ -1,0 +1,115 @@
+{
+ "slug": "303-cal-turkey-avocado-cheese-hot-pockets",
+ "name": "303 Cal Turkey, Avocado & Cheese Hot Pockets",
+ "paprika_uid": "6BEF6037-E8DA-4431-AD8A-C49354D2BCAB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 1 Hot Pocket)"
+  },
+  {
+   "line": "2 Slices of Bread of your choice but I do recommend a fluffier type bread like a butterbread.",
+   "original": "2 Slices of Bread of your choice but I do recommend a fluffier type bread like a butterbread."
+  },
+  {
+   "line": "113 g Oven Roasted Deli Turkey Breast (4 oz)",
+   "original": "4oz Oven Roasted Deli Turkey Breast"
+  },
+  {
+   "line": "14g 2% Colby Jack Cheese",
+   "original": "14g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "10g Roasted Red Peppers",
+   "original": "10g Roasted Red Peppers"
+  },
+  {
+   "line": "14g Avocado",
+   "original": "14g Avocado"
+  },
+  {
+   "line": "Egg Whites for Egg Wash",
+   "original": "Egg Whites for Egg Wash"
+  },
+  {
+   "line": "*Since I cut off the crusts, I only used 1.75 of the 2 slices.",
+   "original": "*Since I cut off the crusts, I only used 1.75 of the 2 slices."
+  },
+  {
+   "line": "*Before I get into the recipe, I was to preface that if you have a few rips in your hot pocket during the assembling process, it’s ok! It won’t ruin the hot pocket. These are STACKED so it takes some skill to make these without ripping them!",
+   "original": "*Before I get into the recipe, I was to preface that if you have a few rips in your hot pocket during the assembling process, it’s ok! It won’t ruin the hot pocket. These are STACKED so it takes some skill to make these without ripping them!"
+  },
+  {
+   "line": "Ingredients Low Cal Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings):",
+   "original": "Ingredients Low Cal Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings):"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Honey Mustard",
+   "original": "42g Honey Mustard"
+  },
+  {
+   "line": "3 Chipotle Peppers in Adobo",
+   "original": "3 Chipotle Peppers in Adobo"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "30ml Water",
+   "original": "30ml Water"
+  },
+  {
+   "line": "*Literally just add all those ingredients into a small blender and blend till smooth",
+   "original": "*Literally just add all those ingredients into a small blender and blend till smooth"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roll",
+   "brush",
+   "slice",
+   "brush",
+   "cut",
+   "air fry",
+   "spray",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 303.0,
+   "fat_g": 7.0,
+   "carbs_g": 25.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/303-cal-turkey-avocado-cheese-hot-pockets-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

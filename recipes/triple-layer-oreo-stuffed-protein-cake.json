@@ -1,0 +1,108 @@
+{
+ "slug": "triple-layer-oreo-stuffed-protein-cake",
+ "name": "Triple Layer Oreo Stuffed Protein Cake",
+ "paprika_uid": "D98ED6B1-2113-4AB1-9064-0F005C379284",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "Ingredients for Cake: (Makes 4 Slices)",
+   "original": "Ingredients for Cake: (Makes 4 Slices)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "24g All Purpose Flour",
+   "original": "24g All Purpose Flour"
+  },
+  {
+   "line": "15g Coconut Flour",
+   "original": "15g Coconut Flour"
+  },
+  {
+   "line": "75g Unsweetened Apple Sauce",
+   "original": "75g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "75g Plain NonFat Greek Yogurt",
+   "original": "75g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "6g Baking Powder",
+   "original": "6g Baking Powder"
+  },
+  {
+   "line": "3g Vanilla Extract",
+   "original": "3g Vanilla Extract"
+  },
+  {
+   "line": "3 Reduced Fat Oreo",
+   "original": "3 Reduced Fat Oreo"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting"
+  },
+  {
+   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Black Cocoa Powder",
+   "original": "15g Black Cocoa Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "60g Plain NonFat Greek Yogurt",
+   "original": "60g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "Cold Water to Consistency of Frosting",
+   "original": "Cold Water to Consistency of Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "top",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 219.0,
+   "fat_g": 2.0,
+   "carbs_g": 29.0,
+   "protein_g": 19.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/triple-layer-oreo-stuffed-protein-cake/",
+  "exact_page": true
+ },
+ "photo": true
+}

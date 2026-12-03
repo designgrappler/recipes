@@ -1,0 +1,131 @@
+{
+ "slug": "374-cals-meal-prep-spicy-elotes-chicken-salad",
+ "name": "374 Cals Meal Prep Spicy Elotes Chicken Salad",
+ "paprika_uid": "BBCA4002-02EF-4FE6-AD6F-9794C2C9C4BF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dressing"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "30g Sriracha",
+   "original": "30g Sriracha"
+  },
+  {
+   "line": "Juice from 1 Small Lime",
+   "original": "Juice from 1 Small Lime"
+  },
+  {
+   "line": "Pinch of Lime Zest (from the lime I juiced)",
+   "original": "Pinch of Lime Zest (from the lime I juiced)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Water if you want to thin out the dressing a bit",
+   "original": "Water if you want to thin out the dressing a bit"
+  },
+  {
+   "heading": "Ingredients for Salad"
+  },
+  {
+   "line": "224g Elbow Pasta",
+   "original": "224g Elbow Pasta"
+  },
+  {
+   "line": "1 Bag Frozen Corn (12oz)",
+   "original": "1 Bag Frozen Corn (12oz)"
+  },
+  {
+   "line": "680 g Chicken Breast (weighed raw) (24 oz)",
+   "original": "24oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "100g Red Onion",
+   "original": "100g Red Onion"
+  },
+  {
+   "line": "40g Jalapeno",
+   "original": "40g Jalapeno"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "20g Parmesan (Cotija Cheese if you have it!)",
+   "original": "20g Parmesan (Cotija Cheese if you have it!)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cayenne (Take this out if you don’t want this to have a nice kick!)",
+   "original": "Cayenne (Take this out if you don’t want this to have a nice kick!)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "season",
+   "cool",
+   "cook",
+   "season",
+   "mix",
+   "prep"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 374.0,
+   "fat_g": 6.0,
+   "carbs_g": 30.0,
+   "protein_g": 50.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/374-cals-meal-prep-spicy-elotes-chicken-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

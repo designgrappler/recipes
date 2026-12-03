@@ -1,0 +1,87 @@
+{
+ "slug": "protein-peanut-butter-overload-cookie-skillet",
+ "name": "Protein Peanut Butter Overload Cookie Skillet",
+ "paprika_uid": "774FBBFF-04F8-4FA8-87A9-E2A6763F482F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6 Slice",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 1 Skillet"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "40g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "40g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "20g Almond Flour",
+   "original": "20g Almond Flour"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "6g Baking Soda",
+   "original": "6g Baking Soda"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "60g Sugar Free Maple Syrup",
+   "original": "60g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "30g Creamy Natural Peanut Butter",
+   "original": "30g Creamy Natural Peanut Butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "spread",
+   "cool",
+   "microwave"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 175.0,
+   "fat_g": 7.0,
+   "carbs_g": 11.0,
+   "protein_g": 17.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-peanut-butter-overload-cookie-skillet/",
+  "exact_page": true
+ },
+ "photo": true
+}

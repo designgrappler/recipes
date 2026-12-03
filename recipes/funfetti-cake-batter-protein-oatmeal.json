@@ -1,0 +1,66 @@
+{
+ "slug": "funfetti-cake-batter-protein-oatmeal",
+ "name": "Funfetti Cake Batter Protein Oatmeal",
+ "paprika_uid": "D05EE76E-BD43-44E1-89E3-81049EC89F58",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for the Cake Batter Oatmeal"
+  },
+  {
+   "line": "80g Oats",
+   "original": "80g Oats"
+  },
+  {
+   "line": "450ml Water",
+   "original": "450ml Water"
+  },
+  {
+   "line": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Birthday Cake Batter Protein Cookie Butter Powder",
+   "original": "15g Birthday Cake Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "3-4g Zero Cal Sweetener of your choice",
+   "original": "3-4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "32g Vanilla Protein Icing on top",
+   "original": "32g Vanilla Protein Icing on top"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": "300",
+  "times_min": [
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 416.0,
+   "fat_g": 8.0,
+   "carbs_g": 58.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/funfetti-cake-batter-protein-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

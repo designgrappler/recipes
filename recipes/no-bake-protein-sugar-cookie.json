@@ -1,0 +1,70 @@
+{
+ "slug": "no-bake-protein-sugar-cookie",
+ "name": "No Bake Protein Sugar Cookie",
+ "paprika_uid": "713C22EC-92DD-49B3-9712-15A4D1BA7C32",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for No Bake Cookie"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "6g Powdered PB",
+   "original": "6g Powdered PB"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "5g Mini White Chocolate Chips",
+   "original": "5g Mini White Chocolate Chips"
+  },
+  {
+   "line": "6g Sprinkles",
+   "original": "6g Sprinkles"
+  },
+  {
+   "line": "20g Plain Nonfat Greek Yogurt (can sub with 20ml of water)",
+   "original": "20g Plain Nonfat Greek Yogurt (can sub with 20ml of water)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "cook",
+   "melt",
+   "drizzle",
+   "freeze"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 151.0,
+   "fat_g": 3.0,
+   "carbs_g": 15.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/no-bake-protein-sugar-cookie/",
+  "exact_page": true
+ },
+ "photo": true
+}

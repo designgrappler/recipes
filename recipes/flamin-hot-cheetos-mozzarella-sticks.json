@@ -1,0 +1,68 @@
+{
+ "slug": "flamin-hot-cheetos-mozzarella-sticks",
+ "name": "Flamin’ Hot Cheetos Mozzarella Sticks",
+ "paprika_uid": "96D73145-FB5D-444F-924E-227F971B1D02",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "12 Light Mozzarella Stick (mine were 3g Fat per)",
+   "original": "12 Light Mozzarella Stick (mine were 3g Fat per)"
+  },
+  {
+   "line": "100g All Purpose Flour (only use 50g of it but have extra to make it easier to coat them with)",
+   "original": "100g All Purpose Flour (only use 50g of it but have extra to make it easier to coat them with)"
+  },
+  {
+   "line": "Dash of Sea Salt, Garlic Powder",
+   "original": "Dash of Sea Salt, Garlic Powder"
+  },
+  {
+   "line": "150g Flamin Hot Cheetos (this is the amount I actually used, not how much was in the bowl total)",
+   "original": "150g Flamin Hot Cheetos (this is the amount I actually used, not how much was in the bowl total)"
+  },
+  {
+   "line": "Large Egg",
+   "original": "Large Egg"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "whisk",
+   "coat",
+   "cover",
+   "coat",
+   "air fry",
+   "freeze",
+   "preheat",
+   "spray"
+  ],
+  "oven_temp_f": "390",
+  "times_min": [
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 129.0,
+   "fat_g": 4.75,
+   "carbs_g": 12.0,
+   "protein_g": 9.75
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/flamin-hot-cheetos-mozzarella-sticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

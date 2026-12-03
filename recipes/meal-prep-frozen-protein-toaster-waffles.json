@@ -1,0 +1,71 @@
+{
+ "slug": "meal-prep-frozen-protein-toaster-waffles",
+ "name": "Meal Prep Frozen Protein Toaster Waffles",
+ "paprika_uid": "A91721B6-8C6C-44F0-B7BD-1C1A672B5F8E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "Makes 12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "120g Pancake Mix of your choice",
+   "original": "120g Pancake Mix of your choice"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "30g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "24g Coconut Flour",
+   "original": "24g Coconut Flour"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "8g Baking Powder",
+   "original": "8g Baking Powder"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "Unsweetened Vanilla Almond Milk to the consistency of batter",
+   "original": "Unsweetened Vanilla Almond Milk to the consistency of batter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "cook",
+   "freeze",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 75.0,
+   "fat_g": 1.5,
+   "carbs_g": 9.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/meal-prep-frozen-protein-toaster-waffles/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,79 @@
+{
+ "slug": "cinnamon-roll-oats-topped-with-crispy-bacon-runny-fried-eggs",
+ "name": "Cinnamon Roll Oats topped with Crispy Bacon & Runny Fried Eggs!",
+ "paprika_uid": "19B5E6DD-EE88-4856-8C5F-4667D63CB5E7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "60g Quick or Old Fashioned Oats",
+   "original": "60g Quick or Old Fashioned Oats"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your Choice (optional)",
+   "original": "2g Zero Cal Sweetener of your Choice (optional)"
+  },
+  {
+   "line": "4 Slice Center Cut Bacon",
+   "original": "4 Slice Center Cut Bacon"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "Everything But The Bagel Seasoning",
+   "original": "Everything But The Bagel Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "microwave",
+   "mix",
+   "cool",
+   "preheat",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "5-2",
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 574.0,
+   "fat_g": 22.0,
+   "carbs_g": 50.0,
+   "protein_g": 44.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cinnamon-roll-oats-topped-with-crispy-bacon-runny-fried-eggs/",
+  "exact_page": true
+ },
+ "photo": true
+}

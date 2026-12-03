@@ -1,0 +1,74 @@
+{
+ "slug": "pepperoni-pizza-baked-potato-toast",
+ "name": "Pepperoni Pizza Baked Potato “Toast”",
+ "paprika_uid": "77623C60-3D94-4922-97BB-9F9AE9273BDB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "Makes 8",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 8 Pizza Toast"
+  },
+  {
+   "line": "2 Medium Russet Potatoes (about 300g each)",
+   "original": "2 Medium Russet Potatoes (about 300g each)"
+  },
+  {
+   "line": "100g Marinara of your choice",
+   "original": "100g Marinara of your choice"
+  },
+  {
+   "line": "80g Part Skim Mozzarella",
+   "original": "80g Part Skim Mozzarella"
+  },
+  {
+   "line": "16 Turkey Pepperonis",
+   "original": "16 Turkey Pepperonis"
+  },
+  {
+   "line": "Fresh Chopped Basil & Cilantro",
+   "original": "Fresh Chopped Basil & Cilantro"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "slice",
+   "air fry",
+   "melt",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "15",
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 114.0,
+   "fat_g": 3.0,
+   "carbs_g": 15.0,
+   "protein_g": 17.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-baked-potato-toast/",
+  "exact_page": true
+ },
+ "photo": true
+}

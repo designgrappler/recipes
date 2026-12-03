@@ -1,0 +1,160 @@
+{
+ "slug": "337-cal-homemade-mcdonalds-snack-wraps",
+ "name": "337 Cal Homemade McDonalds Snack Wraps",
+ "paprika_uid": "EEC9363E-50B1-447D-8FED-82806FC9C930",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Ingredients for Crispy Chicken",
+   "original": "Ingredients for Crispy Chicken"
+  },
+  {
+   "line": "680 g Chicken Breast cut into Tenders (1.5 lb)",
+   "original": "1.5lb Chicken Breast cut into Tenders"
+  },
+  {
+   "line": "40g All Purpose Flour",
+   "original": "40g All Purpose Flour"
+  },
+  {
+   "line": "10g Corn Starch",
+   "original": "10g Corn Starch"
+  },
+  {
+   "line": "60g Panko",
+   "original": "60g Panko"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "30g Franks Red Hot Buffalo Sauce",
+   "original": "30g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "Seasoning Mix",
+   "original": "Seasoning Mix"
+  },
+  {
+   "line": "2 tsp Garlic Powder",
+   "original": "2 tsp Garlic Powder"
+  },
+  {
+   "line": "2 tsp Paprika",
+   "original": "2 tsp Paprika"
+  },
+  {
+   "line": "1 tsp Sea Salt",
+   "original": "1 tsp Sea Salt"
+  },
+  {
+   "line": "1 tsp Black Pepper",
+   "original": "1 tsp Black Pepper"
+  },
+  {
+   "line": "1 tsp Onion Powder",
+   "original": "1 tsp Onion Powder"
+  },
+  {
+   "line": "1 tsp Chili Powder",
+   "original": "1 tsp Chili Powder"
+  },
+  {
+   "heading": "Wraps Ingredients (for 1 wrap)"
+  },
+  {
+   "line": "1 Low Carb Wrap ( I used La Banderita Carb Counter)",
+   "original": "1 Low Carb Wrap ( I used La Banderita Carb Counter)"
+  },
+  {
+   "line": "42g Low Cal Chipotle Honey Mustard",
+   "original": "42g Low Cal Chipotle Honey Mustard"
+  },
+  {
+   "line": "Romaine",
+   "original": "Romaine"
+  },
+  {
+   "line": "Tomato",
+   "original": "Tomato"
+  },
+  {
+   "line": "14g 2% Shredded Colby Jack Cheese",
+   "original": "14g 2% Shredded Colby Jack Cheese"
+  },
+  {
+   "line": "1 Piece of Crispy Chicken",
+   "original": "1 Piece of Crispy Chicken"
+  },
+  {
+   "line": "Ingredients Low Cal Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings):",
+   "original": "Ingredients Low Cal Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings):"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Honey Mustard",
+   "original": "42g Honey Mustard"
+  },
+  {
+   "line": "3 Chipotle Peppers in Adobo",
+   "original": "3 Chipotle Peppers in Adobo"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "30ml Water",
+   "original": "30ml Water"
+  },
+  {
+   "line": "*Literally just add all those ingredients into a small blender and blend till smooth",
+   "original": "*Literally just add all those ingredients into a small blender and blend till smooth"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "season",
+   "rest",
+   "air fry",
+   "wrap"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 337.0,
+   "fat_g": 5.5,
+   "carbs_g": 31.0,
+   "protein_g": 41.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/337-cal-homemade-mcdonalds-snack-wraps/",
+  "exact_page": true
+ },
+ "photo": true
+}

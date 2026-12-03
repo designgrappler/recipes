@@ -1,0 +1,113 @@
+{
+ "slug": "16-cal-cinnamon-brown-sugar-protein-pretzel-bites",
+ "name": "16 Cal Cinnamon Brown Sugar Protein Pretzel Bites",
+ "paprika_uid": "B5418CA2-6130-48F9-B876-C0ED9E6B09A6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 32.0,
+ "servings_label": "32",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients for Pretzel Bites (makes 32)"
+  },
+  {
+   "line": "50g Self Rising Flour",
+   "original": "50g Self Rising Flour"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "10g PB Party @ProteinCookieButter Powder (can sub with powdered pb)",
+   "original": "10g PB Party @ProteinCookieButter Powder (can sub with powdered pb)"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "140g Plain Non Fat Greek Yogurt",
+   "original": "140g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "Non Stick Butter Cooking Spray",
+   "original": "Non Stick Butter Cooking Spray"
+  },
+  {
+   "line": "*Added 3g Fat to the total recipe for the cooking sprays",
+   "original": "*Added 3g Fat to the total recipe for the cooking sprays"
+  },
+  {
+   "heading": "✳️ Cinnamon Brown Sugar Coating"
+  },
+  {
+   "line": "15g Light Brown Sugar",
+   "original": "15g Light Brown Sugar"
+  },
+  {
+   "line": "6g Ground Cinnamon",
+   "original": "6g Ground Cinnamon"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "heading": "✳️ Ingredients for Protein Icing"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "Unsweetened Vanilla Almond Milk to consistency.",
+   "original": "Unsweetened Vanilla Almond Milk to consistency."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "shape",
+   "spray",
+   "coat",
+   "cook"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 16.0,
+   "fat_g": 0.25,
+   "carbs_g": 2.0,
+   "protein_g": 1.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/16-cal-cinnamon-brown-sugar-protein-pretzel-bites/",
+  "exact_page": true
+ },
+ "photo": true
+}

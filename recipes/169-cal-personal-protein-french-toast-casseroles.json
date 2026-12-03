@@ -1,0 +1,90 @@
+{
+ "slug": "169-cal-personal-protein-french-toast-casseroles",
+ "name": "169 Cal Personal Protein French Toast Casseroles",
+ "paprika_uid": "A9F5CF12-B43F-426A-9B89-EA6346BE4FD0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Personal Casserole",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients (makes 3 Personal Casseroles)"
+  },
+  {
+   "line": "6 Slices Low Cal Bread of your choice (I used Sara Lee 45 Cal Bread)",
+   "original": "6 Slices Low Cal Bread of your choice (I used Sara Lee 45 Cal Bread)"
+  },
+  {
+   "line": "200g Egg Whites",
+   "original": "200g Egg Whites"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "20g Sugar Free Pancake Syrup",
+   "original": "20g Sugar Free Pancake Syrup"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "4g Cinnamon",
+   "original": "4g Cinnamon"
+  },
+  {
+   "line": "2g Nutmeg",
+   "original": "2g Nutmeg"
+  },
+  {
+   "line": "Big Pinch of Sea Salt",
+   "original": "Big Pinch of Sea Salt"
+  },
+  {
+   "heading": "✳️ Ingredients for Protein Icing"
+  },
+  {
+   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Powdered Sugar",
+   "original": "8g Powdered Sugar"
+  },
+  {
+   "line": "2g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "2g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "slice",
+   "spray",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 169.0,
+   "fat_g": 3.5,
+   "carbs_g": 19.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/169-cal-personal-protein-french-toast-casseroles/",
+  "exact_page": true
+ },
+ "photo": true
+}

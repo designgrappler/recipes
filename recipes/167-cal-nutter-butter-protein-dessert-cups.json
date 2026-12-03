@@ -1,0 +1,74 @@
+{
+ "slug": "167-cal-nutter-butter-protein-dessert-cups",
+ "name": "167 Cal Nutter Butter Protein Dessert Cups",
+ "paprika_uid": "8E4F55E5-347A-4CC7-A149-B5F086205A4B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 3)"
+  },
+  {
+   "line": "20g Vanilla Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)",
+   "original": "20g Vanilla Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)"
+  },
+  {
+   "line": "20g Nutter Cookie Protein Cookie Butter Powder",
+   "original": "20g Nutter Cookie Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "12g Cheesecake Sugar Free/Fat Free Pudding Mix",
+   "original": "12g Cheesecake Sugar Free/Fat Free Pudding Mix"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "line": "Big Pinch of Sea Salt",
+   "original": "Big Pinch of Sea Salt"
+  },
+  {
+   "line": "150g Plain NonFat Greek Yogurt",
+   "original": "150g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "3 Nutter Butter Cookies",
+   "original": "3 Nutter Butter Cookies"
+  },
+  {
+   "line": "You can double this recipe to make 6 for the week like you saw in the video!",
+   "original": "You can double this recipe to make 6 for the week like you saw in the video!"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "layer"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 167.0,
+   "fat_g": 3.5,
+   "carbs_g": 16.0,
+   "protein_g": 18.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/167-cal-nutter-butter-protein-dessert-cups/",
+  "exact_page": true
+ },
+ "photo": true
+}

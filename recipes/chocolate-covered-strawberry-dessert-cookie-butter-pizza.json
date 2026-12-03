@@ -1,0 +1,90 @@
+{
+ "slug": "chocolate-covered-strawberry-dessert-cookie-butter-pizza",
+ "name": "Chocolate Covered Strawberry Dessert Cookie Butter Pizza",
+ "paprika_uid": "D0843E73-0E18-49EF-909E-0F053F34DFEB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dessert Pizza Dough"
+  },
+  {
+   "line": "32g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "32g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "24g All Purpose Flour",
+   "original": "24g All Purpose Flour"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Frosting"
+  },
+  {
+   "line": "24g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "24g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "40-50ml Cold Water",
+   "original": "40-50ml Cold Water"
+  },
+  {
+   "heading": "Ingredients for Other Toppings"
+  },
+  {
+   "line": "30g Slice Strawberries",
+   "original": "30g Slice Strawberries"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "line": "Don’t have Cookies & Cream Protein Cookie Butter Powder? No worries! Try substituting with Oreo Lover’s Protein Cookie Butter!",
+   "original": "Don’t have Cookies & Cream Protein Cookie Butter Powder? No worries! Try substituting with Oreo Lover’s Protein Cookie Butter!"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "shape",
+   "mix"
+  ],
+  "oven_temp_f": "500",
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 386.0,
+   "fat_g": 6.0,
+   "carbs_g": 44.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-covered-strawberry-dessert-cookie-butter-pizza-386-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

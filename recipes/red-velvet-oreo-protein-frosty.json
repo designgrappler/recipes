@@ -1,0 +1,87 @@
+{
+ "slug": "red-velvet-oreo-protein-frosty",
+ "name": "Red Velvet Oreo Protein Frosty",
+ "paprika_uid": "E67E35EC-7A39-420D-B207-81152EF7F041",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Frosty"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Unsweetened Baking Cocoa",
+   "original": "10g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "5g Black Cocoa Powder",
+   "original": "5g Black Cocoa Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Xanthan Gum",
+   "original": "2g Xanthan Gum"
+  },
+  {
+   "line": "10 Drop Red Food Coloring",
+   "original": "10 Drop Red Food Coloring"
+  },
+  {
+   "line": "200ml Unsweetened Vanilla Almond Milk",
+   "original": "200ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "300g Ice",
+   "original": "300g Ice"
+  },
+  {
+   "heading": "Ingredients for Toppings (not included in macros)"
+  },
+  {
+   "line": "2 Red Velvet Oreos",
+   "original": "2 Red Velvet Oreos"
+  },
+  {
+   "line": "10g Popcorn",
+   "original": "10g Popcorn"
+  },
+  {
+   "line": "5g Chocolate Chips",
+   "original": "5g Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 228.0,
+   "fat_g": 4.0,
+   "carbs_g": 23.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/red-velvet-oreo-protein-frosty/",
+  "exact_page": true
+ },
+ "photo": true
+}

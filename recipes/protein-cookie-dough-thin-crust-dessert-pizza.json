@@ -1,0 +1,98 @@
+{
+ "slug": "protein-cookie-dough-thin-crust-dessert-pizza",
+ "name": "Protein Cookie Dough Thin Crust Dessert Pizza",
+ "paprika_uid": "7AB2EB9E-B922-4B3F-9C1F-877B2C2CD69C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Protein Cookie Dough Ingredients"
+  },
+  {
+   "line": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "20g PB Party @ProteinCookieButter Powder",
+   "original": "20g PB Party @ProteinCookieButter Powder"
+  },
+  {
+   "line": "10g Powdered PB",
+   "original": "10g Powdered PB"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "180g Unsweetened Vanilla Almond Milk",
+   "original": "180g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "heading": "✳️ Protein Icing Ingredients"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "Unsweetened Vanilla Almond Milk to consistency. Be careful not to add too much.",
+   "original": "Unsweetened Vanilla Almond Milk to consistency. Be careful not to add too much."
+  },
+  {
+   "line": "*only use 1/3rd of the icing on the pizza so that’s what’s reflected in the macros.",
+   "original": "*only use 1/3rd of the icing on the pizza so that’s what’s reflected in the macros."
+  },
+  {
+   "heading": "✳️ Rest of Ingredients"
+  },
+  {
+   "line": "1 Josephs Lavash Bread (can sub with any flatbread)",
+   "original": "1 Josephs Lavash Bread (can sub with any flatbread)"
+  },
+  {
+   "line": "2 Chips Ahoy Cookies",
+   "original": "2 Chips Ahoy Cookies"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bake",
+   "drizzle",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 452.0,
+   "fat_g": 12.0,
+   "carbs_g": 39.0,
+   "protein_g": 49.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/452-cal-protein-cookie-dough-thin-crust-dessert-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

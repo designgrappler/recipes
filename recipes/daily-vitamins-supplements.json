@@ -1,0 +1,53 @@
+{
+ "slug": "daily-vitamins-supplements",
+ "name": "Daily Vitamins/Supplements",
+ "paprika_uid": "B120FA6E-BD09-4337-8926-178869A3118E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "2 Gummy Vitamins Men's Multivitamin",
+   "original": "2 Gummy Vitamins Men's Multivitamin"
+  },
+  {
+   "line": "3000 mg Tart Cherry",
+   "original": "3000 mg Tart Cherry"
+  },
+  {
+   "line": "1 scoop (5 grams) Creatine Micronized Monohydrate",
+   "original": "1 scoop (5 grams) Creatine Micronized Monohydrate"
+  },
+  {
+   "line": "4 capsules Psyllium Fiber capsules",
+   "original": "4 capsules Psyllium Fiber capsules"
+  },
+  {
+   "line": "1 capsule Uric Acid Purge",
+   "original": "1 capsule Uric Acid Purge"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 19.0,
+   "fat_g": 0.0,
+   "carbs_g": 6.0,
+   "protein_g": 1.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Daily%20Vitamins/Supplements",
+  "exact_page": false
+ },
+ "photo": false
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "chocolate-chip-protein-soft-pretzel",
+ "name": "Chocolate Chip Protein Soft Pretzel",
+ "paprika_uid": "CE78F10A-75DD-46EB-B827-FD4A1103C992",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Soft Pretzels"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Powdered PB (Can substitute Powdered PB, by adding 10g more of all purpose flour)",
+   "original": "10g Powdered PB (Can substitute Powdered PB, by adding 10g more of all purpose flour)"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "140g Plain Nonfat Greek Yogurt",
+   "original": "140g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "6g Baking Powder",
+   "original": "6g Baking Powder"
+  },
+  {
+   "line": "10ml Egg Whites just for egg wash",
+   "original": "10ml Egg Whites just for egg wash"
+  },
+  {
+   "line": "15 Mini Chocolate chips",
+   "original": "15 Mini Chocolate chips"
+  },
+  {
+   "heading": "Ingredients for Protein Icing"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "45g Plain Nonfat Greek Yogurt",
+   "original": "45g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "Optional Tip: You can use 4g Sugar Free/Fat Free Pudding Mix to thicken up the icing even more and use less coconut flour (cut down to 2g).",
+   "original": "Optional Tip: You can use 4g Sugar Free/Fat Free Pudding Mix to thicken up the icing even more and use less coconut flour (cut down to 2g)."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "pat",
+   "mash",
+   "roll",
+   "shape",
+   "fold",
+   "coat",
+   "cover",
+   "cool"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "5-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 138.0,
+   "fat_g": 2.0,
+   "carbs_g": 18.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-chip-protein-soft-pretzel/",
+  "exact_page": true
+ },
+ "photo": true
+}

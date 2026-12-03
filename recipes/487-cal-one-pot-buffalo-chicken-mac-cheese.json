@@ -1,0 +1,96 @@
+{
+ "slug": "487-cal-one-pot-buffalo-chicken-mac-cheese",
+ "name": "487 Cal One Pot Buffalo Chicken Mac & Cheese",
+ "paprika_uid": "3CB7A65F-88F4-4208-92E0-6A2F62DC9DE6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 Whole Serving",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (Makes 4 Whole Bowl Servings)"
+  },
+  {
+   "line": "224g Elbow Pasta",
+   "original": "224g Elbow Pasta"
+  },
+  {
+   "line": "400g (ml) Water",
+   "original": "400g (ml) Water"
+  },
+  {
+   "line": "180g Fat Free Milk (can sub with whatever milk you like)",
+   "original": "180g Fat Free Milk (can sub with whatever milk you like)"
+  },
+  {
+   "line": "100g Franks Red Hot Buffalo Sauce",
+   "original": "100g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)",
+   "original": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)"
+  },
+  {
+   "line": "40g All Purpose Flour",
+   "original": "40g All Purpose Flour"
+  },
+  {
+   "line": "10g Nutritional Yeast",
+   "original": "10g Nutritional Yeast"
+  },
+  {
+   "line": "Big Pinch of Sea Salt",
+   "original": "Big Pinch of Sea Salt"
+  },
+  {
+   "line": "112g 2% Sharp Cheddar Cheese",
+   "original": "112g 2% Sharp Cheddar Cheese"
+  },
+  {
+   "line": "68g Part Skim Mozzarella",
+   "original": "68g Part Skim Mozzarella"
+  },
+  {
+   "line": "454 g Chicken Breast (weighed raw) (16 oz)",
+   "original": "16oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "8g Ranch Seasoning",
+   "original": "8g Ranch Seasoning"
+  },
+  {
+   "line": "Big Pinch of Fresh Chopped Parsley",
+   "original": "Big Pinch of Fresh Chopped Parsley"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "heat",
+   "mix",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-12",
+   "18",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 487.0,
+   "fat_g": 11.0,
+   "carbs_g": 52.0,
+   "protein_g": 45.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/487-cal-one-pot-buffalo-chicken-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

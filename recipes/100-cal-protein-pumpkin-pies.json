@@ -1,0 +1,93 @@
+{
+ "slug": "100-cal-protein-pumpkin-pies",
+ "name": "100 Cal Protein Pumpkin Pies",
+ "paprika_uid": "A6F6573B-1280-4622-83FE-D508D063EF74",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Pumpkin Pies"
+  },
+  {
+   "line": "1 Josephs Lavash Bread",
+   "original": "1 Josephs Lavash Bread"
+  },
+  {
+   "line": "220g Canned Pure Pumpkin",
+   "original": "220g Canned Pure Pumpkin"
+  },
+  {
+   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Pumpkin Pie Protein Cookie Butter Powder",
+   "original": "15g Pumpkin Pie Protein Cookie Butter Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Dash of Cinnamon",
+   "original": "Dash of Cinnamon"
+  },
+  {
+   "line": "Dash of Pumpkin Spice",
+   "original": "Dash of Pumpkin Spice"
+  },
+  {
+   "line": "Non Stick Butter Cooking Spray",
+   "original": "Non Stick Butter Cooking Spray"
+  },
+  {
+   "heading": "Ingredients for Brown Sugar Cinnamon Outside Coating"
+  },
+  {
+   "line": "10g Brown Sugar",
+   "original": "10g Brown Sugar"
+  },
+  {
+   "line": "1g Cinnamon",
+   "original": "1g Cinnamon"
+  },
+  {
+   "line": "2g Zero Cal Sweetener",
+   "original": "2g Zero Cal Sweetener"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bread",
+   "cut",
+   "fold",
+   "brown",
+   "preheat",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "5-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 102.0,
+   "fat_g": 2.0,
+   "carbs_g": 10.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/100-cal-protein-pumpkin-pies/",
+  "exact_page": true
+ },
+ "photo": true
+}

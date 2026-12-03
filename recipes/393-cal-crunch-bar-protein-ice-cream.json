@@ -1,0 +1,87 @@
+{
+ "slug": "393-cal-crunch-bar-protein-ice-cream",
+ "name": "393 Cal Crunch Bar Protein Ice Cream",
+ "paprika_uid": "1723237A-FBBF-452C-AD83-A6DE6EC20272",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "225g Fairlife Fat Free Milk",
+   "original": "225g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "225g Unsweetened Vanilla Almond Milk",
+   "original": "225g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "heading": "Mix-ins"
+  },
+  {
+   "line": "1 Snack Size Crunch Bar",
+   "original": "1 Snack Size Crunch Bar"
+  },
+  {
+   "heading": "Crunch Layer"
+  },
+  {
+   "line": "10g Mini Chocolate Chips",
+   "original": "10g Mini Chocolate Chips"
+  },
+  {
+   "line": "10g Rice Krispies",
+   "original": "10g Rice Krispies"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "freeze",
+   "melt",
+   "microwave",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 393.0,
+   "fat_g": 9.0,
+   "carbs_g": 40.0,
+   "protein_g": 38.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/393-cal-crunch-bar-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

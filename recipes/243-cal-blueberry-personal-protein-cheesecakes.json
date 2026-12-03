@@ -1,0 +1,71 @@
+{
+ "slug": "243-cal-blueberry-personal-protein-cheesecakes",
+ "name": "243 Cal Blueberry Personal Protein Cheesecakes",
+ "paprika_uid": "11E68805-58CD-452F-BA0E-BD50E445F26B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Cheesecake",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2 Cheesecakes)"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "150g Fat Free Cottage Cheese",
+   "original": "150g Fat Free Cottage Cheese"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "100g Fresh Blueberries",
+   "original": "100g Fresh Blueberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "bake",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "25",
+   "20-30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 243.0,
+   "fat_g": 3.0,
+   "carbs_g": 20.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/243-cal-blueberry-personal-protein-cheesecakes-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

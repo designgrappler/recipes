@@ -1,0 +1,92 @@
+{
+ "slug": "low-carb-broccoli-crust-pepperoni-pizza",
+ "name": "Low Carb Broccoli Crust Pepperoni Pizza",
+ "paprika_uid": "D6FB2402-2148-4949-A80B-F59E09D5B47A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "One Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients for Broccoli Crust"
+  },
+  {
+   "line": "1 Bag Frozen Riced Broccoli",
+   "original": "1 Bag Frozen Riced Broccoli"
+  },
+  {
+   "line": "56g Part Skim Mozzarella",
+   "original": "56g Part Skim Mozzarella"
+  },
+  {
+   "line": "14g Parmesan Cheese",
+   "original": "14g Parmesan Cheese"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "2 Cloves Garlic (Minced)",
+   "original": "2 Cloves Garlic (Minced)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Oregano",
+   "original": "Oregano"
+  },
+  {
+   "heading": "✳️ Toppings"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "Fresh Chopped Parsley & Basil",
+   "original": "Fresh Chopped Parsley & Basil"
+  },
+  {
+   "line": "14 Turkey Pepperonis",
+   "original": "14 Turkey Pepperonis"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "microwave",
+   "drain",
+   "mix",
+   "line",
+   "spread",
+   "slice"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 355.0,
+   "fat_g": 19.0,
+   "carbs_g": 13.0,
+   "protein_g": 33.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/low-carb-broccoli-crust-pepperoni-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "protein-chocolate-chip-cookie-skillet-in-air-fryer",
+ "name": "Protein Chocolate Chip Cookie Skillet in Air Fryer",
+ "paprika_uid": "2A82F65B-5034-4E62-BCAD-812F4D7FCFE7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Whole Skillet"
+  },
+  {
+   "line": "25g All-Purpose Flour",
+   "original": "25g All-Purpose Flour"
+  },
+  {
+   "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "18g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "18g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3g Baking Soda",
+   "original": "3g Baking Soda"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "40g Plain Non-Fat Greek Yogurt",
+   "original": "40g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "40g Unsweetened Apple Sauce",
+   "original": "40g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "freeze",
+   "spray"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "10",
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 405.0,
+   "fat_g": 11.0,
+   "carbs_g": 43.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-skillet-in-air-fryer/",
+  "exact_page": true
+ },
+ "photo": true
+}

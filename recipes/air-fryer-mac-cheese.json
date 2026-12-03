@@ -1,0 +1,69 @@
+{
+ "slug": "air-fryer-mac-cheese",
+ "name": "Air Fryer Mac & Cheese",
+ "paprika_uid": "63B3FBB1-4F6C-45EA-8C59-1D5BADACAC8B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "56g Macaroni",
+   "original": "56g Macaroni"
+  },
+  {
+   "line": "100g Water",
+   "original": "100g Water"
+  },
+  {
+   "line": "60g Almond Milk or Skim Milk",
+   "original": "60g Almond Milk or Skim Milk"
+  },
+  {
+   "line": "42g Light Shredded Cheese",
+   "original": "42g Light Shredded Cheese"
+  },
+  {
+   "line": "10g All Purpose Flour",
+   "original": "10g All Purpose Flour"
+  },
+  {
+   "line": "15g Yellow Mustard",
+   "original": "15g Yellow Mustard"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cook",
+   "mix"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "18",
+   "5",
+   "14"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 360.0,
+   "fat_g": 8.0,
+   "carbs_g": 50.0,
+   "protein_g": 22.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

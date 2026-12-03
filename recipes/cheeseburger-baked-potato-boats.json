@@ -1,0 +1,76 @@
+{
+ "slug": "cheeseburger-baked-potato-boats",
+ "name": "Cheeseburger Baked Potato Boats",
+ "paprika_uid": "53AAB6E3-42AE-4A11-B9BC-D999EFC979F1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4 Boats",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Boats"
+  },
+  {
+   "line": "2 Medium Russet Potatoes (about 300g each)",
+   "original": "2 Medium Russet Potatoes (about 300g each)"
+  },
+  {
+   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+   "original": "8oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "56g 2% Colby Jack Cheese",
+   "original": "56g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Fresh Chopped Parsley & Cilantro",
+   "original": "Fresh Chopped Parsley & Cilantro"
+  },
+  {
+   "line": "Sea Salt, Garlic Powder",
+   "original": "Sea Salt, Garlic Powder"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  },
+  {
+   "line": "*Added an extra g of fat for each boat for the butter spray used.",
+   "original": "*Added an extra g of fat for each boat for the butter spray used."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cook",
+   "slice",
+   "air fry",
+   "mash",
+   "cut",
+   "toast"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "15",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 234.0,
+   "fat_g": 6.0,
+   "carbs_g": 28.0,
+   "protein_g": 17.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/127457-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "pb-j-stuffed-french-toast-sticks",
+ "name": "PB&J Stuffed French Toast Sticks",
+ "paprika_uid": "B38ABF63-2396-4766-B23A-52D1FD6ECDAE",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "6 Slices of Bread of your Choice (use Sara Lee 45 calorie bread)",
+   "original": "6 Slices of Bread of your Choice (use Sara Lee 45 calorie bread)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Powdered Peanut Butter",
+   "original": "15g Powdered Peanut Butter"
+  },
+  {
+   "line": "5g Powdered Sugar (you can use a low cal version to lower the macros)",
+   "original": "5g Powdered Sugar (you can use a low cal version to lower the macros)"
+  },
+  {
+   "line": "8g White Chocolate Sugar Free/Fat Free Pudding Mix",
+   "original": "8g White Chocolate Sugar Free/Fat Free Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "120g Low Carb Strawberry Jam",
+   "original": "120g Low Carb Strawberry Jam"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "8g Ground Cinnamon",
+   "original": "8g Ground Cinnamon"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "stir",
+   "freeze",
+   "roll",
+   "fill",
+   "roll",
+   "toast",
+   "freeze",
+   "dip",
+   "preheat"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10",
+   "10",
+   "20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 118.0,
+   "fat_g": 2.0,
+   "carbs_g": 14.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pbj-stuffed-french-toast-sticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

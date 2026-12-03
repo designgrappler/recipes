@@ -1,0 +1,86 @@
+{
+ "slug": "white-chocolate-pumpkin-pie-protein-muffins",
+ "name": "White Chocolate Pumpkin Pie Protein Muffins",
+ "paprika_uid": "F2234370-E5EB-4F3F-B151-1721B02E54AD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "Makes 6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Muffins"
+  },
+  {
+   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "30g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "20g Coconut Flour",
+   "original": "20g Coconut Flour"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "10g Baking Powder",
+   "original": "10g Baking Powder"
+  },
+  {
+   "line": "450g Canned Pure Pumpkin",
+   "original": "450g Canned Pure Pumpkin"
+  },
+  {
+   "line": "150g Plain NonFat Greek Yogurt",
+   "original": "150g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "30g Mini White Chocolate Chips",
+   "original": "30g Mini White Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "air fry",
+   "shape",
+   "air fry",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "15-20",
+   "35",
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 176,
+   "fat_g": 3,
+   "carbs_g": 18.4,
+   "protein_g": 19.3
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/white-chocolate-pumpkin-pie-protein-muffins/",
+  "exact_page": true
+ },
+ "photo": true
+}

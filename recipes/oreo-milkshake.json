@@ -1,0 +1,59 @@
+{
+ "slug": "oreo-milkshake",
+ "name": "Oreo Milkshake",
+ "paprika_uid": "65BFC58B-377D-4264-A4C2-8D8FA562528E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for One Milkshake"
+  },
+  {
+   "line": "200g Ice",
+   "original": "200g Ice"
+  },
+  {
+   "line": "250ml Unsweetened Vanilla Almond Milk",
+   "original": "250ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "16g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "16g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "1 Crushed Oreo Thin",
+   "original": "1 Crushed Oreo Thin"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 221.0,
+   "fat_g": 5.0,
+   "carbs_g": 12.0,
+   "protein_g": 32.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-milkshake/",
+  "exact_page": true
+ },
+ "photo": true
+}

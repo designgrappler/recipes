@@ -1,0 +1,87 @@
+{
+ "slug": "395-cal-crunch-bar-protein-cookie-dough",
+ "name": "395 Cal Crunch Bar Protein Cookie Dough",
+ "paprika_uid": "6D1B6DA5-2B9E-413C-92CB-D01F6593CDAC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Bowl",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Cookie Dough"
+  },
+  {
+   "line": "30g Flex Brands Vegan Vanilla Protein Powder",
+   "original": "30g Flex Brands Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g PB Party Protein Cookie Butter Powder",
+   "original": "20g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Powdered PB",
+   "original": "10g Powdered PB"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "½ Cup (120ml) Cold Water",
+   "original": "½ Cup (120ml) Cold Water"
+  },
+  {
+   "line": "10g Mini Chocolate Chips",
+   "original": "10g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Crunch Bar Layer"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "1g Coconut Oil",
+   "original": "1g Coconut Oil"
+  },
+  {
+   "line": "10g Plain Rice Cereal",
+   "original": "10g Plain Rice Cereal"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "layer",
+   "microwave",
+   "combine",
+   "coat"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "30-45"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 395.0,
+   "fat_g": 11.0,
+   "carbs_g": 35.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/395-cal-crunch-bar-protein-cookie-dough-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

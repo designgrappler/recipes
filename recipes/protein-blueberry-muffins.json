@@ -1,0 +1,82 @@
+{
+ "slug": "protein-blueberry-muffins",
+ "name": "Protein Blueberry Muffins",
+ "paprika_uid": "61251E21-EC29-4A57-8DA8-BB0055D8F2F9",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6 muffins",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Protein Blueberry Muffins"
+  },
+  {
+   "line": "75g Flex Brands Vanilla Whey/Casein Blend Protein Powder",
+   "original": "75g Flex Brands Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "30g PB Party @ProteinCookieButter Powder",
+   "original": "30g PB Party @ProteinCookieButter Powder"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "20g Coconut Flour",
+   "original": "20g Coconut Flour"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "10g Baking Powder",
+   "original": "10g Baking Powder"
+  },
+  {
+   "line": "275g Plain Non Fat Greek Yogurt",
+   "original": "275g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "275g Egg Whites",
+   "original": "275g Egg Whites"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "100g Fresh Blueberries",
+   "original": "100g Fresh Blueberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "40",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 161.0,
+   "fat_g": 1.5,
+   "carbs_g": 14.0,
+   "protein_g": 23.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-blueberry-muffins/",
+  "exact_page": true
+ },
+ "photo": true
+}

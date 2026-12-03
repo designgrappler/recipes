@@ -1,0 +1,54 @@
+{
+ "slug": "3-ingredient-crispy-hash-browns",
+ "name": "3 Ingredient Crispy Hash Browns",
+ "paprika_uid": "257C9DB8-8D72-45CE-8C81-48244E849CC3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "300g Russet Potato aka 1 Medium Size Potato",
+   "original": "300g Russet Potato aka 1 Medium Size Potato"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "Salt & Pepper",
+   "original": "Salt & Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "brown",
+   "spray",
+   "air fry",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "6",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 73.0,
+   "fat_g": 1.0,
+   "carbs_g": 13.0,
+   "protein_g": 3.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/3-ingredient-crispy-hash-browns/",
+  "exact_page": true
+ },
+ "photo": true
+}

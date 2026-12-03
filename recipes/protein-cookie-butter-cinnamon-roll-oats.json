@@ -1,0 +1,68 @@
+{
+ "slug": "protein-cookie-butter-cinnamon-roll-oats",
+ "name": "Protein Cookie Butter Cinnamon Roll Oats",
+ "paprika_uid": "FFAC7273-99B4-438C-9EA5-602C31A59BB8",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "60g Quick or Old Fashioned Oats",
+   "original": "60g Quick or Old Fashioned Oats"
+  },
+  {
+   "line": "24g Frosted Cinnamon Roll Protein Cookie Butter",
+   "original": "24g Frosted Cinnamon Roll Protein Cookie Butter"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your Choice (optional)",
+   "original": "2g Zero Cal Sweetener of your Choice (optional)"
+  },
+  {
+   "line": "4 Slice Center Cut Bacon",
+   "original": "4 Slice Center Cut Bacon"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "Everything But The Bagel Seasoning",
+   "original": "Everything But The Bagel Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "preheat"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "5-2",
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 566.0,
+   "fat_g": 22.0,
+   "carbs_g": 48.0,
+   "protein_g": 44.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-cookie-butter-cinnamon-roll-oats/",
+  "exact_page": true
+ },
+ "photo": true
+}

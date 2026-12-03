@@ -1,0 +1,115 @@
+{
+ "slug": "439-cal-stacked-grinder-sandwich",
+ "name": "439 Cal STACKED Grinder Sandwich",
+ "paprika_uid": "3EC1A092-001F-49C8-8FF0-0D59C9D7A140",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Grinder Slaw (1/5th Slaw Per Sandwich)"
+  },
+  {
+   "line": "90g Plain Non Fat Greek Yogurt",
+   "original": "90g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "30g Light Mayo",
+   "original": "30g Light Mayo"
+  },
+  {
+   "line": "20g Red Wine Vinaigrette",
+   "original": "20g Red Wine Vinaigrette"
+  },
+  {
+   "line": "3 Cloves Minced Garlic",
+   "original": "3 Cloves Minced Garlic"
+  },
+  {
+   "line": "1 tsp Oregano",
+   "original": "1 tsp Oregano"
+  },
+  {
+   "line": "1/4th tsp Red Pepper Flakes",
+   "original": "1/4th tsp Red Pepper Flakes"
+  },
+  {
+   "line": "Pinch of Kosher Salt",
+   "original": "Pinch of Kosher Salt"
+  },
+  {
+   "line": "Pinch of Black Pepper",
+   "original": "Pinch of Black Pepper"
+  },
+  {
+   "line": "3 Sliced Pepperoncini Peppers",
+   "original": "3 Sliced Pepperoncini Peppers"
+  },
+  {
+   "line": "250g Lettuce",
+   "original": "250g Lettuce"
+  },
+  {
+   "line": "75g Red Onion (soaked in water to take away a little bit of the bite)",
+   "original": "75g Red Onion (soaked in water to take away a little bit of the bite)"
+  },
+  {
+   "heading": "Rest of Ingredients (makes 1 Sandwich)"
+  },
+  {
+   "line": "Brioche Bun",
+   "original": "Brioche Bun"
+  },
+  {
+   "line": "Chili Garlic Paste",
+   "original": "Chili Garlic Paste"
+  },
+  {
+   "line": "113 g Deli Oven Roasted Chicken Breast (4 oz)",
+   "original": "4oz Deli Oven Roasted Chicken Breast"
+  },
+  {
+   "line": "15 Turkey Pepperonis",
+   "original": "15 Turkey Pepperonis"
+  },
+  {
+   "line": "1 Slice 2% Colby Jack Cheese",
+   "original": "1 Slice 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Slice of Tomato (salt and pepper on top)",
+   "original": "Slice of Tomato (salt and pepper on top)"
+  },
+  {
+   "line": "4g Parmesan",
+   "original": "4g Parmesan"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "broil",
+   "slice"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 439.0,
+   "fat_g": 15.0,
+   "carbs_g": 29.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/439-cal-stacked-grinder-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

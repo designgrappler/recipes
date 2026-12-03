@@ -1,0 +1,97 @@
+{
+ "slug": "red-velvet-cheesecake-protein-cupcakes",
+ "name": "Red Velvet Cheesecake Protein Cupcakes",
+ "paprika_uid": "65ABFE7F-6FB0-4B9B-8CF2-3FB43F98C093",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "Makes 16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 16 Cupcakes"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "25g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "25g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "25g Brownie Batter Protein Cookie Butter Powder",
+   "original": "25g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "12g Baking Powder",
+   "original": "12g Baking Powder"
+  },
+  {
+   "line": "275g Plain Nonfat Greek Yogurt",
+   "original": "275g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "275g Egg Whites",
+   "original": "275g Egg Whites"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "Red Food Coloring till you have that Red Velvet Color",
+   "original": "Red Food Coloring till you have that Red Velvet Color"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting"
+  },
+  {
+   "line": "320g Protein Cheesecake Frosting",
+   "original": "320g Protein Cheesecake Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "spray",
+   "air fry",
+   "cool",
+   "cook",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "18"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 72.0,
+   "fat_g": 0.0,
+   "carbs_g": 6.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/red-velvet-cheesecake-protein-cupcakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

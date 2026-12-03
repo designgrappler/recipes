@@ -1,0 +1,76 @@
+{
+ "slug": "english-muffin-breakfast-smash-burger",
+ "name": "English Muffin Breakfast SMASH Burger",
+ "paprika_uid": "2757956A-6FCB-41C5-A339-DF001E3FC93D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "One Sandwich",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 2 Breakfast Burgers"
+  },
+  {
+   "line": "312 g 96/4 Lean Ground Beef (11 oz)",
+   "original": "11oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Yellow Mustard",
+   "original": "Yellow Mustard"
+  },
+  {
+   "line": "2 English Muffins of your choice",
+   "original": "2 English Muffins of your choice"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "2 Laughing Cow Cheese Wedges",
+   "original": "2 Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "28g Avocado",
+   "original": "28g Avocado"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "top",
+   "cook",
+   "toast",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 389.0,
+   "fat_g": 13.0,
+   "carbs_g": 28.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/english-muffin-breakfast-smash-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "chocolate-chip-oreo-protein-cookie-ice-cream-sandwich",
+ "name": "Chocolate Chip OREO Protein Cookie Ice Cream Sandwich",
+ "paprika_uid": "CA21AE07-1594-4413-BD64-D696EB552FB5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Cake Cookies"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
+  },
+  {
+   "line": "15g PB Party @ProteinCookieButter Powder",
+   "original": "15g PB Party @ProteinCookieButter Powder"
+  },
+  {
+   "line": "15g Coconut Flour",
+   "original": "15g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "70g Plain Non Fat Greek Yogurt",
+   "original": "70g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Unsweetened Apple Sauce",
+   "original": "70g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Ingredients for Cookie Sandwich Filling (only used half for the recipe)"
+  },
+  {
+   "line": "112g Fat Free Cool Whip (make sure it’s not still frozen!)",
+   "original": "112g Fat Free Cool Whip (make sure it’s not still frozen!)"
+  },
+  {
+   "line": "20g Cookies & Cream @ProteinCookieButter Powder",
+   "original": "20g Cookies & Cream @ProteinCookieButter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "line",
+   "cook",
+   "spread",
+   "cool",
+   "cook",
+   "fill",
+   "cook"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 135.0,
+   "fat_g": 3.0,
+   "carbs_g": 14.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-chip-oreo-protein-cookie-ice-cream-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

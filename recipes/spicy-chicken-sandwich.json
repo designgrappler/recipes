@@ -1,0 +1,128 @@
+{
+ "slug": "spicy-chicken-sandwich",
+ "name": "Spicy Chicken Sandwich",
+ "paprika_uid": "E7611611-ABAC-4E96-939D-0E917FA94CA8",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "Makes 8 Chicken Breasts for Sandwiches",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Ingredients (makes 8 Chicken Breasts for Sandwiches)",
+   "original": "Ingredients (makes 8 Chicken Breasts for Sandwiches)"
+  },
+  {
+   "line": "1361 g Chicken Breast (48 oz)",
+   "original": "48oz Chicken Breast"
+  },
+  {
+   "line": "100g All Purpose Flour",
+   "original": "100g All Purpose Flour"
+  },
+  {
+   "line": "120g Panko Bread Crumbs",
+   "original": "120g Panko Bread Crumbs"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "Cholula Hot Sauce",
+   "original": "Cholula Hot Sauce"
+  },
+  {
+   "line": "Seasonings: A dash of all of the following",
+   "original": "Seasonings: A dash of all of the following"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Cayenne Pepper",
+   "original": "Cayenne Pepper"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cumin",
+   "original": "Cumin"
+  },
+  {
+   "line": "Oregano",
+   "original": "Oregano"
+  },
+  {
+   "heading": "Rest of Sandwich Ingredients (makes 2 Sandwiches)"
+  },
+  {
+   "line": "2 Brioche Buns",
+   "original": "2 Brioche Buns"
+  },
+  {
+   "line": "2 Slices 2% Colby Jack Cheese",
+   "original": "2 Slices 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Fresh Sliced Tomato",
+   "original": "Fresh Sliced Tomato"
+  },
+  {
+   "line": "Hamburger Pickle Slices",
+   "original": "Hamburger Pickle Slices"
+  },
+  {
+   "line": "Green Leaf Lettuce",
+   "original": "Green Leaf Lettuce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cover",
+   "dip",
+   "air fry",
+   "spray",
+   "cook",
+   "slice",
+   "wrap"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "9",
+   "5",
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 292.0,
+   "fat_g": 11.0,
+   "carbs_g": 32.0,
+   "protein_g": 30.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/spicy-chicken-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

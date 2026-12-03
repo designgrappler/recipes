@@ -1,0 +1,112 @@
+{
+ "slug": "134-cal-pepperoni-pizza-gameday-sliders",
+ "name": "134 Cal Pepperoni Pizza Gameday Sliders",
+ "paprika_uid": "7B8A3C46-4E25-4C45-A516-417291BE64EB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 Sliders",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1 Package 12 Slider Rolls of your choice (I used Natures Own Brioche Slider Rolls)",
+   "original": "1 Package 12 Slider Rolls of your choice (I used Natures Own Brioche Slider Rolls)"
+  },
+  {
+   "line": "454 g Chicken Breast (16 oz)",
+   "original": "16oz Chicken Breast"
+  },
+  {
+   "line": "120g Pizza Sauce",
+   "original": "120g Pizza Sauce"
+  },
+  {
+   "line": "36 Turkey Pepperonis (3 per slider)",
+   "original": "36 Turkey Pepperonis (3 per slider)"
+  },
+  {
+   "line": "56g Light Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)",
+   "original": "56g Light Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)"
+  },
+  {
+   "line": "8g Parmesan Cheese",
+   "original": "8g Parmesan Cheese"
+  },
+  {
+   "heading": "Pizza Seasoning Blend"
+  },
+  {
+   "line": "4 Tbsp Dried Oregano",
+   "original": "4 Tbsp Dried Oregano"
+  },
+  {
+   "line": "2 Tbsp Dried Basil",
+   "original": "2 Tbsp Dried Basil"
+  },
+  {
+   "line": "1 Tbsp Garlic Powder",
+   "original": "1 Tbsp Garlic Powder"
+  },
+  {
+   "line": "1 Tbsp Onion Powder",
+   "original": "1 Tbsp Onion Powder"
+  },
+  {
+   "line": "1 Tbsp Sea Salt",
+   "original": "1 Tbsp Sea Salt"
+  },
+  {
+   "line": "1 Tbsp Paprika",
+   "original": "1 Tbsp Paprika"
+  },
+  {
+   "line": "1 Tbsp Thyme",
+   "original": "1 Tbsp Thyme"
+  },
+  {
+   "line": "½ Tbsp Black Pepper",
+   "original": "½ Tbsp Black Pepper"
+  },
+  {
+   "line": "½ Tbsp Red Pepper Flakes",
+   "original": "½ Tbsp Red Pepper Flakes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "air fry",
+   "cool",
+   "slice",
+   "spray",
+   "bake",
+   "top",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "5-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 134.0,
+   "fat_g": 2.0,
+   "carbs_g": 16.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/134-cal-pepperoni-pizza-gameday-sliders/",
+  "exact_page": true
+ },
+ "photo": true
+}

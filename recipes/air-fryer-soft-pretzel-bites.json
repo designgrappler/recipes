@@ -1,0 +1,97 @@
+{
+ "slug": "air-fryer-soft-pretzel-bites",
+ "name": "Air Fryer Soft Pretzel Bites",
+ "paprika_uid": "10FE24E6-5C4A-4620-BC4B-20B22A538DAA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 32.0,
+ "servings_label": "32",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients"
+  },
+  {
+   "line": "180g Self Rising Flour",
+   "original": "180g Self Rising Flour"
+  },
+  {
+   "line": "36g Coconut Flour",
+   "original": "36g Coconut Flour"
+  },
+  {
+   "line": "280g Plain Non Fat Greek Yogurt",
+   "original": "280g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "1.5 Cups of Water",
+   "original": "1.5 Cups of Water"
+  },
+  {
+   "line": "42g Baking Soda",
+   "original": "42g Baking Soda"
+  },
+  {
+   "line": "Pretzel Salt",
+   "original": "Pretzel Salt"
+  },
+  {
+   "heading": "✳️ Cheese Dipping Station"
+  },
+  {
+   "line": "120ml Skim Milk",
+   "original": "120ml Skim Milk"
+  },
+  {
+   "line": "21g 2% Sharp Cheese Cheese",
+   "original": "21g 2% Sharp Cheese Cheese"
+  },
+  {
+   "line": "21g Part Skim Mozzarella",
+   "original": "21g Part Skim Mozzarella"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "*only used a 1/3rd of the sauce",
+   "original": "*only used a 1/3rd of the sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "shape",
+   "boil",
+   "spray",
+   "cook",
+   "air fry",
+   "cook",
+   "stir"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 28.0,
+   "fat_g": 0.25,
+   "carbs_g": 7.0,
+   "protein_g": 1.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/28-cal-air-fryer-soft-pretzel-bites/",
+  "exact_page": true
+ },
+ "photo": true
+}

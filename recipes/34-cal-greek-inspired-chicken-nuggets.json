@@ -1,0 +1,139 @@
+{
+ "slug": "34-cal-greek-inspired-chicken-nuggets",
+ "name": "34 Cal Greek Inspired Chicken Nuggets",
+ "paprika_uid": "5F74CA21-D129-46C3-A9D3-B1884B527221",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 21.0,
+ "servings_label": "21",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 21 Chicken Nuggets)"
+  },
+  {
+   "line": "454 g Ground Chicken Breast (16 oz)",
+   "original": "16oz Ground Chicken Breast"
+  },
+  {
+   "line": "60g Diced White Onion",
+   "original": "60g Diced White Onion"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "12g Fresh Minced Parsley",
+   "original": "12g Fresh Minced Parsley"
+  },
+  {
+   "line": "Zest ½ Lemon (You’ll use this in the Tzatziki later)",
+   "original": "Zest ½ Lemon (You’ll use this in the Tzatziki later)"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "56g Fat Free Feta",
+   "original": "56g Fat Free Feta"
+  },
+  {
+   "line": "1 tsp Dried Oregano",
+   "original": "1 tsp Dried Oregano"
+  },
+  {
+   "line": "1/2 tsp Ground Coriander",
+   "original": "1/2 tsp Ground Coriander"
+  },
+  {
+   "line": "1/2 tsp Cumin",
+   "original": "1/2 tsp Cumin"
+  },
+  {
+   "line": "1/4 tsp Sea Salt",
+   "original": "1/4 tsp Sea Salt"
+  },
+  {
+   "line": "1/4 tsp Black Pepper",
+   "original": "1/4 tsp Black Pepper"
+  },
+  {
+   "line": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)",
+   "original": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)"
+  },
+  {
+   "heading": "Ingredients for Low Cal/High Protein Tzatziki"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "1/4th Cucumber Grated (squeeze out with towel excess liquid)",
+   "original": "1/4th Cucumber Grated (squeeze out with towel excess liquid)"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "Juice from ½ Lemon",
+   "original": "Juice from ½ Lemon"
+  },
+  {
+   "line": "1/2 tsp Dried Oregano",
+   "original": "1/2 tsp Dried Oregano"
+  },
+  {
+   "line": "1/4 tsp Dried Dill",
+   "original": "1/4 tsp Dried Dill"
+  },
+  {
+   "line": "1/4 tsp Dried Parsley",
+   "original": "1/4 tsp Dried Parsley"
+  },
+  {
+   "line": "1/4 tsp Onion Powder",
+   "original": "1/4 tsp Onion Powder"
+  },
+  {
+   "line": "1/4 to Sea Salt",
+   "original": "1/4 to Sea Salt"
+  },
+  {
+   "line": "Splash of water to get right consistency for sauce",
+   "original": "Splash of water to get right consistency for sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "coat",
+   "bread",
+   "air fry",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 34.0,
+   "fat_g": 0.5,
+   "carbs_g": 1.5,
+   "protein_g": 6.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/34-cal-greek-inspired-chicken-nuggets/",
+  "exact_page": true
+ },
+ "photo": true
+}

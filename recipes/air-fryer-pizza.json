@@ -1,0 +1,70 @@
+{
+ "slug": "air-fryer-pizza",
+ "name": "Air Fryer Pizza",
+ "paprika_uid": "CA374B8A-C3CF-4E86-A16C-366FA56C033C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Garlic Powder",
+   "original": "3g Garlic Powder"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "spread",
+   "air fry",
+   "spread",
+   "air fry",
+   "spray",
+   "spread",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "6",
+   "3",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 384.0,
+   "fat_g": 7.0,
+   "carbs_g": 56.0,
+   "protein_g": 22.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

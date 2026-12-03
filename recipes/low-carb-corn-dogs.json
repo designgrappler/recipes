@@ -1,0 +1,72 @@
+{
+ "slug": "low-carb-corn-dogs",
+ "name": "Low Carb Corn Dogs",
+ "paprika_uid": "E0FB48C0-5BBD-4FA7-81FF-441A50202395",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Corn Dog",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients Makes 1 Corn Dog"
+  },
+  {
+   "line": "10g Trader Joe’s Light Shredded Mozzarella",
+   "original": "10g Trader Joe’s Light Shredded Mozzarella"
+  },
+  {
+   "line": "20g Part Skim Ricotta Cheese",
+   "original": "20g Part Skim Ricotta Cheese"
+  },
+  {
+   "line": "25g Egg Whites",
+   "original": "25g Egg Whites"
+  },
+  {
+   "line": "7g All Purpose Flour (Can sub Gluten Free Flour)",
+   "original": "7g All Purpose Flour (Can sub Gluten Free Flour)"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Baking Powder",
+   "original": "1g Baking Powder"
+  },
+  {
+   "line": "1 Trader Joe’s Garlic & Herb Chicken Sausage",
+   "original": "1 Trader Joe’s Garlic & Herb Chicken Sausage"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "microwave",
+   "mix",
+   "cover",
+   "cool"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "12-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 213.0,
+   "fat_g": 9.0,
+   "carbs_g": 8.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/low-carb-corn-dogs/",
+  "exact_page": true
+ },
+ "photo": true
+}

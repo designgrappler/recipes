@@ -1,0 +1,65 @@
+{
+ "slug": "chocolate-covered-banana-protein-soft-serve",
+ "name": "Chocolate Covered Banana Protein Soft Serve",
+ "paprika_uid": "70058554-C3A8-4ED5-AEE8-7256E61F363B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Whole Bowl"
+  },
+  {
+   "line": "300g Frozen Bananas",
+   "original": "300g Frozen Bananas"
+  },
+  {
+   "line": "150ml Unsweetened Vanilla Almond Milk",
+   "original": "150ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "30g Chocolate Vegan Protein Powder",
+   "original": "30g Chocolate Vegan Protein Powder"
+  },
+  {
+   "line": "15g Brownie Batter Protein Cookie Butter Powder",
+   "original": "15g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Unsweetened Cocoa Powder",
+   "original": "10g Unsweetened Cocoa Powder"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "melt"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 290.0,
+   "fat_g": 4.5,
+   "carbs_g": 48.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-covered-banana-protein-soft-serve/",
+  "exact_page": true
+ },
+ "photo": true
+}

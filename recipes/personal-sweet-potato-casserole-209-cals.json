@@ -1,0 +1,62 @@
+{
+ "slug": "personal-sweet-potato-casserole-209-cals",
+ "name": "Personal Sweet Potato Casserole (209 Cals)",
+ "paprika_uid": "EDFF3983-D6EB-437B-A18F-50E4E1A4D250",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2)"
+  },
+  {
+   "line": "1 Large Sweet Potato (about 300-320g raw with skin)",
+   "original": "1 Large Sweet Potato (about 300-320g raw with skin)"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Mini Marshmallows",
+   "original": "30g Mini Marshmallows"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "wrap",
+   "microwave",
+   "slice",
+   "melt"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "3",
+   "3",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 204.0,
+   "fat_g": 0.0,
+   "carbs_g": 43.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/personal-sweet-potato-casserole-209-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

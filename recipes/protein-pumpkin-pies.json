@@ -1,0 +1,103 @@
+{
+ "slug": "protein-pumpkin-pies",
+ "name": "Protein Pumpkin Pies",
+ "paprika_uid": "3FC7BF2A-0576-4F53-91FE-A08D51EE9C04",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Pumpkin Pies"
+  },
+  {
+   "line": "12 Slices Bread (I used Sara Lee Butter Bread)",
+   "original": "12 Slices Bread (I used Sara Lee Butter Bread)"
+  },
+  {
+   "line": "125g Pure Pumpkin (Used Libby’s Brand)",
+   "original": "125g Pure Pumpkin (Used Libby’s Brand)"
+  },
+  {
+   "line": "22g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "22g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "6g Coconut Flour",
+   "original": "6g Coconut Flour"
+  },
+  {
+   "line": "3g Pumpkin Spice",
+   "original": "3g Pumpkin Spice"
+  },
+  {
+   "line": "3g Ground Cinnamon",
+   "original": "3g Ground Cinnamon"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)",
+   "original": "5g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "80g Egg Whites",
+   "original": "80g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Protein Icing"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "3g Coconut Flour",
+   "original": "3g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)",
+   "original": "2g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)"
+  },
+  {
+   "line": "30g Plain Non Fat Greek Yogurt",
+   "original": "30g Plain Non Fat Greek Yogurt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "bread",
+   "slice",
+   "cut",
+   "dip",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5",
+   "12-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 159.25,
+   "fat_g": 1.25,
+   "carbs_g": 22.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/low-carb-baked-pumpkin-pie-94-6-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

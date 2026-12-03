@@ -1,0 +1,96 @@
+{
+ "slug": "red-velvet-cheesecake-protein-cookie-butter",
+ "name": "Red Velvet Cheesecake Protein Cookie Butter",
+ "paprika_uid": "8C2A2AA3-CB7C-4900-BD55-79DAAB0BE76B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10.5,
+ "servings_label": "10.5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cookie Butter Base"
+  },
+  {
+   "line": "50g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "50g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "15g Unsweetened Baking Cocoa",
+   "original": "15g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "6g Black Cocoa Powder",
+   "original": "6g Black Cocoa Powder"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "6g Stevia",
+   "original": "6g Stevia"
+  },
+  {
+   "line": "120ml Cold Water",
+   "original": "120ml Cold Water"
+  },
+  {
+   "line": "Natural Red Food Coloring",
+   "original": "Natural Red Food Coloring"
+  },
+  {
+   "line": "2 Red Velvet Oreos",
+   "original": "2 Red Velvet Oreos"
+  },
+  {
+   "heading": "Ingredient for Frosting Swirls"
+  },
+  {
+   "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "20g Plain Nonfat Greek Yogurt",
+   "original": "20g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10ml Cold Water",
+   "original": "10ml Cold Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "fill",
+   "cover",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 62.0,
+   "fat_g": 2.0,
+   "carbs_g": 5.0,
+   "protein_g": 6.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/red-velvet-cheesecake-protein-cookie-butter/",
+  "exact_page": true
+ },
+ "photo": true
+}

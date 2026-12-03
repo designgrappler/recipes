@@ -1,0 +1,64 @@
+{
+ "slug": "chicken-nuggets-recipe",
+ "name": "Chicken Nuggets Recipe",
+ "paprika_uid": "867B01EA-96FC-4E1C-964F-5A5B8C76F7E1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 64.0,
+ "servings_label": "Makes 64",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "1814 g Chicken Breast (64 oz)",
+   "original": "64oz Chicken Breast"
+  },
+  {
+   "line": "100g All Purpose Flour",
+   "original": "100g All Purpose Flour"
+  },
+  {
+   "line": "21 Seasoning Salute",
+   "original": "21 Seasoning Salute"
+  },
+  {
+   "line": "120g Panko Bread Crumbs",
+   "original": "120g Panko Bread Crumbs"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "dredge",
+   "line",
+   "dip",
+   "air fry",
+   "spray",
+   "cook"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "9",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 45.0,
+   "fat_g": 0.5,
+   "carbs_g": 3.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chicken-nuggets-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

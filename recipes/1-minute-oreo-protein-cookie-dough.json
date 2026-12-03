@@ -1,0 +1,74 @@
+{
+ "slug": "1-minute-oreo-protein-cookie-dough",
+ "name": "1 Minute OREO Protein Cookie Dough",
+ "paprika_uid": "A5657245-EFFC-4321-A899-89E531F4E31D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Bowl",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for WHOLE Bowl OREO Cookie Dough"
+  },
+  {
+   "line": "30g Vegan Vanilla Protein Powder",
+   "original": "30g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g Brownie Batter Protein Cookie Butter Powder",
+   "original": "20g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "180g Unsweetened Vanilla Almond Milk",
+   "original": "180g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "heading": "Not in Macros"
+  },
+  {
+   "line": "2 OREO Thins I added in",
+   "original": "2 OREO Thins I added in"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "cook",
+   "brown",
+   "cut"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 241.0,
+   "fat_g": 5.0,
+   "carbs_g": 12.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/1-minute-oreo-protein-cookie-dough/",
+  "exact_page": true
+ },
+ "photo": true
+}

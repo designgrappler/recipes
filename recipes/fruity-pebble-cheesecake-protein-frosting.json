@@ -1,0 +1,58 @@
+{
+ "slug": "fruity-pebble-cheesecake-protein-frosting",
+ "name": "Fruity Pebble Cheesecake Protein Frosting",
+ "paprika_uid": "0888C6A8-C3C2-49FB-9A80-17BFB58492A0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 16 2Tbs Servings"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain NonFat Greek Yogurt",
+   "original": "227g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "28g Crushed Fruity Pebbles",
+   "original": "28g Crushed Fruity Pebbles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 44,
+   "fat_g": 0.4,
+   "carbs_g": 3.3,
+   "protein_g": 6.7
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/fruity-pebble-cheesecake-protein-frosting/",
+  "exact_page": true
+ },
+ "photo": true
+}

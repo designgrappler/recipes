@@ -1,0 +1,64 @@
+{
+ "slug": "fruity-cereal-protein-cookie-dough-bites",
+ "name": "Fruity Cereal Protein Cookie Dough Bites",
+ "paprika_uid": "C5BA0106-B54A-481F-BC08-9238043B1C98",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 45.0,
+ "servings_label": "Makes 45",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 45 Bites"
+  },
+  {
+   "line": "45g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "45g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "45g Fruity Cereal Protein Cookie Butter Powder",
+   "original": "45g Fruity Cereal Protein Cookie Butter Powder"
+  },
+  {
+   "line": "25g Coconut Flour",
+   "original": "25g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "115g Plain Nonfat Greek Yogurt",
+   "original": "115g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "30g Fruity Pebbles Cereal",
+   "original": "30g Fruity Pebbles Cereal"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "45-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 69.0,
+   "fat_g": 1.0,
+   "carbs_g": 7.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/fruity-cereal-protein-cookie-dough-bites/",
+  "exact_page": true
+ },
+ "photo": true
+}

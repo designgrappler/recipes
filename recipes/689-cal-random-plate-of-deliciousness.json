@@ -1,0 +1,98 @@
+{
+ "slug": "689-cal-random-plate-of-deliciousness",
+ "name": "689 Cal Random Plate of Deliciousness",
+ "paprika_uid": "99FF95F5-FA20-4683-9810-37B93D62C794",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "350g Potatoes O’Brien (basically frozen potatoes, red/green peppers, onion and nothing else)",
+   "original": "350g Potatoes O’Brien (basically frozen potatoes, red/green peppers, onion and nothing else)"
+  },
+  {
+   "line": "Avocado Oil Spray (added two grams of fat to the recipe for this)",
+   "original": "Avocado Oil Spray (added two grams of fat to the recipe for this)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "28g 2% Coby Jack Cheese",
+   "original": "28g 2% Coby Jack Cheese"
+  },
+  {
+   "line": "42g Salsa",
+   "original": "42g Salsa"
+  },
+  {
+   "line": "Pickled Red Onion",
+   "original": "Pickled Red Onion"
+  },
+  {
+   "line": "Pickled Jalapenos",
+   "original": "Pickled Jalapenos"
+  },
+  {
+   "line": "Banana Peppers",
+   "original": "Banana Peppers"
+  },
+  {
+   "line": "Sriracha",
+   "original": "Sriracha"
+  },
+  {
+   "line": "42g Avocado",
+   "original": "42g Avocado"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  },
+  {
+   "line": "*You’ll only use a little over half of your chopped cheese ground beef in the meal.",
+   "original": "*You’ll only use a little over half of your chopped cheese ground beef in the meal."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "season",
+   "cook",
+   "chop",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "20-25",
+   "5-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 689.0,
+   "fat_g": 21.0,
+   "carbs_g": 64.0,
+   "protein_g": 61.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/689-cal-random-plate-of-deliciousness/",
+  "exact_page": true
+ },
+ "photo": true
+}

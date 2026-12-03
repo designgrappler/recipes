@@ -1,0 +1,68 @@
+{
+ "slug": "no-bake-chocolate-chip-pumpkin-butter-protein-donut",
+ "name": "No Bake Chocolate Chip Pumpkin Butter Protein Donut",
+ "paprika_uid": "D5D2D7BE-D4A3-4C0B-A960-9B9B332B9BAF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 No Bake Donuts",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Powdered PB",
+   "original": "30g Powdered PB"
+  },
+  {
+   "line": "15g Coconut Flour",
+   "original": "15g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "115g Pure Pumpkin",
+   "original": "115g Pure Pumpkin"
+  },
+  {
+   "line": "30g Mini Chocolate Chips",
+   "original": "30g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pulse",
+   "cool",
+   "chill",
+   "roll"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "15",
+   "15-20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 233.0,
+   "fat_g": 5.0,
+   "carbs_g": 19.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/no-bake-chocolate-chip-pumpkin-butter-protein-donut/",
+  "exact_page": true
+ },
+ "photo": true
+}

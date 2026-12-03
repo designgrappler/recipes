@@ -1,0 +1,96 @@
+{
+ "slug": "chocolate-covered-strawberries-protein-crepes",
+ "name": "Chocolate Covered Strawberries Protein Crepes",
+ "paprika_uid": "BF4DCD27-9181-4498-A0F3-5CDF01989A53",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crepes (makes 3 crepes)"
+  },
+  {
+   "line": "45g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "45g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your Choice",
+   "original": "5g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "45g Unsweetened Apple Sauce",
+   "original": "45g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredient for Protein Filling/Icing"
+  },
+  {
+   "line": "30g PEScience Gourmet Vanilla Select Protein",
+   "original": "30g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "20g Black Cocoa Powder",
+   "original": "20g Black Cocoa Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your Choice",
+   "original": "4g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "100g Fresh Chopped Strawberries",
+   "original": "100g Fresh Chopped Strawberries"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "15g Fat Free Whipped Cream",
+   "original": "15g Fat Free Whipped Cream"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "fold",
+   "fill",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 199.5,
+   "fat_g": 3.5,
+   "carbs_g": 15.0,
+   "protein_g": 27.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-covered-strawberries-protein-crepes/",
+  "exact_page": true
+ },
+ "photo": true
+}

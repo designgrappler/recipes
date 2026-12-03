@@ -1,0 +1,93 @@
+{
+ "slug": "pumpkin-spice-protein-donut-holes",
+ "name": "Pumpkin Spice Protein Donut Holes",
+ "paprika_uid": "098BE392-10F8-4462-91D4-E48A47FD2CD2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 45 Donut Holes"
+  },
+  {
+   "line": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)",
+   "original": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Pumpkin Pie Protein Cookie Butter Powder",
+   "original": "30g Pumpkin Pie Protein Cookie Butter Powder"
+  },
+  {
+   "line": "36g Coconut Flour",
+   "original": "36g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Dash of Pumpkin Spice",
+   "original": "Dash of Pumpkin Spice"
+  },
+  {
+   "line": "Even Smaller Dash of Nutmeg",
+   "original": "Even Smaller Dash of Nutmeg"
+  },
+  {
+   "line": "200g Plain Non Fat Greek Yogurt",
+   "original": "200g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "80g Pumpkin Puree",
+   "original": "80g Pumpkin Puree"
+  },
+  {
+   "heading": "Ingredients for Glaze"
+  },
+  {
+   "line": "120g Powdered Sugar",
+   "original": "120g Powdered Sugar"
+  },
+  {
+   "line": "20ml Unsweetened Vanilla Almond Milk",
+   "original": "20ml Unsweetened Vanilla Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roll",
+   "cook",
+   "spray",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15-20",
+   "5",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 26.0,
+   "fat_g": 0.2,
+   "carbs_g": 4.25,
+   "protein_g": 1.75
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/127454-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

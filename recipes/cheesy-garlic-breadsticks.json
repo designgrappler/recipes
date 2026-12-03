@@ -1,0 +1,78 @@
+{
+ "slug": "cheesy-garlic-breadsticks",
+ "name": "Cheesy Garlic Breadsticks",
+ "paprika_uid": "BF0E6800-E31E-4300-A683-4CC075CF7F8A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "Makes 12 Breadsticks",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Garlic Powder",
+   "original": "3g Garlic Powder"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "42g Light Shredded Mozzarella",
+   "original": "42g Light Shredded Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bread",
+   "air fry",
+   "wrap",
+   "spread",
+   "spray",
+   "spread",
+   "air fry",
+   "top",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "6",
+   "6",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 31,
+   "fat_g": 0.5,
+   "carbs_g": 3.9,
+   "protein_g": 2.7
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cheesy-garlic-breadsticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

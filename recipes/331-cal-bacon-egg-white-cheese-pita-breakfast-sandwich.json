@@ -1,0 +1,72 @@
+{
+ "slug": "331-cal-bacon-egg-white-cheese-pita-breakfast-sandwich",
+ "name": "331 Cal Bacon, Egg White & Cheese Pita Breakfast Sandwich",
+ "paprika_uid": "39C10A79-7C67-4275-BEC7-CD1C0EE321A1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "WHOLE pita",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 1 Sandwich"
+  },
+  {
+   "line": "1 Pita of your choice (I use Josephs because they are the most macro friendly)",
+   "original": "1 Pita of your choice (I use Josephs because they are the most macro friendly)"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "Sea Salt, Black Pepper, Garlic Power",
+   "original": "Sea Salt, Black Pepper, Garlic Power"
+  },
+  {
+   "line": "3 Slices Turkey Bacon",
+   "original": "3 Slices Turkey Bacon"
+  },
+  {
+   "line": "28g 2% Mexican Cheese",
+   "original": "28g 2% Mexican Cheese"
+  },
+  {
+   "line": "Pinch of Fresh Chopped Cilantro",
+   "original": "Pinch of Fresh Chopped Cilantro"
+  },
+  {
+   "line": "Cholula",
+   "original": "Cholula"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "whisk",
+   "spray",
+   "fold"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "15",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 331.0,
+   "fat_g": 10.0,
+   "carbs_g": 11.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/331-cal-bacon-egg-white-cheese-pita-breakfast-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "227-cal-spicy-cajun-fries",
+ "name": "227 Cal Spicy Cajun Fries",
+ "paprika_uid": "3084700B-647B-4362-9AC0-C20D8557A3DD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Entire Batch",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for French Fries"
+  },
+  {
+   "line": "250g Russet Potato",
+   "original": "250g Russet Potato"
+  },
+  {
+   "line": "Non Stick Butter Cooking Spray",
+   "original": "Non Stick Butter Cooking Spray"
+  },
+  {
+   "heading": "Ingredients for Cajun Seasoning Mix"
+  },
+  {
+   "heading": "Equal parts"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Dried Oregano",
+   "original": "Dried Oregano"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cayenne (if you don’t want it as spicy, don’t do equal parts of this)",
+   "original": "Cayenne (if you don’t want it as spicy, don’t do equal parts of this)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "drain",
+   "spray",
+   "toss",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "19",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 227.0,
+   "fat_g": 3.0,
+   "carbs_g": 45.0,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/227-cal-spicy-cajun-fries/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "257-cal-queso-beef-chalupas",
+ "name": "257 Cal Queso Beef Chalupas",
+ "paprika_uid": "CB7BA1D0-38C1-43CE-BD1E-9D959FABBE19",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Queso Ground Beef"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Packet Taco Seasoning",
+   "original": "1 Packet Taco Seasoning"
+  },
+  {
+   "line": "60g Queso of your choice",
+   "original": "60g Queso of your choice"
+  },
+  {
+   "line": "2 Light Laughing Cow Cheese Wedges",
+   "original": "2 Light Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "6g Nutritional Yeast",
+   "original": "6g Nutritional Yeast"
+  },
+  {
+   "line": "60g Reduced Sodium Chicken Broth",
+   "original": "60g Reduced Sodium Chicken Broth"
+  },
+  {
+   "heading": "Ingredients for 1 Chalupa"
+  },
+  {
+   "line": "1 Josephs Pita",
+   "original": "1 Josephs Pita"
+  },
+  {
+   "line": "14g 2% Mexican Cheese",
+   "original": "14g 2% Mexican Cheese"
+  },
+  {
+   "line": "15g Black Beans",
+   "original": "15g Black Beans"
+  },
+  {
+   "line": "Roma Tomato",
+   "original": "Roma Tomato"
+  },
+  {
+   "line": "Shredded Romaine/Lettuce",
+   "original": "Shredded Romaine/Lettuce"
+  },
+  {
+   "line": "Taco Bell Sauce",
+   "original": "Taco Bell Sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "brown",
+   "heat",
+   "mix",
+   "fold",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 320,
+   "fat_g": 11.4,
+   "carbs_g": 21.1,
+   "protein_g": 37
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 5 servings because the directions use 1/5 of the filling per serving."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/257-cal-queso-beef-chalupas/",
+  "exact_page": true
+ },
+ "photo": true
+}

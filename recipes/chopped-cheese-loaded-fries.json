@@ -1,0 +1,74 @@
+{
+ "slug": "chopped-cheese-loaded-fries",
+ "name": "Chopped Cheese Loaded Fries",
+ "paprika_uid": "E48B3BEA-8D04-46D4-9068-3AD5D762D40A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Skillet",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients For"
+  },
+  {
+   "line": "1 Medium Russet Potato (about 200g)",
+   "original": "1 Medium Russet Potato (about 200g)"
+  },
+  {
+   "line": "Non Stick Cooking Spray (I used Butter Spray)",
+   "original": "Non Stick Cooking Spray (I used Butter Spray)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "42g 2% Colby Jack Cheese",
+   "original": "42g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "20g Yellow Mustard",
+   "original": "20g Yellow Mustard"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "drain",
+   "toss",
+   "cook",
+   "brown"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15-20",
+   "18",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 411.0,
+   "fat_g": 11.0,
+   "carbs_g": 37.0,
+   "protein_g": 41.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chopped-cheese-loaded-fries/",
+  "exact_page": true
+ },
+ "photo": true
+}

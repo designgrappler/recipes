@@ -1,0 +1,93 @@
+{
+ "slug": "439-cal-brownie-baked-protein-oatmeal",
+ "name": "439 Cal Brownie Baked Protein Oatmeal",
+ "paprika_uid": "5E568D19-9003-4B2E-B145-20B2C4B6CDBB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "20g Vegan Chocolate Protein Powder",
+   "original": "20g Vegan Chocolate Protein Powder"
+  },
+  {
+   "line": "10g Brownie Batter Protein Cookie Butter Powder",
+   "original": "10g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "100g Unsweetened Vanilla Almond Milk",
+   "original": "100g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "80g Canned Pumpkin",
+   "original": "80g Canned Pumpkin"
+  },
+  {
+   "line": "4g Zero Sweetener",
+   "original": "4g Zero Sweetener"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "40g Oats",
+   "original": "40g Oats"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "*You can sub a whey/casein blend protein powder for the vegan protein.",
+   "original": "*You can sub a whey/casein blend protein powder for the vegan protein."
+  },
+  {
+   "line": "*You won’t taste the pumpkin, I PROMISE! Pinky swear.",
+   "original": "*You won’t taste the pumpkin, I PROMISE! Pinky swear."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "bake",
+   "cool",
+   "slice"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15",
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 439.0,
+   "fat_g": 11.0,
+   "carbs_g": 51.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/439-cal-brownie-baked-protein-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

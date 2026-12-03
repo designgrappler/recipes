@@ -1,0 +1,115 @@
+{
+ "slug": "protein-pumpkin-pizza",
+ "name": "Protein Pumpkin Pizza",
+ "paprika_uid": "5842B6F4-F09A-4BCD-9F6B-5E52AFBE411B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dessert Crust"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of choice",
+   "original": "3g Zero Cal Sweetener of choice"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Protein Pumpkin Frosting"
+  },
+  {
+   "line": "100g Pure Pumpkin",
+   "original": "100g Pure Pumpkin"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of choice",
+   "original": "2g Zero Cal Sweetener of choice"
+  },
+  {
+   "line": "1g Ground Cinnamon",
+   "original": "1g Ground Cinnamon"
+  },
+  {
+   "heading": "Ingredients for Protein Icing Swirl"
+  },
+  {
+   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Powdered Sugar",
+   "original": "4g Powdered Sugar"
+  },
+  {
+   "line": "15g Plain Nonfat Greek Yogurt",
+   "original": "15g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10g Mini Chocolate Chips",
+   "original": "10g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spread",
+   "brush",
+   "cool",
+   "spread"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "8",
+   "2-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 480.0,
+   "fat_g": 6.0,
+   "carbs_g": 60.0,
+   "protein_g": 43.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-pumpkin-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

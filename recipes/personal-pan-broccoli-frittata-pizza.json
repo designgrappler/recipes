@@ -1,0 +1,72 @@
+{
+ "slug": "personal-pan-broccoli-frittata-pizza",
+ "name": "Personal Pan Broccoli Frittata Pizza",
+ "paprika_uid": "E7A22F5E-841A-477D-ADB8-8948E80A6010",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "200g Egg Whites",
+   "original": "200g Egg Whites"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "100g Frozen Broccoli",
+   "original": "100g Frozen Broccoli"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "28g Light Shredded Mozzarella",
+   "original": "28g Light Shredded Mozzarella"
+  },
+  {
+   "line": "6 Turkey Pepperoni Slices",
+   "original": "6 Turkey Pepperoni Slices"
+  },
+  {
+   "line": "Sea Salt, Garlic Powder",
+   "original": "Sea Salt, Garlic Powder"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "slice",
+   "spray",
+   "air fry",
+   "melt",
+   "slice"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "4",
+   "15",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 293.0,
+   "fat_g": 8.0,
+   "carbs_g": 15.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/personal-pan-broccoli-frittata-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

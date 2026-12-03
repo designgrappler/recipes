@@ -1,0 +1,85 @@
+{
+ "slug": "45-cal-homemade-pizza-bagel-bites",
+ "name": "45 Cal Homemade Pizza Bagel Bites",
+ "paprika_uid": "66E3A700-8FC0-4EEA-8C1F-F7A8AED0821A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 9,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Bagels (makes 9 Bagels aka 18 Bagel Bites)"
+  },
+  {
+   "line": "90g Self Rising Flour",
+   "original": "90g Self Rising Flour"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "6g Nutritional Yeast",
+   "original": "6g Nutritional Yeast"
+  },
+  {
+   "line": "Garlic Powder (Don’t be shy)",
+   "original": "Garlic Powder (Don’t be shy)"
+  },
+  {
+   "line": "200g Plain Non Fat Greek Yogurt",
+   "original": "200g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "*If using all purpose flour instead of self rising flour, make sure to add 6g baking powder and a pinch of salt since the self rising flour already has those two ingredients in it.",
+   "original": "*If using all purpose flour instead of self rising flour, make sure to add 6g baking powder and a pinch of salt since the self rising flour already has those two ingredients in it."
+  },
+  {
+   "heading": "Rest of Toppings for 18 Bagel Bites"
+  },
+  {
+   "line": "180g Marinara Sauce",
+   "original": "180g Marinara Sauce"
+  },
+  {
+   "line": "90g Part Skim Mozzarella",
+   "original": "90g Part Skim Mozzarella"
+  },
+  {
+   "line": "18 Turkey Pepperonis diced into small pieces",
+   "original": "18 Turkey Pepperonis diced into small pieces"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bake",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "20-25",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 45.0,
+   "fat_g": 1.0,
+   "carbs_g": 5.0,
+   "protein_g": 4.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/45-cal-homemade-pizza-bagel-bites/",
+  "exact_page": true
+ },
+ "photo": true
+}

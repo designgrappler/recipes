@@ -1,0 +1,107 @@
+{
+ "slug": "buffalo-chicken-chalupas",
+ "name": "Buffalo Chicken Chalupas",
+ "paprika_uid": "D3E8B6AA-C685-45D7-91E7-B66DAEA6F942",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Chalupas",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Instant Pot Buffalo Chicken"
+  },
+  {
+   "line": "907 g Chicken Breast (2 lbs)",
+   "original": "2lbs Chicken Breast"
+  },
+  {
+   "line": "1 Cup Low Sodium Chicken Broth",
+   "original": "1 Cup Low Sodium Chicken Broth"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "2g Black Pepper",
+   "original": "2g Black Pepper"
+  },
+  {
+   "line": "2g Chili Powder",
+   "original": "2g Chili Powder"
+  },
+  {
+   "line": "2g Onion Powder",
+   "original": "2g Onion Powder"
+  },
+  {
+   "line": "1g Paprika",
+   "original": "1g Paprika"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce",
+   "original": "Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "heading": "Rest of Ingredients for 2 Chalupas"
+  },
+  {
+   "line": "2 Joseph’s Pitas",
+   "original": "2 Joseph’s Pitas"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "4g Fresh Chopped Parsley",
+   "original": "4g Fresh Chopped Parsley"
+  },
+  {
+   "line": "2 Slices Roma Tomatoes",
+   "original": "2 Slices Roma Tomatoes"
+  },
+  {
+   "line": "20g Shredded Lettuce",
+   "original": "20g Shredded Lettuce"
+  },
+  {
+   "line": "Non Stick Cooking Spray",
+   "original": "Non Stick Cooking Spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "rest",
+   "shred",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15",
+   "5-7",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 263.0,
+   "fat_g": 6.0,
+   "carbs_g": 12.0,
+   "protein_g": 42.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-chalupas-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

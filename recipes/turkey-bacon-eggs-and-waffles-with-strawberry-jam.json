@@ -1,0 +1,80 @@
+{
+ "slug": "turkey-bacon-eggs-and-waffles-with-strawberry-jam",
+ "name": "Turkey Bacon, Eggs and Waffles with Strawberry Jam",
+ "paprika_uid": "A5BA58B9-70EE-42E0-BE54-03AF3F49AEA6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Waffles"
+  },
+  {
+   "line": "20g Pancake Mix of Choice",
+   "original": "20g Pancake Mix of Choice"
+  },
+  {
+   "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Baking Powder",
+   "original": "2g Baking Powder"
+  },
+  {
+   "line": "30g Egg Whites",
+   "original": "30g Egg Whites"
+  },
+  {
+   "heading": "Rest of Ingredients"
+  },
+  {
+   "line": "2 Slices Turkey Bacon",
+   "original": "2 Slices Turkey Bacon"
+  },
+  {
+   "line": "2 Large Eggs",
+   "original": "2 Large Eggs"
+  },
+  {
+   "line": "Low Carb Strawberry Jam Recipe",
+   "original": "Low Carb Strawberry Jam Recipe"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "cook",
+   "cover"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 448.0,
+   "fat_g": 17.0,
+   "carbs_g": 19.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/turkey-bacon-eggs-and-waffles-with-strawberry-jam/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,160 @@
+{
+ "slug": "breakfast-quesadilla",
+ "name": "Breakfast Quesadilla",
+ "paprika_uid": "339B9FE3-55FB-4EEC-9E07-B13E75D0F061",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 serving (serving size: 1 quesadilla)",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1 Large Low Carb Burrito Tortilla",
+   "original": "1 Large Low Carb Burrito Tortilla"
+  },
+  {
+   "line": "200g Egg Beaters",
+   "original": "200g Egg Beaters"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "57g Honey Maple Ham (3 Slices)",
+   "original": "57g Honey Maple Ham (3 Slices)"
+  },
+  {
+   "line": "30g Pico de Gallo",
+   "original": "30g Pico de Gallo"
+  },
+  {
+   "line": "15g Spinach",
+   "original": "15g Spinach"
+  },
+  {
+   "line": "¼ tsp Garlic Powder",
+   "original": "¼ tsp Garlic Powder"
+  },
+  {
+   "line": "Pinch Sea Salt",
+   "original": "Pinch Sea Salt"
+  },
+  {
+   "line": "Pinch Black Pepper",
+   "original": "Pinch Black Pepper"
+  },
+  {
+   "heading": "Pico de Gallo"
+  },
+  {
+   "line": "4 Roma Tomatoes",
+   "original": "4 Roma Tomatoes"
+  },
+  {
+   "line": "1/2 White Onion",
+   "original": "1/2 White Onion"
+  },
+  {
+   "line": "1 Jalapeño",
+   "original": "1 Jalapeño"
+  },
+  {
+   "line": "Handful of Cilantro",
+   "original": "Handful of Cilantro"
+  },
+  {
+   "line": "20g Minced Garlic",
+   "original": "20g Minced Garlic"
+  },
+  {
+   "line": "Juice of a Lime",
+   "original": "Juice of a Lime"
+  },
+  {
+   "line": "¼ tsp Black Pepper",
+   "original": "¼ tsp Black Pepper"
+  },
+  {
+   "line": "1 tsp Sea Salt",
+   "original": "1 tsp Sea Salt"
+  },
+  {
+   "heading": "Low Cal Avocado Lime Sauce"
+  },
+  {
+   "line": "1 Medium Avocado (~136g)",
+   "original": "1 Medium Avocado (~136g)"
+  },
+  {
+   "line": "1 Small Lime",
+   "original": "1 Small Lime"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "25g Minced Garlic",
+   "original": "25g Minced Garlic"
+  },
+  {
+   "line": "15g Fresh Cilantro",
+   "original": "15g Fresh Cilantro"
+  },
+  {
+   "line": "1/2 cup Water (more if needed)",
+   "original": "1/2 cup Water (more if needed)"
+  },
+  {
+   "line": "Pinch Sea Salt",
+   "original": "Pinch Sea Salt"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cool",
+   "mix",
+   "preheat",
+   "top",
+   "cook",
+   "fold",
+   "broil",
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "1-2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 475.0,
+   "fat_g": 18.0,
+   "carbs_g": 43.0,
+   "protein_g": 61.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Breakfast%20Quesadilla",
+  "exact_page": false
+ },
+ "photo": true
+}

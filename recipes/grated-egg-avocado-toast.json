@@ -1,0 +1,72 @@
+{
+ "slug": "grated-egg-avocado-toast",
+ "name": "Grated Egg Avocado Toast",
+ "paprika_uid": "6B57D9AE-8BF1-42CD-8375-DA660B2F1942",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Avocado Toasts",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 2 Toasts"
+  },
+  {
+   "line": "2 Slices Sourdough",
+   "original": "2 Slices Sourdough"
+  },
+  {
+   "line": "2 Large Hard Boiled Eggs",
+   "original": "2 Large Hard Boiled Eggs"
+  },
+  {
+   "line": "1 Large Avocado",
+   "original": "1 Large Avocado"
+  },
+  {
+   "line": "2 Laughing Cow Cheese Wedges",
+   "original": "2 Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "toast",
+   "air fry",
+   "toast",
+   "season",
+   "boil"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 264.0,
+   "fat_g": 13.0,
+   "carbs_g": 26.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/grated-egg-avocado-toast/",
+  "exact_page": true
+ },
+ "photo": true
+}

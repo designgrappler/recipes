@@ -1,0 +1,66 @@
+{
+ "slug": "173-cal-protein-tiramisu",
+ "name": "173 Cal Protein Tiramisu",
+ "paprika_uid": "DFB5AEE9-1F4C-4EA5-AC81-34EA54BF9AAA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2)"
+  },
+  {
+   "line": "40g Flex Brands Vanilla Whey/Casein Blend Protein Powder",
+   "original": "40g Flex Brands Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "6g White Chocolate Sugar Free/Fat Free Pudding Mix",
+   "original": "6g White Chocolate Sugar Free/Fat Free Pudding Mix"
+  },
+  {
+   "line": "120g Plain Non Fat Greek Yogurt",
+   "original": "120g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "6 Rice Cakes (These are smaller and thinner than the quaker ones)",
+   "original": "6 Rice Cakes (These are smaller and thinner than the quaker ones)"
+  },
+  {
+   "line": "Fresh Brewed Hot Coffee",
+   "original": "Fresh Brewed Hot Coffee"
+  },
+  {
+   "line": "6g Unsweetened Baking Cocoa",
+   "original": "6g Unsweetened Baking Cocoa"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 173.0,
+   "fat_g": 1.0,
+   "carbs_g": 22.0,
+   "protein_g": 19.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/173-cal-protein-tiramisu-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "164-cal-pepperoni-pizza-pop-tarts",
+ "name": "164 Cal Pepperoni Pizza Pop Tarts",
+ "paprika_uid": "254351AB-D300-475A-8EB0-A29C9C8E9FF4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 10)"
+  },
+  {
+   "line": "10 Slices of Low Calorie Bread (I used Nature’s Own Butterbread)",
+   "original": "10 Slices of Low Calorie Bread (I used Nature’s Own Butterbread)"
+  },
+  {
+   "line": "1 Whole Bag Turkey Pepperonis",
+   "original": "1 Whole Bag Turkey Pepperonis"
+  },
+  {
+   "line": "100g Part Skim Mozzarella",
+   "original": "100g Part Skim Mozzarella"
+  },
+  {
+   "line": "Oregano, Basil",
+   "original": "Oregano, Basil"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Toppings per Pop Tart"
+  },
+  {
+   "line": "30g Pizza Sauce",
+   "original": "30g Pizza Sauce"
+  },
+  {
+   "line": "10g Part Skim Mozzarella",
+   "original": "10g Part Skim Mozzarella"
+  },
+  {
+   "line": "2 Turkey Pepperonis",
+   "original": "2 Turkey Pepperonis"
+  },
+  {
+   "line": "*I use 10 slices of bread but I cut off a good bit when sealing the pop tart. So I estimated per pop tart uses around 1.75 slices of bread instead of the 2 slices.",
+   "original": "*I use 10 slices of bread but I cut off a good bit when sealing the pop tart. So I estimated per pop tart uses around 1.75 slices of bread instead of the 2 slices."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "mix",
+   "slice",
+   "brush",
+   "slice",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 164.0,
+   "fat_g": 6.0,
+   "carbs_g": 13.5,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/164-cal-pepperoni-pizza-pop-tarts/",
+  "exact_page": true
+ },
+ "photo": true
+}

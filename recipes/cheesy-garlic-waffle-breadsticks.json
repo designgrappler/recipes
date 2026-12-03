@@ -1,0 +1,68 @@
+{
+ "slug": "cheesy-garlic-waffle-breadsticks",
+ "name": "Cheesy Garlic Waffle Breadsticks",
+ "paprika_uid": "BBF3046D-184B-4B87-8207-3F4F69D87768",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 35.0,
+ "servings_label": "Makes 35 Breadsticks",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "135g All Purpose Flour",
+   "original": "135g All Purpose Flour"
+  },
+  {
+   "line": "24g Coconut Flour",
+   "original": "24g Coconut Flour"
+  },
+  {
+   "line": "8g Garlic Powder",
+   "original": "8g Garlic Powder"
+  },
+  {
+   "line": "10g Baking Powder",
+   "original": "10g Baking Powder"
+  },
+  {
+   "line": "300g Plain NonFat Greek Yogurt",
+   "original": "300g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "84g Light Shredded Mozzarella",
+   "original": "84g Light Shredded Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "cook",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "5-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 125.0,
+   "fat_g": 2.0,
+   "carbs_g": 18.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cheesy-garlic-waffle-breadsticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

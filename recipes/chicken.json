@@ -1,0 +1,127 @@
+{
+ "slug": "chicken",
+ "name": "Chicken",
+ "paprika_uid": "01A22A2F-E538-7000-9EE6-41FAE01A4317",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "**Chicken**",
+   "original": "**Chicken**"
+  },
+  {
+   "line": "150g chicken breast (raw weight)",
+   "original": "150g chicken breast (raw weight)"
+  },
+  {
+   "line": "Avocado or olive oil spray",
+   "original": "Avocado or olive oil spray"
+  },
+  {
+   "line": "1 tsp garlic powder",
+   "original": "1 tsp garlic powder"
+  },
+  {
+   "line": "Salt & pepper",
+   "original": "Salt & pepper"
+  },
+  {
+   "line": "**Salad**",
+   "original": "**Salad**"
+  },
+  {
+   "line": "175g shredded cabbage (1/2 green, 1/2 purple)",
+   "original": "175g shredded cabbage (1/2 green, 1/2 purple)"
+  },
+  {
+   "line": "50g shredded carrot",
+   "original": "50g shredded carrot"
+  },
+  {
+   "line": "50g sugar snap peas",
+   "original": "50g sugar snap peas"
+  },
+  {
+   "line": "50g red bell pepper",
+   "original": "50g red bell pepper"
+  },
+  {
+   "line": "50g cucumber",
+   "original": "50g cucumber"
+  },
+  {
+   "line": "25g green onion",
+   "original": "25g green onion"
+  },
+  {
+   "line": "3 tbsp fresh cilantro",
+   "original": "3 tbsp fresh cilantro"
+  },
+  {
+   "line": "100g roasted kabocha squash (or sweet potato)",
+   "original": "100g roasted kabocha squash (or sweet potato)"
+  },
+  {
+   "line": "40g avocado",
+   "original": "40g avocado"
+  },
+  {
+   "line": "**Peanut Ginger Dressing**",
+   "original": "**Peanut Ginger Dressing**"
+  },
+  {
+   "line": "14g PB2 powdered peanut butter",
+   "original": "14g PB2 powdered peanut butter"
+  },
+  {
+   "line": "30g 0% Greek yogurt",
+   "original": "30g 0% Greek yogurt"
+  },
+  {
+   "line": "2 tsp soy sauce",
+   "original": "2 tsp soy sauce"
+  },
+  {
+   "line": "2 tsp rice vinegar",
+   "original": "2 tsp rice vinegar"
+  },
+  {
+   "line": "1 tsp freshly grated ginger",
+   "original": "1 tsp freshly grated ginger"
+  },
+  {
+   "line": "20ml water",
+   "original": "20ml water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "cook",
+   "shred",
+   "whisk",
+   "slice"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 536,
+   "fat_g": 14,
+   "carbs_g": 55.6,
+   "protein_g": 51.8
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 1 serving; Paprika did not list a serving count and the batch is a single-plate size."
+ },
+ "source": {
+  "name": "YouTube",
+  "url": "https://www.youtube.com/shorts/uFrgcO7DE00",
+  "exact_page": true
+ },
+ "photo": true
+}

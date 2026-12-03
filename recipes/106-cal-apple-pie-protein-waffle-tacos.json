@@ -1,0 +1,86 @@
+{
+ "slug": "106-cal-apple-pie-protein-waffle-tacos",
+ "name": "106 Cal Apple Pie Protein Waffle Tacos",
+ "paprika_uid": "14B14A35-E069-4A39-A24E-2A4AD73FFC52",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Waffles (makes 4)"
+  },
+  {
+   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "3g Ground Cinnamon",
+   "original": "3g Ground Cinnamon"
+  },
+  {
+   "line": "Dash of Nutmeg",
+   "original": "Dash of Nutmeg"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Rest of Ingredients per Waffle Taco"
+  },
+  {
+   "line": "85g No Sugar Added Apple Pie Filling",
+   "original": "85g No Sugar Added Apple Pie Filling"
+  },
+  {
+   "line": "Dash of Sea Salt",
+   "original": "Dash of Sea Salt"
+  },
+  {
+   "line": "Dash of Powdered Sugar",
+   "original": "Dash of Powdered Sugar"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "fold"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 82.0,
+   "fat_g": 2.0,
+   "carbs_g": 2.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/106-cal-apple-pie-protein-waffle-tacos/",
+  "exact_page": true
+ },
+ "photo": true
+}

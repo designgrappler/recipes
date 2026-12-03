@@ -1,0 +1,87 @@
+{
+ "slug": "bacon-mac-cheese-panini",
+ "name": "Bacon Mac & Cheese Panini",
+ "paprika_uid": "831BD3CD-55BD-4861-8F25-1B51C09603AC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "224g Elbow Pasta",
+   "original": "224g Elbow Pasta"
+  },
+  {
+   "line": "360ml Unsweetened Almond Milk",
+   "original": "360ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "40g All Purpose Flour",
+   "original": "40g All Purpose Flour"
+  },
+  {
+   "line": "10g Nutritional Yeast",
+   "original": "10g Nutritional Yeast"
+  },
+  {
+   "line": "40g Yellow Mustard (optional)",
+   "original": "40g Yellow Mustard (optional)"
+  },
+  {
+   "line": "90g Part Skim Mozzarella",
+   "original": "90g Part Skim Mozzarella"
+  },
+  {
+   "line": "90g 2% Sharp Cheddar Cheese",
+   "original": "90g 2% Sharp Cheddar Cheese"
+  },
+  {
+   "line": "4 Slices Center Cut Bacon",
+   "original": "4 Slices Center Cut Bacon"
+  },
+  {
+   "line": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)",
+   "original": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)"
+  },
+  {
+   "line": "1/6th of Bacon Mac & Cheese Recipe",
+   "original": "1/6th of Bacon Mac & Cheese Recipe"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "heat",
+   "cook",
+   "heat",
+   "boil",
+   "drain",
+   "mix",
+   "slice",
+   "preheat",
+   "slice"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "6-8",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 457.0,
+   "fat_g": 8.0,
+   "carbs_g": 74.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/bacon-mac-cheese-panini/",
+  "exact_page": true
+ },
+ "photo": true
+}

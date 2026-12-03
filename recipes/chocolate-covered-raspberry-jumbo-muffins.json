@@ -1,0 +1,71 @@
+{
+ "slug": "chocolate-covered-raspberry-jumbo-muffins",
+ "name": "Chocolate Covered Raspberry Jumbo Muffins",
+ "paprika_uid": "055CFB46-EE0B-459C-9F79-7B81562B247C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Two Muffins"
+  },
+  {
+   "line": "64g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "64g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "70g Unsweetened Apple Sauce",
+   "original": "70g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "70g Plain Nonfat Greek Yogurt",
+   "original": "70g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "30g Fresh Red Raspberries",
+   "original": "30g Fresh Red Raspberries"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "mix"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "20",
+   "20-30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 163.0,
+   "fat_g": 3.0,
+   "carbs_g": 18.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-covered-raspberry-jumbo-muffins/",
+  "exact_page": true
+ },
+ "photo": true
+}

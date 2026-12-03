@@ -1,0 +1,92 @@
+{
+ "slug": "542-cal-maple-buffalo-grated-egg-breakfast-burger",
+ "name": "542 Cal Maple Buffalo Grated Egg Breakfast Burger",
+ "paprika_uid": "39337D2F-53EC-4CE4-9A3B-311947FF7683",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 3 burgers)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "42g 2% Colby Jack Cheese",
+   "original": "42g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "60ml Reduced Sodium Chicken Broth",
+   "original": "60ml Reduced Sodium Chicken Broth"
+  },
+  {
+   "line": "3 Hard Boiled Eggs",
+   "original": "3 Hard Boiled Eggs"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "3 Everything Bagels (mine were 240 calories each)",
+   "original": "3 Everything Bagels (mine were 240 calories each)"
+  },
+  {
+   "line": "3 Laughing Cow Cheese Wedges",
+   "original": "3 Laughing Cow Cheese Wedges"
+  },
+  {
+   "heading": "Low Cal Maple Buffalo Sauce"
+  },
+  {
+   "line": "30g Franks Red Hot Buffalo Sauce",
+   "original": "30g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "30g Sugar Free Pancake Syrup",
+   "original": "30g Sugar Free Pancake Syrup"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "boil",
+   "pat",
+   "cover",
+   "preheat",
+   "cook",
+   "top",
+   "melt",
+   "toast",
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-4",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 542.0,
+   "fat_g": 18.0,
+   "carbs_g": 46.0,
+   "protein_g": 49.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/542-cal-maple-buffalo-grated-egg-breakfast-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

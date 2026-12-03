@@ -1,0 +1,61 @@
+{
+ "slug": "oreo-cookie-butter-blueberry-jelly-sandwich-166-cals",
+ "name": "Oreo Cookie Butter & Blueberry Jelly Sandwich (166 Cals)",
+ "paprika_uid": "3A9626C0-E359-48A0-98C6-913B941353B7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)",
+   "original": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)"
+  },
+  {
+   "line": "8g PEScience Gourmet Vanilla Select Protein",
+   "original": "8g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "8g Black Cocoa Powder",
+   "original": "8g Black Cocoa Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "32g No Sugar Added Blueberry Jelly Recipe",
+   "original": "32g No Sugar Added Blueberry Jelly Recipe"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "spread"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "5-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 166.0,
+   "fat_g": 2.0,
+   "carbs_g": 23.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cookie-butter-blueberry-jelly-sandwich-166-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

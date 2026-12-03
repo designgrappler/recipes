@@ -1,0 +1,94 @@
+{
+ "slug": "247-cal-buffalo-chicken-chalupas-2",
+ "name": "🔥 247 Cal Buffalo Chicken Chalupas",
+ "paprika_uid": "BD725178-76D4-4C67-9C58-DD71744A1ABC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "**Buffalo Chicken Dip:**",
+   "original": "**Buffalo Chicken Dip:**"
+  },
+  {
+   "line": "907 g Chicken Breast (2 lbs)",
+   "original": "2lbs Chicken Breast"
+  },
+  {
+   "line": "1/3rd Packet Ranch Dip Seasoning",
+   "original": "1/3rd Packet Ranch Dip Seasoning"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt",
+   "original": "170g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "113g 2% Cottage Cheese",
+   "original": "113g 2% Cottage Cheese"
+  },
+  {
+   "line": "113g Franks Red Hot Buffalo Sauce",
+   "original": "113g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "**1 Chalupa:**",
+   "original": "**1 Chalupa:**"
+  },
+  {
+   "line": "1 Josephs Pita",
+   "original": "1 Josephs Pita"
+  },
+  {
+   "line": "10g 2% Colby Jack Cheese",
+   "original": "10g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "10g Part Skim Mozzarella",
+   "original": "10g Part Skim Mozzarella"
+  },
+  {
+   "line": "Roma Tomato",
+   "original": "Roma Tomato"
+  },
+  {
+   "line": "Shredded Romaine/Lettuce",
+   "original": "Shredded Romaine/Lettuce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "season",
+   "spray",
+   "cook",
+   "blend",
+   "chop",
+   "combine",
+   "fold",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9-10",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 263,
+   "fat_g": 8.6,
+   "carbs_g": 13.8,
+   "protein_g": 36.3
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 10 servings because the directions use 1/10 of the filling per serving."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-chalupas/",
+  "exact_page": true
+ },
+ "photo": true
+}

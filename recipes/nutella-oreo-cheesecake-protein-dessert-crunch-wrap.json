@@ -1,0 +1,71 @@
+{
+ "slug": "nutella-oreo-cheesecake-protein-dessert-crunch-wrap",
+ "name": "Nutella Oreo Cheesecake Protein Dessert Crunch Wrap",
+ "paprika_uid": "EFFD9448-EB5C-40BE-ACB5-4BD4D9D92A03",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "Ingredients for Crunch Wrap",
+   "original": "Ingredients for Crunch Wrap"
+  },
+  {
+   "line": "1 Low Carb Tortilla",
+   "original": "1 Low Carb Tortilla"
+  },
+  {
+   "line": "¾ Cup (170g) Nonfat Plain Greek Yogurt",
+   "original": "¾ Cup (170g) Nonfat Plain Greek Yogurt"
+  },
+  {
+   "line": "6g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "6g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener",
+   "original": "2g Zero Cal Sweetener"
+  },
+  {
+   "line": "1 Reduced Fat Oreo",
+   "original": "1 Reduced Fat Oreo"
+  },
+  {
+   "line": "12g Nutella",
+   "original": "12g Nutella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "preheat",
+   "fold",
+   "line",
+   "cook",
+   "freeze"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "5",
+   "45-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 303.0,
+   "fat_g": 7.0,
+   "carbs_g": 38.0,
+   "protein_g": 22.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/nutella-oreo-cheesecake-protein-dessert-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

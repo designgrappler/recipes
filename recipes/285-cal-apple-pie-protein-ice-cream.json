@@ -1,0 +1,80 @@
+{
+ "slug": "285-cal-apple-pie-protein-ice-cream",
+ "name": "285 Cal Apple Pie Protein Ice Cream",
+ "paprika_uid": "A9D5E72A-CDA2-4749-BD88-EAC9A4F40D5A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "240g Fairlife Fat Free Milk",
+   "original": "240g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "Ground Cinnamon",
+   "original": "Ground Cinnamon"
+  },
+  {
+   "line": "Tiny bit of Nutmeg (be careful not tooo much!)",
+   "original": "Tiny bit of Nutmeg (be careful not tooo much!)"
+  },
+  {
+   "line": "200g No Sugar Added Apple Pie Filling",
+   "original": "200g No Sugar Added Apple Pie Filling"
+  },
+  {
+   "line": "*You can find the no sugar added pie filling at most grocery stores. I’ve found it at pretty much all of them. Can’t remember one that I wasn’t able to besides Whole Foods.",
+   "original": "*You can find the no sugar added pie filling at most grocery stores. I’ve found it at pretty much all of them. Can’t remember one that I wasn’t able to besides Whole Foods."
+  },
+  {
+   "heading": "Mix-Ins (optional)"
+  },
+  {
+   "line": "2 Biscoff Cookies",
+   "original": "2 Biscoff Cookies"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "freeze",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 285.0,
+   "fat_g": 1.0,
+   "carbs_g": 33.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/285-cal-apple-pie-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

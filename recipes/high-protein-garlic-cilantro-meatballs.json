@@ -1,0 +1,85 @@
+{
+ "slug": "high-protein-garlic-cilantro-meatballs",
+ "name": "High Protein Garlic, Cilantro Meatballs",
+ "paprika_uid": "C113C128-0450-4E45-BA3E-D93B76F4FF4E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 51.0,
+ "servings_label": "51",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "0.5 cup Cilantro",
+   "original": "0.5 cup Cilantro"
+  },
+  {
+   "line": "1.5 teaspoon Cumin, ground",
+   "original": "1.5 teaspoon Cumin, ground"
+  },
+  {
+   "line": "1.5 teaspoon Kosher salt",
+   "original": "1.5 teaspoon Kosher salt"
+  },
+  {
+   "line": "1 teaspoon Smoked paprika",
+   "original": "1 teaspoon Smoked paprika"
+  },
+  {
+   "line": "1 tsp Red Chili Flakes",
+   "original": "1 tsp Red Chili Flakes"
+  },
+  {
+   "line": "1.5 cup Panko Breadcrumbs",
+   "original": "1.5 cup Panko Breadcrumbs"
+  },
+  {
+   "line": "6 clove Garlic",
+   "original": "6 clove Garlic"
+  },
+  {
+   "line": "1 cup 100% Liquid Egg Whites, Cage-Free",
+   "original": "1 cup 100% Liquid Egg Whites, Cage-Free"
+  },
+  {
+   "line": "2 tsp Onion powder",
+   "original": "2 tsp Onion powder"
+  },
+  {
+   "line": "0.75 tsp ground Black pepper",
+   "original": "0.75 tsp ground Black pepper"
+  },
+  {
+   "line": "113 g Grated Parmesan (4 oz)",
+   "original": "4 oz Grated Parmesan"
+  },
+  {
+   "line": "2 cup Cottage Cheese",
+   "original": "2 cup Cottage Cheese"
+  },
+  {
+   "line": "1219 g Organic Ground Beef (43 oz)",
+   "original": "43 oz Organic Ground Beef"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 79.0,
+   "fat_g": 5.0,
+   "carbs_g": 2.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=High%20Protein%20Garlic%2C%20Cilantro%20Meatballs",
+  "exact_page": false
+ },
+ "photo": false
+}

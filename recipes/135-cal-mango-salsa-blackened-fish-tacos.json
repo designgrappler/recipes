@@ -1,0 +1,116 @@
+{
+ "slug": "135-cal-mango-salsa-blackened-fish-tacos",
+ "name": "135 Cal Mango Salsa Blackened Fish Tacos",
+ "paprika_uid": "85D9BB5A-A067-405F-BA54-38561F9114EE",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "8 Tacos",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Mango Salsa Ingredients"
+  },
+  {
+   "line": "150g Mango",
+   "original": "150g Mango"
+  },
+  {
+   "line": "100g Red Peppers",
+   "original": "100g Red Peppers"
+  },
+  {
+   "line": "50g Red Onion",
+   "original": "50g Red Onion"
+  },
+  {
+   "line": "30g Jalapenos",
+   "original": "30g Jalapenos"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  },
+  {
+   "line": "Juice from 1 Lime",
+   "original": "Juice from 1 Lime"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Cumin",
+   "original": "Cumin"
+  },
+  {
+   "heading": "Avocado Lime Dressing"
+  },
+  {
+   "line": "1 Medium Avocado (about 4.5 oz)",
+   "original": "1 Medium Avocado (about 4.5 oz)"
+  },
+  {
+   "line": "Juice from 1 Lime",
+   "original": "Juice from 1 Lime"
+  },
+  {
+   "line": "¼ Cup Water",
+   "original": "¼ Cup Water"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Cumin",
+   "original": "Cumin"
+  },
+  {
+   "line": "15g Cilantro (finely chopped)",
+   "original": "15g Cilantro (finely chopped)"
+  },
+  {
+   "heading": "Rest of Ingredients (makes 8 Tacos)"
+  },
+  {
+   "line": "454 g Fresh Caught Cod (1 lb)",
+   "original": "1 lb Fresh Caught Cod"
+  },
+  {
+   "line": "8 Small Corn Tortillas (7g carbs per)",
+   "original": "8 Small Corn Tortillas (7g carbs per)"
+  },
+  {
+   "line": "Blackened Seasoning",
+   "original": "Blackened Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "air fry",
+   "toast"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 135.0,
+   "fat_g": 3.0,
+   "carbs_g": 12.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/135-cal-mango-salsa-blackened-fish-tacos/",
+  "exact_page": true
+ },
+ "photo": true
+}

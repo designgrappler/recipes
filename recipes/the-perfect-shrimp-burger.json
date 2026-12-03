@@ -1,0 +1,100 @@
+{
+ "slug": "the-perfect-shrimp-burger",
+ "name": "The Perfect Shrimp Burger",
+ "paprika_uid": "7DBA71A9-2C06-4815-AE9D-DA4C32CD4713",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Burger",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Shrimp Burger Patties (makes 4)"
+  },
+  {
+   "line": "680 g of Deveined Shrimp with Tails Removed (1.5 lbs)",
+   "original": "1.5lbs of Deveined Shrimp with Tails Removed"
+  },
+  {
+   "line": "50g Fresh Red Pepper",
+   "original": "50g Fresh Red Pepper"
+  },
+  {
+   "line": "50g Green Onion",
+   "original": "50g Green Onion"
+  },
+  {
+   "line": "Salt",
+   "original": "Salt"
+  },
+  {
+   "line": "Pepper",
+   "original": "Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "28g Panko Bread Crumbs",
+   "original": "28g Panko Bread Crumbs"
+  },
+  {
+   "line": "Ingredients for Bang Bang Sauce: (only used ⅓ of this per put together burger)",
+   "original": "Ingredients for Bang Bang Sauce: (only used ⅓ of this per put together burger)"
+  },
+  {
+   "line": "15g Light Mayo",
+   "original": "15g Light Mayo"
+  },
+  {
+   "line": "45g Plain Non Fat Greek Yogurt",
+   "original": "45g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "10g Sriracha",
+   "original": "10g Sriracha"
+  },
+  {
+   "heading": "Rest of Ingredients for one burger"
+  },
+  {
+   "line": "28g Avocado",
+   "original": "28g Avocado"
+  },
+  {
+   "line": "Brioche Bun",
+   "original": "Brioche Bun"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "dice",
+   "mix",
+   "preheat",
+   "cook",
+   "melt"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "4-5",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 370.0,
+   "fat_g": 10.0,
+   "carbs_g": 36.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-perfect-shrimp-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "classic-fudge-brownie",
+ "name": "Classic Fudge Brownie",
+ "paprika_uid": "7423524E-BA45-46B7-8FFB-205B30C7EDED",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Brownies"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "30g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Brownie Batter Protein Cookie Butter Powder",
+   "original": "20g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Baking Powder",
+   "original": "2g Baking Powder"
+  },
+  {
+   "line": "50g Plain Nonfat Greek Yogurt",
+   "original": "50g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "15g Chocolate Chips",
+   "original": "15g Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "melt",
+   "spray",
+   "cool",
+   "bake"
+  ],
+  "oven_temp_f": "275",
+  "times_min": [
+   "6",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 123.0,
+   "fat_g": 3.0,
+   "carbs_g": 12.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/classic-fudge-brownie/",
+  "exact_page": true
+ },
+ "photo": true
+}

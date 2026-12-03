@@ -1,0 +1,139 @@
+{
+ "slug": "spicy-jalapeno-burger-melt-w-guacamole",
+ "name": "Spicy Jalapeno Burger Melt w/ Guacamole",
+ "paprika_uid": "D2607544-E34F-4407-8D56-BB3A96696C40",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+   "original": "5oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "2 Laughing Cow Swiss Cheese Wedges",
+   "original": "2 Laughing Cow Swiss Cheese Wedges"
+  },
+  {
+   "line": "14g Light Shredded Mozzarella",
+   "original": "14g Light Shredded Mozzarella"
+  },
+  {
+   "line": "2 Slices Pumpernickel Rye Bread",
+   "original": "2 Slices Pumpernickel Rye Bread"
+  },
+  {
+   "line": "30g Reduced Guilt Guacamole from Trader Joes",
+   "original": "30g Reduced Guilt Guacamole from Trader Joes"
+  },
+  {
+   "line": "20g Fresh Jalapenos",
+   "original": "20g Fresh Jalapenos"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "454 g linguine pasta (1 lb)",
+   "original": "1 pound linguine pasta"
+  },
+  {
+   "line": "2 tablespoons unsalted butter, at room temperature",
+   "original": "2 tablespoons unsalted butter, at room temperature"
+  },
+  {
+   "line": "1/4 cup chopped fresh flat-leaf parsley",
+   "original": "1/4 cup chopped fresh flat-leaf parsley"
+  },
+  {
+   "line": "Kosher salt and freshly ground black pepper",
+   "original": "Kosher salt and freshly ground black pepper"
+  },
+  {
+   "heading": "Sauce"
+  },
+  {
+   "line": "3 tablespoons olive oil",
+   "original": "3 tablespoons olive oil"
+  },
+  {
+   "line": "2 large or 4 small shallots, sliced",
+   "original": "2 large or 4 small shallots, sliced"
+  },
+  {
+   "line": "Kosher salt, for seasoning, plus 2 teaspoons",
+   "original": "Kosher salt, for seasoning, plus 2 teaspoons"
+  },
+  {
+   "line": "Freshly ground black pepper, for seasoning, plus 1 teaspoon",
+   "original": "Freshly ground black pepper, for seasoning, plus 1 teaspoon"
+  },
+  {
+   "line": "3 cloves garlic, minced",
+   "original": "3 cloves garlic, minced"
+  },
+  {
+   "line": "1 cup white wine (recommended: Pinot Grigio)",
+   "original": "1 cup white wine (recommended: Pinot Grigio)"
+  },
+  {
+   "line": "1 cup vegetable broth",
+   "original": "1 cup vegetable broth"
+  },
+  {
+   "line": "1/2 teaspoon crushed red pepper flakes",
+   "original": "1/2 teaspoon crushed red pepper flakes"
+  },
+  {
+   "line": "12 littleneck clams, cleaned",
+   "original": "12 littleneck clams, cleaned"
+  },
+  {
+   "line": "12 mussels, cleaned",
+   "original": "12 mussels, cleaned"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "chop",
+   "spray",
+   "season",
+   "heat",
+   "spray",
+   "mix",
+   "slice",
+   "coat",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "6-10",
+   "10",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 438.0,
+   "fat_g": 14.0,
+   "carbs_g": 35.0,
+   "protein_g": 43.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/spicy-jalapeno-burger-melt-w-guacamole-503-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

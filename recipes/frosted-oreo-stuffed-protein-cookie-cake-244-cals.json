@@ -1,0 +1,115 @@
+{
+ "slug": "frosted-oreo-stuffed-protein-cookie-cake-244-cals",
+ "name": "Frosted Oreo Stuffed Protein Cookie Cake (244 Cals)",
+ "paprika_uid": "7E137B21-9BAA-4C8B-A954-9C0EF63F4A25",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cake"
+  },
+  {
+   "line": "10g @PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "10g @PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "8g All Purpose Flour",
+   "original": "8g All Purpose Flour"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "25g Unsweetened Apple Sauce",
+   "original": "25g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "25g Plain Non Fat Greek Yogurt",
+   "original": "25g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "25g Egg Whites",
+   "original": "25g Egg Whites"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Baking Powder",
+   "original": "2g Baking Powder"
+  },
+  {
+   "line": "1g Vanilla Extract",
+   "original": "1g Vanilla Extract"
+  },
+  {
+   "line": "1 Reduced Fat Oreo",
+   "original": "1 Reduced Fat Oreo"
+  },
+  {
+   "line": "–",
+   "original": "–"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting"
+  },
+  {
+   "line": "8g @pescience Gourmet Vanilla Select Protein",
+   "original": "8g @pescience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "5g Black Cocoa Powder",
+   "original": "5g Black Cocoa Powder"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Plain Non Fat Greek Yogurt",
+   "original": "30g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "Cold Water to Consistency of Frosting",
+   "original": "Cold Water to Consistency of Frosting"
+  },
+  {
+   "line": "–",
+   "original": "–"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "top",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 244.0,
+   "fat_g": 4.0,
+   "carbs_g": 27.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/frosted-oreo-stuffed-protein-cookie-cake-244-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

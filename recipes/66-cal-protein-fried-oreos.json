@@ -1,0 +1,78 @@
+{
+ "slug": "66-cal-protein-fried-oreos",
+ "name": "66 Cal Protein Fried Oreos",
+ "paprika_uid": "E30EECC6-316A-42C8-9184-59768FCDE29D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 22.0,
+ "servings_label": "22 oreos",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 22 oreos"
+  },
+  {
+   "line": "22 OREO Thins",
+   "original": "22 OREO Thins"
+  },
+  {
+   "line": "80g Self Rising Flour",
+   "original": "80g Self Rising Flour"
+  },
+  {
+   "line": "30g Flex Brands Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Flex Brands Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "30g Birthday Cake Batter @ProteinCookieButter Powder",
+   "original": "30g Birthday Cake Batter @ProteinCookieButter Powder"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Sprinkles (optional and not in the macros)",
+   "original": "20g Sprinkles (optional and not in the macros)"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "200ml Unsweetened Vanilla Almond Milk",
+   "original": "200ml Unsweetened Vanilla Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "coat",
+   "cover",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 66.0,
+   "fat_g": 2.0,
+   "carbs_g": 9.0,
+   "protein_g": 3.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-fried-oreos/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "open-ended-burger-meal",
+ "name": "Open Ended Burger Meal",
+ "paprika_uid": "AA6A873C-D46C-4932-BC6C-3FFB2AD50839",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 English Muffin",
+   "original": "1 English Muffin"
+  },
+  {
+   "line": "170 g 96/4 Lean Ground Beef (6 oz)",
+   "original": "6oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "20g Light Shredded Mexican Cheese",
+   "original": "20g Light Shredded Mexican Cheese"
+  },
+  {
+   "line": "28g Avocado",
+   "original": "28g Avocado"
+  },
+  {
+   "line": "150g White Potato",
+   "original": "150g White Potato"
+  },
+  {
+   "line": "150g Frozen Broccoli",
+   "original": "150g Frozen Broccoli"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "slice",
+   "line",
+   "spray",
+   "preheat",
+   "season",
+   "toast"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "15-20",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 578.0,
+   "fat_g": 14.0,
+   "carbs_g": 63.0,
+   "protein_g": 50.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/open-ended-burger-meal/",
+  "exact_page": true
+ },
+ "photo": true
+}

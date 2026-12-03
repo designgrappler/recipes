@@ -1,0 +1,121 @@
+{
+ "slug": "347-cal-spicy-street-corn-pasta-salad",
+ "name": "347 Cal Spicy Street Corn Pasta Salad",
+ "paprika_uid": "BBB8BF93-D288-4A28-9D03-571241EE613D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients for Dressing"
+  },
+  {
+   "line": "200g Plain Non Fat Greek Yogurt",
+   "original": "200g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "40g Sriracha",
+   "original": "40g Sriracha"
+  },
+  {
+   "line": "Juice from 1 Medium Lime",
+   "original": "Juice from 1 Medium Lime"
+  },
+  {
+   "line": "Pinch of Lime Zest (from the lime I juiced)",
+   "original": "Pinch of Lime Zest (from the lime I juiced)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "heading": "✳️ Ingredients for Pasta Salad"
+  },
+  {
+   "line": "224g Elbow Pasta",
+   "original": "224g Elbow Pasta"
+  },
+  {
+   "line": "1 Bag Frozen Corn (12oz)",
+   "original": "1 Bag Frozen Corn (12oz)"
+  },
+  {
+   "line": "680 g Chicken Breast (weighed raw) (24 oz)",
+   "original": "24oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "100g Red Onion",
+   "original": "100g Red Onion"
+  },
+  {
+   "line": "40g Jalapeno",
+   "original": "40g Jalapeno"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "20g Parmesan (Cojita Cheese if you have it!)",
+   "original": "20g Parmesan (Cojita Cheese if you have it!)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Cayenne (Take this out if you don’t want this to have a nice kick!)",
+   "original": "Cayenne (Take this out if you don’t want this to have a nice kick!)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "preheat",
+   "cook",
+   "season",
+   "cool",
+   "cook",
+   "season",
+   "mix",
+   "prep"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 347.0,
+   "fat_g": 3.5,
+   "carbs_g": 42.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/347-cal-spicy-street-corn-pasta-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

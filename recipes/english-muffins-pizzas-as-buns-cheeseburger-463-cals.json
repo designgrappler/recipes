@@ -1,0 +1,77 @@
+{
+ "slug": "english-muffins-pizzas-as-buns-cheeseburger-463-cals",
+ "name": "English Muffins Pizzas as Buns Cheeseburger (463 Cals)",
+ "paprika_uid": "2C44A149-7E0A-492C-B8EF-8B8CC036DEF5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1 English Muffin (Mine had 25g Carbs)",
+   "original": "1 English Muffin (Mine had 25g Carbs)"
+  },
+  {
+   "line": "100g Pasta Sauce",
+   "original": "100g Pasta Sauce"
+  },
+  {
+   "line": "20g Light Shredded Mozzarella",
+   "original": "20g Light Shredded Mozzarella"
+  },
+  {
+   "line": "6 Turkey Pepperonis",
+   "original": "6 Turkey Pepperonis"
+  },
+  {
+   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+   "original": "5oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Slice Fat Free American Cheese",
+   "original": "1 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "Sea Salt/Garlic Powder to Season Beef",
+   "original": "Sea Salt/Garlic Powder to Season Beef"
+  },
+  {
+   "line": "1 Whole Egg",
+   "original": "1 Whole Egg"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "toast",
+   "preheat",
+   "season",
+   "cook",
+   "assemble"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 463.0,
+   "fat_g": 15.0,
+   "carbs_g": 34.0,
+   "protein_g": 48.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/english-muffins-pizzas-as-buns-cheeseburger-463-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

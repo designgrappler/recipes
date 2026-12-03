@@ -1,0 +1,99 @@
+{
+ "slug": "all-american-breakfast-platter-565-cals",
+ "name": "All American Breakfast Platter (565 Cals)",
+ "paprika_uid": "DA532702-CEC5-4976-89B4-09972AE9F5DF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Waffles"
+  },
+  {
+   "line": "40g All Purpose Flour (can use gluten free or pancake mix as well)",
+   "original": "40g All Purpose Flour (can use gluten free or pancake mix as well)"
+  },
+  {
+   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "3g Baking Soda",
+   "original": "3g Baking Soda"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "Water till consistency of thick but too thick batter",
+   "original": "Water till consistency of thick but too thick batter"
+  },
+  {
+   "heading": "Rest of ingredients"
+  },
+  {
+   "line": "2 Large Brown Eggs",
+   "original": "2 Large Brown Eggs"
+  },
+  {
+   "line": "4 Slices Uncured Bacon (got mine from Trader Joe’s)",
+   "original": "4 Slices Uncured Bacon (got mine from Trader Joe’s)"
+  },
+  {
+   "line": "Sugar-Free/Low Cal Maple Syrup of your choice (or you can use a full sugar one. Totally up to you and your macros)",
+   "original": "Sugar-Free/Low Cal Maple Syrup of your choice (or you can use a full sugar one. Totally up to you and your macros)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spread",
+   "cook",
+   "cool",
+   "cook",
+   "cool",
+   "cook",
+   "toast",
+   "cover"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 565.0,
+   "fat_g": 21.0,
+   "carbs_g": 48.0,
+   "protein_g": 46.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/all-american-breakfast-platter-565-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

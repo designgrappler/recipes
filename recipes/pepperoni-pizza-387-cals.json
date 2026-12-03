@@ -1,0 +1,93 @@
+{
+ "slug": "pepperoni-pizza-387-cals",
+ "name": "Pepperoni Pizza (387 Cals)",
+ "paprika_uid": "AAB1E752-F180-4353-9F31-3D0377845828",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites",
+   "original": "70g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "30g Low Fat Queso",
+   "original": "30g Low Fat Queso"
+  },
+  {
+   "line": "21g Light Shredded Mozzarella",
+   "original": "21g Light Shredded Mozzarella"
+  },
+  {
+   "line": "6 Turkey Pepperoni Slices",
+   "original": "6 Turkey Pepperoni Slices"
+  },
+  {
+   "line": "Basil and Oregano",
+   "original": "Basil and Oregano"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "top"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 387.0,
+   "fat_g": 7.0,
+   "carbs_g": 48.0,
+   "protein_g": 33.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-387-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

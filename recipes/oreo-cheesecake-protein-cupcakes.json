@@ -1,0 +1,89 @@
+{
+ "slug": "oreo-cheesecake-protein-cupcakes",
+ "name": "Oreo Cheesecake Protein Cupcakes",
+ "paprika_uid": "2A5080C8-D700-4A12-8A10-6A03163D5D1B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "Makes 16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 16 Cupcakes"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "30g Brownie Batter Protein Cookie Butter Powder",
+   "original": "30g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "30g Black Cocoa Powder",
+   "original": "30g Black Cocoa Powder"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "12g Baking Powder",
+   "original": "12g Baking Powder"
+  },
+  {
+   "line": "275g Plain Non-Fat Greek Yogurt",
+   "original": "275g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "275g Egg Whites",
+   "original": "275g Egg Whites"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting"
+  },
+  {
+   "line": "320g Protein Cheesecake Frosting",
+   "original": "320g Protein Cheesecake Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "spray",
+   "air fry",
+   "cool",
+   "cook",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "18"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 68.0,
+   "fat_g": 0.0,
+   "carbs_g": 6.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-cupcakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

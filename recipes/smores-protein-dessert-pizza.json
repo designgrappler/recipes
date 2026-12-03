@@ -1,0 +1,120 @@
+{
+ "slug": "smores-protein-dessert-pizza",
+ "name": "S’mores Protein Dessert Pizza",
+ "paprika_uid": "71FBD6F4-5471-4FAF-886D-1352A728AF1B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dessert Pizza Crust"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites (Can substitute with 1 whole egg)",
+   "original": "70g Egg Whites (Can substitute with 1 whole egg)"
+  },
+  {
+   "line": "* If you want to make crust higher carb, substitute the vanilla protein with 15g more flour and an additional 2g of sweetener. Add 1-2g of vanilla extract to add more vanilla flavor in a higher carb crust.",
+   "original": "* If you want to make crust higher carb, substitute the vanilla protein with 15g more flour and an additional 2g of sweetener. Add 1-2g of vanilla extract to add more vanilla flavor in a higher carb crust."
+  },
+  {
+   "heading": "Ingredients for Chocolate Protein Frosting"
+  },
+  {
+   "line": "10g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Unsweetened Baking Cocoa",
+   "original": "10g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "45g Plain Nonfat Greek Yogurt",
+   "original": "45g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "20-30ml of Cold Water",
+   "original": "20-30ml of Cold Water"
+  },
+  {
+   "heading": "Ingredient for Toppings"
+  },
+  {
+   "line": "30g Mini Marshmallows",
+   "original": "30g Mini Marshmallows"
+  },
+  {
+   "line": "10g Crushed Graham Crackers",
+   "original": "10g Crushed Graham Crackers"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "mix",
+   "freeze",
+   "spread",
+   "melt"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "10",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 507.0,
+   "fat_g": 3.0,
+   "carbs_g": 72.0,
+   "protein_g": 48.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/smores-protein-dessert-pizza-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

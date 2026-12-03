@@ -1,0 +1,95 @@
+{
+ "slug": "cosmic-brownie-protein-oats-411-cals",
+ "name": "Cosmic Brownie Protein Oats (411 Cals)",
+ "paprika_uid": "10380A61-373B-405C-9EE8-3A3CAA19416F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Oatmeal"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "80g Quick Oats",
+   "original": "80g Quick Oats"
+  },
+  {
+   "line": "440ml Water",
+   "original": "440ml Water"
+  },
+  {
+   "line": "4g Zero Calorie Sweetener of Your Choice",
+   "original": "4g Zero Calorie Sweetener of Your Choice"
+  },
+  {
+   "line": "2g Vanilla Extract (optional but important to tone down the potency of the black cocoa powder)",
+   "original": "2g Vanilla Extract (optional but important to tone down the potency of the black cocoa powder)"
+  },
+  {
+   "line": "Few Pinches of Sea Salt",
+   "original": "Few Pinches of Sea Salt"
+  },
+  {
+   "heading": "Ingredient for Protein Frosting on top"
+  },
+  {
+   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Black Cocoa Powder (https://amzn.to/2MZRdyN)",
+   "original": "8g Black Cocoa Powder (https://amzn.to/2MZRdyN)"
+  },
+  {
+   "line": "2g Zero cal Sweetener of your choice",
+   "original": "2g Zero cal Sweetener of your choice"
+  },
+  {
+   "heading": "Extra Toppings"
+  },
+  {
+   "line": "10g Rainbow Chips",
+   "original": "10g Rainbow Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "stir",
+   "microwave",
+   "stir",
+   "blend",
+   "cut"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "30-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 411.0,
+   "fat_g": 7.0,
+   "carbs_g": 59.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cosmic-brownie-protein-oats-411-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

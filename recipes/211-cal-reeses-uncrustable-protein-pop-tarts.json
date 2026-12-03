@@ -1,0 +1,78 @@
+{
+ "slug": "211-cal-reeses-uncrustable-protein-pop-tarts",
+ "name": "211 Cal Reese’s Uncrustable Protein Pop Tarts",
+ "paprika_uid": "727E5582-9D1D-4277-B5D7-FDC20F8D901A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (Makes 4)"
+  },
+  {
+   "line": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)",
+   "original": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "45g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "45g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "30g Powdered PB",
+   "original": "30g Powdered PB"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "20g Unsweetened Baking Cocoa",
+   "original": "20g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "10g Zero Cal Sweetener",
+   "original": "10g Zero Cal Sweetener"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fill",
+   "slice",
+   "brush",
+   "fill",
+   "slice",
+   "air fry",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 213.0,
+   "fat_g": 3.0,
+   "carbs_g": 23.0,
+   "protein_g": 23.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/211-cal-reeses-uncrustable-protein-pop-tarts/",
+  "exact_page": true
+ },
+ "photo": true
+}

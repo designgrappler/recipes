@@ -1,0 +1,73 @@
+{
+ "slug": "white-chocolate-chip-cookies-cream-cookies-69-5-cals",
+ "name": "White Chocolate Chip Cookies & Cream Cookies (69.5 Cals)",
+ "paprika_uid": "344A38B2-41C1-48D9-933C-A84F6B33A63C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "96g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "96g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "4g Baking Soda 40g Egg Whites",
+   "original": "4g Baking Soda 40g Egg Whites"
+  },
+  {
+   "line": "40g Plain Nonfat Greek Yogurt",
+   "original": "40g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "40g Unsweetened Applesauce",
+   "original": "40g Unsweetened Applesauce"
+  },
+  {
+   "line": "15g Mini White Chocolate Chips",
+   "original": "15g Mini White Chocolate Chips"
+  },
+  {
+   "line": "Don’t have Cookies & Cream Protein Cookie Butter Powder? No worries try substituting with Oreo Lovers Protein Cookie Butter!",
+   "original": "Don’t have Cookies & Cream Protein Cookie Butter Powder? No worries try substituting with Oreo Lovers Protein Cookie Butter!"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "cook",
+   "line",
+   "cook",
+   "dip",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5-7",
+   "4-6",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 69.5,
+   "fat_g": 1.5,
+   "carbs_g": 6.5,
+   "protein_g": 7.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/white-chocolate-chip-cookies-cream-cookies/",
+  "exact_page": true
+ },
+ "photo": true
+}

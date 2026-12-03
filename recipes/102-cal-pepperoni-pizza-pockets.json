@@ -1,0 +1,73 @@
+{
+ "slug": "102-cal-pepperoni-pizza-pockets",
+ "name": "🍕 102 Cal Pepperoni Pizza Pockets",
+ "paprika_uid": "A6B5A201-7435-426B-A929-08EE2D5A3714",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 10)"
+  },
+  {
+   "line": "5 Low Carb Tortillas (I used La Banderita one’s)",
+   "original": "5 Low Carb Tortillas (I used La Banderita one’s)"
+  },
+  {
+   "line": "1 Bag Turkey Pepperonis",
+   "original": "1 Bag Turkey Pepperonis"
+  },
+  {
+   "line": "74g Part Skim Mozzarella",
+   "original": "74g Part Skim Mozzarella"
+  },
+  {
+   "line": "Oregano",
+   "original": "Oregano"
+  },
+  {
+   "line": "Basil",
+   "original": "Basil"
+  },
+  {
+   "line": "Cooking Spray",
+   "original": "Cooking Spray"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "mix",
+   "cool",
+   "cut",
+   "spray",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 85,
+   "fat_g": 5.1,
+   "carbs_g": 8.1,
+   "protein_g": 8
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 10 servings from “makes 10” in the ingredient list."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/102-cal-pepperoni-pizza-pockets/",
+  "exact_page": true
+ },
+ "photo": true
+}

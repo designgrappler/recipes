@@ -1,0 +1,119 @@
+{
+ "slug": "549-cal-gochujang-chicken-burgers-with-kimchi-bacon",
+ "name": "549 Cal Gochujang Chicken Burgers With Kimchi Bacon",
+ "paprika_uid": "7850A5FC-28C8-49DE-B34D-3D3E5EE3E6FD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "(makes 4 Burgers)"
+  },
+  {
+   "line": "680 g Chicken Breast (can sub with ground chicken but won’t be as good!) (1.5 lbs)",
+   "original": "1.5lbs Chicken Breast (can sub with ground chicken but won’t be as good!)"
+  },
+  {
+   "line": "42g Panko",
+   "original": "42g Panko"
+  },
+  {
+   "line": "Homemade Gochujang Sauce (recipe below)",
+   "original": "Homemade Gochujang Sauce (recipe below)"
+  },
+  {
+   "line": "Garlic Powder (don’t be shy)",
+   "original": "Garlic Powder (don’t be shy)"
+  },
+  {
+   "line": "Kosher Salt (don’t be shy)",
+   "original": "Kosher Salt (don’t be shy)"
+  },
+  {
+   "heading": "Homemade Gochujang Sauce"
+  },
+  {
+   "line": "22g Korean Chili Pepper Paste",
+   "original": "22g Korean Chili Pepper Paste"
+  },
+  {
+   "line": "10g Rice Vinegar",
+   "original": "10g Rice Vinegar"
+  },
+  {
+   "line": "8g Sugar Free Pancake Syrup",
+   "original": "8g Sugar Free Pancake Syrup"
+  },
+  {
+   "line": "3g Sesame Oil",
+   "original": "3g Sesame Oil"
+  },
+  {
+   "heading": "Kimchi Bacon Jam"
+  },
+  {
+   "line": "4 Slices Center Cut Bacon",
+   "original": "4 Slices Center Cut Bacon"
+  },
+  {
+   "line": "100g Kimchi",
+   "original": "100g Kimchi"
+  },
+  {
+   "line": "5g Brown Sugar",
+   "original": "5g Brown Sugar"
+  },
+  {
+   "line": "Rest of Ingredients (For 1 Sandwich)",
+   "original": "Rest of Ingredients (For 1 Sandwich)"
+  },
+  {
+   "line": "Brioche Bun",
+   "original": "Brioche Bun"
+  },
+  {
+   "line": "15g Low Fat Mayo",
+   "original": "15g Low Fat Mayo"
+  },
+  {
+   "line": "4 Thinly Sliced Cucumber Slices",
+   "original": "4 Thinly Sliced Cucumber Slices"
+  },
+  {
+   "line": "Handful of Microgreen Sprouts (can sub cilantro as well!)",
+   "original": "Handful of Microgreen Sprouts (can sub cilantro as well!)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "mix",
+   "cook",
+   "toast"
+  ],
+  "oven_temp_f": "165",
+  "times_min": [
+   "8-10",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 540.0,
+   "fat_g": 12.5,
+   "carbs_g": 44.0,
+   "protein_g": 63.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/549-cal-gochujang-chicken-burgers-with-kimchi-bacon/",
+  "exact_page": true
+ },
+ "photo": true
+}

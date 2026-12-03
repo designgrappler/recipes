@@ -1,0 +1,77 @@
+{
+ "slug": "388-cal-candy-bar-protein-whipped-ice-cream",
+ "name": "388 Cal Candy Bar Protein Whipped Ice Cream",
+ "paprika_uid": "273E5479-6E58-495C-8AA0-CC1E81D69835",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 1 10oz Ramekin)"
+  },
+  {
+   "line": "20g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "20g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Dash of Cinnamon",
+   "original": "Dash of Cinnamon"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "80g Fat Free Whipped Cream",
+   "original": "80g Fat Free Whipped Cream"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "1g Coconut Oil",
+   "original": "1g Coconut Oil"
+  },
+  {
+   "line": "10g Crushed Pretzels",
+   "original": "10g Crushed Pretzels"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "drizzle",
+   "cool",
+   "microwave",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 390.0,
+   "fat_g": 8.0,
+   "carbs_g": 55.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/candy-bar-protein-whipped-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,92 @@
+{
+ "slug": "birthday-protein-brownies",
+ "name": "Birthday Protein Brownies",
+ "paprika_uid": "872DC743-8E01-4189-8094-490136299DD6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 9.0,
+ "servings_label": "9",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 9 Brownies"
+  },
+  {
+   "line": "450g Canned Chickpeas (Approx 2 Cans)",
+   "original": "450g Canned Chickpeas (Approx 2 Cans)"
+  },
+  {
+   "line": "1 Whole Egg (can sub 50g Egg Whites)",
+   "original": "1 Whole Egg (can sub 50g Egg Whites)"
+  },
+  {
+   "line": "2 Light and Fit Greek Vanilla",
+   "original": "2 Light and Fit Greek Vanilla"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "6g Vanilla Extract",
+   "original": "6g Vanilla Extract"
+  },
+  {
+   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "45 Black Cocoa Powder (Tip at bottom of recipe for if you do not have this)",
+   "original": "45 Black Cocoa Powder (Tip at bottom of recipe for if you do not have this)"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Dash of Sea Salt",
+   "original": "Dash of Sea Salt"
+  },
+  {
+   "heading": "Ingredients for Toppings"
+  },
+  {
+   "line": "1 Light and Fit Greek Vanilla",
+   "original": "1 Light and Fit Greek Vanilla"
+  },
+  {
+   "line": "15g Sprinkles",
+   "original": "15g Sprinkles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "drain",
+   "brown",
+   "combine",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 142.0,
+   "fat_g": 2.0,
+   "carbs_g": 19.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/birthday-protein-brownies/",
+  "exact_page": true
+ },
+ "photo": true
+}

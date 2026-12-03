@@ -1,0 +1,72 @@
+{
+ "slug": "homemade-cocoa-puffs-cereal-with-27g-protein",
+ "name": "Homemade Cocoa Puffs Cereal with 27g Protein!",
+ "paprika_uid": "37C14715-9E32-494B-8701-ECE2921B5746",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Bowl",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "30g Vegan Chocolate Protein Powder",
+   "original": "30g Vegan Chocolate Protein Powder"
+  },
+  {
+   "line": "20g Oat Flour (Blend Oats into a fine flour)",
+   "original": "20g Oat Flour (Blend Oats into a fine flour)"
+  },
+  {
+   "line": "10g Unsweetened Baking Cocoa",
+   "original": "10g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "2g Baking Powder",
+   "original": "2g Baking Powder"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "60g Unsweetened Vanilla Almond Milk",
+   "original": "60g Unsweetened Vanilla Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "cool",
+   "top"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15",
+   "10",
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 212.0,
+   "fat_g": 3.0,
+   "carbs_g": 22.0,
+   "protein_g": 27.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/homemade-cocoa-puffs-cereal-with-27g-protein/",
+  "exact_page": true
+ },
+ "photo": true
+}

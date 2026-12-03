@@ -1,0 +1,86 @@
+{
+ "slug": "crunchy-cheeseburger-cone-dippers",
+ "name": "Crunchy Cheeseburger Cone Dippers",
+ "paprika_uid": "4D573A2B-68CB-4161-8F04-EE56326F9DDD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Macros per Cone Dipper"
+  },
+  {
+   "line": "114 Cals, 12g Carbs, 2g Fat, 12g Protein!",
+   "original": "114 Cals, 12g Carbs, 2g Fat, 12g Protein!"
+  },
+  {
+   "heading": "Ingredients (Makes 16 Dippers)"
+  },
+  {
+   "line": "4 Large Tortillas (mine was 34g carbs per)",
+   "original": "4 Large Tortillas (mine was 34g carbs per)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "5 Slices 2% American Cheese",
+   "original": "5 Slices 2% American Cheese"
+  },
+  {
+   "line": "Egg Whites for Egg White Wash",
+   "original": "Egg Whites for Egg White Wash"
+  },
+  {
+   "line": "Sesame Seeds",
+   "original": "Sesame Seeds"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "cook",
+   "rest",
+   "top",
+   "spray",
+   "air fry",
+   "slice",
+   "cut",
+   "brush",
+   "slice"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "8",
+   "4",
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 114.0,
+   "fat_g": 2.0,
+   "carbs_g": 12.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/crunchy-cheeseburger-cone-dippers/",
+  "exact_page": true
+ },
+ "photo": true
+}

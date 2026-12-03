@@ -1,0 +1,67 @@
+{
+ "slug": "crispy-flatbread-pizza",
+ "name": "Crispy Flatbread Pizza",
+ "paprika_uid": "3E71458F-C128-4748-AF6C-2CE057E6E813",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Josephs Lavash Bread (Can use any flatbread you like!)",
+   "original": "1 Josephs Lavash Bread (Can use any flatbread you like!)"
+  },
+  {
+   "line": "120g Marinara",
+   "original": "120g Marinara"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "Fresh Chopped Cilantro & Basil",
+   "original": "Fresh Chopped Cilantro & Basil"
+  },
+  {
+   "line": "12 Turkey Pepperonis",
+   "original": "12 Turkey Pepperonis"
+  },
+  {
+   "line": "20g Egg Whites for Egg White Wash",
+   "original": "20g Egg Whites for Egg White Wash"
+  },
+  {
+   "line": "Garlic Powder to Season Lavash",
+   "original": "Garlic Powder to Season Lavash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "brush",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 338.0,
+   "fat_g": 14.0,
+   "carbs_g": 22.0,
+   "protein_g": 31.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/crispy-flatbread-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

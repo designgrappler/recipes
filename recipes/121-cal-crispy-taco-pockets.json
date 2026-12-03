@@ -1,0 +1,103 @@
+{
+ "slug": "121-cal-crispy-taco-pockets",
+ "name": "121 Cal Crispy Taco Pockets",
+ "paprika_uid": "4017B355-1C9B-4D7E-858D-DFC7B0765E76",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10.0,
+ "servings_label": "10",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Ingredients for Taco filling (makes about 10 Pockets)",
+   "original": "Ingredients for Taco filling (makes about 10 Pockets)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Packet Taco Seasoning",
+   "original": "1 Packet Taco Seasoning"
+  },
+  {
+   "line": "56g 2% Mexican Cheese",
+   "original": "56g 2% Mexican Cheese"
+  },
+  {
+   "line": "2 Light Laughing Cow Cheese Wedges",
+   "original": "2 Light Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "60g Reduced Sodium Chicken Broth",
+   "original": "60g Reduced Sodium Chicken Broth"
+  },
+  {
+   "heading": "Rest of ingredients"
+  },
+  {
+   "line": "5 Low Carb Tortillas (I used",
+   "original": "5 Low Carb Tortillas (I used"
+  },
+  {
+   "line": "10g All Purpose Flour",
+   "original": "10g All Purpose Flour"
+  },
+  {
+   "heading": "Low Cal Avocado Lime Dipping Station"
+  },
+  {
+   "line": "1 Medium Avocado (about 4.5 oz)",
+   "original": "1 Medium Avocado (about 4.5 oz)"
+  },
+  {
+   "line": "Juice from 1 Lime",
+   "original": "Juice from 1 Lime"
+  },
+  {
+   "line": "½ Cup Water (add more if still too thick)",
+   "original": "½ Cup Water (add more if still too thick)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Cumin",
+   "original": "Cumin"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "brown",
+   "heat",
+   "mix",
+   "air fry",
+   "dip"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 121.0,
+   "fat_g": 3.5,
+   "carbs_g": 10.0,
+   "protein_g": 12.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/121-cal-crispy-taco-pockets/",
+  "exact_page": true
+ },
+ "photo": true
+}

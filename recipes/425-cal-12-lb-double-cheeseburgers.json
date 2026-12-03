@@ -1,0 +1,85 @@
+{
+ "slug": "425-cal-12-lb-double-cheeseburgers",
+ "name": "425 Cal ½ lb Double Cheeseburgers",
+ "paprika_uid": "D08E015D-E871-4AFB-B9B8-959BE2CBE969",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16 oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "2 Slices 2% Colby Jack Cheese",
+   "original": "2 Slices 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Reduced Sodium Cheese Broth",
+   "original": "Reduced Sodium Cheese Broth"
+  },
+  {
+   "line": "Green Leaf Lettuce",
+   "original": "Green Leaf Lettuce"
+  },
+  {
+   "line": "Tomato",
+   "original": "Tomato"
+  },
+  {
+   "line": "Red Onion",
+   "original": "Red Onion"
+  },
+  {
+   "line": "Yellow Mustard",
+   "original": "Yellow Mustard"
+  },
+  {
+   "line": "Ketchup",
+   "original": "Ketchup"
+  },
+  {
+   "line": "Oroweat Keto Buns",
+   "original": "Oroweat Keto Buns"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "season",
+   "cook",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 424.0,
+   "fat_g": 13.0,
+   "carbs_g": 20.0,
+   "protein_g": 57.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/425-cal-%c2%bd-lb-double-cheeseburgers/",
+  "exact_page": true
+ },
+ "photo": true
+}

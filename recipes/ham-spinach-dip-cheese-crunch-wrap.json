@@ -1,0 +1,61 @@
+{
+ "slug": "ham-spinach-dip-cheese-crunch-wrap",
+ "name": "Ham, Spinach Dip & Cheese Crunch Wrap",
+ "paprika_uid": "DD3B1A48-FE0A-459C-B19D-0D762BBD5270",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Large Tortillas",
+   "original": "1 Large Tortillas"
+  },
+  {
+   "line": "142 g Deli Ham (5 oz)",
+   "original": "5oz Deli Ham"
+  },
+  {
+   "line": "1 Slice Fat Free American Cheese",
+   "original": "1 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "28g Reduced Guilt Spinach & Kale Greek Yogurt Dip from Trader Joe’s",
+   "original": "28g Reduced Guilt Spinach & Kale Greek Yogurt Dip from Trader Joe’s"
+  },
+  {
+   "line": "Egg Whites for Egg Wash",
+   "original": "Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "wrap",
+   "fold",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10-12",
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 330.0,
+   "fat_g": 10.0,
+   "carbs_g": 31.0,
+   "protein_g": 29.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/ham-spinach-dip-cheese-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

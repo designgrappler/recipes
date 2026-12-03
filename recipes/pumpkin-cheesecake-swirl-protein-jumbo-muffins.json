@@ -1,0 +1,112 @@
+{
+ "slug": "pumpkin-cheesecake-swirl-protein-jumbo-muffins",
+ "name": "Pumpkin Cheesecake Swirl Protein Jumbo Muffins",
+ "paprika_uid": "9F4C8D7E-568C-487C-B972-9F05AFE8AD05",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g All Purpose Flour (can sub for Gluten Free Flour)",
+   "original": "20g All Purpose Flour (can sub for Gluten Free Flour)"
+  },
+  {
+   "line": "12g Powdered PB",
+   "original": "12g Powdered PB"
+  },
+  {
+   "line": "6g Coconut Flour",
+   "original": "6g Coconut Flour"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  },
+  {
+   "line": "4g Pumpkin Spice",
+   "original": "4g Pumpkin Spice"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  },
+  {
+   "line": "150g Pure Pumpkin",
+   "original": "150g Pure Pumpkin"
+  },
+  {
+   "line": "50g Plain Nonfat Greek Yogurt",
+   "original": "50g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Cheesecake Swirl for 2 Muffins"
+  },
+  {
+   "line": "6g )Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "6g )Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "10g Plain Nonfat Greek Yogurt",
+   "original": "10g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "5-10ml Cold Water",
+   "original": "5-10ml Cold Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "20",
+   "20-30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 199.0,
+   "fat_g": 3.0,
+   "carbs_g": 21.0,
+   "protein_g": 22.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pumpkin-cheesecake-swirl-protein-jumbo-muffins/",
+  "exact_page": true
+ },
+ "photo": true
+}

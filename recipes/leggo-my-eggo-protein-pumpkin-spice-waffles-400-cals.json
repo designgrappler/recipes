@@ -1,0 +1,206 @@
+{
+ "slug": "leggo-my-eggo-protein-pumpkin-spice-waffles-400-cals",
+ "name": "Leggo My Eggo Protein Pumpkin Spice Waffles (400 Cals)",
+ "paprika_uid": "33B131A6-E982-47C3-B30D-CF1B875FD9B2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "8",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)",
+   "original": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your Choice",
+   "original": "5g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "4g Pumpkin Spice (Add as much as you want!)",
+   "original": "4g Pumpkin Spice (Add as much as you want!)"
+  },
+  {
+   "line": "2g Ground Cinnamon",
+   "original": "2g Ground Cinnamon"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "200g Canned Pumpkin (I use Libby’s Brand)",
+   "original": "200g Canned Pumpkin (I use Libby’s Brand)"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Protein Pumpkin Icing"
+  },
+  {
+   "line": "50g Canned Pure Pumpkin (I use Libby’s Brand)",
+   "original": "50g Canned Pure Pumpkin (I use Libby’s Brand)"
+  },
+  {
+   "line": "5g PEScience Gourmet Vanilla Select Protein",
+   "original": "5g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "15g Greek Yogurt",
+   "original": "15g Greek Yogurt"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Pumpkin Spice",
+   "original": "2g Pumpkin Spice"
+  },
+  {
+   "line": "1g Ground Cinnamon",
+   "original": "1g Ground Cinnamon"
+  },
+  {
+   "heading": "Protein Vanilla Icing"
+  },
+  {
+   "line": "8g PEScience Gourmet Vanilla Select Protein",
+   "original": "8g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Non Fat Greek Yogurt",
+   "original": "20g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "10-20ml Cold Water",
+   "original": "10-20ml Cold Water"
+  },
+  {
+   "heading": "Other Toppings"
+  },
+  {
+   "line": "8g Crushed Almonds",
+   "original": "8g Crushed Almonds"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Cookies"
+  },
+  {
+   "line": "2 1/2 cups all-purpose flour",
+   "original": "2 1/2 cups all-purpose flour"
+  },
+  {
+   "line": "1 teaspoon baking powder",
+   "original": "1 teaspoon baking powder"
+  },
+  {
+   "line": "1 teaspoon salt",
+   "original": "1 teaspoon salt"
+  },
+  {
+   "line": "1 stick unsalted butter, softened",
+   "original": "1 stick unsalted butter, softened"
+  },
+  {
+   "line": "2 cups sugar",
+   "original": "2 cups sugar"
+  },
+  {
+   "line": "2 eggs",
+   "original": "2 eggs"
+  },
+  {
+   "line": "1 (15-ounce) container whole milk ricotta cheese",
+   "original": "1 (15-ounce) container whole milk ricotta cheese"
+  },
+  {
+   "line": "3 tablespoons lemon juice",
+   "original": "3 tablespoons lemon juice"
+  },
+  {
+   "line": "1 lemon, zested",
+   "original": "1 lemon, zested"
+  },
+  {
+   "heading": "Glaze"
+  },
+  {
+   "line": "1 1/2 cups powdered sugar",
+   "original": "1 1/2 cups powdered sugar"
+  },
+  {
+   "line": "3 tablespoons lemon juice",
+   "original": "3 tablespoons lemon juice"
+  },
+  {
+   "line": "1 lemon, zested",
+   "original": "1 lemon, zested"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "preheat",
+   "cook",
+   "prep",
+   "toast",
+   "mix",
+   "preheat",
+   "mix",
+   "combine",
+   "stir"
+  ],
+  "oven_temp_f": "375",
+  "times_min": [
+   "5-10",
+   "3",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 400.0,
+   "fat_g": 4.0,
+   "carbs_g": 56.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/leggo-my-eggo-protein-pumpkin-spice-waffles-400-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

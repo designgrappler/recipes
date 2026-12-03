@@ -1,0 +1,70 @@
+{
+ "slug": "255-cal-birthday-cake-batter-protein-ice-cream",
+ "name": "255 Cal Birthday Cake Batter Protein Ice Cream",
+ "paprika_uid": "861A68DB-3AC5-431F-B8D4-C497106FAFB6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "225g Fairlife Fat Free Milk",
+   "original": "225g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "225g Unsweetened Vanilla Almond Milk",
+   "original": "225g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "5g Cake Batter Extract (got off amazon)",
+   "original": "5g Cake Batter Extract (got off amazon)"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "Sprinkle Mix-Ins = 20g Sprinkles",
+   "original": "Sprinkle Mix-Ins = 20g Sprinkles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "freeze"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 255.0,
+   "fat_g": 4.0,
+   "carbs_g": 17.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/255-cal-birthday-cake-batter-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

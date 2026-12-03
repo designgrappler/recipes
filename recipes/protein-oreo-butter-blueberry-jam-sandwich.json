@@ -1,0 +1,60 @@
+{
+ "slug": "protein-oreo-butter-blueberry-jam-sandwich",
+ "name": "Protein Oreo Butter & Blueberry Jam Sandwich",
+ "paprika_uid": "31654FC7-2359-4ECE-AD49-3E57C13618F5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "2 Slices Sara Lee 45 Cal Bread",
+   "original": "2 Slices Sara Lee 45 Cal Bread"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Black Cocoa Powder",
+   "original": "8g Black Cocoa Powder"
+  },
+  {
+   "line": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+   "original": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Low Carb Blueberry Jam Recipe",
+   "original": "30g Low Carb Blueberry Jam Recipe"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "slice"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 178.0,
+   "fat_g": 2.0,
+   "carbs_g": 25.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-oreo-butter-blueberry-jam-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

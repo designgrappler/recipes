@@ -1,0 +1,75 @@
+{
+ "slug": "fluffy-big-plate-protein-pancakes",
+ "name": "Fluffy Big Plate Protein Pancakes",
+ "paprika_uid": "3E4D1F5A-B086-47EC-A3F4-C75A9ADD36D7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 11.0,
+ "servings_label": "3 10-12in Pancakes",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 3 10-12in Pancakes"
+  },
+  {
+   "line": "120g All Purpose Flour",
+   "original": "120g All Purpose Flour"
+  },
+  {
+   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "30g PB Party Protein Cookie Butter Powder",
+   "original": "30g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "24g Coconut Flour",
+   "original": "24g Coconut Flour"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "8g Baking Powder",
+   "original": "8g Baking Powder"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "300ml Unsweetened Almond Milk (you can add more if you want the batter to not be as thick)",
+   "original": "300ml Unsweetened Almond Milk (you can add more if you want the batter to not be as thick)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "preheat",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-4",
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 320.0,
+   "fat_g": 4.0,
+   "carbs_g": 40.0,
+   "protein_g": 31.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/fluffy-big-plate-protein-pancakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

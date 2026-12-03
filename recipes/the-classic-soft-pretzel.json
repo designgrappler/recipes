@@ -1,0 +1,71 @@
+{
+ "slug": "the-classic-soft-pretzel",
+ "name": "The Classic Soft Pretzel",
+ "paprika_uid": "F8054970-0D5B-47BB-AB2B-386632BEA0C7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "90g All Purpose Flour",
+   "original": "90g All Purpose Flour"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "140g Plain Non-Fat Greek Yogurt",
+   "original": "140g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "6g Baking Powder",
+   "original": "6g Baking Powder"
+  },
+  {
+   "line": "4g Garlic Powder",
+   "original": "4g Garlic Powder"
+  },
+  {
+   "line": "10ml Egg Whites just for egg wash",
+   "original": "10ml Egg Whites just for egg wash"
+  },
+  {
+   "line": "Sea Salt Flakes to add on top",
+   "original": "Sea Salt Flakes to add on top"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "pat",
+   "roll",
+   "shape",
+   "fold",
+   "coat"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 121.0,
+   "fat_g": 1.0,
+   "carbs_g": 21.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-classic-soft-pretzel/",
+  "exact_page": true
+ },
+ "photo": true
+}

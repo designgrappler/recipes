@@ -1,0 +1,123 @@
+{
+ "slug": "532-cal-meal-prep-elotes-inspired-mac-cheese",
+ "name": "532 Cal Meal Prep Elotes Inspired Mac & Cheese",
+ "paprika_uid": "383863EE-BE94-4C6A-8A35-F89B1BBC8CEB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1 Bag Frozen Corn (12oz)",
+   "original": "1 Bag Frozen Corn (12oz)"
+  },
+  {
+   "line": "100g Onion",
+   "original": "100g Onion"
+  },
+  {
+   "line": "40g Jalapeno",
+   "original": "40g Jalapeno"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "224g Shells Pasta",
+   "original": "224g Shells Pasta"
+  },
+  {
+   "line": "600g (ml) Water",
+   "original": "600g (ml) Water"
+  },
+  {
+   "line": "180g Fat Free Milk (can sub with whatever milk you like)",
+   "original": "180g Fat Free Milk (can sub with whatever milk you like)"
+  },
+  {
+   "line": "50g Sriracha",
+   "original": "50g Sriracha"
+  },
+  {
+   "line": "Juice from ½ Lime",
+   "original": "Juice from ½ Lime"
+  },
+  {
+   "line": "Zest from ½ Lime",
+   "original": "Zest from ½ Lime"
+  },
+  {
+   "line": "40g All Purpose Flour",
+   "original": "40g All Purpose Flour"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cayenne (Take this out if you don’t want this to have a nice kick!)",
+   "original": "Cayenne (Take this out if you don’t want this to have a nice kick!)"
+  },
+  {
+   "line": "100g Part Skim Mozzarella",
+   "original": "100g Part Skim Mozzarella"
+  },
+  {
+   "line": "20g Parmesan Cheese",
+   "original": "20g Parmesan Cheese"
+  },
+  {
+   "line": "454 g Chicken Breast (weighed raw) (16 oz)",
+   "original": "16oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "cook",
+   "mix"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 532.0,
+   "fat_g": 8.5,
+   "carbs_g": 67.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/532-cal-meal-prep-elotes-inspired-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

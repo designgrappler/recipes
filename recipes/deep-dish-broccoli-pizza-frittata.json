@@ -1,0 +1,61 @@
+{
+ "slug": "deep-dish-broccoli-pizza-frittata",
+ "name": "Deep Dish Broccoli Pizza Frittata",
+ "paprika_uid": "AA5627F3-B9E6-404C-8F84-E1320889083E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "600g Frozen Broccoli",
+   "original": "600g Frozen Broccoli"
+  },
+  {
+   "line": "400g Egg Whites",
+   "original": "400g Egg Whites"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "180g Pasta Sauce of your choice",
+   "original": "180g Pasta Sauce of your choice"
+  },
+  {
+   "line": "56g Light Shredded Mozzarella",
+   "original": "56g Light Shredded Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "whisk",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "25",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 85.0,
+   "fat_g": 1.0,
+   "carbs_g": 7.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/deep-dish-broccoli-pizza-frittata/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "oreo-stuffed-protein-chocolate-chip-cookies",
+ "name": "Oreo Stuffed Protein Chocolate Chip Cookies",
+ "paprika_uid": "22B00838-97BF-4500-B2A8-99A704FBA5CF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Stuffed Cookies"
+  },
+  {
+   "line": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "24g Powdered PB",
+   "original": "24g Powdered PB"
+  },
+  {
+   "line": "20g Coconut Flour",
+   "original": "20g Coconut Flour"
+  },
+  {
+   "line": "4g Maple Extract (optional)",
+   "original": "4g Maple Extract (optional)"
+  },
+  {
+   "line": "12g Zero Cal Sweetener of your choice",
+   "original": "12g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "8g Baking Soda",
+   "original": "8g Baking Soda"
+  },
+  {
+   "line": "80g Egg Whites",
+   "original": "80g Egg Whites"
+  },
+  {
+   "line": "80g Plain Nonfat Greek Yogurt",
+   "original": "80g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "80g Unsweetened Apple Sauce",
+   "original": "80g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "30g Mini Chocolate Chips",
+   "original": "30g Mini Chocolate Chips"
+  },
+  {
+   "line": "6 Reduced Fat Oreos",
+   "original": "6 Reduced Fat Oreos"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "cook",
+   "freeze",
+   "mix",
+   "line",
+   "shape",
+   "dip",
+   "cook"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5-7",
+   "4-6",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 180.0,
+   "fat_g": 4.0,
+   "carbs_g": 18.0,
+   "protein_g": 18.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-stuffed-protein-chocolate-chip-cookies/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "pumpkin-spice-protein-frosty",
+ "name": "Pumpkin Spice Protein Frosty",
+ "paprika_uid": "FCA787C6-D70B-4B52-A52E-359CD3EE1900",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for the Frosty"
+  },
+  {
+   "line": "31g Flex Brands Vanilla Vegan Protein (“FDL Saves 15%)",
+   "original": "31g Flex Brands Vanilla Vegan Protein (“FDL Saves 15%)"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Xanthan Gum",
+   "original": "2g Xanthan Gum"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "3g Pumpkin Spice",
+   "original": "3g Pumpkin Spice"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  },
+  {
+   "line": "150g Pure Canned Pumpkin",
+   "original": "150g Pure Canned Pumpkin"
+  },
+  {
+   "line": "200ml Unsweetened Vanilla Almond Milk",
+   "original": "200ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "300g Ice",
+   "original": "300g Ice"
+  },
+  {
+   "heading": "Protein Icing on top (Used ¼ of icing. Not accounted for in macros above)"
+  },
+  {
+   "line": "8g Flex Brands Vanilla Vegan Protein (“FDL Saves 15%)",
+   "original": "8g Flex Brands Vanilla Vegan Protein (“FDL Saves 15%)"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Nonfat Greek Yogurt",
+   "original": "20g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10ml Cold Water",
+   "original": "10ml Cold Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "cool",
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 243.0,
+   "fat_g": 3.0,
+   "carbs_g": 30.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pumpkin-spice-protein-frosty-225-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

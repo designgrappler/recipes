@@ -1,0 +1,134 @@
+{
+ "slug": "buffalo-chicken-tender-salad-w-creamy-buffalo-dressing",
+ "name": "Buffalo Chicken Tender Salad w/Creamy Buffalo Dressing",
+ "paprika_uid": "8702AA9B-FCEE-4018-9822-16FA555EB686",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Creamy Buffalo Dressing (only use 1/3rd of this in the salad):",
+   "original": "Creamy Buffalo Dressing (only use 1/3rd of this in the salad):"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt (FAGE)",
+   "original": "170g Plain Non Fat Greek Yogurt (FAGE)"
+  },
+  {
+   "line": "113g 2% Cottage Cheese (Good Culture)",
+   "original": "113g 2% Cottage Cheese (Good Culture)"
+  },
+  {
+   "line": "150g Franks Red Hot Buffalo Sauce",
+   "original": "150g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "10g Nutritional Yeast",
+   "original": "10g Nutritional Yeast"
+  },
+  {
+   "heading": "Salad"
+  },
+  {
+   "line": "300g Romaine",
+   "original": "300g Romaine"
+  },
+  {
+   "line": "300g Lettuce",
+   "original": "300g Lettuce"
+  },
+  {
+   "line": "100g Shredded Carrots",
+   "original": "100g Shredded Carrots"
+  },
+  {
+   "line": "100g Celery",
+   "original": "100g Celery"
+  },
+  {
+   "line": "200g Grape Tomatoes",
+   "original": "200g Grape Tomatoes"
+  },
+  {
+   "line": "50g Red Onion",
+   "original": "50g Red Onion"
+  },
+  {
+   "line": "15g Green Onion",
+   "original": "15g Green Onion"
+  },
+  {
+   "line": "20g Blue Cheese Crumbles",
+   "original": "20g Blue Cheese Crumbles"
+  },
+  {
+   "heading": "Chicken Tenders"
+  },
+  {
+   "line": "567 g Chicken Tenders (weighed raw) (20 oz)",
+   "original": "20oz Chicken Tenders (weighed raw)"
+  },
+  {
+   "line": "Cajun Seasoning (for chicken breast)",
+   "original": "Cajun Seasoning (for chicken breast)"
+  },
+  {
+   "line": "35g All Purpose Flour",
+   "original": "35g All Purpose Flour"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "8g Corn Starch",
+   "original": "8g Corn Starch"
+  },
+  {
+   "line": "50g Panko",
+   "original": "50g Panko"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "50g Franks Red Hot Buffalo Sauce",
+   "original": "50g Franks Red Hot Buffalo Sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bake",
+   "season",
+   "coat",
+   "air fry",
+   "cool",
+   "mix",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 459.0,
+   "fat_g": 6.5,
+   "carbs_g": 41.0,
+   "protein_g": 59.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Buffalo%20Chicken%20Tender%20Salad%20w/Creamy%20Buffalo%20Dressing",
+  "exact_page": false
+ },
+ "photo": true
+}

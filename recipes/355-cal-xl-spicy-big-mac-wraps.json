@@ -1,0 +1,127 @@
+{
+ "slug": "355-cal-xl-spicy-big-mac-wraps",
+ "name": "355 Cal XL Spicy Big Mac Wraps",
+ "paprika_uid": "0E97639A-26A5-4ADE-8C3B-B8A01439CF64",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Wraps",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 3 Wraps)"
+  },
+  {
+   "line": "3 Josephs Lavash Breads",
+   "original": "3 Josephs Lavash Breads"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "Sea Salt, Garlic Powder",
+   "original": "Sea Salt, Garlic Powder"
+  },
+  {
+   "line": "30g Yellow Mustard",
+   "original": "30g Yellow Mustard"
+  },
+  {
+   "line": "42g 2% Colby Jack Cheese",
+   "original": "42g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Green Leaf Lettuce",
+   "original": "Green Leaf Lettuce"
+  },
+  {
+   "line": "Roma Tomato",
+   "original": "Roma Tomato"
+  },
+  {
+   "line": "Red Onion",
+   "original": "Red Onion"
+  },
+  {
+   "line": "Pickles",
+   "original": "Pickles"
+  },
+  {
+   "heading": "Spicy Big Mac Sauce"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "32g Sugar Free Ketchup",
+   "original": "32g Sugar Free Ketchup"
+  },
+  {
+   "line": "8g Dijon Mustard",
+   "original": "8g Dijon Mustard"
+  },
+  {
+   "line": "4g Pickle Juice (I used from the pickle jar)",
+   "original": "4g Pickle Juice (I used from the pickle jar)"
+  },
+  {
+   "line": "16g Water",
+   "original": "16g Water"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cayenne Pepper",
+   "original": "Cayenne Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "heat",
+   "chop",
+   "season",
+   "mix",
+   "wrap",
+   "roll"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 355.0,
+   "fat_g": 11.0,
+   "carbs_g": 20.0,
+   "protein_g": 44.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/355-cal-xl-spicy-big-mac-wraps/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "frosted-animal-cracker-protein-truffles",
+ "name": "Frosted Animal Cracker Protein Truffles",
+ "paprika_uid": "D033B8A2-1885-4AF5-9DD1-61CDEFF820B3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 14 Protein Truffles"
+  },
+  {
+   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.comVanilla Whey/Casein Blend Protein (I use my brand Flex Brands and “FDL” saves you 15%)",
+   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.comVanilla Whey/Casein Blend Protein (I use my brand Flex Brands and “FDL” saves you 15%)"
+  },
+  {
+   "line": "45g Birthday Cake Batter Protein Cookie Butter Powder",
+   "original": "45g Birthday Cake Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "25g Coconut Flour",
+   "original": "25g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "115g Plain Non Fat Greek Yogurt",
+   "original": "115g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "30g Crushed Frosted Animal Crackers",
+   "original": "30g Crushed Frosted Animal Crackers"
+  },
+  {
+   "heading": "Ingredients for Outside Chocolate Coating"
+  },
+  {
+   "line": "45g Mini White Chocolate Chips Melted",
+   "original": "45g Mini White Chocolate Chips Melted"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roll",
+   "melt",
+   "coat",
+   "top",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "1"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 43.0,
+   "fat_g": 1.0,
+   "carbs_g": 3.5,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-protein-truffles/",
+  "exact_page": true
+ },
+ "photo": true
+}

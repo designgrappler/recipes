@@ -1,0 +1,55 @@
+{
+ "slug": "crispy-crinkle-cut-potato-chips",
+ "name": "Crispy Crinkle Cut Potato Chips",
+ "paprika_uid": "26785A2B-2711-41CB-9DAB-897C5703126B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "3 Medium Sized Russet Potatoes (about 1000g in total)",
+   "original": "3 Medium Sized Russet Potatoes (about 1000g in total)"
+  },
+  {
+   "line": "Non Stick Cooking Spray",
+   "original": "Non Stick Cooking Spray"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fill",
+   "slice",
+   "spray",
+   "toss",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-15",
+   "12",
+   "7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 205.0,
+   "fat_g": 1.0,
+   "carbs_g": 45.0,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/crispy-crinkle-cut-potato-chips/",
+  "exact_page": true
+ },
+ "photo": true
+}

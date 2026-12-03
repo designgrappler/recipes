@@ -1,0 +1,103 @@
+{
+ "slug": "12-buffalo-chicken-pizza",
+ "name": "12” Buffalo Chicken Pizza",
+ "paprika_uid": "9805ADF9-E4A3-43D3-9C24-FB306DB2564B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Buffalo Chicken Dip"
+  },
+  {
+   "line": "907 g Chicken Breast (2 lbs)",
+   "original": "2lbs Chicken Breast"
+  },
+  {
+   "line": "1/3rd Packet Ranch Dip Seasoning",
+   "original": "1/3rd Packet Ranch Dip Seasoning"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt",
+   "original": "170g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "113g 2% Cottage Cheese",
+   "original": "113g 2% Cottage Cheese"
+  },
+  {
+   "line": "113g Franks Red Hot Buffalo Sauce",
+   "original": "113g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)",
+   "original": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "Garlic Powder (add to the dough if you love garlic)",
+   "original": "Garlic Powder (add to the dough if you love garlic)"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "120g Low Fat Marinara",
+   "original": "120g Low Fat Marinara"
+  },
+  {
+   "line": "56g Part Skim Mozzarella",
+   "original": "56g Part Skim Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "season",
+   "spray",
+   "cook",
+   "blend",
+   "chop",
+   "combine",
+   "spread"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 863.0,
+   "fat_g": 15.5,
+   "carbs_g": 69.0,
+   "protein_g": 112.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/12-buffalo-chicken-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

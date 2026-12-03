@@ -1,0 +1,66 @@
+{
+ "slug": "chocolate-peanut-butter-protein-cookie-butter-dip-recipe",
+ "name": "Chocolate Peanut Butter Protein Cookie Butter Dip Recipe",
+ "paprika_uid": "CCCD0D83-F05E-40D9-8CFF-FA5CB7A11EDC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dip"
+  },
+  {
+   "line": "12g Protein Cookie Butter Golden Cookie Sandwich",
+   "original": "12g Protein Cookie Butter Golden Cookie Sandwich"
+  },
+  {
+   "line": "12g Protein Cookie Butter Cookies & Cream",
+   "original": "12g Protein Cookie Butter Cookies & Cream"
+  },
+  {
+   "line": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com 2g Zero Cal Sweetener of your Choice (optional)",
+   "original": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com 2g Zero Cal Sweetener of your Choice (optional)"
+  },
+  {
+   "line": "80g Plain NonFat Greek Yogurt",
+   "original": "80g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "Cold Water",
+   "original": "Cold Water"
+  },
+  {
+   "line": "10g Mini Chocolate Chips",
+   "original": "10g Mini Chocolate Chips"
+  },
+  {
+   "line": "10g Crushed Peanuts",
+   "original": "10g Crushed Peanuts"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": [
+   "15-20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 277.0,
+   "fat_g": 10.0,
+   "carbs_g": 20.0,
+   "protein_g": 38.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-peanut-butter-protein-cookie-butter-dip-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

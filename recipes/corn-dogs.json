@@ -1,0 +1,102 @@
+{
+ "slug": "corn-dogs",
+ "name": "Corn Dogs",
+ "paprika_uid": "5C96DB24-739E-45DF-B0B8-0F5081FD75C7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "5 Hot Dogs of your choice (I used Chicken Sausages)",
+   "original": "5 Hot Dogs of your choice (I used Chicken Sausages)"
+  },
+  {
+   "line": "40g All-Purpose Flour",
+   "original": "40g All-Purpose Flour"
+  },
+  {
+   "line": "60g Panko Bread Crumbs",
+   "original": "60g Panko Bread Crumbs"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "2 cups cooked corn, fresh or frozen",
+   "original": "2 cups cooked corn, fresh or frozen"
+  },
+  {
+   "line": "1 avocado, cut into 1/2-inch cubes",
+   "original": "1 avocado, cut into 1/2-inch cubes"
+  },
+  {
+   "line": "1 pint cherry tomatoes, halved",
+   "original": "1 pint cherry tomatoes, halved"
+  },
+  {
+   "line": "1/2 cup finely diced red onion",
+   "original": "1/2 cup finely diced red onion"
+  },
+  {
+   "heading": "Dressing"
+  },
+  {
+   "line": "2 tablespoons olive oil",
+   "original": "2 tablespoons olive oil"
+  },
+  {
+   "line": "1/2 teaspoon grated lime zest",
+   "original": "1/2 teaspoon grated lime zest"
+  },
+  {
+   "line": "1 tablespoon fresh lime juice",
+   "original": "1 tablespoon fresh lime juice"
+  },
+  {
+   "line": "1/4 cup chopped cilantro",
+   "original": "1/4 cup chopped cilantro"
+  },
+  {
+   "line": "1/4 teaspoon salt",
+   "original": "1/4 teaspoon salt"
+  },
+  {
+   "line": "1/4 teaspoon pepper",
+   "original": "1/4 teaspoon pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "coat",
+   "line",
+   "dip",
+   "spray",
+   "combine",
+   "mix"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "8",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 140.0,
+   "fat_g": 4.0,
+   "carbs_g": 17.0,
+   "protein_g": 9.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/corn-dogs-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

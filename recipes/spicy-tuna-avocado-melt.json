@@ -1,0 +1,83 @@
+{
+ "slug": "spicy-tuna-avocado-melt",
+ "name": "Spicy Tuna Avocado Melt",
+ "paprika_uid": "65D99F27-B7D6-42F4-AE4C-0B6F871D34F1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Sandwich",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for One Sandwich"
+  },
+  {
+   "line": "1 Can Tuna in Water",
+   "original": "1 Can Tuna in Water"
+  },
+  {
+   "line": "½ Medium Size Avocado",
+   "original": "½ Medium Size Avocado"
+  },
+  {
+   "line": "1 Light Laughing Cow Cheese Wedge",
+   "original": "1 Light Laughing Cow Cheese Wedge"
+  },
+  {
+   "line": "10g Sriracha (optional)",
+   "original": "10g Sriracha (optional)"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  },
+  {
+   "line": "14g 2% Colby Jack Cheese",
+   "original": "14g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "3 Tomato Slices",
+   "original": "3 Tomato Slices"
+  },
+  {
+   "line": "Small Handful of Arugula",
+   "original": "Small Handful of Arugula"
+  },
+  {
+   "line": "2 Slices Sourdough Bread",
+   "original": "2 Slices Sourdough Bread"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "drain",
+   "mix",
+   "combine",
+   "mix",
+   "top",
+   "toast",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "2-3",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 457.0,
+   "fat_g": 13.0,
+   "carbs_g": 48.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/spicy-tuna-avocado-melt/",
+  "exact_page": true
+ },
+ "photo": true
+}

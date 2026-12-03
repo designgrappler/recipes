@@ -1,0 +1,53 @@
+{
+ "slug": "easy-crispy-potatoes",
+ "name": "Easy Crispy Potatoes",
+ "paprika_uid": "DDF91C57-2F99-4CA0-AE74-D33DCD684C3D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Medium Russet Potato (300g)",
+   "original": "1 Medium Russet Potato (300g)"
+  },
+  {
+   "line": "Non Stick Butter Cooking Spray",
+   "original": "Non Stick Butter Cooking Spray"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "drain",
+   "spray",
+   "toss"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15-20",
+   "15-17"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 262.0,
+   "fat_g": 3.0,
+   "carbs_g": 54.0,
+   "protein_g": 6.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/easy-crispy-potatoes/",
+  "exact_page": true
+ },
+ "photo": true
+}

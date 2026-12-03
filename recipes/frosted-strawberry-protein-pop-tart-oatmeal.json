@@ -1,0 +1,92 @@
+{
+ "slug": "frosted-strawberry-protein-pop-tart-oatmeal",
+ "name": "Frosted Strawberry Protein Pop Tart Oatmeal",
+ "paprika_uid": "9EEBC135-101B-4616-85A3-6E282028E2A7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "WHOLE pop tart",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Oats"
+  },
+  {
+   "line": "40g Oats",
+   "original": "40g Oats"
+  },
+  {
+   "line": "200ml Water",
+   "original": "200ml Water"
+  },
+  {
+   "line": "20g Vegan Vanilla Protein Powder",
+   "original": "20g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g Birthday Cake Batter Protein Cookie Butter Powder",
+   "original": "20g Birthday Cake Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Flling: 30g Sugar Free Strawberry Jam",
+   "original": "Flling: 30g Sugar Free Strawberry Jam"
+  },
+  {
+   "line": "Ingredients for Icing: (only used 1/3rd of this for the recipe)",
+   "original": "Ingredients for Icing: (only used 1/3rd of this for the recipe)"
+  },
+  {
+   "line": "15g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "15g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "8g Powdered Sugar",
+   "original": "8g Powdered Sugar"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "40ml Cold Water",
+   "original": "40ml Cold Water"
+  },
+  {
+   "line": "60g Plain Non Fat Greek Yogurt",
+   "original": "60g Plain Non Fat Greek Yogurt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "sear"
+  ],
+  "oven_temp_f": "300",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 356.0,
+   "fat_g": 5.0,
+   "carbs_g": 41.0,
+   "protein_g": 38.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/frosted-strawberry-protein-pop-tart-oatmeal-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "pb-m-m-cookie-protein-oatmeal",
+ "name": "PB M&M Cookie Protein Oatmeal",
+ "paprika_uid": "2FE187A6-8ACC-4D41-977C-2966CA5421DA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "80g Oats",
+   "original": "80g Oats"
+  },
+  {
+   "line": "450ml Water",
+   "original": "450ml Water"
+  },
+  {
+   "line": "Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "15g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Powdered PB",
+   "original": "8g Powdered PB"
+  },
+  {
+   "line": "3-4g Zero Cal Sweetener of your choice",
+   "original": "3-4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3Tbsp (48g) Chocolate Protein Peanut Butter on top",
+   "original": "3Tbsp (48g) Chocolate Protein Peanut Butter on top"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": "300",
+  "times_min": [
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 408.0,
+   "fat_g": 8.0,
+   "carbs_g": 53.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pb-mm-cookie-protein-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

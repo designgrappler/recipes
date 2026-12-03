@@ -1,0 +1,109 @@
+{
+ "slug": "483-cal-chipotle-honey-mustard-big-a-s-salad",
+ "name": "483 Cal Chipotle Honey Mustard Big A*s Salad",
+ "paprika_uid": "46B57458-A1CF-4A93-967A-F0F8FED903D0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Salad",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Salad"
+  },
+  {
+   "line": "100g Chopped Romaine",
+   "original": "100g Chopped Romaine"
+  },
+  {
+   "line": "Big Handful Spring Mix",
+   "original": "Big Handful Spring Mix"
+  },
+  {
+   "line": "30g Kale",
+   "original": "30g Kale"
+  },
+  {
+   "line": "100g Sweet Potatoes",
+   "original": "100g Sweet Potatoes"
+  },
+  {
+   "line": "75g Rainbow Carrots",
+   "original": "75g Rainbow Carrots"
+  },
+  {
+   "line": "50g Grape Tomatoes",
+   "original": "50g Grape Tomatoes"
+  },
+  {
+   "line": "170 g Chicken Breast (weighed raw) (6 oz)",
+   "original": "6oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "10g Fat Free Feta",
+   "original": "10g Fat Free Feta"
+  },
+  {
+   "line": "Ingredients for Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings:",
+   "original": "Ingredients for Chipotle Honey Mustard (makes about 8 2 Tbsp (32g) servings:"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Honey Mustard",
+   "original": "42g Honey Mustard"
+  },
+  {
+   "line": "3 Chipotle Peppers in Adobo",
+   "original": "3 Chipotle Peppers in Adobo"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "30ml Water",
+   "original": "30ml Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "chop",
+   "cook",
+   "season",
+   "toss"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "30",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 483.0,
+   "fat_g": 7.0,
+   "carbs_g": 50.0,
+   "protein_g": 55.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/483-cal-chipotle-honey-mustard-big-as-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

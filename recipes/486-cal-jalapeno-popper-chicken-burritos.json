@@ -1,0 +1,90 @@
+{
+ "slug": "486-cal-jalapeno-popper-chicken-burritos",
+ "name": "486 Cal Jalapeño Popper Chicken Burritos",
+ "paprika_uid": "E1DA61B7-FD75-42AF-AAC9-B1BC8247824C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2 Burrito)"
+  },
+  {
+   "line": "2 Large Burrito Tortillas (mine have 34g Carbs)",
+   "original": "2 Large Burrito Tortillas (mine have 34g Carbs)"
+  },
+  {
+   "line": "About 12oz (weighed raw) Chicken Breast",
+   "original": "About 12oz (weighed raw) Chicken Breast"
+  },
+  {
+   "heading": "Packet of Ranch Seasoning (not going to use the whole thing)"
+  },
+  {
+   "line": "120g Plain Non Fat Greek Yogurt",
+   "original": "120g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "2 Laughing Cow Cheese Wedges",
+   "original": "2 Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "2 Jalapeños",
+   "original": "2 Jalapeños"
+  },
+  {
+   "line": "20g 2% Colby Jack Cheese",
+   "original": "20g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Shredded Lettuce",
+   "original": "Shredded Lettuce"
+  },
+  {
+   "line": "Pico",
+   "original": "Pico"
+  },
+  {
+   "line": "Sweet Corn",
+   "original": "Sweet Corn"
+  },
+  {
+   "line": "Black Beans",
+   "original": "Black Beans"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "air fry",
+   "dice",
+   "dip",
+   "assemble",
+   "wrap",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 486.0,
+   "fat_g": 10.0,
+   "carbs_g": 42.0,
+   "protein_g": 57.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/486-cal-jalapeno-popper-chicken-burritos/",
+  "exact_page": true
+ },
+ "photo": true
+}

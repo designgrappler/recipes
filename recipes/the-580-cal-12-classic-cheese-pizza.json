@@ -1,0 +1,69 @@
+{
+ "slug": "the-580-cal-12-classic-cheese-pizza",
+ "name": "The 580 Cal 12” Classic Cheese Pizza",
+ "paprika_uid": "6E3842D2-9BB4-49B2-9E8F-6321630521E2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "1 Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)",
+   "original": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "120g Low Fat Marinara",
+   "original": "120g Low Fat Marinara"
+  },
+  {
+   "line": "56g Part Skim Mozzarella",
+   "original": "56g Part Skim Mozzarella"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spread",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 580.0,
+   "fat_g": 12.0,
+   "carbs_g": 66.0,
+   "protein_g": 52.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-580-cal-12-classic-cheese-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "3-minute-air-fryer-protein-apple-crumble",
+ "name": "3 Minute Air Fryer Protein Apple Crumble",
+ "paprika_uid": "8B321032-7B04-4591-860A-8C340F981879",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Apple Crumbles",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Filling (makes 2)"
+  },
+  {
+   "line": "500g No Sugar Added Apple Pie Filling",
+   "original": "500g No Sugar Added Apple Pie Filling"
+  },
+  {
+   "heading": "Ingredients for Protein Crumble on Top (makes 2)"
+  },
+  {
+   "line": "30g Flex Vegan Vanilla Protein Powder",
+   "original": "30g Flex Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g Old Fashioned Oats",
+   "original": "20g Old Fashioned Oats"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Dash of Sea Salt, Cinnamon, Nutmeg",
+   "original": "Dash of Sea Salt, Cinnamon, Nutmeg"
+  },
+  {
+   "line": "42ml Unsweetened Vanilla Almond Milk",
+   "original": "42ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "Non Stick Butter Spray (added 0.5g Fat Per Crumble)",
+   "original": "Non Stick Butter Spray (added 0.5g Fat Per Crumble)"
+  },
+  {
+   "line": "* I find the No Sugar Added Apple Pie Filling at either HEB, Wal Mart or you can order it on Amazon! I haven’t really looked for it at other stores so it’s probably available at a bunch more grocery stores as well.",
+   "original": "* I find the No Sugar Added Apple Pie Filling at either HEB, Wal Mart or you can order it on Amazon! I haven’t really looked for it at other stores so it’s probably available at a bunch more grocery stores as well."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "preheat"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 192.0,
+   "fat_g": 1.5,
+   "carbs_g": 32.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/3-minute-air-fryer-protein-apple-crumble/",
+  "exact_page": true
+ },
+ "photo": true
+}

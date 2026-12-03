@@ -1,0 +1,63 @@
+{
+ "slug": "breakfast-bacon-egg-cheese-crunch-wrap",
+ "name": "Breakfast Bacon, Egg & Cheese Crunch Wrap",
+ "paprika_uid": "CF9437EC-4D98-47D4-89C0-A222A2723CA0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Large Tortilla of your choice (used a Mission Spinach Garlic Herb Tortilla)",
+   "original": "1 Large Tortilla of your choice (used a Mission Spinach Garlic Herb Tortilla)"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "2 Slices Center Cut Bacon",
+   "original": "2 Slices Center Cut Bacon"
+  },
+  {
+   "line": "21g Light Shredded Cheese",
+   "original": "21g Light Shredded Cheese"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "line",
+   "spray",
+   "cook",
+   "wrap",
+   "brush"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "15",
+   "15",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 473.0,
+   "fat_g": 16.0,
+   "carbs_g": 41.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/breakfast-bacon-egg-cheese-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

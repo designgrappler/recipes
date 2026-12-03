@@ -1,0 +1,147 @@
+{
+ "slug": "shrimp-tostadas",
+ "name": "Shrimp Tostadas",
+ "paprika_uid": "D3777B81-43F8-40D2-8239-960A97ABBDF5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pico"
+  },
+  {
+   "line": "4 Roma Tomatoes",
+   "original": "4 Roma Tomatoes"
+  },
+  {
+   "line": "1 Jalapeno Seeded and Minced",
+   "original": "1 Jalapeno Seeded and Minced"
+  },
+  {
+   "line": "2 Limes Juiced",
+   "original": "2 Limes Juiced"
+  },
+  {
+   "line": "2 Clove Garlic Minced",
+   "original": "2 Clove Garlic Minced"
+  },
+  {
+   "line": "1tsp Kosher Salt",
+   "original": "1tsp Kosher Salt"
+  },
+  {
+   "line": "Pinch of Pepper",
+   "original": "Pinch of Pepper"
+  },
+  {
+   "line": "½ Red Onion Minced",
+   "original": "½ Red Onion Minced"
+  },
+  {
+   "line": "16g Cilantro Minced",
+   "original": "16g Cilantro Minced"
+  },
+  {
+   "heading": "Ingredients for Guac"
+  },
+  {
+   "line": "2 Large Avocados",
+   "original": "2 Large Avocados"
+  },
+  {
+   "line": "¼ Red Onion Minced",
+   "original": "¼ Red Onion Minced"
+  },
+  {
+   "line": "2 Jalapenos Seeded and Minced",
+   "original": "2 Jalapenos Seeded and Minced"
+  },
+  {
+   "line": "8g Cilantro Minced",
+   "original": "8g Cilantro Minced"
+  },
+  {
+   "line": "3g Sea Salt",
+   "original": "3g Sea Salt"
+  },
+  {
+   "line": "½ Lime Juiced",
+   "original": "½ Lime Juiced"
+  },
+  {
+   "heading": "Marinated Shrimp"
+  },
+  {
+   "line": "25 Large Shimp Deveined, Tails Off",
+   "original": "25 Large Shimp Deveined, Tails Off"
+  },
+  {
+   "line": "10g Olive Oil",
+   "original": "10g Olive Oil"
+  },
+  {
+   "line": "2g Salt",
+   "original": "2g Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "2g Black Pepper",
+   "original": "2g Black Pepper"
+  },
+  {
+   "line": "2g Chili Powder",
+   "original": "2g Chili Powder"
+  },
+  {
+   "line": "2g Onion Powder",
+   "original": "2g Onion Powder"
+  },
+  {
+   "line": "2g Oregano",
+   "original": "2g Oregano"
+  },
+  {
+   "heading": "Rest of Ingredients"
+  },
+  {
+   "line": "5 Corn Tortillas",
+   "original": "5 Corn Tortillas"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "marinate",
+   "dice",
+   "mix",
+   "preheat",
+   "cook",
+   "top"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "3",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 204.0,
+   "fat_g": 10.0,
+   "carbs_g": 15.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/shrimp-tostadas/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,56 @@
+{
+ "slug": "chocolate-peanut-butter-protein-crunch-wrap",
+ "name": "Chocolate Peanut Butter Protein Crunch Wrap",
+ "paprika_uid": "8A611E66-8D2C-4804-84E5-4808E692D120",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Crunch Wraps"
+  },
+  {
+   "line": "4 Medium Tortillas",
+   "original": "4 Medium Tortillas"
+  },
+  {
+   "line": "240g Oreo Protein Icing",
+   "original": "240g Oreo Protein Icing"
+  },
+  {
+   "line": "40g Creamy Peanut Butter",
+   "original": "40g Creamy Peanut Butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fold",
+   "air fry",
+   "cool",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4",
+   "30-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 253.0,
+   "fat_g": 9.0,
+   "carbs_g": 27.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-peanut-butter-protein-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

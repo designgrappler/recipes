@@ -1,0 +1,67 @@
+{
+ "slug": "49-cal-protein-angel-food-cakes",
+ "name": "49 Cal Protein Angel Food Cakes",
+ "paprika_uid": "2B398B42-73E8-40B7-A917-8018ECD7C857",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Cakes",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 3 cakes"
+  },
+  {
+   "line": "6 Egg Whites from Large Eggs (about 210g)",
+   "original": "6 Egg Whites from Large Eggs (about 210g)"
+  },
+  {
+   "line": "15g Flex Brands Vanilla Whey Protein",
+   "original": "15g Flex Brands Vanilla Whey Protein"
+  },
+  {
+   "line": "5g Cream of Tartar Powder",
+   "original": "5g Cream of Tartar Powder"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "Splash of Vanilla Extract",
+   "original": "Splash of Vanilla Extract"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "fold",
+   "rest",
+   "grease",
+   "top",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "1-2",
+   "20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 49.0,
+   "fat_g": 0.33,
+   "carbs_g": 0.5,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/49-cal-protein-angel-food-cakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,136 @@
+{
+ "slug": "384-cal-asian-crunch-salad",
+ "name": "384 Cal Asian Crunch Salad",
+ "paprika_uid": "645D173E-5E92-4AAC-900C-DD2A43DD6ABF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Salad"
+  },
+  {
+   "line": "200g Romaine",
+   "original": "200g Romaine"
+  },
+  {
+   "line": "150g Green Cabbage",
+   "original": "150g Green Cabbage"
+  },
+  {
+   "line": "150g Purple Cabbage",
+   "original": "150g Purple Cabbage"
+  },
+  {
+   "line": "100g Red Pepper",
+   "original": "100g Red Pepper"
+  },
+  {
+   "line": "75g Carrots",
+   "original": "75g Carrots"
+  },
+  {
+   "line": "50g Sugar Snap Peas",
+   "original": "50g Sugar Snap Peas"
+  },
+  {
+   "line": "20g Green Onion",
+   "original": "20g Green Onion"
+  },
+  {
+   "line": "28g Wonton Chips",
+   "original": "28g Wonton Chips"
+  },
+  {
+   "line": "Big Pinch Chopped Cilantro",
+   "original": "Big Pinch Chopped Cilantro"
+  },
+  {
+   "line": "Sesame Seeds",
+   "original": "Sesame Seeds"
+  },
+  {
+   "line": "*All veggies for salad thinly sliced.",
+   "original": "*All veggies for salad thinly sliced."
+  },
+  {
+   "heading": "Ingredients for Low Cal Sesame Vinaigrette"
+  },
+  {
+   "line": "24g Reduced Sodium Soy Sauce",
+   "original": "24g Reduced Sodium Soy Sauce"
+  },
+  {
+   "line": "24g Rice Vinegar",
+   "original": "24g Rice Vinegar"
+  },
+  {
+   "line": "24g Honey",
+   "original": "24g Honey"
+  },
+  {
+   "line": "8g Sesame Oil",
+   "original": "8g Sesame Oil"
+  },
+  {
+   "line": "8g Sriracha",
+   "original": "8g Sriracha"
+  },
+  {
+   "line": "Juice from ½ Lime",
+   "original": "Juice from ½ Lime"
+  },
+  {
+   "line": "1 Clove Minced Garlic",
+   "original": "1 Clove Minced Garlic"
+  },
+  {
+   "line": "4g Minced Ginger",
+   "original": "4g Minced Ginger"
+  },
+  {
+   "line": "4g Sesame Seeds",
+   "original": "4g Sesame Seeds"
+  },
+  {
+   "heading": "Teriyaki Chicken"
+  },
+  {
+   "line": "567 g Chicken Breast (20 oz)",
+   "original": "20oz Chicken Breast"
+  },
+  {
+   "line": "60g Sugar Free Teriyaki Sauce (used Seal Sama brand)",
+   "original": "60g Sugar Free Teriyaki Sauce (used Seal Sama brand)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "brush",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 384.0,
+   "fat_g": 8.0,
+   "carbs_g": 29.0,
+   "protein_g": 49.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/384-cal-asian-crunch-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

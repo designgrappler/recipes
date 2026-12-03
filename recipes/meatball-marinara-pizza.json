@@ -1,0 +1,89 @@
+{
+ "slug": "meatball-marinara-pizza",
+ "name": "Meatball Marinara Pizza",
+ "paprika_uid": "4B5AD725-B55D-47E1-847F-35562C88DDE3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crust"
+  },
+  {
+   "line": "90g All Purpose Flour",
+   "original": "90g All Purpose Flour"
+  },
+  {
+   "line": "16g Coconut Flour",
+   "original": "16g Coconut Flour"
+  },
+  {
+   "line": "4g Garlic Powder",
+   "original": "4g Garlic Powder"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "200g Plain Nonfat Greek Yogurt",
+   "original": "200g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "120g Pizza Sauce of choice",
+   "original": "120g Pizza Sauce of choice"
+  },
+  {
+   "line": "56g Light Shredded Mozzarella",
+   "original": "56g Light Shredded Mozzarella"
+  },
+  {
+   "line": "113 g 96/4 Lean Ground Beef (4 oz)",
+   "original": "4oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "Basil",
+   "original": "Basil"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spread",
+   "brush",
+   "cook",
+   "preheat",
+   "cook"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "8",
+   "2-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 106.0,
+   "fat_g": 2.0,
+   "carbs_g": 12.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/meatball-marinara-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

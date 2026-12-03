@@ -1,0 +1,94 @@
+{
+ "slug": "445-cal-sticky-honey-sriracha-chicken-ramen-stir-fry",
+ "name": "445 Cal Sticky Honey Sriracha Chicken Ramen Stir Fry",
+ "paprika_uid": "FBAD3845-CA52-4C6A-927E-D9332E6E36F3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Sticky Honey Sriracha Sauce"
+  },
+  {
+   "line": "50g Sriracha",
+   "original": "50g Sriracha"
+  },
+  {
+   "line": "50g Honey",
+   "original": "50g Honey"
+  },
+  {
+   "line": "28g Soy Sauce",
+   "original": "28g Soy Sauce"
+  },
+  {
+   "line": "14g Rice Vinegar",
+   "original": "14g Rice Vinegar"
+  },
+  {
+   "line": "7g Sesame Oil",
+   "original": "7g Sesame Oil"
+  },
+  {
+   "line": "7g Corn Starch",
+   "original": "7g Corn Starch"
+  },
+  {
+   "heading": "Rest of Ingredients"
+  },
+  {
+   "line": "680 g Chicken Breast (1.5 lb)",
+   "original": "1.5lb Chicken Breast"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "180g Frozen Stir Fry Veggies",
+   "original": "180g Frozen Stir Fry Veggies"
+  },
+  {
+   "line": "30g Green Onion",
+   "original": "30g Green Onion"
+  },
+  {
+   "line": "2 Blocks Ramen",
+   "original": "2 Blocks Ramen"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "combine",
+   "heat",
+   "steam",
+   "mix",
+   "prep"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 445.0,
+   "fat_g": 13.0,
+   "carbs_g": 42.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/445-cal-sticky-honey-sriracha-chicken-ramen-stir-fry/",
+  "exact_page": true
+ },
+ "photo": true
+}

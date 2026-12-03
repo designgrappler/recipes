@@ -1,0 +1,112 @@
+{
+ "slug": "760-cal-12-chocolate-chip-cookie-dough-protein-dessert-pizza",
+ "name": "760 Cal 12” Chocolate Chip Cookie Dough Protein Dessert Pizza",
+ "paprika_uid": "015B0A81-F5B5-42B7-B976-93022DECED77",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "1 Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 12” Protein Dessert Crust"
+  },
+  {
+   "line": "40g Self Rising Flour",
+   "original": "40g Self Rising Flour"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Cookie Dough Frosting"
+  },
+  {
+   "line": "45g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "45g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "22g PB Party Protein Cookie Butter Powder",
+   "original": "22g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "20g Mini Chocolate Chips",
+   "original": "20g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Ingredients for Protein Icing (only used a little bit of it)"
+  },
+  {
+   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "Cold Water to consistency",
+   "original": "Cold Water to consistency"
+  },
+  {
+   "heading": "Additional Toppings"
+  },
+  {
+   "line": "Crushed Chips Ahoy Cookies (not in macros)",
+   "original": "Crushed Chips Ahoy Cookies (not in macros)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spread",
+   "cool",
+   "mix",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 760.0,
+   "fat_g": 12.0,
+   "carbs_g": 69.0,
+   "protein_g": 96.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/760-cal-12-chocolate-chip-cookie-dough-protein-dessert-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "funfetti-protein-donut",
+ "name": "Funfetti Protein Donut",
+ "paprika_uid": "A8D5961B-A546-4B2C-961F-CAA7DE287480",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6 Donuts",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Donuts (makes 6)"
+  },
+  {
+   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Coconut Flour",
+   "original": "15g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "70g Greek Yogurt",
+   "original": "70g Greek Yogurt"
+  },
+  {
+   "line": "70g Unsweetened Apple Sauce",
+   "original": "70g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "2g Vanilla Extract",
+   "original": "2g Vanilla Extract"
+  },
+  {
+   "line": "10g Sprinkles",
+   "original": "10g Sprinkles"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting (enough for 6 donuts)"
+  },
+  {
+   "line": "2 Servings Cookies & Cream Protein Cookie Butter",
+   "original": "2 Servings Cookies & Cream Protein Cookie Butter"
+  },
+  {
+   "line": "60g Plain NonFat Greek Yogurt",
+   "original": "60g Plain NonFat Greek Yogurt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 52.0,
+   "fat_g": 0.0,
+   "carbs_g": 5.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/funfetti-protein-donut/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,160 @@
+{
+ "slug": "brownie-batter-sugar-cookie-splitz-protein-pop-tart-219-cals",
+ "name": "Brownie Batter/Sugar Cookie Splitz Protein Pop Tart! ( 219 Cals )",
+ "paprika_uid": "734F4010-B3C7-4299-9037-0577D5201CF3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Pop Tart",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Pop Tart Base"
+  },
+  {
+   "line": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)",
+   "original": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)"
+  },
+  {
+   "line": "4g Coconut Flour",
+   "original": "4g Coconut Flour"
+  },
+  {
+   "line": "4g Ultra Fine Almond Flour",
+   "original": "4g Ultra Fine Almond Flour"
+  },
+  {
+   "line": "4g All Purpose Flour",
+   "original": "4g All Purpose Flour"
+  },
+  {
+   "line": "4g Powdered PB",
+   "original": "4g Powdered PB"
+  },
+  {
+   "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
+   "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
+  },
+  {
+   "line": "11g Plain Non Fat Greek Yogurt",
+   "original": "11g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "heading": "Ingredient for Sugar Cookie Filling"
+  },
+  {
+   "line": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "2g Powdered PB",
+   "original": "2g Powdered PB"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "3g Sprinkles",
+   "original": "3g Sprinkles"
+  },
+  {
+   "heading": "Ingredients for Brownie Batter Filling"
+  },
+  {
+   "line": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves your 15%)",
+   "original": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves your 15%)"
+  },
+  {
+   "line": "3g Black Cocoa Powder",
+   "original": "3g Black Cocoa Powder"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "heading": "Ingredients for Chocolate Protein Frosting on top"
+  },
+  {
+   "line": "4g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "4g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "2g Black Cocoa Powder",
+   "original": "2g Black Cocoa Powder"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "Ingredients for Sugar Cookie Frosting on top: (honestly will probably not use all of this icing if you drizzle it like I did.)",
+   "original": "Ingredients for Sugar Cookie Frosting on top: (honestly will probably not use all of this icing if you drizzle it like I did.)"
+  },
+  {
+   "line": "5g PEScience Gourmet Vanilla",
+   "original": "5g PEScience Gourmet Vanilla"
+  },
+  {
+   "line": "2g Powdered PB",
+   "original": "2g Powdered PB"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "Few Drops of Natural Blue Food Coloring",
+   "original": "Few Drops of Natural Blue Food Coloring"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "roll",
+   "cool",
+   "mix",
+   "bake",
+   "top",
+   "roll",
+   "cut",
+   "roll"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-15",
+   "8-10",
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 219.0,
+   "fat_g": 7.0,
+   "carbs_g": 17.0,
+   "protein_g": 22.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/brownie-batter-sugar-cookie-splitz/",
+  "exact_page": true
+ },
+ "photo": true
+}

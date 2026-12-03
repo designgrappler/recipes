@@ -1,0 +1,53 @@
+{
+ "slug": "yogurt-granola-strawberries-blueberries",
+ "name": "Yogurt, Granola, Strawberries, Blueberries",
+ "paprika_uid": "074C91C7-CCE4-40FC-990F-F32EAE9632B7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "0.75 cup Plain Greek Yogurt",
+   "original": "0.75 cup Plain Greek Yogurt"
+  },
+  {
+   "line": "1.25 cup of strawberries Organic Strawberries",
+   "original": "1.25 cup of strawberries Organic Strawberries"
+  },
+  {
+   "line": "0.5 tbsp Organic Blue Agave",
+   "original": "0.5 tbsp Organic Blue Agave"
+  },
+  {
+   "line": "0.33 cup Rice & Shine Mix",
+   "original": "0.33 cup Rice & Shine Mix"
+  },
+  {
+   "line": "0.25 cup Ca grown blueberries",
+   "original": "0.25 cup Ca grown blueberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 404.0,
+   "fat_g": 18.0,
+   "carbs_g": 42.0,
+   "protein_g": 23.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Yogurt%2C%20Granola%2C%20Strawberries%2C%20Blueberries",
+  "exact_page": false
+ },
+ "photo": false
+}

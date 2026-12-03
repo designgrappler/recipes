@@ -1,0 +1,131 @@
+{
+ "slug": "pizza-bagel-bites",
+ "name": "Pizza Bagel Bites",
+ "paprika_uid": "A9685A68-EF15-41B2-9964-7117079D93DB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 20.0,
+ "servings_label": "20",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "2-4g Garlic Powder, Dash of Oregano",
+   "original": "2-4g Garlic Powder, Dash of Oregano"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites (can sub 1 whole large egg for the egg whites)",
+   "original": "70g Egg Whites (can sub 1 whole large egg for the egg whites)"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pasta Sauce",
+   "original": "60g Pasta Sauce"
+  },
+  {
+   "line": "28g Light Shredded Mozzarella",
+   "original": "28g Light Shredded Mozzarella"
+  },
+  {
+   "line": "3 1/2 to 4 cups bread flour, plus more for rolling (Chef's Note: Using bread flour will give you a much crisper crust. If you can't find bread flour, you can substitute it with all-purpose flour which will give you a chewier crust.)",
+   "original": "3 1/2 to 4 cups bread flour, plus more for rolling (Chef's Note: Using bread flour will give you a much crisper crust. If you can't find bread flour, you can substitute it with all-purpose flour which will give you a chewier crust.)"
+  },
+  {
+   "line": "1 teaspoon sugar",
+   "original": "1 teaspoon sugar"
+  },
+  {
+   "line": "2 1/4 teaspoons dry yeast",
+   "original": "2 1/4 teaspoons dry yeast"
+  },
+  {
+   "line": "2 teaspoons kosher salt",
+   "original": "2 teaspoons kosher salt"
+  },
+  {
+   "line": "1 1/2 cups water, 110 degrees F",
+   "original": "1 1/2 cups water, 110 degrees F"
+  },
+  {
+   "line": "2 tablespoons olive oil, plus 2 teaspoons",
+   "original": "2 tablespoons olive oil, plus 2 teaspoons"
+  },
+  {
+   "line": "2 cups all-purpose flour",
+   "original": "2 cups all-purpose flour"
+  },
+  {
+   "line": "3/4 cup finely chopped walnuts",
+   "original": "3/4 cup finely chopped walnuts"
+  },
+  {
+   "line": "3/4 cup light brown sugar, lightly packed",
+   "original": "3/4 cup light brown sugar, lightly packed"
+  },
+  {
+   "line": "12 tablespoons cold unsalted butter (1 1/2 sticks), diced",
+   "original": "12 tablespoons cold unsalted butter (1 1/2 sticks), diced"
+  },
+  {
+   "line": "1 egg yolk",
+   "original": "1 egg yolk"
+  },
+  {
+   "line": "907 g firm, ripe Italian prune plums, pitted and quartered lengthwise (2 lb)",
+   "original": "2 pounds firm, ripe Italian prune plums, pitted and quartered lengthwise"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "bake",
+   "combine",
+   "mix",
+   "knead",
+   "grease",
+   "cover",
+   "preheat"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "2-3",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 344.0,
+   "fat_g": 4.0,
+   "carbs_g": 48.0,
+   "protein_g": 29.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pizza-bagel-bites/",
+  "exact_page": true
+ },
+ "photo": true
+}

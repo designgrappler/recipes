@@ -1,0 +1,56 @@
+{
+ "slug": "pb-banana-choco-chip-honey-44-crunch-wrap",
+ "name": "PB + Banana + Choco Chip + Honey 4×4 Crunch Wrap!",
+ "paprika_uid": "88DCA86C-F595-409C-A639-3736CA7FD235",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 1 Crunch Wrap"
+  },
+  {
+   "line": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)",
+   "original": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)"
+  },
+  {
+   "line": "3 Tbsp (48g) My Protein Peanut Butter Recipe",
+   "original": "3 Tbsp (48g) My Protein Peanut Butter Recipe"
+  },
+  {
+   "line": "75g Banana",
+   "original": "75g Banana"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "20g Honey",
+   "original": "20g Honey"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 488.0,
+   "fat_g": 14.0,
+   "carbs_g": 81.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pb-banana-choco-chip-honey-4x4-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

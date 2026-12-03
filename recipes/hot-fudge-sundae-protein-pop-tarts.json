@@ -1,0 +1,127 @@
+{
+ "slug": "hot-fudge-sundae-protein-pop-tarts",
+ "name": "Hot Fudge Sundae Protein Pop Tarts",
+ "paprika_uid": "77B012DD-D391-48F8-8D16-0D55687636F3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 Poptarts",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pop Tart Dough"
+  },
+  {
+   "line": "70g All Purpose Flour",
+   "original": "70g All Purpose Flour"
+  },
+  {
+   "line": "30g Flex Brands Vanilla Whey Protein Powder (“FDL” saves you 15% found on ProteinCookieButter.com)",
+   "original": "30g Flex Brands Vanilla Whey Protein Powder (“FDL” saves you 15% found on ProteinCookieButter.com)"
+  },
+  {
+   "line": "20g Brownie Batter Protein Cookie Butter Powder",
+   "original": "20g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Black Cocoa Powder",
+   "original": "20g Black Cocoa Powder"
+  },
+  {
+   "line": "20g Almond Flour",
+   "original": "20g Almond Flour"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "140g Plain Non Fat Greek Yogurt",
+   "original": "140g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "heading": "Ingredients for Protein Cheesecake Filling & Frosting (will only use half of this recipe for the pop tarts)"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain Non Fat Greek Yogurt",
+   "original": "227g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "60g Whey/Casein Blend Vanilla Protein Powder (I use Flex Brands)",
+   "original": "60g Whey/Casein Blend Vanilla Protein Powder (I use Flex Brands)"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "heading": "Ingredients for Chocolate Icing (will only use half of this recipe for the pop tarts)"
+  },
+  {
+   "line": "30g Flex Brands Vanilla Whey Protein Powder (“FDL” saves you 15% found on ProteinCookieButter.com)",
+   "original": "30g Flex Brands Vanilla Whey Protein Powder (“FDL” saves you 15% found on ProteinCookieButter.com)"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free Vanilla Pudding Mix",
+   "original": "4g Sugar Free/Fat Free Vanilla Pudding Mix"
+  },
+  {
+   "line": "About 100ml Unsweetened Almond Milk (could be a tad bit more or less so just add a little bit at a time till you get the icing consistency)",
+   "original": "About 100ml Unsweetened Almond Milk (could be a tad bit more or less so just add a little bit at a time till you get the icing consistency)"
+  },
+  {
+   "heading": "Additional Toppings"
+  },
+  {
+   "line": "5g Sprinkles per Pop Tart",
+   "original": "5g Sprinkles per Pop Tart"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "freeze",
+   "cool",
+   "cook",
+   "cool",
+   "roll",
+   "pat",
+   "roll",
+   "brush",
+   "cut",
+   "top"
+  ],
+  "oven_temp_f": "365",
+  "times_min": [
+   "15-20",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 194.0,
+   "fat_g": 2.5,
+   "carbs_g": 19.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/hot-fudge-sundae-protein-pop-tarts/",
+  "exact_page": true
+ },
+ "photo": true
+}

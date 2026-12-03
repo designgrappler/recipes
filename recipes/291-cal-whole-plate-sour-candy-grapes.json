@@ -1,0 +1,53 @@
+{
+ "slug": "291-cal-whole-plate-sour-candy-grapes",
+ "name": "291 Cal WHOLE Plate Sour Candy Grapes",
+ "paprika_uid": "A45DD10F-548E-4D6C-993D-C61F06F8E93C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "400g Green Grapes",
+   "original": "400g Green Grapes"
+  },
+  {
+   "line": "Juice from 1 Lime",
+   "original": "Juice from 1 Lime"
+  },
+  {
+   "line": "½ Box Starburst Blue Raspberry Sugar Free Jello Mix",
+   "original": "½ Box Starburst Blue Raspberry Sugar Free Jello Mix"
+  },
+  {
+   "line": "½ Box Starburst Cherry Sugar Free Jello Mix",
+   "original": "½ Box Starburst Cherry Sugar Free Jello Mix"
+  },
+  {
+   "line": "½ Box Starburst Pink Starburst Sugar Free Jello Mix",
+   "original": "½ Box Starburst Pink Starburst Sugar Free Jello Mix"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 291.0,
+   "fat_g": 1.0,
+   "carbs_g": 72.0,
+   "protein_g": 4.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/291-cal-whole-plate-sour-candy-grapes/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "460-cal-meal-prep-roasted-red-pepper-pasta-salad",
+ "name": "460 Cal Meal Prep Roasted Red Pepper Pasta Salad",
+ "paprika_uid": "A96750E3-B70B-4568-8738-9A9A8F6D5B62",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 4 servings)"
+  },
+  {
+   "line": "300g Romaine",
+   "original": "300g Romaine"
+  },
+  {
+   "line": "224g Cavatappi Pasta (weighed raw)",
+   "original": "224g Cavatappi Pasta (weighed raw)"
+  },
+  {
+   "line": "454 g Chicken Breast (weighed raw) (1 lb)",
+   "original": "1 lb Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "150g Yellow Bell Pepper",
+   "original": "150g Yellow Bell Pepper"
+  },
+  {
+   "line": "150g Orange Bell Pepper",
+   "original": "150g Orange Bell Pepper"
+  },
+  {
+   "line": "150g Grape Tomatoes",
+   "original": "150g Grape Tomatoes"
+  },
+  {
+   "line": "Roasted Red Pepper Sauce (recipe below)",
+   "original": "Roasted Red Pepper Sauce (recipe below)"
+  },
+  {
+   "heading": "Ingredients for Roasted Red Pepper Sauce"
+  },
+  {
+   "line": "2 Roasted Red Bell Peppers",
+   "original": "2 Roasted Red Bell Peppers"
+  },
+  {
+   "line": "120g Fat Free Feta",
+   "original": "120g Fat Free Feta"
+  },
+  {
+   "line": "120g 2% Cottage Cheese",
+   "original": "120g 2% Cottage Cheese"
+  },
+  {
+   "line": "4 Cloves Minced Garlic",
+   "original": "4 Cloves Minced Garlic"
+  },
+  {
+   "line": "15g Honey",
+   "original": "15g Honey"
+  },
+  {
+   "line": "8g Nutritional Yeast",
+   "original": "8g Nutritional Yeast"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Red Pepper Flakes",
+   "original": "Red Pepper Flakes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roast",
+   "air fry",
+   "spray",
+   "cool",
+   "blend",
+   "toss",
+   "prep"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 477,
+   "fat_g": 5.2,
+   "carbs_g": 60.9,
+   "protein_g": 44.5
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). A few lines could not be matched and were left out of the total."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/460-cal-meal-prep-roasted-red-pepper-pasta-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

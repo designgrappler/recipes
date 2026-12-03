@@ -1,0 +1,90 @@
+{
+ "slug": "chocolate-chip-cookies",
+ "name": "Chocolate Chip Cookies",
+ "paprika_uid": "A7031684-0C33-4320-960E-39C8A1A823C5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Cookies"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "12g Powdered PB",
+   "original": "12g Powdered PB"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "2g Maple Extract",
+   "original": "2g Maple Extract"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Soda",
+   "original": "4g Baking Soda"
+  },
+  {
+   "line": "40g Egg Whites",
+   "original": "40g Egg Whites"
+  },
+  {
+   "line": "40g Plain Nonfat Greek Yogurt",
+   "original": "40g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "40g Unsweetened Apple Sauce",
+   "original": "40g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "cook",
+   "freeze",
+   "mix",
+   "line",
+   "shape",
+   "dip",
+   "cook"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5-7",
+   "4-6",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 61.0,
+   "fat_g": 1.0,
+   "carbs_g": 5.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookies/",
+  "exact_page": true
+ },
+ "photo": true
+}

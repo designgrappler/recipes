@@ -1,0 +1,88 @@
+{
+ "slug": "air-fryer-chocolate-krispy-kreme-donuts",
+ "name": "Air Fryer Chocolate Krispy Kreme Donuts",
+ "paprika_uid": "9B68625A-E338-429B-8147-A3BB3126F1F0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "220g of All Purpose Flour",
+   "original": "220g of All Purpose Flour"
+  },
+  {
+   "line": "60g Unsweetened Baking Cocoa",
+   "original": "60g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "40g Sugar",
+   "original": "40g Sugar"
+  },
+  {
+   "line": "2g Salt",
+   "original": "2g Salt"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "120g Warm Whole Milk",
+   "original": "120g Warm Whole Milk"
+  },
+  {
+   "line": "40g Melted Butter",
+   "original": "40g Melted Butter"
+  },
+  {
+   "line": "7g Instant Dry Yeast (1 packet)",
+   "original": "7g Instant Dry Yeast (1 packet)"
+  },
+  {
+   "line": "120g Powdered Sugar",
+   "original": "120g Powdered Sugar"
+  },
+  {
+   "line": "20g Unsweetened Vanilla Almond Milk",
+   "original": "20g Unsweetened Vanilla Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "knead",
+   "spray",
+   "knead",
+   "roll",
+   "cut",
+   "cover",
+   "roll",
+   "preheat",
+   "spray"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "6-8",
+   "6-8",
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 160.5,
+   "fat_g": 3.5,
+   "carbs_g": 28.5,
+   "protein_g": 3.25
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-chocolate-krispy-kreme-donuts/",
+  "exact_page": true
+ },
+ "photo": true
+}

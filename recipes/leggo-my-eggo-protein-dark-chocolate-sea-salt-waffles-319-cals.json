@@ -1,0 +1,104 @@
+{
+ "slug": "leggo-my-eggo-protein-dark-chocolate-sea-salt-waffles-319-cals",
+ "name": "Leggo My Eggo Protein Dark Chocolate Sea Salt Waffles (319 Cals)",
+ "paprika_uid": "5FA46CA4-0252-412E-AF4D-0CBA9B92DEBC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)",
+   "original": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your Choice",
+   "original": "4g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Protein Dark Chocolate Icing"
+  },
+  {
+   "line": "8g PEScience Gourmet Vanilla Select Protein",
+   "original": "8g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "5g Black Cocoa Powder",
+   "original": "5g Black Cocoa Powder"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Non Fat Greek Yogurt",
+   "original": "20g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "10-20ml Cold Water",
+   "original": "10-20ml Cold Water"
+  },
+  {
+   "heading": "Other Toppings"
+  },
+  {
+   "line": "Sea Salt Flakes",
+   "original": "Sea Salt Flakes"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "line": "8g Crushed Almonds",
+   "original": "8g Crushed Almonds"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "prep",
+   "toast",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 319.0,
+   "fat_g": 3.0,
+   "carbs_g": 39.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/leggo-my-eggo-protein-dark-chocolate-sea-salt-waffles-319-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

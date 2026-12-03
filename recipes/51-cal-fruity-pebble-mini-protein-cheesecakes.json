@@ -1,0 +1,71 @@
+{
+ "slug": "51-cal-fruity-pebble-mini-protein-cheesecakes",
+ "name": "51 Cal Fruity Pebble Mini Protein Cheesecakes",
+ "paprika_uid": "74ABE99F-A322-4DA4-A66E-23292CD488C0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 13.0,
+ "servings_label": "13",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "240g 2% Cottage Cheese",
+   "original": "240g 2% Cottage Cheese"
+  },
+  {
+   "line": "240g Plain Non Fat Greek Yogurt",
+   "original": "240g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "50g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "50g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "12g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "12g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "8g Zero Cal Sweetener",
+   "original": "8g Zero Cal Sweetener"
+  },
+  {
+   "line": "42g Crushed Fruity Pebbles",
+   "original": "42g Crushed Fruity Pebbles"
+  },
+  {
+   "line": "Fat Free Whipped Cream",
+   "original": "Fat Free Whipped Cream"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "15-17",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 51.0,
+   "fat_g": 0.5,
+   "carbs_g": 4.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/51-cal-fruity-pebble-mini-protein-cheesecakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

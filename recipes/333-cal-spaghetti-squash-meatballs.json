@@ -1,0 +1,91 @@
+{
+ "slug": "333-cal-spaghetti-squash-meatballs",
+ "name": "333 Cal Spaghetti Squash & Meatballs",
+ "paprika_uid": "5BD64320-3F5C-4BF3-BF48-83D0E257CC7A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Plates",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Spaghetti Squash"
+  },
+  {
+   "line": "1 Medium Spaghetti Squash",
+   "original": "1 Medium Spaghetti Squash"
+  },
+  {
+   "line": "Salt, Garlic Powder",
+   "original": "Salt, Garlic Powder"
+  },
+  {
+   "heading": "Ingredients for Meatballs (makes 12)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+   "original": "16oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "25g Yellow Mustard",
+   "original": "25g Yellow Mustard"
+  },
+  {
+   "line": "15g Parmesan",
+   "original": "15g Parmesan"
+  },
+  {
+   "line": "8g Parsley",
+   "original": "8g Parsley"
+  },
+  {
+   "line": "2g Basil",
+   "original": "2g Basil"
+  },
+  {
+   "line": "3 Cloves Minced Garlic",
+   "original": "3 Cloves Minced Garlic"
+  },
+  {
+   "line": "Sea Salt, Black Pepper, Oregano",
+   "original": "Sea Salt, Black Pepper, Oregano"
+  },
+  {
+   "line": "120g Marinara",
+   "original": "120g Marinara"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cut",
+   "slice",
+   "fill",
+   "cook",
+   "mix",
+   "preheat",
+   "brown"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "25",
+   "12-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 333.0,
+   "fat_g": 11.0,
+   "carbs_g": 23.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/333-cal-spaghetti-squash-meatballs/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "pumpkin-spice-protein-frappuccino",
+ "name": "Pumpkin Spice Protein Frappuccino",
+ "paprika_uid": "83C018F9-D808-4781-A33B-AF8B565BAB0E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Frappe"
+  },
+  {
+   "line": "20g Flex Vanilla Whey Blend Protein",
+   "original": "20g Flex Vanilla Whey Blend Protein"
+  },
+  {
+   "line": "12g Pumpkin Spice Protein Cookie Butter Powder",
+   "original": "12g Pumpkin Spice Protein Cookie Butter Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Dash of Pumpkin Spice (can add more if you want)",
+   "original": "Dash of Pumpkin Spice (can add more if you want)"
+  },
+  {
+   "line": "1 Cup Unsweetened Vanilla Almond Milk",
+   "original": "1 Cup Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "½ Cup Coffee of your choice (make sure it’s cold!)",
+   "original": "½ Cup Coffee of your choice (make sure it’s cold!)"
+  },
+  {
+   "line": "50g Pumpkin Puree",
+   "original": "50g Pumpkin Puree"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 136.0,
+   "fat_g": 4.0,
+   "carbs_g": 6.0,
+   "protein_g": 17.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pumpkin-spice-protein-frappuccino/",
+  "exact_page": true
+ },
+ "photo": true
+}

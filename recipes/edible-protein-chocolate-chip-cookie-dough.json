@@ -1,0 +1,79 @@
+{
+ "slug": "edible-protein-chocolate-chip-cookie-dough",
+ "name": "Edible Protein Chocolate Chip Cookie Dough",
+ "paprika_uid": "1154CF76-339F-4BEE-BF97-FD34D4C08422",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Whole Jar"
+  },
+  {
+   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "20g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "15g Heat Treated All Purpose Flour",
+   "original": "15g Heat Treated All Purpose Flour"
+  },
+  {
+   "line": "10g Almond Flour",
+   "original": "10g Almond Flour"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "100ml Unsweetened Almond Milk",
+   "original": "100ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cool",
+   "heat",
+   "cool",
+   "bake"
+  ],
+  "oven_temp_f": "160",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 421.0,
+   "fat_g": 13.0,
+   "carbs_g": 34.0,
+   "protein_g": 42.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/no-bake-cookie-dough/",
+  "exact_page": true
+ },
+ "photo": true
+}

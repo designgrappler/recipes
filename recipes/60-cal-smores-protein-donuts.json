@@ -1,0 +1,110 @@
+{
+ "slug": "60-cal-smores-protein-donuts",
+ "name": "60 Cal S’Mores Protein Donuts",
+ "paprika_uid": "077A99E9-7A12-47B1-89BF-FD3E0CF0D624",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "8",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 8 Donuts)"
+  },
+  {
+   "line": "25g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "25g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "25g Self Rising Flour",
+   "original": "25g Self Rising Flour"
+  },
+  {
+   "line": "12g PB Party Protein Cookie Butter Powder",
+   "original": "12g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "135g Egg Whites",
+   "original": "135g Egg Whites"
+  },
+  {
+   "line": "135g Plain Non Fat Greek Yogurt",
+   "original": "135g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "50g Unsweetened Apple Sauce",
+   "original": "50g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredients for Chocolate Frosting"
+  },
+  {
+   "line": "15g Chocolate Whey/Casein Blend Protein Powder",
+   "original": "15g Chocolate Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Unsweetened Baking Cocoa (I used Special Dark version)",
+   "original": "8g Unsweetened Baking Cocoa (I used Special Dark version)"
+  },
+  {
+   "line": "4g Chocolate SF/FF Pudding Mix",
+   "original": "4g Chocolate SF/FF Pudding Mix"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "Baby Pinch of Sea Salt",
+   "original": "Baby Pinch of Sea Salt"
+  },
+  {
+   "heading": "Rest of Toppings"
+  },
+  {
+   "line": "Crushed Graham Crackers",
+   "original": "Crushed Graham Crackers"
+  },
+  {
+   "line": "Mini Marshmallow Bits",
+   "original": "Mini Marshmallow Bits"
+  },
+  {
+   "line": "Mini Chocolate Chips",
+   "original": "Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "bake"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 60.0,
+   "fat_g": 0.5,
+   "carbs_g": 6.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/60-cal-smores-protein-donuts/",
+  "exact_page": true
+ },
+ "photo": true
+}

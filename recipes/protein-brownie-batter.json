@@ -1,0 +1,71 @@
+{
+ "slug": "protein-brownie-batter",
+ "name": "Protein Brownie Batter",
+ "paprika_uid": "67077C23-E229-46D9-978B-6169FD419B08",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Whole Jar"
+  },
+  {
+   "line": "30g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Brownie Batter Protein Cookie Butter Powder",
+   "original": "20g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Black Cocoa Powder (Can sub with Unsweetened Cocoa Powder)",
+   "original": "20g Black Cocoa Powder (Can sub with Unsweetened Cocoa Powder)"
+  },
+  {
+   "line": "5g Heat Treated All Purpose Flour",
+   "original": "5g Heat Treated All Purpose Flour"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "135ml Unsweetened Almond Milk",
+   "original": "135ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "melt",
+   "cool"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 49.0,
+   "fat_g": 1.5,
+   "carbs_g": 4.0,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-brownie-batter/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "juicy-air-fryer-chicken-breast",
+ "name": "Juicy Air Fryer Chicken Breast",
+ "paprika_uid": "04087946-0F6E-40EE-8DA8-AAA4F3D8F2AA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 10.0,
+ "servings_label": "10",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 10oz Chicken Breasts"
+  },
+  {
+   "line": "4 10oz Chicken Breasts",
+   "original": "4 10oz Chicken Breasts"
+  },
+  {
+   "line": "Your Seasonings of Choice. I used a Fajita Seasoning Mix",
+   "original": "Your Seasonings of Choice. I used a Fajita Seasoning Mix"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "season",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 120.0,
+   "fat_g": 2.0,
+   "carbs_g": 0.0,
+   "protein_g": 26.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/juicy-air-fryer-chicken-breast/",
+  "exact_page": true
+ },
+ "photo": true
+}

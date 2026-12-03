@@ -1,0 +1,114 @@
+{
+ "slug": "97-cal-nashville-style-hot-honey-chicken-tenders",
+ "name": "97 Cal Nashville Style Hot Honey Chicken Tenders",
+ "paprika_uid": "00B4CB3E-27D9-484A-BE82-73ED32F88D2F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "794 g Chicken Tenders (1.75 lbs)",
+   "original": "1.75lbs Chicken Tenders"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "42g Franks Red Hot Buffalo Sauce",
+   "original": "42g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "60g Panko",
+   "original": "60g Panko"
+  },
+  {
+   "heading": "Nashville Style Hot Spice Mix"
+  },
+  {
+   "line": "10g Cayenne Pepper (Cut down on the cayenne to moderate how spicy this is!)",
+   "original": "10g Cayenne Pepper (Cut down on the cayenne to moderate how spicy this is!)"
+  },
+  {
+   "line": "6g Paprika",
+   "original": "6g Paprika"
+  },
+  {
+   "line": "6g Black Pepper",
+   "original": "6g Black Pepper"
+  },
+  {
+   "line": "4g Sea Salt",
+   "original": "4g Sea Salt"
+  },
+  {
+   "line": "3g Garlic Powder",
+   "original": "3g Garlic Powder"
+  },
+  {
+   "line": "8g Brown Sugar",
+   "original": "8g Brown Sugar"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "20g Honey",
+   "original": "20g Honey"
+  },
+  {
+   "line": "12 Bread & Butter Pickles",
+   "original": "12 Bread & Butter Pickles"
+  },
+  {
+   "heading": "Buffalo Ranch Dipping Sauce"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "28g Franks Red Hot Buffalo Sauce",
+   "original": "28g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "8g Ranch Seasoning",
+   "original": "8g Ranch Seasoning"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "coat",
+   "fill",
+   "mix",
+   "coat",
+   "air fry",
+   "cook",
+   "drizzle"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 97.0,
+   "fat_g": 1.0,
+   "carbs_g": 6.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/97-cal-nashville-style-hot-honey-chicken-tenders/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "oreo-cheesecake-protein-crepes",
+ "name": "Oreo Cheesecake Protein Crepes",
+ "paprika_uid": "4ED0E282-95DD-406B-9EB5-C3083DD1329E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Crepes (makes 4 crepes)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Black Cocoa Powder",
+   "original": "15g Black Cocoa Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your Choice",
+   "original": "5g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "45g Plain Nonfat Greek Yogurt",
+   "original": "45g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "45g Unsweetened Apple Sauce",
+   "original": "45g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredient for Protein Filling/Icing"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your Choice",
+   "original": "4g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "80g Plain Nonfat Greek Yogurt",
+   "original": "80g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "heading": "Ingredients for Toppings"
+  },
+  {
+   "line": "2 Crushed Reduced Fat Oreos",
+   "original": "2 Crushed Reduced Fat Oreos"
+  },
+  {
+   "line": "10g Fat Free Whipped Cream",
+   "original": "10g Fat Free Whipped Cream"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "preheat",
+   "cook",
+   "fold",
+   "fill",
+   "prep",
+   "fill",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 146.0,
+   "fat_g": 2.0,
+   "carbs_g": 12.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-crepes/",
+  "exact_page": true
+ },
+ "photo": true
+}

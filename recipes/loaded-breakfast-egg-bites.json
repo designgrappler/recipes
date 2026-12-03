@@ -1,0 +1,94 @@
+{
+ "slug": "loaded-breakfast-egg-bites",
+ "name": "Loaded Breakfast Egg Bites",
+ "paprika_uid": "2865BD82-F00E-4C1C-A2C3-28193BE27470",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 servings (serving size: 1 egg bite)",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Egg Mixture"
+  },
+  {
+   "line": "376g Egg Beaters",
+   "original": "376g Egg Beaters"
+  },
+  {
+   "line": "220g 2% Cottage Cheese",
+   "original": "220g 2% Cottage Cheese"
+  },
+  {
+   "line": "12g Nutritional Yeast",
+   "original": "12g Nutritional Yeast"
+  },
+  {
+   "line": "1 tsp Sea Salt",
+   "original": "1 tsp Sea Salt"
+  },
+  {
+   "line": "1 tsp Garlic Powder",
+   "original": "1 tsp Garlic Powder"
+  },
+  {
+   "line": "1 tsp Onion Powder",
+   "original": "1 tsp Onion Powder"
+  },
+  {
+   "line": "½ tsp Black Pepper",
+   "original": "½ tsp Black Pepper"
+  },
+  {
+   "heading": "Fillings"
+  },
+  {
+   "line": "84g 2% Cheddar Cheese",
+   "original": "84g 2% Cheddar Cheese"
+  },
+  {
+   "line": "120g Broccoli",
+   "original": "120g Broccoli"
+  },
+  {
+   "line": "10 Slices Canadian Bacon",
+   "original": "10 Slices Canadian Bacon"
+  },
+  {
+   "line": "36g Green Onion",
+   "original": "36g Green Onion"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "chop",
+   "cut",
+   "blend",
+   "pour",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "375",
+  "times_min": [
+   "23",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 93.0,
+   "fat_g": 2.8,
+   "carbs_g": 4.4,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Loaded%20Breakfast%20Egg%20Bites",
+  "exact_page": false
+ },
+ "photo": true
+}

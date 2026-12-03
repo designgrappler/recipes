@@ -1,0 +1,92 @@
+{
+ "slug": "red-velvet-protein-cookie-skillet-bars",
+ "name": "Red Velvet Protein Cookie Skillet Bars",
+ "paprika_uid": "0A8795D7-E483-466E-8EFC-1CF72AF91565",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 1 Skillet"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Red Velvet Protein Cookie Butter Powder",
+   "original": "20g Red Velvet Protein Cookie Butter Powder"
+  },
+  {
+   "line": "15g All Purpose Flour",
+   "original": "15g All Purpose Flour"
+  },
+  {
+   "line": "10g Almond Flour",
+   "original": "10g Almond Flour"
+  },
+  {
+   "line": "5g Unsweetened Baking Cocoa",
+   "original": "5g Unsweetened Baking Cocoa"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3g Baking Soda",
+   "original": "3g Baking Soda"
+  },
+  {
+   "line": "50g Plain Non Fat Greek Yogurt",
+   "original": "50g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "30 Drops Red Food Coloring",
+   "original": "30 Drops Red Food Coloring"
+  },
+  {
+   "line": "15g Mini White Chocolate Chips",
+   "original": "15g Mini White Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "spread",
+   "cool",
+   "slice"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "20",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 504.0,
+   "fat_g": 17.0,
+   "carbs_g": 40.0,
+   "protein_g": 49.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/red-velvet-protein-cookie-skillet-bars/",
+  "exact_page": true
+ },
+ "photo": true
+}

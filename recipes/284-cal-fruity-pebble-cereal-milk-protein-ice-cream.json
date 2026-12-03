@@ -1,0 +1,86 @@
+{
+ "slug": "284-cal-fruity-pebble-cereal-milk-protein-ice-cream",
+ "name": "284 Cal Fruity Pebble Cereal Milk Protein Ice Cream",
+ "paprika_uid": "6B733C97-EA33-4C9C-8947-C1F1AD439E72",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "240g Fairlife Fat Free Milk",
+   "original": "240g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "240g Unsweetened Vanilla Almond Milk",
+   "original": "240g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "56g Fruity Pebbles (not all in macros. See below)",
+   "original": "56g Fruity Pebbles (not all in macros. See below)"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "75g More Fairlife Fat Free Milk",
+   "original": "75g More Fairlife Fat Free Milk"
+  },
+  {
+   "line": "75g More Unsweetened Vanilla Almond Milk",
+   "original": "75g More Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "21g More Fruity Pebbles for Mix-Ins",
+   "original": "21g More Fruity Pebbles for Mix-Ins"
+  },
+  {
+   "line": "*Since there will be caloires added from the fruity pebbles to the cereal milk, I equated to about 10g of Fruity Pebbles into the macros. Most def could be more but about 1/4th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!",
+   "original": "*Since there will be caloires added from the fruity pebbles to the cereal milk, I equated to about 10g of Fruity Pebbles into the macros. Most def could be more but about 1/4th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!"
+  },
+  {
+   "line": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. The same amount of milk in total was used for the macros so no need to add the extra 75g of each milk to the macros.",
+   "original": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. The same amount of milk in total was used for the macros so no need to add the extra 75g of each milk to the macros."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 284.0,
+   "fat_g": 4.0,
+   "carbs_g": 26.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/284-cal-fruity-pebble-cereal-milk-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

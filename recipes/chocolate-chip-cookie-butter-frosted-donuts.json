@@ -1,0 +1,85 @@
+{
+ "slug": "chocolate-chip-cookie-butter-frosted-donuts",
+ "name": "Chocolate Chip Cookie Butter Frosted Donuts",
+ "paprika_uid": "920EF027-CEA0-4489-A53D-4784DF19A569",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Donuts"
+  },
+  {
+   "line": "64g Golden Cookie Sandwich Protein Cookie Butter Powder",
+   "original": "64g Golden Cookie Sandwich Protein Cookie Butter Powder"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "70g Greek Yogurt",
+   "original": "70g Greek Yogurt"
+  },
+  {
+   "line": "70g Unsweetened Apple Sauce",
+   "original": "70g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Ingredients for Frosting"
+  },
+  {
+   "line": "32g Golden Cookie Sandwich Protein Cookie Butter Powder",
+   "original": "32g Golden Cookie Sandwich Protein Cookie Butter Powder"
+  },
+  {
+   "line": "45-50ml Cold Water",
+   "original": "45-50ml Cold Water"
+  },
+  {
+   "heading": "Ingredients for Toppings"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 85.5,
+   "fat_g": 1.5,
+   "carbs_g": 7.5,
+   "protein_g": 10.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-frosted-donuts-85-8-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

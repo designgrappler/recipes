@@ -1,0 +1,90 @@
+{
+ "slug": "360-cal-white-chocolate-raspberry-xl-protein-breakfast-cookie",
+ "name": "360 Cal White Chocolate Raspberry XL Protein Breakfast Cookie",
+ "paprika_uid": "24F1C31A-2F89-4D75-8CAE-F35AD6741086",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (make 3 XL Cookies)"
+  },
+  {
+   "line": "140g Banana",
+   "original": "140g Banana"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "80g Oats",
+   "original": "80g Oats"
+  },
+  {
+   "line": "40g Vanilla Vegan Protein Powder",
+   "original": "40g Vanilla Vegan Protein Powder"
+  },
+  {
+   "line": "20g PB Party Protein Cookie Butter Powder",
+   "original": "20g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "6g Zero Cal Sweetener",
+   "original": "6g Zero Cal Sweetener"
+  },
+  {
+   "line": "4g Baking Soda",
+   "original": "4g Baking Soda"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "45g Mini White Chocolate Chips",
+   "original": "45g Mini White Chocolate Chips"
+  },
+  {
+   "line": "100g Raspberries",
+   "original": "100g Raspberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "cook",
+   "air fry",
+   "cool",
+   "blend",
+   "cook",
+   "blend"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "5-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 360.0,
+   "fat_g": 8.0,
+   "carbs_g": 45.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/360-cal-white-chocolate-raspberry-xl-protein-breakfast-cookie/",
+  "exact_page": true
+ },
+ "photo": true
+}

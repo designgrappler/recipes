@@ -1,0 +1,71 @@
+{
+ "slug": "5-calorie-triple-berry-jam",
+ "name": "5 Calorie Triple Berry Jam",
+ "paprika_uid": "660F624B-2154-415B-9DB8-3F6AA2EC8B7B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Low Carb Jam"
+  },
+  {
+   "line": "170 g Fresh Strawberries (6 oz)",
+   "original": "6oz Fresh Strawberries"
+  },
+  {
+   "line": "142 g Fresh Blueberries (5 oz)",
+   "original": "5oz Fresh Blueberries"
+  },
+  {
+   "line": "142 g Fresh Raspberries (5 oz)",
+   "original": "5oz Fresh Raspberries"
+  },
+  {
+   "line": "112 Water",
+   "original": "112 Water"
+  },
+  {
+   "line": "28ml Lemon Juice",
+   "original": "28ml Lemon Juice"
+  },
+  {
+   "line": "6g Gelatin",
+   "original": "6g Gelatin"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pulse",
+   "heat",
+   "mix",
+   "boil"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 5.0,
+   "fat_g": 1.0,
+   "carbs_g": 0.0,
+   "protein_g": 0.25
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/5-calorie-triple-berry-jam/",
+  "exact_page": true
+ },
+ "photo": true
+}

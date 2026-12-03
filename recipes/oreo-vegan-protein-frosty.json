@@ -1,0 +1,74 @@
+{
+ "slug": "oreo-vegan-protein-frosty",
+ "name": "OREO Vegan Protein Frosty",
+ "paprika_uid": "E0E65460-0896-49F4-BF86-1314A5FE185F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "One Whole Frosty",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Frosty"
+  },
+  {
+   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Brownie Batter Protein Cookie Butter Powder",
+   "original": "15g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "1-2g Xanthan Gum",
+   "original": "1-2g Xanthan Gum"
+  },
+  {
+   "line": "200g Unsweetened Vanilla Almond Milk",
+   "original": "200g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "300g Crushed Ice",
+   "original": "300g Crushed Ice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "cool",
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 246.0,
+   "fat_g": 6.0,
+   "carbs_g": 14.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-vegan-protein-frosty/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "554-cal-cauliflower-crust-supreme-pizza",
+ "name": "554 Cal Cauliflower Crust Supreme Pizza",
+ "paprika_uid": "A52E971E-8866-44FE-8669-04A502C7785E",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 (75g servings per bag)",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cauliflower Crust"
+  },
+  {
+   "line": "1 Bag Frozen Riced Cauliflower (4 75g servings per bag)",
+   "original": "1 Bag Frozen Riced Cauliflower (4 75g servings per bag)"
+  },
+  {
+   "line": "62g Part Skim Mozzarella",
+   "original": "62g Part Skim Mozzarella"
+  },
+  {
+   "line": "14g Parmesan Cheese",
+   "original": "14g Parmesan Cheese"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "2 Cloves Garlic (Minced)",
+   "original": "2 Cloves Garlic (Minced)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Oregano",
+   "original": "Oregano"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Marinara",
+   "original": "60g Marinara"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "10 Turkey Pepperonis",
+   "original": "10 Turkey Pepperonis"
+  },
+  {
+   "line": "Thin Sliced Green Bell Peppers",
+   "original": "Thin Sliced Green Bell Peppers"
+  },
+  {
+   "line": "Thin Sliced Red Onion",
+   "original": "Thin Sliced Red Onion"
+  },
+  {
+   "line": "White Mushrroms",
+   "original": "White Mushrroms"
+  },
+  {
+   "line": "Roasted Red Peppers",
+   "original": "Roasted Red Peppers"
+  },
+  {
+   "line": "Banana Peppers",
+   "original": "Banana Peppers"
+  },
+  {
+   "line": "Black Olives",
+   "original": "Black Olives"
+  },
+  {
+   "line": "Red Pepper Flakes",
+   "original": "Red Pepper Flakes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "microwave",
+   "drain",
+   "mix",
+   "line",
+   "spread",
+   "slice"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "12-15",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 555.0,
+   "fat_g": 30.0,
+   "carbs_g": 19.0,
+   "protein_g": 54.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/554-cal-cauliflower-crust-supreme-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

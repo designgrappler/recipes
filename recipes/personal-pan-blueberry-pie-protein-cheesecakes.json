@@ -1,0 +1,95 @@
+{
+ "slug": "personal-pan-blueberry-pie-protein-cheesecakes",
+ "name": "Personal Pan Blueberry Pie Protein Cheesecakes",
+ "paprika_uid": "A44B2512-D14A-4ABA-BE75-C49CAA864321",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 3 Cheesecake Crusts"
+  },
+  {
+   "line": "130g Graham Crackers",
+   "original": "130g Graham Crackers"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "28g Light Butter (5g fat per 14g serving)",
+   "original": "28g Light Butter (5g fat per 14g serving)"
+  },
+  {
+   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "heading": "Ingredients for 3 Cheesecakes"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "2 Whole Eggs (can sub 100g Egg Whites)",
+   "original": "2 Whole Eggs (can sub 100g Egg Whites)"
+  },
+  {
+   "line": "227g Plain Nonfat Greek Yogurt",
+   "original": "227g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "60g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "60g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "150g Fresh Blueberries",
+   "original": "150g Fresh Blueberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "freeze",
+   "spray",
+   "bake",
+   "cool",
+   "cut",
+   "layer"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "10",
+   "25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 127.0,
+   "fat_g": 3.0,
+   "carbs_g": 13.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/personal-pan-blueberry-pie-protein-cheesecakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

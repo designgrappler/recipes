@@ -1,0 +1,95 @@
+{
+ "slug": "397-cal-air-fryer-cheesy-garlic-breadsticks",
+ "name": "397 Cal Air Fryer Cheesy Garlic Breadsticks",
+ "paprika_uid": "23E2EC5F-B05F-4EFE-B95F-146F720B5DB7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dough"
+  },
+  {
+   "line": "45g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 3g baking powder)",
+   "original": "45g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 3g baking powder)"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Nutritional Yeast",
+   "original": "3g Nutritional Yeast"
+  },
+  {
+   "line": "Garlic Powder (don’t be shy with it)",
+   "original": "Garlic Powder (don’t be shy with it)"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "48g Egg Whites",
+   "original": "48g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "56g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella)",
+   "original": "56g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella)"
+  },
+  {
+   "line": "6g Parmesan",
+   "original": "6g Parmesan"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Dried Oregano",
+   "original": "Dried Oregano"
+  },
+  {
+   "line": "Dried Basil",
+   "original": "Dried Basil"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "cut",
+   "spread",
+   "air fry",
+   "top",
+   "air fry",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5",
+   "3",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 397.0,
+   "fat_g": 9.0,
+   "carbs_g": 43.0,
+   "protein_g": 65.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/397-cal-air-fryer-cheesy-garlic-breadsticks/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,132 @@
+{
+ "slug": "1-2-lb-protein-brookie-aka-brownie-cookie-heaven",
+ "name": "1/2 lb Protein Brookie aka Brownie + Cookie HEAVEN",
+ "paprika_uid": "FB1608B8-00B6-4666-8859-A4BD6AD38511",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Brookies",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Chocolate Chip Cookie Layer (makes 2)"
+  },
+  {
+   "line": "40g Oats",
+   "original": "40g Oats"
+  },
+  {
+   "line": "70g Banana",
+   "original": "70g Banana"
+  },
+  {
+   "line": "20g Vegan Vanilla Protein Powder",
+   "original": "20g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "100ml Unsweetened Vanilla Almond Milk",
+   "original": "100ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "3g Zero Sweetener",
+   "original": "3g Zero Sweetener"
+  },
+  {
+   "line": "2g Baking Soda",
+   "original": "2g Baking Soda"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Ingredients for Fudge Brownie Layer (makes 2)"
+  },
+  {
+   "line": "40g Oats",
+   "original": "40g Oats"
+  },
+  {
+   "line": "70g Banana",
+   "original": "70g Banana"
+  },
+  {
+   "line": "20g Vegan Chocolate Protein Powder",
+   "original": "20g Vegan Chocolate Protein Powder"
+  },
+  {
+   "line": "10g Brownie Batter Protein Cookie Butter Powder",
+   "original": "10g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "100ml Unsweetened Vanilla Almond Milk",
+   "original": "100ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "3g Zero Sweetener",
+   "original": "3g Zero Sweetener"
+  },
+  {
+   "line": "2g Baking Soda",
+   "original": "2g Baking Soda"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "brown",
+   "spray",
+   "brown",
+   "cool",
+   "cook",
+   "blend",
+   "bake",
+   "cook"
+  ],
+  "oven_temp_f": "275",
+  "times_min": [
+   "20",
+   "10-15",
+   "25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 411.0,
+   "fat_g": 6.0,
+   "carbs_g": 51.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/1-2-lb-protein-brookie-aka-brownie-cookie-heaven/",
+  "exact_page": true
+ },
+ "photo": true
+}

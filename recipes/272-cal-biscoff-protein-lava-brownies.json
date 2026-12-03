@@ -1,0 +1,76 @@
+{
+ "slug": "272-cal-biscoff-protein-lava-brownies",
+ "name": "272 Cal Biscoff Protein Lava Brownies",
+ "paprika_uid": "5AD43B24-3D9A-41A7-926C-3EB8007167BA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (make 2 brownies)"
+  },
+  {
+   "line": "30g Self Rising Flour",
+   "original": "30g Self Rising Flour"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "20g Powdered PB",
+   "original": "20g Powdered PB"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "80g Canned Pumpkin",
+   "original": "80g Canned Pumpkin"
+  },
+  {
+   "line": "30g Sugar Free Pancake Syrup",
+   "original": "30g Sugar Free Pancake Syrup"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "30g Biscoff Cookie Butter",
+   "original": "30g Biscoff Cookie Butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "spray",
+   "air fry",
+   "microwave"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "12-13",
+   "12-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 272.0,
+   "fat_g": 8.0,
+   "carbs_g": 30.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/272-cal-biscoff-protein-lava-brownies/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,107 @@
+{
+ "slug": "valentines-protein-cupcakes",
+ "name": "Valentine’s Protein Cupcakes",
+ "paprika_uid": "F627F914-88FC-450C-AE21-0C337F4527B4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cupcakes (makes 12)"
+  },
+  {
+   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "36g Coconut Flour",
+   "original": "36g Coconut Flour"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "12g Baking Powder",
+   "original": "12g Baking Powder"
+  },
+  {
+   "line": "30g Sprinkles",
+   "original": "30g Sprinkles"
+  },
+  {
+   "line": "275g Plain Nonfat Greek Yogurt",
+   "original": "275g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "275g Egg Whites",
+   "original": "275g Egg Whites"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting (for all 12 cupcakes)"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Coconut Flour",
+   "original": "20g Coconut Flour"
+  },
+  {
+   "line": "16g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+   "original": "16g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your Choice",
+   "original": "6g Zero Cal Sweetener of your Choice"
+  },
+  {
+   "line": "150g Plain Nonfat Greek Yogurt",
+   "original": "150g Plain Nonfat Greek Yogurt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "freeze",
+   "spray",
+   "top",
+   "cool",
+   "mix"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10-15",
+   "12-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 134.0,
+   "fat_g": 2.0,
+   "carbs_g": 13.0,
+   "protein_g": 16.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/valentines-protein-cupcakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

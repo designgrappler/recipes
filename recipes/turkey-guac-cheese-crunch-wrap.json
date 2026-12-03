@@ -1,0 +1,61 @@
+{
+ "slug": "turkey-guac-cheese-crunch-wrap",
+ "name": "Turkey, Guac & Cheese Crunch Wrap",
+ "paprika_uid": "00514A68-D4AE-4EDF-986A-AF0164A67276",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Large Tortillas",
+   "original": "1 Large Tortillas"
+  },
+  {
+   "line": "142 g Deli Oven Roasted Turkey (5 oz)",
+   "original": "5oz Deli Oven Roasted Turkey"
+  },
+  {
+   "line": "1 Slice Fat Free American Cheese",
+   "original": "1 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "28g Reduced Guilt Guac from Trader Joe’s",
+   "original": "28g Reduced Guilt Guac from Trader Joe’s"
+  },
+  {
+   "line": "Egg Whites for Egg Wash",
+   "original": "Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "wrap",
+   "fold",
+   "slice"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10-12",
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 341.0,
+   "fat_g": 5.0,
+   "carbs_g": 30.0,
+   "protein_g": 44.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/turkey-guac-cheese-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

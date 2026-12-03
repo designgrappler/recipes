@@ -1,0 +1,99 @@
+{
+ "slug": "blackened-chicken-tenders-w-cane-sauce",
+ "name": "Blackened Chicken Tenders w/Cane Sauce",
+ "paprika_uid": "E35CEDDE-818E-4887-B6B5-6F3EFE78F1E6",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16 chicken tenders (serving size: 1 chicken tender)",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Low Cal Raising Cane's Sauce"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt",
+   "original": "170g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "113g 2% Cottage Cheese",
+   "original": "113g 2% Cottage Cheese"
+  },
+  {
+   "line": "40g Sugar Free Ketchup",
+   "original": "40g Sugar Free Ketchup"
+  },
+  {
+   "line": "10g Light Mayo",
+   "original": "10g Light Mayo"
+  },
+  {
+   "line": "10g Worcestershire Sauce",
+   "original": "10g Worcestershire Sauce"
+  },
+  {
+   "line": "1 tsp Garlic Powder",
+   "original": "1 tsp Garlic Powder"
+  },
+  {
+   "line": "1/2 tsp Onion Powder",
+   "original": "1/2 tsp Onion Powder"
+  },
+  {
+   "line": "1 tsp Black Pepper",
+   "original": "1 tsp Black Pepper"
+  },
+  {
+   "line": "1/4 tsp Sea Salt",
+   "original": "1/4 tsp Sea Salt"
+  },
+  {
+   "line": "1/8 tsp Smoked Paprika",
+   "original": "1/8 tsp Smoked Paprika"
+  },
+  {
+   "heading": "Chicken Tenders"
+  },
+  {
+   "line": "680 g Chicken Tenderloins (24 oz)",
+   "original": "24oz Chicken Tenderloins"
+  },
+  {
+   "line": "Blackened Seasoning",
+   "original": "Blackened Seasoning"
+  },
+  {
+   "line": "Avocado Cooking Spray",
+   "original": "Avocado Cooking Spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "coat",
+   "air fry",
+   "rest"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 45.0,
+   "fat_g": 0.5,
+   "carbs_g": 0.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/?s=Blackened%20Chicken%20Tenders%20w/Cane%20Sauce",
+  "exact_page": false
+ },
+ "photo": true
+}

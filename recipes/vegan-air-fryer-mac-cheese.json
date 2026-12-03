@@ -1,0 +1,73 @@
+{
+ "slug": "vegan-air-fryer-mac-cheese",
+ "name": "Vegan Air Fryer Mac & Cheese",
+ "paprika_uid": "14B291B2-4A94-4F29-B127-7849F0310E2A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "56g Macaroni",
+   "original": "56g Macaroni"
+  },
+  {
+   "line": "100g Water",
+   "original": "100g Water"
+  },
+  {
+   "line": "60g Almond Milk or Skim Milk",
+   "original": "60g Almond Milk or Skim Milk"
+  },
+  {
+   "line": "28g Vegan Cheese of your choice",
+   "original": "28g Vegan Cheese of your choice"
+  },
+  {
+   "line": "10g All Purpose Flour",
+   "original": "10g All Purpose Flour"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "15g Yellow Mustard",
+   "original": "15g Yellow Mustard"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cook",
+   "mix"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "18",
+   "5",
+   "14"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 353.0,
+   "fat_g": 9.0,
+   "carbs_g": 57.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/vegan-air-fryer-mac-cheese/",
+  "exact_page": true
+ },
+ "photo": true
+}

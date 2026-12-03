@@ -1,0 +1,116 @@
+{
+ "slug": "oreo-cheesecake-protein-cookie-butter-low-carb-pie-cup",
+ "name": "Oreo Cheesecake Protein Cookie Butter Low Carb Pie Cup",
+ "paprika_uid": "A3365CFE-38AF-4FB1-A142-B922F089A186",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4 cups",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "Ingredients for Pie Crust (makes 4 cups)",
+   "original": "Ingredients for Pie Crust (makes 4 cups)"
+  },
+  {
+   "line": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Coconut Flour",
+   "original": "4g Coconut Flour"
+  },
+  {
+   "line": "4g Ultra Fine Almond Flour",
+   "original": "4g Ultra Fine Almond Flour"
+  },
+  {
+   "line": "4g All Purpose Flour",
+   "original": "4g All Purpose Flour"
+  },
+  {
+   "line": "4g Powdered PB",
+   "original": "4g Powdered PB"
+  },
+  {
+   "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
+   "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
+  },
+  {
+   "line": "11g Plain Non Fat Greek Yogurt",
+   "original": "11g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "Ingredients for Protein Oreo Cookie Butter (enough to fill 4 cups)",
+   "original": "Ingredients for Protein Oreo Cookie Butter (enough to fill 4 cups)"
+  },
+  {
+   "line": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "12g Black Cocoa Powder",
+   "original": "12g Black Cocoa Powder"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "2g Stevia",
+   "original": "2g Stevia"
+  },
+  {
+   "line": "12g Sprinkles",
+   "original": "12g Sprinkles"
+  },
+  {
+   "line": "Ingredients for Cheesecake Filling (enough for 4 cups)",
+   "original": "Ingredients for Cheesecake Filling (enough for 4 cups)"
+  },
+  {
+   "line": "20g Fat Free Cream Cheese",
+   "original": "20g Fat Free Cream Cheese"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "roll",
+   "cool",
+   "top",
+   "roll",
+   "fill",
+   "dip",
+   "spray",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-15",
+   "5-7",
+   "15-20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 33.25,
+   "fat_g": 1.25,
+   "carbs_g": 3.25,
+   "protein_g": 2.25
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-cookie-butter-low-carb-pie-cup-94-75-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

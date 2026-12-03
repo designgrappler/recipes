@@ -1,0 +1,120 @@
+{
+ "slug": "buffalo-chicken-tender-pub-sub",
+ "name": "Buffalo Chicken Tender Pub Sub",
+ "paprika_uid": "738AEBC7-3D22-4D33-BE59-3043BB3B7CAB",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16 chicken tenders",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Chicken Tenders (makes 16)"
+  },
+  {
+   "line": "907 g Chicken Breast cut into 2oz Chicken Tenders (32 oz)",
+   "original": "32oz Chicken Breast cut into 2oz Chicken Tenders"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "10g Corn Starch",
+   "original": "10g Corn Starch"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "25g Egg Whites",
+   "original": "25g Egg Whites"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce",
+   "original": "Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "80g Panko",
+   "original": "80g Panko"
+  },
+  {
+   "heading": "Seasonings added to bowl of Flour and Bowl of Pankol"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "2g Black Pepper",
+   "original": "2g Black Pepper"
+  },
+  {
+   "line": "2g Chili Powder",
+   "original": "2g Chili Powder"
+  },
+  {
+   "line": "2g Onion Powder",
+   "original": "2g Onion Powder"
+  },
+  {
+   "line": "1g Paprika",
+   "original": "1g Paprika"
+  },
+  {
+   "heading": "Ingredients for Add Ons"
+  },
+  {
+   "line": "2 Hoagie Rolls",
+   "original": "2 Hoagie Rolls"
+  },
+  {
+   "line": "2 Slices Thin Sliced Provolone",
+   "original": "2 Slices Thin Sliced Provolone"
+  },
+  {
+   "line": "Tomato",
+   "original": "Tomato"
+  },
+  {
+   "line": "Shredded Lettuce",
+   "original": "Shredded Lettuce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "season",
+   "coat",
+   "spray",
+   "chop",
+   "toast"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 93.0,
+   "fat_g": 1.0,
+   "carbs_g": 7.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-tender-pub-sub/",
+  "exact_page": true
+ },
+ "photo": true
+}

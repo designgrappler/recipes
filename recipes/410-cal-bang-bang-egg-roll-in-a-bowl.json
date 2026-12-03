@@ -1,0 +1,125 @@
+{
+ "slug": "410-cal-bang-bang-egg-roll-in-a-bowl",
+ "name": "410 Cal Bang Bang Egg Roll in a Bowl",
+ "paprika_uid": "C419FE19-F40B-45A5-9C74-5E41FC609118",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (Makes 2 Big Bowl Serving)"
+  },
+  {
+   "line": "454 g 96/4 Lean Ground Beef (1 lb)",
+   "original": "1 lb 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "200g Diced Sweet Onion",
+   "original": "200g Diced Sweet Onion"
+  },
+  {
+   "line": "100g Carrots",
+   "original": "100g Carrots"
+  },
+  {
+   "line": "3 Cloves Minced Garlic",
+   "original": "3 Cloves Minced Garlic"
+  },
+  {
+   "line": "3g Minced Ginger",
+   "original": "3g Minced Ginger"
+  },
+  {
+   "line": "60ml Chicken Broth",
+   "original": "60ml Chicken Broth"
+  },
+  {
+   "line": "1 Bag Coleslaw Mix (about 350g)",
+   "original": "1 Bag Coleslaw Mix (about 350g)"
+  },
+  {
+   "line": "½ Bag Power Slaw Mix (about 150g)",
+   "original": "½ Bag Power Slaw Mix (about 150g)"
+  },
+  {
+   "line": "35g Soy Sauce (I used Reduced Sodium)",
+   "original": "35g Soy Sauce (I used Reduced Sodium)"
+  },
+  {
+   "line": "7g Rice Vinegar",
+   "original": "7g Rice Vinegar"
+  },
+  {
+   "line": "4g Toasted Sesame Oil",
+   "original": "4g Toasted Sesame Oil"
+  },
+  {
+   "line": "3 Big Pinches Sea Salt",
+   "original": "3 Big Pinches Sea Salt"
+  },
+  {
+   "line": "2 Big Pinches Black Pepper",
+   "original": "2 Big Pinches Black Pepper"
+  },
+  {
+   "line": "Green Onion",
+   "original": "Green Onion"
+  },
+  {
+   "line": "Sesame Seeds",
+   "original": "Sesame Seeds"
+  },
+  {
+   "heading": "Low Cal Bang Bang Sauce"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "28g Honey",
+   "original": "28g Honey"
+  },
+  {
+   "line": "15g Sriracha",
+   "original": "15g Sriracha"
+  },
+  {
+   "line": "4g Rice Vinegar",
+   "original": "4g Rice Vinegar"
+  },
+  {
+   "line": "*only used maybe a 1/4th of the bang bang sauce.",
+   "original": "*only used maybe a 1/4th of the bang bang sauce."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 410.0,
+   "fat_g": 10.0,
+   "carbs_g": 28.0,
+   "protein_g": 48.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/410-cal-bang-bang-egg-roll-in-a-bowl/",
+  "exact_page": true
+ },
+ "photo": true
+}

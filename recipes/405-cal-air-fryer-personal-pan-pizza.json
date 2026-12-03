@@ -1,0 +1,87 @@
+{
+ "slug": "405-cal-air-fryer-personal-pan-pizza",
+ "name": "405 Cal Air Fryer Personal Pan Pizza",
+ "paprika_uid": "38DE9CEF-6AD4-4BC5-A2AC-916C667CE932",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "1 Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "45g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 3g baking powder)",
+   "original": "45g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 3g baking powder)"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Nutritional Yeast",
+   "original": "3g Nutritional Yeast"
+  },
+  {
+   "line": "Garlic Powder (don’t be shy with it)",
+   "original": "Garlic Powder (don’t be shy with it)"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "48g Egg Whites",
+   "original": "48g Egg Whites"
+  },
+  {
+   "line": "80g Low Fat Marinara",
+   "original": "80g Low Fat Marinara"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "8 Turkey Pepperonis (cut into quarters)",
+   "original": "8 Turkey Pepperonis (cut into quarters)"
+  },
+  {
+   "line": "Non Stick Cooking Spray",
+   "original": "Non Stick Cooking Spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "cut",
+   "spread",
+   "air fry",
+   "top",
+   "spray",
+   "air fry",
+   "melt",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "5",
+   "3",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 405.0,
+   "fat_g": 9.0,
+   "carbs_g": 46.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/405-cal-air-fryer-personal-pan-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

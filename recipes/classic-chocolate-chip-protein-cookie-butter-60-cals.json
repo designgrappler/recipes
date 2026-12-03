@@ -1,0 +1,65 @@
+{
+ "slug": "classic-chocolate-chip-protein-cookie-butter-60-cals",
+ "name": "Classic Chocolate Chip Protein Cookie Butter (60 cals)",
+ "paprika_uid": "BD3C130A-AB27-47DC-AFBF-2C20153961F7",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.5,
+ "servings_label": "8.5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "40g PEScience PB Cookie Select Protein (“FDL” saves you 15%)",
+   "original": "40g PEScience PB Cookie Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "18g Powdered PB",
+   "original": "18g Powdered PB"
+  },
+  {
+   "line": "18g Coconut Flour",
+   "original": "18g Coconut Flour"
+  },
+  {
+   "line": "6g Stevia",
+   "original": "6g Stevia"
+  },
+  {
+   "line": "150ml Cold Water",
+   "original": "150ml Cold Water"
+  },
+  {
+   "line": "30g Mini Chocolate Chips",
+   "original": "30g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "fill",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 66.0,
+   "fat_g": 2.0,
+   "carbs_g": 5.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/classic-chocolate-chip-protein-cookie-butter-only-60-per-2-tbs-serving/",
+  "exact_page": true
+ },
+ "photo": true
+}

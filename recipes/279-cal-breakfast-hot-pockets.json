@@ -1,0 +1,105 @@
+{
+ "slug": "279-cal-breakfast-hot-pockets",
+ "name": "279 Cal Breakfast Hot Pockets",
+ "paprika_uid": "CC50585E-1455-48F0-B380-27C39E61E4B4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 4)"
+  },
+  {
+   "line": "8 Slices of Bread (I used Natures Own Butterbread)",
+   "original": "8 Slices of Bread (I used Natures Own Butterbread)"
+  },
+  {
+   "line": "4 Large Eggs",
+   "original": "4 Large Eggs"
+  },
+  {
+   "line": "200g Egg Whites",
+   "original": "200g Egg Whites"
+  },
+  {
+   "line": "75g Diced Peppers",
+   "original": "75g Diced Peppers"
+  },
+  {
+   "line": "75g Diced Onion",
+   "original": "75g Diced Onion"
+  },
+  {
+   "line": "6 Slices Center Cut Bacon",
+   "original": "6 Slices Center Cut Bacon"
+  },
+  {
+   "line": "28g 2% Colby Jack Cheese",
+   "original": "28g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "2 Big Pinches Sea Salt",
+   "original": "2 Big Pinches Sea Salt"
+  },
+  {
+   "line": "2 Big Pinches Black Pepper",
+   "original": "2 Big Pinches Black Pepper"
+  },
+  {
+   "line": "Extra Egg Whites for Sealing Hot Pocket",
+   "original": "Extra Egg Whites for Sealing Hot Pocket"
+  },
+  {
+   "heading": "Maple Buffalo Sauce (game changer)"
+  },
+  {
+   "line": "30g Sugar Free Pancake Syrup",
+   "original": "30g Sugar Free Pancake Syrup"
+  },
+  {
+   "line": "30g Franks Red Hot Buffalo Sauce",
+   "original": "30g Franks Red Hot Buffalo Sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "heat",
+   "cook",
+   "heat",
+   "stir",
+   "bake",
+   "cool",
+   "mix",
+   "slice",
+   "brush",
+   "slice"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15-17",
+   "5-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 279.0,
+   "fat_g": 11.0,
+   "carbs_g": 22.0,
+   "protein_g": 23.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/279-cal-breakfast-hot-pockets/",
+  "exact_page": true
+ },
+ "photo": true
+}

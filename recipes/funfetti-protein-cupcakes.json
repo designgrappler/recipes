@@ -1,0 +1,76 @@
+{
+ "slug": "funfetti-protein-cupcakes",
+ "name": "Funfetti Protein Cupcakes",
+ "paprika_uid": "50A326FA-F20F-404F-80C8-A3D5E20995F4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "75g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "75g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "50g All Purpose Flour",
+   "original": "50g All Purpose Flour"
+  },
+  {
+   "line": "36g Coconut Flour",
+   "original": "36g Coconut Flour"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "12g Baking Powder",
+   "original": "12g Baking Powder"
+  },
+  {
+   "line": "30g Sprinkles",
+   "original": "30g Sprinkles"
+  },
+  {
+   "line": "275g Plain Non-Fat Greek Yogurt",
+   "original": "275g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "275g Egg Whites",
+   "original": "275g Egg Whites"
+  },
+  {
+   "line": "100g Unsweetened Apple Sauce",
+   "original": "100g Unsweetened Apple Sauce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "air fry",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "18"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 93.0,
+   "fat_g": 1.0,
+   "carbs_g": 9.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/funfetti-protein-cupcakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

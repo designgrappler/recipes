@@ -1,0 +1,98 @@
+{
+ "slug": "the-316-cal-thiccc-mcchicken",
+ "name": "The 316 Cal Thiccc McChicken",
+ "paprika_uid": "C9C66F93-10AF-4614-BAC7-9B4BE646A15B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 McChicken",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 3 McChickens)"
+  },
+  {
+   "line": "454 g Lean Ground Chicken Breast (16 oz)",
+   "original": "16oz Lean Ground Chicken Breast"
+  },
+  {
+   "line": "20g Yellow Mustard",
+   "original": "20g Yellow Mustard"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "30g Corn Flakes",
+   "original": "30g Corn Flakes"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)",
+   "original": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)"
+  },
+  {
+   "line": "21g Low Fat Mayo",
+   "original": "21g Low Fat Mayo"
+  },
+  {
+   "line": "Shredded Lettuce",
+   "original": "Shredded Lettuce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "pat",
+   "coat",
+   "air fry",
+   "toast",
+   "pat",
+   "cook"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 316.0,
+   "fat_g": 4.0,
+   "carbs_g": 30.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-316-cal-thiccc-mcchicken/",
+  "exact_page": true
+ },
+ "photo": true
+}

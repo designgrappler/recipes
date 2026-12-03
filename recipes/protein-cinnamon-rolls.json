@@ -1,0 +1,99 @@
+{
+ "slug": "protein-cinnamon-rolls",
+ "name": "Protein Cinnamon Rolls",
+ "paprika_uid": "8F21ACA1-03E6-4F72-8780-F4A41F5BC7C3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "150g All Purpose Flour (can use Self Rising Flour and omit baking powder)",
+   "original": "150g All Purpose Flour (can use Self Rising Flour and omit baking powder)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "30g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "8g Baking Powder",
+   "original": "8g Baking Powder"
+  },
+  {
+   "line": "227g Plain Non Fat Greek Yogurt",
+   "original": "227g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "28g Light Butter (I used the brand Smart Balance and the macros per 1Tbsp (14g) was 5g Fat, 0g Carbs, 0g Protein)",
+   "original": "28g Light Butter (I used the brand Smart Balance and the macros per 1Tbsp (14g) was 5g Fat, 0g Carbs, 0g Protein)"
+  },
+  {
+   "line": "Ingredients for Filling & Frosting (makes big batch of 16 Tbsp (32g) Servings):",
+   "original": "Ingredients for Filling & Frosting (makes big batch of 16 Tbsp (32g) Servings):"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain Non Fat Greek Yogurt",
+   "original": "227g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cool",
+   "roll",
+   "layer",
+   "roll",
+   "bread",
+   "roll",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "20",
+   "22",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 130.0,
+   "fat_g": 1.5,
+   "carbs_g": 16.0,
+   "protein_g": 12.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-cinnamon-rolls/",
+  "exact_page": true
+ },
+ "photo": true
+}

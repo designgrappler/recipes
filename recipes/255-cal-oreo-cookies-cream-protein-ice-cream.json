@@ -1,0 +1,67 @@
+{
+ "slug": "255-cal-oreo-cookies-cream-protein-ice-cream",
+ "name": "255 Cal OREO Cookies & Cream Protein Ice Cream",
+ "paprika_uid": "5AE9217E-9250-4E40-9212-8DA94331E3BA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "240g Fairlife Fat Free Milk",
+   "original": "240g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "240g Unsweetened Vanilla Almond Milk",
+   "original": "240g Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "OREO Mix-Ins = 4 OREO Thins",
+   "original": "OREO Mix-Ins = 4 OREO Thins"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "freeze"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 255.0,
+   "fat_g": 4.0,
+   "carbs_g": 17.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/255-cal-oreo-cookies-cream-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

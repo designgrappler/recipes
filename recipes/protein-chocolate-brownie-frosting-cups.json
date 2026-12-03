@@ -1,0 +1,78 @@
+{
+ "slug": "protein-chocolate-brownie-frosting-cups",
+ "name": "Protein Chocolate Brownie Frosting Cups",
+ "paprika_uid": "FD108273-0CEC-4BB8-95C9-021EBF804015",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 6 Frosting Cups"
+  },
+  {
+   "line": "6 Slices of bread of your choice (I used Sara Lee)",
+   "original": "6 Slices of bread of your choice (I used Sara Lee)"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Black Cocoa Powder",
+   "original": "20g Black Cocoa Powder"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "50g Plain Nonfat Greek Yogurt",
+   "original": "50g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10g Egg Whites",
+   "original": "10g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Toppings"
+  },
+  {
+   "line": "15g Rainbow Chips",
+   "original": "15g Rainbow Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "slice",
+   "roll",
+   "fold",
+   "cool",
+   "mix",
+   "cool"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 77.0,
+   "fat_g": 1.0,
+   "carbs_g": 10.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-chocolate-brownie-frosting-cups/",
+  "exact_page": true
+ },
+ "photo": true
+}

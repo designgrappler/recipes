@@ -1,0 +1,84 @@
+{
+ "slug": "the-perfect-salmon-burger",
+ "name": "The Perfect Salmon Burger",
+ "paprika_uid": "1F65A3CA-64C7-4E5A-8D87-B2ADF4181FC4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Burger",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "595 g Sockeye Salmon Fillets (21 oz)",
+   "original": "21oz Sockeye Salmon Fillets"
+  },
+  {
+   "line": "30g Bread Crumbs",
+   "original": "30g Bread Crumbs"
+  },
+  {
+   "line": "1 Shallot",
+   "original": "1 Shallot"
+  },
+  {
+   "line": "Dill",
+   "original": "Dill"
+  },
+  {
+   "line": "Salt",
+   "original": "Salt"
+  },
+  {
+   "line": "Pepper",
+   "original": "Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "heading": "Ingredients for rest of Burger"
+  },
+  {
+   "line": "1 Everything Bagel (mine had 42g Carbs for the Whole Bagel)",
+   "original": "1 Everything Bagel (mine had 42g Carbs for the Whole Bagel)"
+  },
+  {
+   "line": "21g Avocado",
+   "original": "21g Avocado"
+  },
+  {
+   "line": "1 Laughing Cow Cheese Wedge",
+   "original": "1 Laughing Cow Cheese Wedge"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "chop",
+   "slice",
+   "mix",
+   "preheat",
+   "cook"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 649.0,
+   "fat_g": 24.0,
+   "carbs_g": 55.0,
+   "protein_g": 53.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-perfect-salmon-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "breakfast-power-bowl-w-avocado-toast-585-cals",
+ "name": "Breakfast Power Bowl w/ Avocado Toast (585 Cals)",
+ "paprika_uid": "C15EC4FE-4E96-4145-A00C-C580EE24EDD1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "200g Egg Whites",
+   "original": "200g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "2 Slices Bacon",
+   "original": "2 Slices Bacon"
+  },
+  {
+   "line": "100g Frozen Hash Browns",
+   "original": "100g Frozen Hash Browns"
+  },
+  {
+   "line": "200g Frozen Broccoli",
+   "original": "200g Frozen Broccoli"
+  },
+  {
+   "line": "1 Slice Pumpernickel Rye Bread",
+   "original": "1 Slice Pumpernickel Rye Bread"
+  },
+  {
+   "line": "30g Reduced Guilt Guac (from Trader Joe’s)",
+   "original": "30g Reduced Guilt Guac (from Trader Joe’s)"
+  },
+  {
+   "line": "Everything But The Bagel Seasoning",
+   "original": "Everything But The Bagel Seasoning"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "whisk",
+   "spray",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 585.0,
+   "fat_g": 29.0,
+   "carbs_g": 30.0,
+   "protein_g": 51.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/breakfast-power-bowl-w-avocado-toast-585-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

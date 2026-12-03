@@ -1,0 +1,68 @@
+{
+ "slug": "518-cal-cheeseburger-sliders-fries",
+ "name": "518 Cal Cheeseburger Sliders & Fries",
+ "paprika_uid": "122ACF1F-F7F4-4639-B01C-4765B176FE69",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "250g Russet Potatoes",
+   "original": "250g Russet Potatoes"
+  },
+  {
+   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+   "original": "8oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "20g 2% Colby Jack Cheese",
+   "original": "20g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "30g Reduced Sodium Chicken Broth",
+   "original": "30g Reduced Sodium Chicken Broth"
+  },
+  {
+   "line": "Sea Salt/Garlic Powder",
+   "original": "Sea Salt/Garlic Powder"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "cut",
+   "pat",
+   "season",
+   "cook",
+   "preheat",
+   "season"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "18-20",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 518.0,
+   "fat_g": 14.0,
+   "carbs_g": 46.0,
+   "protein_g": 52.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/518-cal-cheeseburger-sliders-fries/",
+  "exact_page": true
+ },
+ "photo": true
+}

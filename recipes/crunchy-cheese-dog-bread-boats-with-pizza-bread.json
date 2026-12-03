@@ -1,0 +1,63 @@
+{
+ "slug": "crunchy-cheese-dog-bread-boats-with-pizza-bread",
+ "name": "Crunchy Cheese Dog Bread Boats with Pizza Bread",
+ "paprika_uid": "B3E95A27-4B48-42CF-B260-EFEAFD1ECDB8",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "2 Deli Style Medium Sub Rolls (can find from any bakery)",
+   "original": "2 Deli Style Medium Sub Rolls (can find from any bakery)"
+  },
+  {
+   "line": "2 Chicken Sausages (I got mine from Trader Joe’s)",
+   "original": "2 Chicken Sausages (I got mine from Trader Joe’s)"
+  },
+  {
+   "line": "84g Light Shredded Mozzarella",
+   "original": "84g Light Shredded Mozzarella"
+  },
+  {
+   "line": "80g Pasta Sauce",
+   "original": "80g Pasta Sauce"
+  },
+  {
+   "line": "8g Turkey Pepperonis",
+   "original": "8g Turkey Pepperonis"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "roll",
+   "cook",
+   "roll",
+   "bread",
+   "melt"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "4-6",
+   "2-3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 321.0,
+   "fat_g": 13.0,
+   "carbs_g": 28.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/crunchy-cheese-dog-bread-boats-with-pizza-bread/",
+  "exact_page": true
+ },
+ "photo": true
+}

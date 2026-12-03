@@ -1,0 +1,67 @@
+{
+ "slug": "62-cal-everything-bagel-rice-cakes",
+ "name": "62 Cal Everything Bagel Rice Cakes",
+ "paprika_uid": "2AB03820-9675-4FE3-AE9C-B7C43414932F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 3)"
+  },
+  {
+   "line": "3 Plain Rice Cakes (I used Quaker)",
+   "original": "3 Plain Rice Cakes (I used Quaker)"
+  },
+  {
+   "line": "3 Laughing Cow Cheese Wedges",
+   "original": "3 Laughing Cow Cheese Wedges"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  },
+  {
+   "heading": "Optional Extra Toppings"
+  },
+  {
+   "line": "3 Large Eggs",
+   "original": "3 Large Eggs"
+  },
+  {
+   "line": "Sea Salt, Black Pepper",
+   "original": "Sea Salt, Black Pepper"
+  },
+  {
+   "line": "Sriracha",
+   "original": "Sriracha"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spread",
+   "preheat",
+   "top"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 62.0,
+   "fat_g": 2.0,
+   "carbs_g": 8.0,
+   "protein_g": 3.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/62-cal-everything-bagel-rice-cakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

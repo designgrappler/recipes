@@ -1,0 +1,106 @@
+{
+ "slug": "for-one-big-as-chicken-blt-salad",
+ "name": "For One Big As* Chicken BLT Salad",
+ "paprika_uid": "4B030584-83EE-4982-95C8-60D23436B8BD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Salad",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1.5 Cups Romaine",
+   "original": "1.5 Cups Romaine"
+  },
+  {
+   "line": "Big Handful of Spring Mix",
+   "original": "Big Handful of Spring Mix"
+  },
+  {
+   "line": "170 g Chicken Breast (weighed raw) (6 oz)",
+   "original": "6oz Chicken Breast (weighed raw)"
+  },
+  {
+   "line": "75g Grape Tomatoes",
+   "original": "75g Grape Tomatoes"
+  },
+  {
+   "line": "8g Parmesan Cheese",
+   "original": "8g Parmesan Cheese"
+  },
+  {
+   "line": "2 Slices Center Cut Bacon",
+   "original": "2 Slices Center Cut Bacon"
+  },
+  {
+   "line": "Avocado Mayo (recipe below)",
+   "original": "Avocado Mayo (recipe below)"
+  },
+  {
+   "line": "Red Pepper Flakes",
+   "original": "Red Pepper Flakes"
+  },
+  {
+   "heading": "Avocado Mayo Dressing"
+  },
+  {
+   "line": "½ Medium Avocado",
+   "original": "½ Medium Avocado"
+  },
+  {
+   "line": "Handful Cilantro",
+   "original": "Handful Cilantro"
+  },
+  {
+   "line": "1 Clove Garlic",
+   "original": "1 Clove Garlic"
+  },
+  {
+   "line": "60g Plain Non Fat Greek Yogurt",
+   "original": "60g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "Juice from ½ Lime",
+   "original": "Juice from ½ Lime"
+  },
+  {
+   "line": "Big Pinch Sea Salt",
+   "original": "Big Pinch Sea Salt"
+  },
+  {
+   "line": "30ml Water",
+   "original": "30ml Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "season",
+   "cook",
+   "mix"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 416.0,
+   "fat_g": 16.0,
+   "carbs_g": 12.0,
+   "protein_g": 56.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/for-one-big-as-chicken-blt-salad/",
+  "exact_page": true
+ },
+ "photo": true
+}

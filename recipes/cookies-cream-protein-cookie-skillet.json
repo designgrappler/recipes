@@ -1,0 +1,85 @@
+{
+ "slug": "cookies-cream-protein-cookie-skillet",
+ "name": "Cookies & Cream Protein Cookie Skillet",
+ "paprika_uid": "6BC1E15D-2502-4DAB-B003-5EF7C6BE2596",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "18g Black Cocoa Powder",
+   "original": "18g Black Cocoa Powder"
+  },
+  {
+   "line": "6g Coconut Flour",
+   "original": "6g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Soda",
+   "original": "4g Baking Soda"
+  },
+  {
+   "line": "40g Egg Whites",
+   "original": "40g Egg Whites"
+  },
+  {
+   "line": "40g Plain Nonfat Greek Yogurt",
+   "original": "40g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "40g Unsweetened Apple Sauce",
+   "original": "40g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "15g Mini White Chocolate Chips",
+   "original": "15g Mini White Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "freeze",
+   "mix",
+   "spray",
+   "freeze",
+   "dip",
+   "cook"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5-7",
+   "6",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 363.0,
+   "fat_g": 7.0,
+   "carbs_g": 28.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cookies-cream-protein-cookie-skillet/",
+  "exact_page": true
+ },
+ "photo": true
+}

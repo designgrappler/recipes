@@ -1,0 +1,142 @@
+{
+ "slug": "sugar-cookie-dough-protein-pop-tart-264-cals",
+ "name": "Sugar Cookie Dough Protein Pop Tart (264 Cals)",
+ "paprika_uid": "7FFB56DB-F1F4-4672-A6CA-3D177A8C7EAD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Pop Tart Base"
+  },
+  {
+   "line": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "6g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Coconut Flour",
+   "original": "4g Coconut Flour"
+  },
+  {
+   "line": "4g Ultra Fine Almond Flour",
+   "original": "4g Ultra Fine Almond Flour"
+  },
+  {
+   "line": "4g All Purpose Flour",
+   "original": "4g All Purpose Flour"
+  },
+  {
+   "line": "4g Powdered PB",
+   "original": "4g Powdered PB"
+  },
+  {
+   "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
+   "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
+  },
+  {
+   "line": "11g Plain Nonfat Greek Yogurt",
+   "original": "11g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "heading": "Ingredient for Sugar Cookie Dough Filling"
+  },
+  {
+   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "5g Powdered PB",
+   "original": "5g Powdered PB"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Stevia",
+   "original": "1g Stevia"
+  },
+  {
+   "line": "20g Plain Non Fat Greek Yogurt",
+   "original": "20g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "10ml Cold Water",
+   "original": "10ml Cold Water"
+  },
+  {
+   "line": "6g Sprinkles",
+   "original": "6g Sprinkles"
+  },
+  {
+   "line": "Ingredients for Sugar Cookie Frosting on top: (honestly will probably not use all of this icing if you drizzle it like I did.)",
+   "original": "Ingredients for Sugar Cookie Frosting on top: (honestly will probably not use all of this icing if you drizzle it like I did.)"
+  },
+  {
+   "line": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "2g Powdered PB",
+   "original": "2g Powdered PB"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "Dash of Stevia (less than 1 gram)",
+   "original": "Dash of Stevia (less than 1 gram)"
+  },
+  {
+   "line": "10g Plain Non Fat Greek Yogurt",
+   "original": "10g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "5ml of Cold Water",
+   "original": "5ml of Cold Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "roll",
+   "cool",
+   "mix",
+   "top",
+   "roll",
+   "cut",
+   "roll",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10-15",
+   "8-10",
+   "10-15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 264.0,
+   "fat_g": 8.0,
+   "carbs_g": 21.0,
+   "protein_g": 27.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/sugar-cookie-dough-protein-pop-tart-264-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

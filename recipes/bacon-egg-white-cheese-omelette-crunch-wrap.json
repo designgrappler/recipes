@@ -1,0 +1,65 @@
+{
+ "slug": "bacon-egg-white-cheese-omelette-crunch-wrap",
+ "name": "Bacon, Egg White & Cheese Omelette Crunch Wrap",
+ "paprika_uid": "4B3929AF-47EF-49F0-A552-93052A2EE4D0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "One crunch wrap",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "1 Large Tortilla (Mine was 34g carbs)",
+   "original": "1 Large Tortilla (Mine was 34g carbs)"
+  },
+  {
+   "line": "150g Egg Whites",
+   "original": "150g Egg Whites"
+  },
+  {
+   "line": "2 Slices of Center Cut Bacon",
+   "original": "2 Slices of Center Cut Bacon"
+  },
+  {
+   "line": "28g of 2% Mexican Cheese",
+   "original": "28g of 2% Mexican Cheese"
+  },
+  {
+   "line": "42g Avocado",
+   "original": "42g Avocado"
+  },
+  {
+   "line": "Sriracha (optional)",
+   "original": "Sriracha (optional)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "fold",
+   "wrap",
+   "slice"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "6",
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 453.0,
+   "fat_g": 17.0,
+   "carbs_g": 40.0,
+   "protein_g": 33.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/bacon-egg-white-cheese-omelette-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

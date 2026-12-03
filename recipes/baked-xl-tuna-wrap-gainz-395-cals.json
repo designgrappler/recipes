@@ -1,0 +1,78 @@
+{
+ "slug": "baked-xl-tuna-wrap-gainz-395-cals",
+ "name": "Baked XL Tuna Wrap Gainz (395 Cals)",
+ "paprika_uid": "33CDF265-7939-4BDA-9B86-7A970A59FBA0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "1 Wrap of Choice (I used @josephspitabread lavash bread",
+   "original": "1 Wrap of Choice (I used @josephspitabread lavash bread"
+  },
+  {
+   "line": "1 Whole Egg",
+   "original": "1 Whole Egg"
+  },
+  {
+   "line": "57 g Solid White Tuna in Water (can sub really any protein source) (2 oz)",
+   "original": "2oz Solid White Tuna in Water (can sub really any protein source)"
+  },
+  {
+   "line": "21g Light Shredded Mozzarella @traderjoes",
+   "original": "21g Light Shredded Mozzarella @traderjoes"
+  },
+  {
+   "line": "30g Low Fat Queso (around 3g fat)",
+   "original": "30g Low Fat Queso (around 3g fat)"
+  },
+  {
+   "line": "30g Reduced Guilt Guac @traderjoes",
+   "original": "30g Reduced Guilt Guac @traderjoes"
+  },
+  {
+   "line": "50g Zuccini Noodles",
+   "original": "50g Zuccini Noodles"
+  },
+  {
+   "line": "50g Yellow Squash Noodles",
+   "original": "50g Yellow Squash Noodles"
+  },
+  {
+   "line": "50g Shredded Carrots",
+   "original": "50g Shredded Carrots"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "roll"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 395.0,
+   "fat_g": 15.0,
+   "carbs_g": 28.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/baked-xl-tuna-wrap-gainz-395-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

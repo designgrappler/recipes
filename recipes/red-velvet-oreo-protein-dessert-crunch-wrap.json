@@ -1,0 +1,91 @@
+{
+ "slug": "red-velvet-oreo-protein-dessert-crunch-wrap",
+ "name": "Red Velvet Oreo Protein Dessert Crunch Wrap",
+ "paprika_uid": "423AD4CA-1478-44A7-A47D-CA2BF3100F33",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients (Makes 4 Crunch Wraps)"
+  },
+  {
+   "line": "4 Large Tortillas of your choice",
+   "original": "4 Large Tortillas of your choice"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "120g Plain NonFat Greek Yogurt",
+   "original": "120g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "10 Drops Red Food Coloring",
+   "original": "10 Drops Red Food Coloring"
+  },
+  {
+   "line": "4 Red Velvet Oreos",
+   "original": "4 Red Velvet Oreos"
+  },
+  {
+   "line": "20g Egg Whites for Egg Wash",
+   "original": "20g Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "wrap",
+   "bake",
+   "fill",
+   "cover",
+   "wrap",
+   "cool"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "20-30",
+   "20-30",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 320.0,
+   "fat_g": 8.0,
+   "carbs_g": 43.0,
+   "protein_g": 19.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/red-velvet-oreo-protein-dessert-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

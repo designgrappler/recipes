@@ -1,0 +1,118 @@
+{
+ "slug": "456-cal-chicken-smash-burger",
+ "name": "456 Cal Chicken SMASH Burger",
+ "paprika_uid": "1FF57392-1020-44F6-8950-0994B5C8074A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Burgers",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2 Burgers)"
+  },
+  {
+   "line": "340 g Chicken Breast (12 oz)",
+   "original": "12oz Chicken Breast"
+  },
+  {
+   "line": "30g Green Onion",
+   "original": "30g Green Onion"
+  },
+  {
+   "line": "30g Red Pepper",
+   "original": "30g Red Pepper"
+  },
+  {
+   "line": "5g Parsley",
+   "original": "5g Parsley"
+  },
+  {
+   "line": "2 Cloves Garlic",
+   "original": "2 Cloves Garlic"
+  },
+  {
+   "line": "2 Big Pinches Sea Salt",
+   "original": "2 Big Pinches Sea Salt"
+  },
+  {
+   "line": "1 Big Pinch Black Pepper",
+   "original": "1 Big Pinch Black Pepper"
+  },
+  {
+   "line": "2 Brioche Buns",
+   "original": "2 Brioche Buns"
+  },
+  {
+   "line": "42g 2% Colby Jack Cheese",
+   "original": "42g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "Splash of Chicken Broth",
+   "original": "Splash of Chicken Broth"
+  },
+  {
+   "line": "Sriracha",
+   "original": "Sriracha"
+  },
+  {
+   "line": "Ingredients for Avocado Mayo (makes about 280g total or about 9 2 Tbsp servings):",
+   "original": "Ingredients for Avocado Mayo (makes about 280g total or about 9 2 Tbsp servings):"
+  },
+  {
+   "line": "1 Large Avocado (About 6oz)",
+   "original": "1 Large Avocado (About 6oz)"
+  },
+  {
+   "line": "15g Cilantro",
+   "original": "15g Cilantro"
+  },
+  {
+   "line": "2 Cloves Garlic",
+   "original": "2 Cloves Garlic"
+  },
+  {
+   "line": "1 Big Pinch Sea Salt",
+   "original": "1 Big Pinch Sea Salt"
+  },
+  {
+   "line": "Juice from 1 Small Lime",
+   "original": "Juice from 1 Small Lime"
+  },
+  {
+   "line": "60g Water",
+   "original": "60g Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "chop",
+   "mix",
+   "preheat",
+   "cook",
+   "melt",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-4",
+   "3"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 456.0,
+   "fat_g": 12.0,
+   "carbs_g": 36.0,
+   "protein_g": 51.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/456-cal-chicken-smash-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

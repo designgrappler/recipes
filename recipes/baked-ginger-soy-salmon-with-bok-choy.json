@@ -1,0 +1,93 @@
+{
+ "slug": "baked-ginger-soy-salmon-with-bok-choy",
+ "name": "Baked Ginger-Soy Salmon with Bok Choy",
+ "paprika_uid": "4068F921-B1C9-4A5A-96E8-83F5613F8268",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "Wild salmon fillet",
+   "original": "Wild salmon fillet"
+  },
+  {
+   "line": "Low-sodium soy sauce",
+   "original": "Low-sodium soy sauce"
+  },
+  {
+   "line": "1 tbsp",
+   "original": "1 tbsp"
+  },
+  {
+   "line": "Fresh ginger, grated",
+   "original": "Fresh ginger, grated"
+  },
+  {
+   "line": "1 tsp",
+   "original": "1 tsp"
+  },
+  {
+   "line": "Garlic, minced",
+   "original": "Garlic, minced"
+  },
+  {
+   "line": "1 clove",
+   "original": "1 clove"
+  },
+  {
+   "line": "Baby bok choy, halved",
+   "original": "Baby bok choy, halved"
+  },
+  {
+   "line": "2 cups",
+   "original": "2 cups"
+  },
+  {
+   "line": "Cooked quinoa",
+   "original": "Cooked quinoa"
+  },
+  {
+   "line": "1 cup",
+   "original": "1 cup"
+  },
+  {
+   "line": "Fresh lemon juice",
+   "original": "Fresh lemon juice"
+  },
+  {
+   "line": "1 tbsp",
+   "original": "1 tbsp"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "whisk",
+   "fill",
+   "bake"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 580.0,
+   "fat_g": 17.0,
+   "carbs_g": 54.0,
+   "protein_g": 52.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "Berry Street",
+  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/1/dinner",
+  "exact_page": true
+ },
+ "photo": true
+}

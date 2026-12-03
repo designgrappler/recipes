@@ -1,0 +1,71 @@
+{
+ "slug": "juicy-chicken-breast-cheesy-potato-skins-and-roasted-veggies",
+ "name": "Juicy Chicken Breast, Cheesy Potato Skins and Roasted Veggies",
+ "paprika_uid": "6E5EC884-2FBB-45FE-9CD9-628B816C75FF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "170 g Chicken Breast (6 oz)",
+   "original": "6oz Chicken Breast"
+  },
+  {
+   "line": "150g White Potato",
+   "original": "150g White Potato"
+  },
+  {
+   "line": "28g Light Shredded Cheese of your choice",
+   "original": "28g Light Shredded Cheese of your choice"
+  },
+  {
+   "line": "75g Frozen Broccoli",
+   "original": "75g Frozen Broccoli"
+  },
+  {
+   "line": "50g Frozen Cauliflower",
+   "original": "50g Frozen Cauliflower"
+  },
+  {
+   "line": "50g Frozen Brussel Sprouts",
+   "original": "50g Frozen Brussel Sprouts"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "season",
+   "spray",
+   "cook",
+   "bake",
+   "line",
+   "spray",
+   "bake",
+   "spray",
+   "top"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "20-25",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 419.0,
+   "fat_g": 7.0,
+   "carbs_g": 34.0,
+   "protein_g": 55.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/juicy-chicken-breast-cheesy-potato-skins-and-roasted-veggies/",
+  "exact_page": true
+ },
+ "photo": true
+}

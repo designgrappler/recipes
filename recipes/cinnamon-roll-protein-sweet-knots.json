@@ -1,0 +1,106 @@
+{
+ "slug": "cinnamon-roll-protein-sweet-knots",
+ "name": "Cinnamon Roll Protein Sweet Knots",
+ "paprika_uid": "3B77E87B-91A0-4C5B-8AC4-3880412BEF59",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "8 Cinnamon Roll Sweet Knot",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 8 Sweet Knots"
+  },
+  {
+   "line": "100g Self Rising Flour",
+   "original": "100g Self Rising Flour"
+  },
+  {
+   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "32g Coconut Flour",
+   "original": "32g Coconut Flour"
+  },
+  {
+   "line": "24g PB Party Protein Cookie Butter Powder",
+   "original": "24g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Zero Cal Sweetener of your choice",
+   "original": "10g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "6g Ground Cinnamon",
+   "original": "6g Ground Cinnamon"
+  },
+  {
+   "line": "280g Plain Non Fat Greek Yogurt",
+   "original": "280g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "heading": "Ingredients for Brown Sugar Cinnamon Coating"
+  },
+  {
+   "line": "30g Brown Sugar",
+   "original": "30g Brown Sugar"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  },
+  {
+   "heading": "Icing"
+  },
+  {
+   "line": "50g Powdered Sugar",
+   "original": "50g Powdered Sugar"
+  },
+  {
+   "line": "Splash of Unsweetened Almond Milk (literally like 8g)",
+   "original": "Splash of Unsweetened Almond Milk (literally like 8g)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cool",
+   "top",
+   "roll",
+   "spray",
+   "brown",
+   "dip",
+   "drizzle",
+   "brown"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "20",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 149.0,
+   "fat_g": 1.75,
+   "carbs_g": 21.0,
+   "protein_g": 12.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cinnamon-roll-protein-sweet-knots/",
+  "exact_page": true
+ },
+ "photo": true
+}

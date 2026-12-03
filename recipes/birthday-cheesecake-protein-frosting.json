@@ -1,0 +1,58 @@
+{
+ "slug": "birthday-cheesecake-protein-frosting",
+ "name": "Birthday Cheesecake Protein Frosting",
+ "paprika_uid": "DB32A9AD-C735-43BB-AA28-FCB0D933C953",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 16 2Tbs Servings"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain NonFat Greek Yogurt",
+   "original": "227g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Sprinkles",
+   "original": "30g Sprinkles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 46,
+   "fat_g": 0.7,
+   "carbs_g": 3.3,
+   "protein_g": 6.7
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/birthday-cheesecake-protein-frosting-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,186 @@
+{
+ "slug": "the-649-cal-12-pepperoni-pizza",
+ "name": "The 649 Cal 12” Pepperoni Pizza",
+ "paprika_uid": "94F76B11-82F9-4C1E-AEB8-1B1AC372FE21",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "1 Whole Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for the Crust"
+  },
+  {
+   "line": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)",
+   "original": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "5g Nutritional Yeast",
+   "original": "5g Nutritional Yeast"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Dried Basil",
+   "original": "Dried Basil"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "120g Low Fat Marinara",
+   "original": "120g Low Fat Marinara"
+  },
+  {
+   "line": "56g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)",
+   "original": "56g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)"
+  },
+  {
+   "line": "25 Turkey Pepperonis",
+   "original": "25 Turkey Pepperonis"
+  },
+  {
+   "line": "STEP 1: Make the dough",
+   "original": "STEP 1: Make the dough"
+  },
+  {
+   "line": "1 cup (227 g) active sourdough starter",
+   "original": "1 cup (227 g) active sourdough starter"
+  },
+  {
+   "line": "3/4 cup (170 g) room temperature whole milk",
+   "original": "3/4 cup (170 g) room temperature whole milk"
+  },
+  {
+   "line": "1 egg",
+   "original": "1 egg"
+  },
+  {
+   "line": "4 tablespoons (58 g) unsalted butter, softened",
+   "original": "4 tablespoons (58 g) unsalted butter, softened"
+  },
+  {
+   "line": "2 3/4 cups (326 g) all-purpose flour",
+   "original": "2 3/4 cups (326 g) all-purpose flour"
+  },
+  {
+   "line": "1/2 cup (57 g) white whole wheat flour (or finely-milled whole wheat flour)",
+   "original": "1/2 cup (57 g) white whole wheat flour (or finely-milled whole wheat flour)"
+  },
+  {
+   "line": "1/4 cup (50 g) white sugar",
+   "original": "1/4 cup (50 g) white sugar"
+  },
+  {
+   "line": "½ teaspoon ground nutmeg",
+   "original": "½ teaspoon ground nutmeg"
+  },
+  {
+   "line": "1 1/2 teaspoons (8 g) kosher salt",
+   "original": "1 1/2 teaspoons (8 g) kosher salt"
+  },
+  {
+   "line": "STEP 2: Make the filling",
+   "original": "STEP 2: Make the filling"
+  },
+  {
+   "line": "3/4 cup (159 g) light brown sugar, packed",
+   "original": "3/4 cup (159 g) light brown sugar, packed"
+  },
+  {
+   "line": "1/4 cup (28 g) all-purpose white flour",
+   "original": "1/4 cup (28 g) all-purpose white flour"
+  },
+  {
+   "line": "2 teaspoon (6 g) cinnamon",
+   "original": "2 teaspoon (6 g) cinnamon"
+  },
+  {
+   "line": "3/4 cup* (158 g) toasted pecans, chopped (*Toast this amount, but use only 1/3 cup for the filling; reserve the rest for step three)",
+   "original": "3/4 cup* (158 g) toasted pecans, chopped (*Toast this amount, but use only 1/3 cup for the filling; reserve the rest for step three)"
+  },
+  {
+   "line": "1/8 tsp ground nutmeg",
+   "original": "1/8 tsp ground nutmeg"
+  },
+  {
+   "line": "1/8 teaspoon salt",
+   "original": "1/8 teaspoon salt"
+  },
+  {
+   "line": "1 tablespoon (14 g) unsalted butter, melted",
+   "original": "1 tablespoon (14 g) unsalted butter, melted"
+  },
+  {
+   "line": "STEP 3: Make the caramel sauce and prep pan",
+   "original": "STEP 3: Make the caramel sauce and prep pan"
+  },
+  {
+   "line": "3/4 cup (293 g) packed dark brown sugar (for a lighter caramel, use light brown sugar)",
+   "original": "3/4 cup (293 g) packed dark brown sugar (for a lighter caramel, use light brown sugar)"
+  },
+  {
+   "line": "3 tablespoons (42 g) unsalted butter, melted",
+   "original": "3 tablespoons (42 g) unsalted butter, melted"
+  },
+  {
+   "line": "2 tablespoons (30 g) hot water",
+   "original": "2 tablespoons (30 g) hot water"
+  },
+  {
+   "line": "1/2 cup (63 g) toasted, chopped pecans (reserved from previous step)",
+   "original": "1/2 cup (63 g) toasted, chopped pecans (reserved from previous step)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spread",
+   "slice",
+   "mix",
+   "rest",
+   "fold",
+   "roll",
+   "fill",
+   "toast",
+   "chop",
+   "mix"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "10",
+   "3",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 649.0,
+   "fat_g": 13.0,
+   "carbs_g": 74.0,
+   "protein_g": 59.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-649-cal-12-pepperoni-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

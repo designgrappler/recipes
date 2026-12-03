@@ -1,0 +1,57 @@
+{
+ "slug": "cheesy-chicken-sausage-in-a-blanket",
+ "name": "Cheesy Chicken Sausage in a Blanket",
+ "paprika_uid": "ADEB3BCB-EB1E-4CE9-BDCB-B15261FE3974",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "4 Garlic & Herb Chicken Sausage from Trader Joe’s",
+   "original": "4 Garlic & Herb Chicken Sausage from Trader Joe’s"
+  },
+  {
+   "line": "4 Slices of Butterbread",
+   "original": "4 Slices of Butterbread"
+  },
+  {
+   "line": "4 Slice Fat Free American Cheese",
+   "original": "4 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "10g Egg Whites for Egg Wash",
+   "original": "10g Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "slice",
+   "roll",
+   "top",
+   "coat"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 208.0,
+   "fat_g": 8.0,
+   "carbs_g": 11.0,
+   "protein_g": 23.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cheesy-chicken-sausage-in-a-blanket/",
+  "exact_page": true
+ },
+ "photo": true
+}

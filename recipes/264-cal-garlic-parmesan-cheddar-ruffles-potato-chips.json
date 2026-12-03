@@ -1,0 +1,73 @@
+{
+ "slug": "264-cal-garlic-parmesan-cheddar-ruffles-potato-chips",
+ "name": "264 Cal Garlic, Parmesan & Cheddar Ruffles Potato Chips",
+ "paprika_uid": "232754F1-9682-4215-ACC1-98D33CC6190D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Batch",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients"
+  },
+  {
+   "line": "1 Medium Size Russet Potato (mine was 235g)",
+   "original": "1 Medium Size Russet Potato (mine was 235g)"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  },
+  {
+   "heading": "✳️ Garlic, Parmesan & Cheddar Seasoning"
+  },
+  {
+   "line": "10g Parmesan",
+   "original": "10g Parmesan"
+  },
+  {
+   "line": "8g Nutritional Yeast",
+   "original": "8g Nutritional Yeast"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "season",
+   "mix",
+   "coat",
+   "air fry"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "30",
+   "15-20",
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 264.0,
+   "fat_g": 4.0,
+   "carbs_g": 44.0,
+   "protein_g": 13.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/264-cal-garlic-parmesan-cheddar-ruffles-potato-chips/",
+  "exact_page": true
+ },
+ "photo": true
+}

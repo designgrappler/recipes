@@ -1,0 +1,83 @@
+{
+ "slug": "chocolate-chip-cookie-butter-pancakes",
+ "name": "Chocolate Chip Cookie Butter Pancakes",
+ "paprika_uid": "5DBFD935-772D-4677-A7E5-2F037A2D2540",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6 small or 2 big",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pancakes"
+  },
+  {
+   "line": "64g Golden Cookie Sandwich Protein Cookie Butter Powder",
+   "original": "64g Golden Cookie Sandwich Protein Cookie Butter Powder"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "2g Baking Soda",
+   "original": "2g Baking Soda"
+  },
+  {
+   "line": "1 Whole Large Egg",
+   "original": "1 Whole Large Egg"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Ingredients for Cookie Butter Icing"
+  },
+  {
+   "line": "24g Golden Cookie Sandwich Protein Cookie Butter Powder",
+   "original": "24g Golden Cookie Sandwich Protein Cookie Butter Powder"
+  },
+  {
+   "line": "30-40ml Cold Water",
+   "original": "30-40ml Cold Water"
+  },
+  {
+   "line": "Other Toppings: 8g Mini Chocolate Chips",
+   "original": "Other Toppings: 8g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "preheat",
+   "cook",
+   "freeze"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-15",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 512.0,
+   "fat_g": 16.0,
+   "carbs_g": 34.0,
+   "protein_g": 58.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-pancakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

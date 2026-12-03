@@ -1,0 +1,76 @@
+{
+ "slug": "353-cal-cherry-garcia-protein-ice-cream",
+ "name": "353 Cal Cherry Garcia Protein Ice Cream",
+ "paprika_uid": "F74C17F3-D584-4DA7-9A2B-FC4ED3A76529",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "240g Fairlife Fat Free Milk",
+   "original": "240g Fairlife Fat Free Milk"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "200g No Sugar Added Cherry Pie Filling",
+   "original": "200g No Sugar Added Cherry Pie Filling"
+  },
+  {
+   "line": "*You can find the no sugar added pie filling at most grocery stores. I personally get it at HEB or WalMart.",
+   "original": "*You can find the no sugar added pie filling at most grocery stores. I personally get it at HEB or WalMart."
+  },
+  {
+   "heading": "Mix-Ins"
+  },
+  {
+   "line": "4 Pitted Cherries",
+   "original": "4 Pitted Cherries"
+  },
+  {
+   "line": "15g Dark Chocolate Chips",
+   "original": "15g Dark Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "freeze",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 333.0,
+   "fat_g": 5.0,
+   "carbs_g": 41.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/353-cal-cherry-garcia-protein-ice-cream/",
+  "exact_page": true
+ },
+ "photo": true
+}

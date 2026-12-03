@@ -1,0 +1,77 @@
+{
+ "slug": "370-cal-peanut-butter-protein-cheesecake",
+ "name": "370 Cal Peanut Butter Protein Cheesecake",
+ "paprika_uid": "70943A7B-F76D-49C4-A0FD-C68F0DE25865",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Protein Cheesecake",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 1 Protein Cheesecake)"
+  },
+  {
+   "line": "120g 2% Cottage Cheese",
+   "original": "120g 2% Cottage Cheese"
+  },
+  {
+   "line": "120g Plain Non Fat Greek Yogurt",
+   "original": "120g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "46g Egg Whites",
+   "original": "46g Egg Whites"
+  },
+  {
+   "line": "12g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "12g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "12g Powdered PB",
+   "original": "12g Powdered PB"
+  },
+  {
+   "line": "6g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "6g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "4g Zero Cal Sweetener",
+   "original": "4g Zero Cal Sweetener"
+  },
+  {
+   "line": "10g Melted PB",
+   "original": "10g Melted PB"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "melt",
+   "air fry",
+   "cool",
+   "cover",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "17",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 370.0,
+   "fat_g": 10.0,
+   "carbs_g": 22.0,
+   "protein_g": 48.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/370-cal-peanut-butter-protein-cheesecake/",
+  "exact_page": true
+ },
+ "photo": true
+}

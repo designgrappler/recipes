@@ -1,0 +1,126 @@
+{
+ "slug": "homemade-frozen-pizza",
+ "name": "Homemade Frozen Pizza",
+ "paprika_uid": "183D601D-FC91-49D6-8472-872F2C1895E9",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites",
+   "original": "70g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "30g Low Fat Queso",
+   "original": "30g Low Fat Queso"
+  },
+  {
+   "line": "21g Light Shredded Mozzarella",
+   "original": "21g Light Shredded Mozzarella"
+  },
+  {
+   "line": "Basil and Oregano",
+   "original": "Basil and Oregano"
+  },
+  {
+   "line": "113 g (1 stick) unsalted butter (1/4 lb)",
+   "original": "1/4 pound (1 stick) unsalted butter"
+  },
+  {
+   "line": "1 1/2 cups chopped yellow onion (2 onions)",
+   "original": "1 1/2 cups chopped yellow onion (2 onions)"
+  },
+  {
+   "line": "1/4 cup flour",
+   "original": "1/4 cup flour"
+  },
+  {
+   "line": "1 teaspoon kosher salt",
+   "original": "1 teaspoon kosher salt"
+  },
+  {
+   "line": "1/2 teaspoon freshly ground black pepper",
+   "original": "1/2 teaspoon freshly ground black pepper"
+  },
+  {
+   "line": "Defatted turkey drippings plus chicken stock to make 2 cups, heated",
+   "original": "Defatted turkey drippings plus chicken stock to make 2 cups, heated"
+  },
+  {
+   "line": "1 tablespoon Cognac or brandy",
+   "original": "1 tablespoon Cognac or brandy"
+  },
+  {
+   "line": "1 tablespoon white wine, optional",
+   "original": "1 tablespoon white wine, optional"
+  },
+  {
+   "line": "1 tablespoon heavy cream, optional",
+   "original": "1 tablespoon heavy cream, optional"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "cover",
+   "top",
+   "saute",
+   "cook",
+   "whisk",
+   "cook",
+   "season"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "3-5",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 360.0,
+   "fat_g": 4.0,
+   "carbs_g": 49.0,
+   "protein_g": 32.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/homemade-frozen-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

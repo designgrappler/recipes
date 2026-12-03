@@ -1,0 +1,59 @@
+{
+ "slug": "air-fryer-sourdough-pizza-toast",
+ "name": "Air Fryer Sourdough Pizza Toast",
+ "paprika_uid": "D9BF2760-6424-4853-8A14-09392FC05F17",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Two Pizza Toast"
+  },
+  {
+   "line": "2 Slices Sourdough (I got mine from HEB Bakery Section)",
+   "original": "2 Slices Sourdough (I got mine from HEB Bakery Section)"
+  },
+  {
+   "line": "60g Marinara",
+   "original": "60g Marinara"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "Fresh Basil",
+   "original": "Fresh Basil"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "toast",
+   "chop"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "3-4",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 177.0,
+   "fat_g": 5.0,
+   "carbs_g": 23.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-sourdough-pizza-toast/",
+  "exact_page": true
+ },
+ "photo": true
+}

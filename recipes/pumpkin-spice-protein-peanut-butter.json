@@ -1,0 +1,55 @@
+{
+ "slug": "pumpkin-spice-protein-peanut-butter",
+ "name": "Pumpkin Spice Protein Peanut Butter",
+ "paprika_uid": "B601A8E0-7458-4ABA-9A23-7F53275E6B8F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "60g Pumpkin Pie Protein Cookie Butter Powder",
+   "original": "60g Pumpkin Pie Protein Cookie Butter Powder"
+  },
+  {
+   "line": "120g Creamy Peanut Butter",
+   "original": "120g Creamy Peanut Butter"
+  },
+  {
+   "line": "400g Canned Pumpkin",
+   "original": "400g Canned Pumpkin"
+  },
+  {
+   "line": "400ml Unsweetened Almond Milk",
+   "original": "400ml Unsweetened Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 45.0,
+   "fat_g": 2.25,
+   "carbs_g": 2.25,
+   "protein_g": 3.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/pumpkin-spice-protein-peanut-butter/",
+  "exact_page": true
+ },
+ "photo": true
+}

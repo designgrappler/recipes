@@ -1,0 +1,134 @@
+{
+ "slug": "463-cal-beef-broccoli-ramen-stir-fry",
+ "name": "463 Cal Beef & Broccoli Ramen Stir Fry",
+ "paprika_uid": "9EF29855-DD2F-4C01-AAF5-DE37F8DAD537",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "454 g Certified Angus Beef Flat Iron Steak (1 lb)",
+   "original": "1lb Certified Angus Beef Flat Iron Steak"
+  },
+  {
+   "line": "2 Blocks Ramen",
+   "original": "2 Blocks Ramen"
+  },
+  {
+   "line": "160g Frozen Broccoli",
+   "original": "160g Frozen Broccoli"
+  },
+  {
+   "line": "5 Garlic cloves",
+   "original": "5 Garlic cloves"
+  },
+  {
+   "line": "4 Green Onion",
+   "original": "4 Green Onion"
+  },
+  {
+   "heading": "Stir Fry Sauce"
+  },
+  {
+   "line": "21g Soy Sauce",
+   "original": "21g Soy Sauce"
+  },
+  {
+   "line": "21g Sriracha",
+   "original": "21g Sriracha"
+  },
+  {
+   "line": "7g Sesame Oil",
+   "original": "7g Sesame Oil"
+  },
+  {
+   "line": "7g Rice Vinegar",
+   "original": "7g Rice Vinegar"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "5g Corn Starch",
+   "original": "5g Corn Starch"
+  },
+  {
+   "heading": "Flat Iron Steak Marinade"
+  },
+  {
+   "line": "454 g Flat Iron Steak (1 lb)",
+   "original": "1lb Flat Iron Steak"
+  },
+  {
+   "line": "42g Reduced Sodium Soy Sauce",
+   "original": "42g Reduced Sodium Soy Sauce"
+  },
+  {
+   "line": "14g Brown Sugar",
+   "original": "14g Brown Sugar"
+  },
+  {
+   "line": "14g Honey",
+   "original": "14g Honey"
+  },
+  {
+   "line": "30g Rice Vinegar",
+   "original": "30g Rice Vinegar"
+  },
+  {
+   "line": "6 Cloves Minced Garlic",
+   "original": "6 Cloves Minced Garlic"
+  },
+  {
+   "line": "1 Green Onion",
+   "original": "1 Green Onion"
+  },
+  {
+   "line": "½ Kiwi (Mashed with a fork)",
+   "original": "½ Kiwi (Mashed with a fork)"
+  },
+  {
+   "line": "3g Black Pepper",
+   "original": "3g Black Pepper"
+  },
+  {
+   "line": "5g Sesame Seeds",
+   "original": "5g Sesame Seeds"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "freeze",
+   "combine",
+   "stir",
+   "cook",
+   "saute",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "10-15",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 463.0,
+   "fat_g": 19.0,
+   "carbs_g": 38.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/463-cal-beef-broccoli-ramen-stir-fry/",
+  "exact_page": true
+ },
+ "photo": true
+}

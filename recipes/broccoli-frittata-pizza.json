@@ -1,0 +1,98 @@
+{
+ "slug": "broccoli-frittata-pizza",
+ "name": "Broccoli Frittata Pizza",
+ "paprika_uid": "393E7961-58F7-415F-B73B-7492E30F6D3F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Personal Pan Pizza",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Roasted Broccoli"
+  },
+  {
+   "line": "1 16oz Bag Frozen Broccoli Florets",
+   "original": "1 16oz Bag Frozen Broccoli Florets"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "heading": "Ingredients for Personal Pizza"
+  },
+  {
+   "line": "200g Egg Whites",
+   "original": "200g Egg Whites"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "100g of the Cooked Frozen Broccoli",
+   "original": "100g of the Cooked Frozen Broccoli"
+  },
+  {
+   "line": "60g Marinara",
+   "original": "60g Marinara"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "6 Turkey Pepperonis",
+   "original": "6 Turkey Pepperonis"
+  },
+  {
+   "line": "Oregano & Basil",
+   "original": "Oregano & Basil"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roast",
+   "preheat",
+   "cover",
+   "top",
+   "cook",
+   "prep",
+   "spray",
+   "air fry",
+   "melt",
+   "air fry"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "15",
+   "15",
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 293.0,
+   "fat_g": 8.0,
+   "carbs_g": 15.0,
+   "protein_g": 36.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/broccoli-frittata-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

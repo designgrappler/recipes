@@ -1,0 +1,68 @@
+{
+ "slug": "english-muffin-buffalo-chicken-sandwich-315-cals",
+ "name": "English Muffin Buffalo Chicken Sandwich (315 Cals)",
+ "paprika_uid": "014B70DB-DFCE-40F9-84BE-86A10C2758BF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2 Sandwiches)"
+  },
+  {
+   "line": "2 English Muffins (Mine had 25g Carbs each)",
+   "original": "2 English Muffins (Mine had 25g Carbs each)"
+  },
+  {
+   "line": "170 g (raw) Boneless Skinless Chicken Breast (6 oz)",
+   "original": "6oz (raw) Boneless Skinless Chicken Breast"
+  },
+  {
+   "line": "1 Slice Fat Free American Cheese",
+   "original": "1 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce (I used Franks because it’s the most macro friendly)",
+   "original": "Franks Red Hot Buffalo Sauce (I used Franks because it’s the most macro friendly)"
+  },
+  {
+   "line": "1 Whole Egg",
+   "original": "1 Whole Egg"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "toast",
+   "preheat",
+   "spray",
+   "cut",
+   "season",
+   "slice",
+   "toast",
+   "melt"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 315.0,
+   "fat_g": 7.0,
+   "carbs_g": 29.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/english-muffin-buffalo-chicken-sandwich-315-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

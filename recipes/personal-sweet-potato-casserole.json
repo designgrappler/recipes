@@ -1,0 +1,72 @@
+{
+ "slug": "personal-sweet-potato-casserole",
+ "name": "Personal Sweet Potato Casserole",
+ "paprika_uid": "E6D33115-98F4-4295-95E6-290287366A4A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Casseroles"
+  },
+  {
+   "line": "2 Large Sweet Potatoes (about 300-320g each)",
+   "original": "2 Large Sweet Potatoes (about 300-320g each)"
+  },
+  {
+   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3g Ground Cinnamon",
+   "original": "3g Ground Cinnamon"
+  },
+  {
+   "line": "60g Mini Marshmallows",
+   "original": "60g Mini Marshmallows"
+  },
+  {
+   "line": "15g Crushed Graham Crackers",
+   "original": "15g Crushed Graham Crackers"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cook",
+   "mash",
+   "spray",
+   "air fry",
+   "top",
+   "cook"
+  ],
+  "oven_temp_f": "300",
+  "times_min": [
+   "40",
+   "20",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 229.0,
+   "fat_g": 1.0,
+   "carbs_g": 46.0,
+   "protein_g": 9.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/personal-sweet-potato-casserole/",
+  "exact_page": true
+ },
+ "photo": true
+}

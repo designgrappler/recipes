@@ -1,0 +1,57 @@
+{
+ "slug": "260-cal-frozen-sour-candy-grapes",
+ "name": "260 Cal Frozen Sour Candy Grapes",
+ "paprika_uid": "8710917F-7A21-421A-B161-E7A8699399F1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Whole Bowl",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients"
+  },
+  {
+   "line": "350g Green Grapes",
+   "original": "350g Green Grapes"
+  },
+  {
+   "line": "Lime Juice",
+   "original": "Lime Juice"
+  },
+  {
+   "line": "1 Box Blue Raspberry Sugar Free Jello Mix",
+   "original": "1 Box Blue Raspberry Sugar Free Jello Mix"
+  },
+  {
+   "line": "1 Box Cherry Sugar Free Jello Mix",
+   "original": "1 Box Cherry Sugar Free Jello Mix"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "dip",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 260.0,
+   "fat_g": 0.0,
+   "carbs_g": 55.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/260-cal-frozen-sour-candy-grapes/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "spicy-thai-tom-yum-soup-with-chicken-and-rice-vermicelli",
+ "name": "Spicy Thai Tom Yum Soup with Chicken and Rice Vermicelli",
+ "paprika_uid": "8053234E-2CA8-4FB2-85CC-D3ECDB2CE235",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "Raw Walnuts and Fresh Cherry Tomatoes",
+   "original": "Raw Walnuts and Fresh Cherry Tomatoes"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "simmer",
+   "stir"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "5",
+   "6",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 725.0,
+   "fat_g": 9.0,
+   "carbs_g": 114.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "Berry Street",
+  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/3/dinner",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,56 @@
+{
+ "slug": "birthday-cheesecake-stuffed-oreo-protein-crunch-wrap",
+ "name": "Birthday Cheesecake Stuffed Oreo Protein Crunch Wrap",
+ "paprika_uid": "FE375F68-7C49-45D1-A2F6-60BCDBF396C2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "Makes 5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Crunch Wraps"
+  },
+  {
+   "line": "4 Medium Tortillas (mine were 21g carbs per)",
+   "original": "4 Medium Tortillas (mine were 21g carbs per)"
+  },
+  {
+   "line": "200g Oreo Protein Icing",
+   "original": "200g Oreo Protein Icing"
+  },
+  {
+   "line": "80g Birthday Cheesecake Protein Frosting",
+   "original": "80g Birthday Cheesecake Protein Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fold",
+   "air fry",
+   "cool",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4",
+   "30-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 204.0,
+   "fat_g": 4.0,
+   "carbs_g": 27.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/birthday-cheesecake-stuffed-oreo-protein-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

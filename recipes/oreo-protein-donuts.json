@@ -1,0 +1,94 @@
+{
+ "slug": "oreo-protein-donuts",
+ "name": "OREO Protein Donuts",
+ "paprika_uid": "82693486-036D-4864-8A70-CB3F0A4E8C05",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 9.0,
+ "servings_label": "9 donuts",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Donuts (makes 9)"
+  },
+  {
+   "line": "25g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "25g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "25g All Purpose Flour",
+   "original": "25g All Purpose Flour"
+  },
+  {
+   "line": "12g Brownie Batter Protein Cookie Butter Powder",
+   "original": "12g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "135g Plain Non Fat Greek Yogurt",
+   "original": "135g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "135g Egg Whites",
+   "original": "135g Egg Whites"
+  },
+  {
+   "line": "50g Unsweetened Apple Sauce",
+   "original": "50g Unsweetened Apple Sauce"
+  },
+  {
+   "heading": "Ingredients for Protein Cheesecake Frosting"
+  },
+  {
+   "line": "170g (1 Cup) Plain Non Fat Greek Yogurt",
+   "original": "170g (1 Cup) Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "air fry",
+   "cook"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "15",
+   "20-25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 45.0,
+   "fat_g": 0.3,
+   "carbs_g": 4.5,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-protein-donuts/",
+  "exact_page": true
+ },
+ "photo": true
+}

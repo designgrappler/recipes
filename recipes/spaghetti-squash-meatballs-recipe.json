@@ -1,0 +1,143 @@
+{
+ "slug": "spaghetti-squash-meatballs-recipe",
+ "name": "Spaghetti Squash & Meatballs Recipe",
+ "paprika_uid": "B56A1F99-65B5-462F-851A-86A9C75C19DC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients to make Spaghetti Squash (makes 3 servings)"
+  },
+  {
+   "line": "1 Whole Spaghetti Squash",
+   "original": "1 Whole Spaghetti Squash"
+  },
+  {
+   "line": "Water to fill pan",
+   "original": "Water to fill pan"
+  },
+  {
+   "line": "Sea Salt + Garlic Powder to season Squash",
+   "original": "Sea Salt + Garlic Powder to season Squash"
+  },
+  {
+   "line": "–",
+   "original": "–"
+  },
+  {
+   "line": "Toppings (Makes 3 Plates)",
+   "original": "Toppings (Makes 3 Plates)"
+  },
+  {
+   "line": "500g of Cooked Spaghetti Squash",
+   "original": "500g of Cooked Spaghetti Squash"
+  },
+  {
+   "line": "300g Pasta Sauce",
+   "original": "300g Pasta Sauce"
+  },
+  {
+   "line": "340 g 96/4 Lean Ground Beef (12 oz)",
+   "original": "12oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "Sea Salt + Garlic Powder",
+   "original": "Sea Salt + Garlic Powder"
+  },
+  {
+   "line": "30g Fat Free Feta",
+   "original": "30g Fat Free Feta"
+  },
+  {
+   "line": "3 tablespoons extra virgin Spanish olive oil",
+   "original": "3 tablespoons extra virgin Spanish olive oil"
+  },
+  {
+   "line": "227 g medium mushroom, stemmed, quartered (I used standard brown mushrooms) (1/2 lb)",
+   "original": "1/2 lb medium mushroom, stemmed, quartered (I used standard brown mushrooms)"
+  },
+  {
+   "line": "4 garlic cloves, peeled and thinly sliced",
+   "original": "4 garlic cloves, peeled and thinly sliced"
+  },
+  {
+   "line": "2 teaspoons fresh lemon juice",
+   "original": "2 teaspoons fresh lemon juice"
+  },
+  {
+   "line": "2 tablespoons dry spanish sherry wine (NOT cooking sherry!)",
+   "original": "2 tablespoons dry spanish sherry wine (NOT cooking sherry!)"
+  },
+  {
+   "line": "1/4 cup chicken broth or 1/4 cup vegetable broth",
+   "original": "1/4 cup chicken broth or 1/4 cup vegetable broth"
+  },
+  {
+   "line": "1/2 teaspoon spanish smoked paprika",
+   "original": "1/2 teaspoon spanish smoked paprika"
+  },
+  {
+   "line": "1/4 teaspoon crushed red pepper flakes",
+   "original": "1/4 teaspoon crushed red pepper flakes"
+  },
+  {
+   "line": "salt, to taste",
+   "original": "salt, to taste"
+  },
+  {
+   "line": "fresh ground black pepper, to taste",
+   "original": "fresh ground black pepper, to taste"
+  },
+  {
+   "line": "GARNISH",
+   "original": "GARNISH"
+  },
+  {
+   "line": "1 tablespoon fresh Italian parsley (\"flat leaf\")",
+   "original": "1 tablespoon fresh Italian parsley (\"flat leaf\")"
+  },
+  {
+   "line": "2 lemon slices",
+   "original": "2 lemon slices"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "microwave",
+   "cut",
+   "slice",
+   "fill",
+   "bake",
+   "season",
+   "cool",
+   "saute",
+   "garnish"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "2",
+   "2",
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 294.0,
+   "fat_g": 6.0,
+   "carbs_g": 33.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/spaghetti-squash-meatballs-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

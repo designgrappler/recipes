@@ -1,0 +1,52 @@
+{
+ "slug": "oreo-cheesecake-protein-crunch-wrap",
+ "name": "Oreo Cheesecake Protein Crunch Wrap",
+ "paprika_uid": "BAACF010-49D9-4D84-91DF-73B56DFF28DF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Crunch Wraps"
+  },
+  {
+   "line": "4 Medium Tortillas (mine were 21g carbs per)",
+   "original": "4 Medium Tortillas (mine were 21g carbs per)"
+  },
+  {
+   "line": "280g Oreo Cheesecake Protein Frosting",
+   "original": "280g Oreo Cheesecake Protein Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fold",
+   "air fry",
+   "cool",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "4",
+   "30-60"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 197.0,
+   "fat_g": 5.0,
+   "carbs_g": 23.0,
+   "protein_g": 15.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-crunch-wrap/",
+  "exact_page": true
+ },
+ "photo": true
+}

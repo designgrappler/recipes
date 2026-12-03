@@ -1,0 +1,59 @@
+{
+ "slug": "cinnamon-toast-crunch-milkshake",
+ "name": "Cinnamon Toast Crunch Milkshake",
+ "paprika_uid": "6ED6DDC7-0F07-4F9C-A8FC-3FFCDEA7637F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for One Milkshake"
+  },
+  {
+   "line": "150g Frozen Banana (Sub 200g Ice for Banana to lower carbs/calories)",
+   "original": "150g Frozen Banana (Sub 200g Ice for Banana to lower carbs/calories)"
+  },
+  {
+   "line": "250ml Unsweetened Vanilla Almond Milk",
+   "original": "250ml Unsweetened Vanilla Almond Milk"
+  },
+  {
+   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "2g Ground Cinnamon",
+   "original": "2g Ground Cinnamon"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "blend"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 317.0,
+   "fat_g": 5.0,
+   "carbs_g": 43.0,
+   "protein_g": 34.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cinnamon-toast-crunch-milkshake/",
+  "exact_page": true
+ },
+ "photo": true
+}

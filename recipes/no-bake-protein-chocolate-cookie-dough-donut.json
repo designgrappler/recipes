@@ -1,0 +1,65 @@
+{
+ "slug": "no-bake-protein-chocolate-cookie-dough-donut",
+ "name": "No Bake Protein Chocolate Cookie Dough Donut",
+ "paprika_uid": "8FEBBFEE-46CC-45E6-A1EA-A6039357FC80",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 3 Donuts"
+  },
+  {
+   "line": "45g Flex Brands Vanilla Whey Protein (“FDL” saves you 15%)",
+   "original": "45g Flex Brands Vanilla Whey Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "25g Coconut Flour",
+   "original": "25g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "115g Plain NonFat Greek Yogurt",
+   "original": "115g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "30g Mini Chocolate Chips",
+   "original": "30g Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "roll",
+   "shape"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 209.0,
+   "fat_g": 5.0,
+   "carbs_g": 17.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/no-bake-protein-chocolate-cookie-dough-donut/",
+  "exact_page": true
+ },
+ "photo": true
+}

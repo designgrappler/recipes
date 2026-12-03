@@ -1,0 +1,86 @@
+{
+ "slug": "bacon-egg-and-cheese-breakfast-burrito",
+ "name": "Bacon, Egg and Cheese Breakfast Burrito",
+ "paprika_uid": "F80F31F4-43F3-48F6-98A1-D8B59A43E92B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "2 Josephs Lavash Breads",
+   "original": "2 Josephs Lavash Breads"
+  },
+  {
+   "line": "300g Egg Whites",
+   "original": "300g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "4 Slices Center Cut Bacon",
+   "original": "4 Slices Center Cut Bacon"
+  },
+  {
+   "line": "43 g Avocado (1.5 oz)",
+   "original": "1.5oz Avocado"
+  },
+  {
+   "line": "30g Roasted Red Peppers",
+   "original": "30g Roasted Red Peppers"
+  },
+  {
+   "line": "42g 2% Mexican Cheese",
+   "original": "42g 2% Mexican Cheese"
+  },
+  {
+   "line": "Fresh Chopped Cilantro & Parsley",
+   "original": "Fresh Chopped Cilantro & Parsley"
+  },
+  {
+   "line": "100g EASY Crispy Potato Recipe",
+   "original": "100g EASY Crispy Potato Recipe"
+  },
+  {
+   "line": "20g Sriracha",
+   "original": "20g Sriracha"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "line",
+   "grease",
+   "cook",
+   "fold",
+   "wrap",
+   "air fry",
+   "slice"
+  ],
+  "oven_temp_f": "375",
+  "times_min": [
+   "15-17",
+   "6-8",
+   "4-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 428.0,
+   "fat_g": 16.0,
+   "carbs_g": 30.0,
+   "protein_g": 42.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/300-calorie-breakfast-burrito/",
+  "exact_page": true
+ },
+ "photo": true
+}

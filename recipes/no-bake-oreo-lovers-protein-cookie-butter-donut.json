@@ -1,0 +1,65 @@
+{
+ "slug": "no-bake-oreo-lovers-protein-cookie-butter-donut",
+ "name": "No Bake Oreo Lovers Protein Cookie Butter Donut",
+ "paprika_uid": "44BC088B-C415-44A3-8432-31C18BFD3F71",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Black Cocoa Powder",
+   "original": "30g Black Cocoa Powder"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "115g Plain NonFat Greek Yogurt",
+   "original": "115g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "2 Reduced Fat Oreos",
+   "original": "2 Reduced Fat Oreos"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pulse",
+   "cool",
+   "chill",
+   "roll"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "15",
+   "15-20"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 183.0,
+   "fat_g": 3.0,
+   "carbs_g": 15.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/no-bake-oreo-lovers-protein-cookie-butter-donut/",
+  "exact_page": true
+ },
+ "photo": true
+}

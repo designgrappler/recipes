@@ -1,0 +1,95 @@
+{
+ "slug": "44-cal-soft-chewy-chocolate-chip-protein-cookies",
+ "name": "44 Cal Soft & Chewy Chocolate Chip Protein Cookies",
+ "paprika_uid": "5EB7D657-454D-4BE1-AE54-D0FFE6D024C4",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 18,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 18 Cookies"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "40g Peanut Butter Party Protein Cookie Butter Powder",
+   "original": "40g Peanut Butter Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "20g Almond Flour",
+   "original": "20g Almond Flour"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Soda",
+   "original": "4g Baking Soda"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "60g Sugar Free Maple Syrup",
+   "original": "60g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "2 Large Egg",
+   "original": "2 Large Egg"
+  },
+  {
+   "line": "30 Mini Chocolate Chips",
+   "original": "30 Mini Chocolate Chips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "fold",
+   "line",
+   "cook",
+   "bake",
+   "dip",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "4",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 44.0,
+   "fat_g": 1.75,
+   "carbs_g": 4.25,
+   "protein_g": 5.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/44-cal-soft-chewy-chocolate-chip-protein-cookies/",
+  "exact_page": true
+ },
+ "photo": true
+}

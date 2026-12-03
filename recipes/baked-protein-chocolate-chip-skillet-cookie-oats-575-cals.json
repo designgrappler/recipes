@@ -1,0 +1,99 @@
+{
+ "slug": "baked-protein-chocolate-chip-skillet-cookie-oats-575-cals",
+ "name": "Baked Protein Chocolate Chip Skillet Cookie Oats (575 Cals)",
+ "paprika_uid": "543E110E-8937-4103-9DEC-4B30DEE296BF",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "60g Quick Oats",
+   "original": "60g Quick Oats"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g All Purpose Flour",
+   "original": "15g All Purpose Flour"
+  },
+  {
+   "line": "12g Powdered PB",
+   "original": "12g Powdered PB"
+  },
+  {
+   "line": "6g Coconut Flour",
+   "original": "6g Coconut Flour"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "6g Baking Soda",
+   "original": "6g Baking Soda"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "50g Unsweetened Apple Sauce",
+   "original": "50g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "50g Plain Non Fat Greek Yogurt",
+   "original": "50g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "50g Water",
+   "original": "50g Water"
+  },
+  {
+   "line": "15g Mini Chocolate Chips (add more if you heart desires!)",
+   "original": "15g Mini Chocolate Chips (add more if you heart desires!)"
+  },
+  {
+   "line": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder.",
+   "original": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder."
+  },
+  {
+   "line": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan.",
+   "original": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "5-10",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 575.0,
+   "fat_g": 12.0,
+   "carbs_g": 79.0,
+   "protein_g": 37.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/baked-protein-chocolate-chip-skillet-cookie-oats-575-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

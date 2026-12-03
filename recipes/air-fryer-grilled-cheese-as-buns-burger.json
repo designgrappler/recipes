@@ -1,0 +1,67 @@
+{
+ "slug": "air-fryer-grilled-cheese-as-buns-burger",
+ "name": "Air Fryer Grilled Cheese as Buns Burger",
+ "paprika_uid": "A8ACE27D-0FA4-4196-8042-1853C4902850",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "4 Slices Bread of your Choice (I used 45 Cal Sara Lee Bread)",
+   "original": "4 Slices Bread of your Choice (I used 45 Cal Sara Lee Bread)"
+  },
+  {
+   "line": "42g Light Shredded Mexican Cheese",
+   "original": "42g Light Shredded Mexican Cheese"
+  },
+  {
+   "line": "156 g 96/4 Lean Ground Beef (5.5 oz)",
+   "original": "5.5oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "pat",
+   "slice",
+   "bread",
+   "slice",
+   "spray",
+   "air fry",
+   "fill",
+   "grill"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "8",
+   "4",
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 435.0,
+   "fat_g": 11.0,
+   "carbs_g": 37.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/air-fryer-grilled-cheese-as-buns-burger/",
+  "exact_page": true
+ },
+ "photo": true
+}

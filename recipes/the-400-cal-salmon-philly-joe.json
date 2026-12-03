@@ -1,0 +1,100 @@
+{
+ "slug": "the-400-cal-salmon-philly-joe",
+ "name": "The 400 Cal Salmon Philly Joe",
+ "paprika_uid": "E13B9431-4E39-48D3-95E4-ACAF96B6E643",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "3 Sandwiches",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 3 Sandwiches"
+  },
+  {
+   "line": "454 g Sockeye Salmon Fillet (1 lb)",
+   "original": "1lb Sockeye Salmon Fillet"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "2g Black Pepper",
+   "original": "2g Black Pepper"
+  },
+  {
+   "line": "2g Chili Powder",
+   "original": "2g Chili Powder"
+  },
+  {
+   "line": "2g Onion Powder",
+   "original": "2g Onion Powder"
+  },
+  {
+   "line": "1g Paprika",
+   "original": "1g Paprika"
+  },
+  {
+   "line": "75g Green Pepper",
+   "original": "75g Green Pepper"
+  },
+  {
+   "line": "75g Red Pepper",
+   "original": "75g Red Pepper"
+  },
+  {
+   "line": "75g Orange Pepper",
+   "original": "75g Orange Pepper"
+  },
+  {
+   "line": "100g Sweet Onion",
+   "original": "100g Sweet Onion"
+  },
+  {
+   "line": "3 Cloves Garlic Minced",
+   "original": "3 Cloves Garlic Minced"
+  },
+  {
+   "line": "56g Part Skim Mozzarella",
+   "original": "56g Part Skim Mozzarella"
+  },
+  {
+   "line": "3 Brioche Buns",
+   "original": "3 Brioche Buns"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "season",
+   "bake",
+   "cook",
+   "mix",
+   "sear"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 431.0,
+   "fat_g": 15.0,
+   "carbs_g": 30.0,
+   "protein_g": 44.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/the-salmon-philly-joe/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "143-cal-crispy-zucchini-fries",
+ "name": "143 Cal Crispy Zucchini Fries",
+ "paprika_uid": "F33AC619-C698-401E-B40D-B77829E6022F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1.0,
+ "servings_label": "1 Batch",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "✳️ Ingredients"
+  },
+  {
+   "line": "3 Large Zucchini’s (about 300g each)",
+   "original": "3 Large Zucchini’s (about 300g each)"
+  },
+  {
+   "line": "60g Panko",
+   "original": "60g Panko"
+  },
+  {
+   "line": "Sea Salt, Garlic Powder",
+   "original": "Sea Salt, Garlic Powder"
+  },
+  {
+   "line": "1 Batch Fry Sauce",
+   "original": "1 Batch Fry Sauce"
+  },
+  {
+   "heading": "✳️ Fry Sauce"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "32g Sugar Free Ketchup",
+   "original": "32g Sugar Free Ketchup"
+  },
+  {
+   "line": "8g Dijon Mustard",
+   "original": "8g Dijon Mustard"
+  },
+  {
+   "line": "4g Pickle Juice (I used from the pickle jar)",
+   "original": "4g Pickle Juice (I used from the pickle jar)"
+  },
+  {
+   "line": "16g Water",
+   "original": "16g Water"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Onion Powder",
+   "original": "Onion Powder"
+  },
+  {
+   "line": "Paprika",
+   "original": "Paprika"
+  },
+  {
+   "line": "Cayenne Pepper",
+   "original": "Cayenne Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cut",
+   "fry",
+   "coat",
+   "spray",
+   "air fry",
+   "rest"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 146.0,
+   "fat_g": 1.0,
+   "carbs_g": 26.0,
+   "protein_g": 7.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/143-cal-crispy-zucchini-fries/",
+  "exact_page": true
+ },
+ "photo": true
+}

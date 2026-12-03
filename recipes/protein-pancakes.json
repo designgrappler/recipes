@@ -1,0 +1,74 @@
+{
+ "slug": "protein-pancakes",
+ "name": "Protein Pancakes",
+ "paprika_uid": "353BF033-BE0D-4381-86DF-3CFB3D1E2C8D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "100g Pancake Mix of your choice",
+   "original": "100g Pancake Mix of your choice"
+  },
+  {
+   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "24g Protein Cookie Butter Frosted Cinnamon Roll",
+   "original": "24g Protein Cookie Butter Frosted Cinnamon Roll"
+  },
+  {
+   "line": "10g Coconut Flour",
+   "original": "10g Coconut Flour"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "8g Baking Powder",
+   "original": "8g Baking Powder"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "Sugar Free Maple Syrup of your choice",
+   "original": "Sugar Free Maple Syrup of your choice"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 91.0,
+   "fat_g": 1.0,
+   "carbs_g": 11.0,
+   "protein_g": 9.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-pancakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

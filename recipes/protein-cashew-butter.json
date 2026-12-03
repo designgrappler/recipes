@@ -1,0 +1,71 @@
+{
+ "slug": "protein-cashew-butter",
+ "name": "Protein Cashew Butter",
+ "paprika_uid": "11EFBD80-0879-4467-805B-2365F8446450",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 20.0,
+ "servings_label": "20 servings",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Homemade Creamy Cashew Butter"
+  },
+  {
+   "line": "284 g Raw Cashews (10 oz)",
+   "original": "10oz Raw Cashews"
+  },
+  {
+   "line": "Splash of Vanilla Extract",
+   "original": "Splash of Vanilla Extract"
+  },
+  {
+   "line": "Pinch of Salt",
+   "original": "Pinch of Salt"
+  },
+  {
+   "heading": "Ingredients for Protein Cashew Butter"
+  },
+  {
+   "line": "400ml Unsweetened Almond Milk",
+   "original": "400ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "60g Flex Brands Vegan Vanilla Protein Powder",
+   "original": "60g Flex Brands Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "60g Protein Cookie Butter PB Party Protein Cookie Butter Powder",
+   "original": "60g Protein Cookie Butter PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "120g Homemade Creamy Cashew Butter",
+   "original": "120g Homemade Creamy Cashew Butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "blend",
+   "cook",
+   "cool"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 59.0,
+   "fat_g": 2.0,
+   "carbs_g": 3.0,
+   "protein_g": 5.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-cashew-butter/",
+  "exact_page": true
+ },
+ "photo": true
+}

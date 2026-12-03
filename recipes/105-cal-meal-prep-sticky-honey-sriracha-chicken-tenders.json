@@ -1,0 +1,96 @@
+{
+ "slug": "105-cal-meal-prep-sticky-honey-sriracha-chicken-tenders",
+ "name": "105 Cal Meal Prep Sticky Honey Sriracha Chicken Tenders",
+ "paprika_uid": "19C7F174-D29F-47DC-B18B-DB52A1774F17",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Sticky Honey Sriracha Sauce"
+  },
+  {
+   "line": "50g Sriracha",
+   "original": "50g Sriracha"
+  },
+  {
+   "line": "50g Honey",
+   "original": "50g Honey"
+  },
+  {
+   "line": "14g Soy Sauce",
+   "original": "14g Soy Sauce"
+  },
+  {
+   "line": "14g Rice Vinegar",
+   "original": "14g Rice Vinegar"
+  },
+  {
+   "line": "4g Sesame Oil",
+   "original": "4g Sesame Oil"
+  },
+  {
+   "line": "1 Clove Minced Garlic",
+   "original": "1 Clove Minced Garlic"
+  },
+  {
+   "heading": "Rest of Ingredients"
+  },
+  {
+   "line": "907 g Chicken Breast cut into Tenders (2 lbs)",
+   "original": "2lbs Chicken Breast cut into Tenders"
+  },
+  {
+   "line": "Sea Salt, Black Pepper",
+   "original": "Sea Salt, Black Pepper"
+  },
+  {
+   "line": "40g AP Flour",
+   "original": "40g AP Flour"
+  },
+  {
+   "line": "10g Corn Starch",
+   "original": "10g Corn Starch"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "line": "80g Panko",
+   "original": "80g Panko"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "coat",
+   "season",
+   "coat",
+   "air fry",
+   "toss"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "10",
+   "6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 104.0,
+   "fat_g": 1.0,
+   "carbs_g": 10.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/105-cal-meal-prep-sticky-honey-sriracha-chicken-tenders/",
+  "exact_page": true
+ },
+ "photo": true
+}

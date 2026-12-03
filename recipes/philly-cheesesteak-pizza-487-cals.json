@@ -1,0 +1,101 @@
+{
+ "slug": "philly-cheesesteak-pizza-487-cals",
+ "name": "Philly Cheesesteak Pizza (487 Cals)",
+ "paprika_uid": "7B8D8ED0-297E-4CD7-A6B1-29EEB85401D3",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pizza Dough"
+  },
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder",
+   "original": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)",
+   "original": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "28g Light Shredded Mozzarella",
+   "original": "28g Light Shredded Mozzarella"
+  },
+  {
+   "line": "20g Green Peppers",
+   "original": "20g Green Peppers"
+  },
+  {
+   "line": "20g Red Peppers",
+   "original": "20g Red Peppers"
+  },
+  {
+   "line": "20g White Onions",
+   "original": "20g White Onions"
+  },
+  {
+   "line": "85 g Ribeye Steak (3 oz)",
+   "original": "3oz Ribeye Steak"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "preheat",
+   "cook",
+   "heat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 487.0,
+   "fat_g": 11.0,
+   "carbs_g": 50.0,
+   "protein_g": 47.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/philly-cheesesteak-pizza-487-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

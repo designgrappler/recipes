@@ -1,0 +1,60 @@
+{
+ "slug": "crunchy-breakfast-bread-bowl",
+ "name": "Crunchy Breakfast Bread Bowl",
+ "paprika_uid": "921D4C38-1A3F-4039-B748-441FE0B1E7DD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "2 Kaiser Rolls",
+   "original": "2 Kaiser Rolls"
+  },
+  {
+   "line": "3 Whole Eggs (can sub with egg whites to lower your cals/fats)",
+   "original": "3 Whole Eggs (can sub with egg whites to lower your cals/fats)"
+  },
+  {
+   "line": "3 Slice Uncured Bacon",
+   "original": "3 Slice Uncured Bacon"
+  },
+  {
+   "line": "28g Reduced Fat Mexican Cheese",
+   "original": "28g Reduced Fat Mexican Cheese"
+  },
+  {
+   "line": "10g Egg White for Egg Wash",
+   "original": "10g Egg White for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "roll",
+   "cook",
+   "slice"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 385.0,
+   "fat_g": 17.0,
+   "carbs_g": 33.0,
+   "protein_g": 25.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/crunchy-breakfast-bread-bowl-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

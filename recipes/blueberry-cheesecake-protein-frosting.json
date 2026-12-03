@@ -1,0 +1,56 @@
+{
+ "slug": "blueberry-cheesecake-protein-frosting",
+ "name": "Blueberry Cheesecake Protein Frosting",
+ "paprika_uid": "8C2E44E1-71F9-458F-A002-8308D0299EA2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 16.0,
+ "servings_label": "16",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 16 (2 Tbs Servings)"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain NonFat Greek Yogurt",
+   "original": "227g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "150g Fresh Blueberries",
+   "original": "150g Fresh Blueberries"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "estimate",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 42,
+   "fat_g": 0.4,
+   "carbs_g": 3.1,
+   "protein_g": 6.7
+  },
+  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/blueberry-cheesecake-protein-frosting/",
+  "exact_page": true
+ },
+ "photo": true
+}

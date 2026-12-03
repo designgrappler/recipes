@@ -1,0 +1,110 @@
+{
+ "slug": "barbecue-chicken-pizza",
+ "name": "Barbecue Chicken Pizza",
+ "paprika_uid": "E08B01B6-AF49-4080-8796-E9B577C2FDAC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Dough"
+  },
+  {
+   "line": "90g All Purpose Flour",
+   "original": "90g All Purpose Flour"
+  },
+  {
+   "line": "12g Coconut Flour",
+   "original": "12g Coconut Flour"
+  },
+  {
+   "line": "6g Garlic Powder",
+   "original": "6g Garlic Powder"
+  },
+  {
+   "line": "6g Baking Powder",
+   "original": "6g Baking Powder"
+  },
+  {
+   "line": "200g Plain Non-Fat Greek Yogurt",
+   "original": "200g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "100g Egg Whites",
+   "original": "100g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "125g Pasta Sauce of your Choice",
+   "original": "125g Pasta Sauce of your Choice"
+  },
+  {
+   "line": "56g Light Shredded Mozzarella",
+   "original": "56g Light Shredded Mozzarella"
+  },
+  {
+   "line": "170 g Chicken Breast (6 oz)",
+   "original": "6oz Chicken Breast"
+  },
+  {
+   "line": "100g Barbecue Sauce of your Choice (I used Stubbs Sugar Free)",
+   "original": "100g Barbecue Sauce of your Choice (I used Stubbs Sugar Free)"
+  },
+  {
+   "line": "2 cups all-purpose flour",
+   "original": "2 cups all-purpose flour"
+  },
+  {
+   "line": "¼ teaspoon salt",
+   "original": "¼ teaspoon salt"
+  },
+  {
+   "line": "2 large eggs plus 2 egg yolks, beaten",
+   "original": "2 large eggs plus 2 egg yolks, beaten"
+  },
+  {
+   "line": "Semolina or rice flour, for dusting",
+   "original": "Semolina or rice flour, for dusting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake",
+   "cook",
+   "air fry",
+   "cook",
+   "cut"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "6-8",
+   "3-5",
+   "6-8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 114.0,
+   "fat_g": 2.0,
+   "carbs_g": 12.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/barbecue-chicken-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

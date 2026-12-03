@@ -1,0 +1,113 @@
+{
+ "slug": "fajita-pizza",
+ "name": "Fajita Pizza",
+ "paprika_uid": "217A3F32-7356-48A9-92C0-C846EE07B84A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pizza Crust"
+  },
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites",
+   "original": "70g Egg Whites"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "60g Pizza Sauce",
+   "original": "60g Pizza Sauce"
+  },
+  {
+   "line": "30g Low Fat Queso",
+   "original": "30g Low Fat Queso"
+  },
+  {
+   "line": "21g Light Shredded Mozzarella",
+   "original": "21g Light Shredded Mozzarella"
+  },
+  {
+   "line": "6 Turkey Pepperoni Slices",
+   "original": "6 Turkey Pepperoni Slices"
+  },
+  {
+   "line": "Basil and Oregano",
+   "original": "Basil and Oregano"
+  },
+  {
+   "line": "15g Green Peppers",
+   "original": "15g Green Peppers"
+  },
+  {
+   "line": "15g Yellow Peppers",
+   "original": "15g Yellow Peppers"
+  },
+  {
+   "line": "15g Red Peppers",
+   "original": "15g Red Peppers"
+  },
+  {
+   "line": "113 g Raw Flank Steak (4 oz)",
+   "original": "4oz Raw Flank Steak"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "cook",
+   "heat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake",
+   "cook"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "3-5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 622.0,
+   "fat_g": 14.0,
+   "carbs_g": 52.0,
+   "protein_g": 59.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/fajita-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

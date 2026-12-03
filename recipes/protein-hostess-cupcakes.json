@@ -1,0 +1,147 @@
+{
+ "slug": "protein-hostess-cupcakes",
+ "name": "Protein Hostess Cupcakes",
+ "paprika_uid": "D7CCE4F8-0B20-4EC1-9FEB-BB78F457148F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cupcakes (makes 6)"
+  },
+  {
+   "line": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "24g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "12g Black Cocoa Powder",
+   "original": "12g Black Cocoa Powder"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "60g Unsweetened Applesauce",
+   "original": "60g Unsweetened Applesauce"
+  },
+  {
+   "line": "60g Plain Nonfat Greek Yogurt",
+   "original": "60g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "60g Egg Whites",
+   "original": "60g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Creme Filling"
+  },
+  {
+   "line": "8g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "8g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Nonfat Greek Yogurt",
+   "original": "20g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10-20ml Cold Water",
+   "original": "10-20ml Cold Water"
+  },
+  {
+   "line": "Ingredients for Chocolate Frosting",
+   "original": "Ingredients for Chocolate Frosting"
+  },
+  {
+   "line": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Black Cocoa Powder",
+   "original": "8g Black Cocoa Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "30g Plain Nonfat Greek Yogurt",
+   "original": "30g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "20ml of Cold Water",
+   "original": "20ml of Cold Water"
+  },
+  {
+   "heading": "Protein Vanilla Icing"
+  },
+  {
+   "line": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "5g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "1g Coconut Flour",
+   "original": "1g Coconut Flour"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "10g Plain Nonfat Greek Yogurt",
+   "original": "10g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10ml Cold Water",
+   "original": "10ml Cold Water"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "fill",
+   "bake",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "20-25"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 73.0,
+   "fat_g": 1.0,
+   "carbs_g": 6.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-hostess-cupcakes/",
+  "exact_page": true
+ },
+ "photo": true
+}

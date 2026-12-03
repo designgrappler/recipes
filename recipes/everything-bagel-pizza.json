@@ -1,0 +1,58 @@
+{
+ "slug": "everything-bagel-pizza",
+ "name": "Everything Bagel Pizza",
+ "paprika_uid": "CAEF2A15-552C-4EBB-9E1F-FFC75F499883",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Everything Bagel (mine had 240 Cals, 43g Carbs, 3.5g Fat, 9g Protein!)",
+   "original": "1 Everything Bagel (mine had 240 Cals, 43g Carbs, 3.5g Fat, 9g Protein!)"
+  },
+  {
+   "line": "60g Marinara",
+   "original": "60g Marinara"
+  },
+  {
+   "line": "28g Part Skim Mozzarella",
+   "original": "28g Part Skim Mozzarella"
+  },
+  {
+   "line": "Fresh Chopped Cilantro & Basil",
+   "original": "Fresh Chopped Cilantro & Basil"
+  },
+  {
+   "line": "5 Turkey Pepperonis slice into small pieces",
+   "original": "5 Turkey Pepperonis slice into small pieces"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray"
+  ],
+  "oven_temp_f": "450",
+  "times_min": [
+   "4-6"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 184.0,
+   "fat_g": 5.0,
+   "carbs_g": 24.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/everything-bagel-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

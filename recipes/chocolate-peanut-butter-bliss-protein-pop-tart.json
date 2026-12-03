@@ -1,0 +1,93 @@
+{
+ "slug": "chocolate-peanut-butter-bliss-protein-pop-tart",
+ "name": "Chocolate Peanut Butter Bliss Protein Pop Tart",
+ "paprika_uid": "56F94B22-7EEA-4E41-8945-7022847E6498",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pop Tart Dough"
+  },
+  {
+   "line": "70g All Purpose Flour",
+   "original": "70g All Purpose Flour"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Brownie Batter Protein Cookie Butter Powder",
+   "original": "20g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "20g Black Cocoa Powder",
+   "original": "20g Black Cocoa Powder"
+  },
+  {
+   "line": "20g Almond Flour",
+   "original": "20g Almond Flour"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "140g Plain NonFat Greek Yogurt",
+   "original": "140g Plain NonFat Greek Yogurt"
+  },
+  {
+   "heading": "Ingredients for Filling"
+  },
+  {
+   "line": "32g Protein Peanut Butter per Pop Tart",
+   "original": "32g Protein Peanut Butter per Pop Tart"
+  },
+  {
+   "heading": "Ingredients for Frosting"
+  },
+  {
+   "line": "32g Protein Cheesecake Frosting",
+   "original": "32g Protein Cheesecake Frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cool",
+   "cover",
+   "roll",
+   "pat",
+   "roll",
+   "brush",
+   "cut",
+   "top",
+   "air fry",
+   "top"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "20-30",
+   "8",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 206.0,
+   "fat_g": 6.0,
+   "carbs_g": 18.0,
+   "protein_g": 20.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/chocolate-peanut-butter-bliss-protein-pop-tart/",
+  "exact_page": true
+ },
+ "photo": true
+}

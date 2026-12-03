@@ -1,0 +1,107 @@
+{
+ "slug": "shrimp-smash-burgers",
+ "name": "Shrimp Smash Burgers",
+ "paprika_uid": "B3AA364B-92EF-44B3-BE65-E1704BFBB8BD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Shrimp Burger Patties (makes 4)"
+  },
+  {
+   "line": "680 g of Deveined Shrimp with Tails Removed (1.5 lbs)",
+   "original": "1.5lbs of Deveined Shrimp with Tails Removed"
+  },
+  {
+   "line": "75g Green Onion",
+   "original": "75g Green Onion"
+  },
+  {
+   "line": "75g Fresh Red Pepper",
+   "original": "75g Fresh Red Pepper"
+  },
+  {
+   "line": "10g Parsley",
+   "original": "10g Parsley"
+  },
+  {
+   "line": "2 Cloves Minced Garlic",
+   "original": "2 Cloves Minced Garlic"
+  },
+  {
+   "line": "28g Panko",
+   "original": "28g Panko"
+  },
+  {
+   "line": "3 Big Pinches Sea Salt",
+   "original": "3 Big Pinches Sea Salt"
+  },
+  {
+   "line": "1 Big Pinch Black Pepper",
+   "original": "1 Big Pinch Black Pepper"
+  },
+  {
+   "line": "Ingredients for Bang Bang Sauce: (only used 1/5th of this per burger)",
+   "original": "Ingredients for Bang Bang Sauce: (only used 1/5th of this per burger)"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "28g Honey",
+   "original": "28g Honey"
+  },
+  {
+   "line": "15g Sriracha",
+   "original": "15g Sriracha"
+  },
+  {
+   "line": "4g Rice Vinegar",
+   "original": "4g Rice Vinegar"
+  },
+  {
+   "heading": "Rest of Ingredients for one burger"
+  },
+  {
+   "line": "28g Avocado",
+   "original": "28g Avocado"
+  },
+  {
+   "line": "Brioche Bun",
+   "original": "Brioche Bun"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "preheat",
+   "cook",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-4",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 147.0,
+   "fat_g": 0.75,
+   "carbs_g": 7.0,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/shrimp-smash-burgers/",
+  "exact_page": true
+ },
+ "photo": true
+}

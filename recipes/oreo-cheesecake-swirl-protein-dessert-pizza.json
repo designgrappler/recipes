@@ -1,0 +1,129 @@
+{
+ "slug": "oreo-cheesecake-swirl-protein-dessert-pizza",
+ "name": "Oreo Cheesecake Swirl Protein Dessert Pizza",
+ "paprika_uid": "6A0237F8-D623-40A3-8553-D9B55F90CA84",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Pizza Dough"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "100g Plain Nonfat Greek Yogurt",
+   "original": "100g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites",
+   "original": "70g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Oreo Protein Frosting"
+  },
+  {
+   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "45g Plain Nonfat Greek Yogurt",
+   "original": "45g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "20-30ml of Cold Water",
+   "original": "20-30ml of Cold Water"
+  },
+  {
+   "heading": "Protein Vanilla Icing"
+  },
+  {
+   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Nonfat Greek Yogurt",
+   "original": "20g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "10-20ml Cold Water",
+   "original": "10-20ml Cold Water"
+  },
+  {
+   "heading": "Other Toppings"
+  },
+  {
+   "line": "1.5 Reduced Fat Oreo",
+   "original": "1.5 Reduced Fat Oreo"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "cool",
+   "mix",
+   "freeze"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 269.0,
+   "fat_g": 1.0,
+   "carbs_g": 33.0,
+   "protein_g": 32.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-swirl-protein-dessert-pizza/",
+  "exact_page": true
+ },
+ "photo": true
+}

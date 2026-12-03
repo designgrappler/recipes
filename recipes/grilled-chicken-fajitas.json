@@ -1,0 +1,144 @@
+{
+ "slug": "grilled-chicken-fajitas",
+ "name": "Grilled Chicken Fajitas",
+ "paprika_uid": "F8A85EF1-20EE-4AFA-82A4-5F0AEDC44D7C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Green Pepper",
+   "original": "1 Green Pepper"
+  },
+  {
+   "line": "1 Red Pepper",
+   "original": "1 Red Pepper"
+  },
+  {
+   "line": "1 Orange Pepper",
+   "original": "1 Orange Pepper"
+  },
+  {
+   "line": "1 Yellow Pepper",
+   "original": "1 Yellow Pepper"
+  },
+  {
+   "line": "1 Yellow Onion",
+   "original": "1 Yellow Onion"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "2 10oz Chicken Breasts",
+   "original": "2 10oz Chicken Breasts"
+  },
+  {
+   "line": "21 Seasoning Salute From Trader Joe’s",
+   "original": "21 Seasoning Salute From Trader Joe’s"
+  },
+  {
+   "line": "4 Fajita Size Flour Tortillas",
+   "original": "4 Fajita Size Flour Tortillas"
+  },
+  {
+   "line": "1 Large Avocado",
+   "original": "1 Large Avocado"
+  },
+  {
+   "line": "42g 2% Mexican Cheese",
+   "original": "42g 2% Mexican Cheese"
+  },
+  {
+   "line": "Sriracha",
+   "original": "Sriracha"
+  },
+  {
+   "line": "3 Chicken breast",
+   "original": "3 Chicken breast"
+  },
+  {
+   "line": "1/8 teaspoon Salt",
+   "original": "1/8 teaspoon Salt"
+  },
+  {
+   "line": "1/8 teaspoon Pepper",
+   "original": "1/8 teaspoon Pepper"
+  },
+  {
+   "line": "1/2 teaspoon Garlic powder",
+   "original": "1/2 teaspoon Garlic powder"
+  },
+  {
+   "line": "227 g Fettuccine ; uncooked (8 oz)",
+   "original": "8 ounces Fettuccine ; uncooked"
+  },
+  {
+   "line": "Fresh parsley ; chopped",
+   "original": "Fresh parsley ; chopped"
+  },
+  {
+   "line": "1/2 cup Unsalted butter",
+   "original": "1/2 cup Unsalted butter"
+  },
+  {
+   "line": "1/2 cup Heavy cream",
+   "original": "1/2 cup Heavy cream"
+  },
+  {
+   "line": "3/4 cup Parmesan cheese ; grated",
+   "original": "3/4 cup Parmesan cheese ; grated"
+  },
+  {
+   "line": "1/8 teaspoon Salt",
+   "original": "1/8 teaspoon Salt"
+  },
+  {
+   "line": "1/8 teaspoon Pepper",
+   "original": "1/8 teaspoon Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "saute",
+   "spray",
+   "mix",
+   "season",
+   "grill",
+   "season",
+   "grill",
+   "slice",
+   "cook"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "10-12",
+   "9",
+   "5-7"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 79.0,
+   "fat_g": 1.0,
+   "carbs_g": 13.0,
+   "protein_g": 2.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/grilled-chicken-fajitas/",
+  "exact_page": true
+ },
+ "photo": true
+}

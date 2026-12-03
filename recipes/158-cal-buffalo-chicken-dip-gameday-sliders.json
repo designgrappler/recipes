@@ -1,0 +1,87 @@
+{
+ "slug": "158-cal-buffalo-chicken-dip-gameday-sliders",
+ "name": "158 Cal Buffalo Chicken Dip Gameday Sliders",
+ "paprika_uid": "27155929-9CDB-43AC-AF8E-E02CF737FFAC",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 Sliders",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Buffalo Chicken Dip"
+  },
+  {
+   "line": "680 g Chicken Breast (1.5 lbs)",
+   "original": "1.5lbs Chicken Breast"
+  },
+  {
+   "line": "1 Cup Reduced Sodium Chicken Broth",
+   "original": "1 Cup Reduced Sodium Chicken Broth"
+  },
+  {
+   "line": "1 Packet Ranch Seasoning",
+   "original": "1 Packet Ranch Seasoning"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt",
+   "original": "170g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "113g Fat Free Cottage Cheese",
+   "original": "113g Fat Free Cottage Cheese"
+  },
+  {
+   "line": "113g Franks Red Hot Buffalo Sauce",
+   "original": "113g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "Big Handful Green Onion",
+   "original": "Big Handful Green Onion"
+  },
+  {
+   "line": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)",
+   "original": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "42g 2% Sharp Cheddar Cheese",
+   "original": "42g 2% Sharp Cheddar Cheese"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "cook",
+   "blend",
+   "shred",
+   "mix",
+   "roll",
+   "season"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "18",
+   "10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 158.0,
+   "fat_g": 2.5,
+   "carbs_g": 15.0,
+   "protein_g": 19.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/158-cal-buffalo-chicken-dip-gameday-sliders/",
+  "exact_page": true
+ },
+ "photo": true
+}

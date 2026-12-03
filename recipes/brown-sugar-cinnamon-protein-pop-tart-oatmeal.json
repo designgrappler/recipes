@@ -1,0 +1,116 @@
+{
+ "slug": "brown-sugar-cinnamon-protein-pop-tart-oatmeal",
+ "name": "Brown Sugar Cinnamon Protein Pop Tart Oatmeal",
+ "paprika_uid": "91961F2C-42AD-4DEC-8369-E85DBF4C7EAD",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": "Makes One Bowl",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Oats"
+  },
+  {
+   "line": "40g Oats",
+   "original": "40g Oats"
+  },
+  {
+   "line": "200ml Water",
+   "original": "200ml Water"
+  },
+  {
+   "line": "20g Flex Brands Vegan Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com",
+   "original": "20g Flex Brands Vegan Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Ingredients for Icing/Filling: (only used 2/3rd of this for the recipe)",
+   "original": "Ingredients for Icing/Filling: (only used 2/3rd of this for the recipe)"
+  },
+  {
+   "line": "15g Flex Brands Whey Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com",
+   "original": "15g Flex Brands Whey Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com"
+  },
+  {
+   "line": "8g Powdered Sugar",
+   "original": "8g Powdered Sugar"
+  },
+  {
+   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "40ml Cold Water",
+   "original": "40ml Cold Water"
+  },
+  {
+   "line": "60g Plain Non Fat Greek Yogurt",
+   "original": "60g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "Ingredients for Icing/Filling: (only used 2/3 of this for the recipe)",
+   "original": "Ingredients for Icing/Filling: (only used 2/3 of this for the recipe)"
+  },
+  {
+   "line": "20g Flex Brands Vegan Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com",
+   "original": "20g Flex Brands Vegan Vanilla Protein Powder (“FDL” save 15%) on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Brown Sugar",
+   "original": "8g Brown Sugar"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "Splash of Unsweetened Almond Milk",
+   "original": "Splash of Unsweetened Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "sear"
+  ],
+  "oven_temp_f": "300",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 376.0,
+   "fat_g": 5.0,
+   "carbs_g": 42.0,
+   "protein_g": 40.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/brown-sugar-cinnamon-protein-pop-tart-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

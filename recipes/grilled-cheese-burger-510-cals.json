@@ -1,0 +1,94 @@
+{
+ "slug": "grilled-cheese-burger-510-cals",
+ "name": "Grilled Cheese Burger (510 Cals)",
+ "paprika_uid": "D323C79F-F7DA-4DD1-8EA4-5BFED487D517",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "4 Slices of Bread of your choice (I used White Butterbread)",
+   "original": "4 Slices of Bread of your choice (I used White Butterbread)"
+  },
+  {
+   "line": "3 Slices Fat-Free American Cheese",
+   "original": "3 Slices Fat-Free American Cheese"
+  },
+  {
+   "line": "14g Light Shredded Mozzarella",
+   "original": "14g Light Shredded Mozzarella"
+  },
+  {
+   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+   "original": "5oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Slice Uncured Bacon",
+   "original": "1 Slice Uncured Bacon"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "8 slices white bread*, crusts trimmed",
+   "original": "8 slices white bread*, crusts trimmed"
+  },
+  {
+   "line": "8 slices Wisconsin cheddar cheese*",
+   "original": "8 slices Wisconsin cheddar cheese*"
+  },
+  {
+   "line": "1/4 cup unsalted butter",
+   "original": "1/4 cup unsalted butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "prep",
+   "slice",
+   "preheat",
+   "season",
+   "mix",
+   "grease",
+   "brown",
+   "heat",
+   "grill",
+   "roll"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2-3",
+   "3-4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 510.0,
+   "fat_g": 14.0,
+   "carbs_g": 42.0,
+   "protein_g": 54.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/grilled-cheese-burger-510-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

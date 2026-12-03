@@ -1,0 +1,158 @@
+{
+ "slug": "instant-pot-barbacoa-tacos",
+ "name": "Instant Pot Barbacoa Tacos",
+ "paprika_uid": "CE56890C-D643-4559-9EDE-F4C8AF475976",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "5 tacos",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Barbacoa Beef"
+  },
+  {
+   "line": "567 g London Broil (20 oz)",
+   "original": "20oz London Broil"
+  },
+  {
+   "line": "400mL Beef Broth",
+   "original": "400mL Beef Broth"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Salt",
+   "original": "Salt"
+  },
+  {
+   "line": "Pepper",
+   "original": "Pepper"
+  },
+  {
+   "line": "1 Can Chipotle Adobo Sauce",
+   "original": "1 Can Chipotle Adobo Sauce"
+  },
+  {
+   "line": "½ Cup Water",
+   "original": "½ Cup Water"
+  },
+  {
+   "line": "1 Lime",
+   "original": "1 Lime"
+  },
+  {
+   "line": "15g Fresh Minced Garlic",
+   "original": "15g Fresh Minced Garlic"
+  },
+  {
+   "line": "2 Bay Leaves",
+   "original": "2 Bay Leaves"
+  },
+  {
+   "line": "6g Finely Chopped Cilantro",
+   "original": "6g Finely Chopped Cilantro"
+  },
+  {
+   "line": "2g Cumin",
+   "original": "2g Cumin"
+  },
+  {
+   "heading": "Ingredients for Pico"
+  },
+  {
+   "line": "4 Roma Tomatoes",
+   "original": "4 Roma Tomatoes"
+  },
+  {
+   "line": "1 Jalapeno Seeded and Minced",
+   "original": "1 Jalapeno Seeded and Minced"
+  },
+  {
+   "line": "2 Limes Juiced",
+   "original": "2 Limes Juiced"
+  },
+  {
+   "line": "2 Clove Garlic Minced",
+   "original": "2 Clove Garlic Minced"
+  },
+  {
+   "line": "Pinch Sea Salt",
+   "original": "Pinch Sea Salt"
+  },
+  {
+   "line": "Pinch of Pepper",
+   "original": "Pinch of Pepper"
+  },
+  {
+   "line": "½ Red Onion Minced",
+   "original": "½ Red Onion Minced"
+  },
+  {
+   "line": "16g Cilantro Minced",
+   "original": "16g Cilantro Minced"
+  },
+  {
+   "heading": "Ingredients for Creamy Avocado Sauce"
+  },
+  {
+   "line": "1 Medium Avocado (4.5oz)",
+   "original": "1 Medium Avocado (4.5oz)"
+  },
+  {
+   "line": "¼ Cup Water",
+   "original": "¼ Cup Water"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "2g Garlic Powder",
+   "original": "2g Garlic Powder"
+  },
+  {
+   "line": "Handful (10g) Fresh Cilantro",
+   "original": "Handful (10g) Fresh Cilantro"
+  },
+  {
+   "heading": "Ingredients For tacos"
+  },
+  {
+   "line": "5 25 Calorie Guerrero Corn Tortillas",
+   "original": "5 25 Calorie Guerrero Corn Tortillas"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "sear",
+   "season",
+   "cook",
+   "broil",
+   "saute",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "7-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 95.0,
+   "fat_g": 2.0,
+   "carbs_g": 8.0,
+   "protein_g": 8.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/instant-pot-barbacoa-tacos/",
+  "exact_page": true
+ },
+ "photo": true
+}

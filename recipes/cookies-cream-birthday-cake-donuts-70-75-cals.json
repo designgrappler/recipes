@@ -1,0 +1,106 @@
+{
+ "slug": "cookies-cream-birthday-cake-donuts-70-75-cals",
+ "name": "Cookies & Cream Birthday Cake Donuts (70.75 Cals)",
+ "paprika_uid": "6B1D03EB-04AA-4C08-9EBC-06F8DB324996",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Donut (makes 6)"
+  },
+  {
+   "line": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "30g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "15g Black Cocoa Powder (Can Sub Unsweetened Baking Cocoa but you will need to use twice as much and then up the coconut flour to 12g)",
+   "original": "15g Black Cocoa Powder (Can Sub Unsweetened Baking Cocoa but you will need to use twice as much and then up the coconut flour to 12g)"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "5g Baking Powder",
+   "original": "5g Baking Powder"
+  },
+  {
+   "line": "70g Greek Yogurt",
+   "original": "70g Greek Yogurt"
+  },
+  {
+   "line": "70g Unsweetened Apple Sauce",
+   "original": "70g Unsweetened Apple Sauce"
+  },
+  {
+   "line": "75g Egg Whites",
+   "original": "75g Egg Whites"
+  },
+  {
+   "line": "10g Sprinkles",
+   "original": "10g Sprinkles"
+  },
+  {
+   "heading": "Protein Frosting for all 6 Donuts"
+  },
+  {
+   "line": "20g PEScience Gourmet Vanilla Select Protein",
+   "original": "20g PEScience Gourmet Vanilla Select Protein"
+  },
+  {
+   "line": "10g Black Cocoa",
+   "original": "10g Black Cocoa"
+  },
+  {
+   "line": "45g Greek Yogurt",
+   "original": "45g Greek Yogurt"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "8g Sprinkles",
+   "original": "8g Sprinkles"
+  },
+  {
+   "line": "Cold Water to consistency of frosting",
+   "original": "Cold Water to consistency of frosting"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "combine",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 48.5,
+   "fat_g": 0.5,
+   "carbs_g": 4.0,
+   "protein_g": 7.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/cookies-cream-birthday-cake-donuts-70-75-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,159 @@
+{
+ "slug": "churro-protein-oats-404-cals",
+ "name": "Churro Protein Oats (404 Cals)",
+ "paprika_uid": "A790A547-DE29-4CA4-85FC-0D5DC6D066EA",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Oatmeal"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "6g Powdered PB",
+   "original": "6g Powdered PB"
+  },
+  {
+   "line": "2g Coconut Flour",
+   "original": "2g Coconut Flour"
+  },
+  {
+   "line": "80g Quick Oats",
+   "original": "80g Quick Oats"
+  },
+  {
+   "line": "440ml Water",
+   "original": "440ml Water"
+  },
+  {
+   "line": "4g Zero Calorie Sweetener of Your Choice",
+   "original": "4g Zero Calorie Sweetener of Your Choice"
+  },
+  {
+   "line": "Few Pinches of Sea Salt",
+   "original": "Few Pinches of Sea Salt"
+  },
+  {
+   "heading": "Ingredient for Protein Cookie Butter on top"
+  },
+  {
+   "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "4g Powdered PB",
+   "original": "4g Powdered PB"
+  },
+  {
+   "line": "2g Ground Cinnamon",
+   "original": "2g Ground Cinnamon"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "5g Mini Chocolate Chips",
+   "original": "5g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Extra Toppings"
+  },
+  {
+   "line": "15g Churro Cereal",
+   "original": "15g Churro Cereal"
+  },
+  {
+   "line": "8g Mini Chocolate Chips",
+   "original": "8g Mini Chocolate Chips"
+  },
+  {
+   "heading": "Plums"
+  },
+  {
+   "line": "1 cup sweetened cranberry juice",
+   "original": "1 cup sweetened cranberry juice"
+  },
+  {
+   "line": "1/2 cup sugar",
+   "original": "1/2 cup sugar"
+  },
+  {
+   "line": "1 cinnamon stick",
+   "original": "1 cinnamon stick"
+  },
+  {
+   "line": "454 g plums (1 lb)",
+   "original": "1 pound plums"
+  },
+  {
+   "heading": "French Toast"
+  },
+  {
+   "line": "2 eggs",
+   "original": "2 eggs"
+  },
+  {
+   "line": "1/4 cup whole milk",
+   "original": "1/4 cup whole milk"
+  },
+  {
+   "line": "1/2 teaspoon ground cinnamon",
+   "original": "1/2 teaspoon ground cinnamon"
+  },
+  {
+   "line": "1 tablespoon sugar",
+   "original": "1 tablespoon sugar"
+  },
+  {
+   "line": "4 large slices stale white bread",
+   "original": "4 large slices stale white bread"
+  },
+  {
+   "line": "2 tablespoons soft unsalted butter",
+   "original": "2 tablespoons soft unsalted butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "stir",
+   "microwave",
+   "stir",
+   "cook",
+   "blend",
+   "cut",
+   "stir",
+   "heat",
+   "simmer",
+   "toast"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2",
+   "30-60",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 404.0,
+   "fat_g": 8.0,
+   "carbs_g": 59.0,
+   "protein_g": 24.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/churro-protein-oats-404-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "sesame-seed-cheeseburger-wrap-recipe",
+ "name": "Sesame Seed Cheeseburger Wrap Recipe",
+ "paprika_uid": "B4B58ED5-A0C6-41B7-A914-0417569CB367",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "1 Wrap of your Choice (I used Josephs Brand Lavash)",
+   "original": "1 Wrap of your Choice (I used Josephs Brand Lavash)"
+  },
+  {
+   "line": "170 g 96/4 Lean Ground Beef (6 oz)",
+   "original": "6oz 96/4 Lean Ground Beef"
+  },
+  {
+   "line": "1 Slice Fat Free American Cheese",
+   "original": "1 Slice Fat Free American Cheese"
+  },
+  {
+   "line": "2 Slices Center Cut Bacon",
+   "original": "2 Slices Center Cut Bacon"
+  },
+  {
+   "line": "Hamburger Pickles",
+   "original": "Hamburger Pickles"
+  },
+  {
+   "line": "Shredded Lettuce (optional)",
+   "original": "Shredded Lettuce (optional)"
+  },
+  {
+   "line": "Egg whites for egg white wash",
+   "original": "Egg whites for egg white wash"
+  },
+  {
+   "line": "Sesame seeds",
+   "original": "Sesame seeds"
+  },
+  {
+   "line": "454 g high-quality medium raw shrimp, peeled, deveined, tail removed, cut into thin pieces (1 lb)",
+   "original": "1 pound high-quality medium raw shrimp, peeled, deveined, tail removed, cut into thin pieces"
+  },
+  {
+   "line": "1 cup freshly squeezed lime juice",
+   "original": "1 cup freshly squeezed lime juice"
+  },
+  {
+   "line": "1 cup peeled, seeded and finely chopped cucumber",
+   "original": "1 cup peeled, seeded and finely chopped cucumber"
+  },
+  {
+   "line": "1 cup seeded and finely chopped tomato",
+   "original": "1 cup seeded and finely chopped tomato"
+  },
+  {
+   "line": "1/2 cup chopped fresh cilantro",
+   "original": "1/2 cup chopped fresh cilantro"
+  },
+  {
+   "line": "1/2 cup finely chopped red onion",
+   "original": "1/2 cup finely chopped red onion"
+  },
+  {
+   "line": "1 serrano chile pepper, deveined, seeded and minced",
+   "original": "1 serrano chile pepper, deveined, seeded and minced"
+  },
+  {
+   "line": "Kosher salt, for seasoning",
+   "original": "Kosher salt, for seasoning"
+  },
+  {
+   "heading": "To serve"
+  },
+  {
+   "line": "Saltine crackers",
+   "original": "Saltine crackers"
+  },
+  {
+   "line": "Bottled hot sauce",
+   "original": "Bottled hot sauce"
+  },
+  {
+   "line": "Lime wedges, optional",
+   "original": "Lime wedges, optional"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "season",
+   "pat",
+   "cook",
+   "wrap",
+   "line",
+   "wrap",
+   "top",
+   "slice",
+   "mix"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "6-8",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 392.0,
+   "fat_g": 12.0,
+   "carbs_g": 19.0,
+   "protein_g": 52.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/sesame-seed-cheeseburger-wrap-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

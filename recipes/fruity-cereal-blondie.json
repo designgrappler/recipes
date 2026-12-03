@@ -1,0 +1,79 @@
+{
+ "slug": "fruity-cereal-blondie",
+ "name": "Fruity Cereal Blondie",
+ "paprika_uid": "C56DF97A-DB6F-40AE-B332-ADEA137AC532",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4.0,
+ "servings_label": "Makes 4",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 4 Blondies"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Fruity Cereal Protein Cookie Butter Powder",
+   "original": "20g Fruity Cereal Protein Cookie Butter Powder"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "2g Baking Powder",
+   "original": "2g Baking Powder"
+  },
+  {
+   "line": "50g Plain Nonfat Greek Yogurt",
+   "original": "50g Plain Nonfat Greek Yogurt"
+  },
+  {
+   "line": "30g Sugar Free Maple Syrup",
+   "original": "30g Sugar Free Maple Syrup"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "15g Fruity Pebbles",
+   "original": "15g Fruity Pebbles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "spray",
+   "cool",
+   "bake"
+  ],
+  "oven_temp_f": "275",
+  "times_min": [
+   "6",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 118.0,
+   "fat_g": 2.0,
+   "carbs_g": 13.0,
+   "protein_g": 12.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/fruity-cereal-blondie/",
+  "exact_page": true
+ },
+ "photo": true
+}

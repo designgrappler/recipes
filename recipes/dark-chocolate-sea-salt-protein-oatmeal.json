@@ -1,0 +1,66 @@
+{
+ "slug": "dark-chocolate-sea-salt-protein-oatmeal",
+ "name": "Dark Chocolate Sea Salt Protein Oatmeal",
+ "paprika_uid": "D1DD3D0E-CE7D-4BCD-BBA4-D20DCA673CA1",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for the Dark Chocolate Sea Salt Oats"
+  },
+  {
+   "line": "80g Oats",
+   "original": "80g Oats"
+  },
+  {
+   "line": "450ml Water",
+   "original": "450ml Water"
+  },
+  {
+   "line": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Brownie Batter Protein Cookie Butter Powder",
+   "original": "15g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Black Cocoa Powder",
+   "original": "8g Black Cocoa Powder"
+  },
+  {
+   "line": "3-4g Zero Cal Sweetener of your choice",
+   "original": "3-4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3Tbsp (48g) Chocolate Protein Peanut Butter on top",
+   "original": "3Tbsp (48g) Chocolate Protein Peanut Butter on top"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": "300",
+  "times_min": [
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 409.0,
+   "fat_g": 9.0,
+   "carbs_g": 53.0,
+   "protein_g": 29.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/dark-chocolate-sea-salt-protein-oatmeal/",
+  "exact_page": true
+ },
+ "photo": true
+}

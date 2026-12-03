@@ -1,0 +1,92 @@
+{
+ "slug": "247-cal-barbecue-chicken-chalupas",
+ "name": "247 Cal Barbecue Chicken Chalupas",
+ "paprika_uid": "3966268C-B25D-4FA3-9CA7-5AABA29B7406",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Buffalo Chicken Dip"
+  },
+  {
+   "line": "907 g Chicken Breast (2 lbs)",
+   "original": "2lbs Chicken Breast"
+  },
+  {
+   "line": "1/3rd Packet Ranch Dip Seasoning",
+   "original": "1/3rd Packet Ranch Dip Seasoning"
+  },
+  {
+   "line": "170g Plain Non Fat Greek Yogurt",
+   "original": "170g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "113g 2% Cottage Cheese",
+   "original": "113g 2% Cottage Cheese"
+  },
+  {
+   "line": "113g Franks Red Hot Buffalo Sauce",
+   "original": "113g Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "heading": "Ingredients for 1 Chalupa"
+  },
+  {
+   "line": "1 Josephs Pita",
+   "original": "1 Josephs Pita"
+  },
+  {
+   "line": "10g 2% Colby Jack Cheese",
+   "original": "10g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "10g Part Skim Mozzarella",
+   "original": "10g Part Skim Mozzarella"
+  },
+  {
+   "line": "Roma Tomato",
+   "original": "Roma Tomato"
+  },
+  {
+   "line": "Shredded Romaine/Lettuce",
+   "original": "Shredded Romaine/Lettuce"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pat",
+   "season",
+   "spray",
+   "cook",
+   "blend",
+   "chop",
+   "combine",
+   "fold",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "9-10",
+   "4"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 247.0,
+   "fat_g": 7.0,
+   "carbs_g": 11.0,
+   "protein_g": 35.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/247-cal-barbecue-chicken-chalupas/",
+  "exact_page": true
+ },
+ "photo": true
+}

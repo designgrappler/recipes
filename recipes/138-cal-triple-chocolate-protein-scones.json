@@ -1,0 +1,75 @@
+{
+ "slug": "138-cal-triple-chocolate-protein-scones",
+ "name": "138 Cal Triple Chocolate Protein Scones",
+ "paprika_uid": "4CE4CEC7-FFDA-4E2B-BB13-E04EFA143A4F",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 8.0,
+ "servings_label": "8",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "150g Self Rising Flour",
+   "original": "150g Self Rising Flour"
+  },
+  {
+   "line": "60g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best baking protein in the game! “FDL” saves you 15%!)",
+   "original": "60g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best baking protein in the game! “FDL” saves you 15%!)"
+  },
+  {
+   "line": "30g Black Cocoa Powder",
+   "original": "30g Black Cocoa Powder"
+  },
+  {
+   "line": "10g Zero Cal Sweetener",
+   "original": "10g Zero Cal Sweetener"
+  },
+  {
+   "line": "250g Plain Non Fat Greek Yogurt",
+   "original": "250g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "15g Mini Chocolate Chips",
+   "original": "15g Mini Chocolate Chips"
+  },
+  {
+   "line": "Non Stick Butter Cooking Spray",
+   "original": "Non Stick Butter Cooking Spray"
+  },
+  {
+   "line": "*Added 0.5g Fat per scone for the butter spray",
+   "original": "*Added 0.5g Fat per scone for the butter spray"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "slice",
+   "spray",
+   "cool"
+  ],
+  "oven_temp_f": "350",
+  "times_min": [
+   "12",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 138.0,
+   "fat_g": 2.5,
+   "carbs_g": 19.0,
+   "protein_g": 11.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/138-cal-triple-chocolate-protein-scones/",
+  "exact_page": true
+ },
+ "photo": true
+}

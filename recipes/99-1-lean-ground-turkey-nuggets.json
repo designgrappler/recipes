@@ -1,0 +1,97 @@
+{
+ "slug": "99-1-lean-ground-turkey-nuggets",
+ "name": "99/1 Lean Ground Turkey Nuggets",
+ "paprika_uid": "8E407CBE-56BB-4AEA-B13E-224E9C662CC2",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 12.0,
+ "servings_label": "12 Nuggets",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 12 Nuggets"
+  },
+  {
+   "line": "454 g 99/1 Lean Ground Turkey (16 oz)",
+   "original": "16oz 99/1 Lean Ground Turkey"
+  },
+  {
+   "line": "60g Roasted Red Peppers (I used jarred ones from store)",
+   "original": "60g Roasted Red Peppers (I used jarred ones from store)"
+  },
+  {
+   "line": "5g Fresh Chopped Parsley & Cilantro",
+   "original": "5g Fresh Chopped Parsley & Cilantro"
+  },
+  {
+   "line": "30g Fresh Chopped Green Onion",
+   "original": "30g Fresh Chopped Green Onion"
+  },
+  {
+   "line": "2g Sea Salt",
+   "original": "2g Sea Salt"
+  },
+  {
+   "line": "15g Panko Bread Crumbs",
+   "original": "15g Panko Bread Crumbs"
+  },
+  {
+   "heading": "Ingredients for Outside Coating"
+  },
+  {
+   "line": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)",
+   "original": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Power",
+   "original": "Garlic Power"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "100g Panko (only use 75g of it)",
+   "original": "100g Panko (only use 75g of it)"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "chop",
+   "combine",
+   "mix",
+   "shape",
+   "coat",
+   "air fry",
+   "spray"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "12"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 92.0,
+   "fat_g": 0.75,
+   "carbs_g": 10.0,
+   "protein_g": 11.5
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/99-1-lean-ground-turkey-nuggets/",
+  "exact_page": true
+ },
+ "photo": true
+}

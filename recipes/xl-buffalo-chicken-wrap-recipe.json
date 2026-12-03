@@ -1,0 +1,66 @@
+{
+ "slug": "xl-buffalo-chicken-wrap-recipe",
+ "name": "XL Buffalo Chicken Wrap Recipe",
+ "paprika_uid": "7E4AF471-8C9F-4536-B9A5-FF21C426DFF5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 3.0,
+ "servings_label": "Makes 3",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "3 Josephs Lavash Breads (can sub with flatbread)",
+   "original": "3 Josephs Lavash Breads (can sub with flatbread)"
+  },
+  {
+   "line": "510 g Chicken Breast (18 oz)",
+   "original": "18oz Chicken Breast"
+  },
+  {
+   "line": "Franks Red Hot Buffalo Sauce",
+   "original": "Franks Red Hot Buffalo Sauce"
+  },
+  {
+   "line": "42g Light Shredded Mozzarella Cheese",
+   "original": "42g Light Shredded Mozzarella Cheese"
+  },
+  {
+   "line": "45g Shredded Lettuce",
+   "original": "45g Shredded Lettuce"
+  },
+  {
+   "line": "10g Egg Whites for Egg Wash",
+   "original": "10g Egg Whites for Egg Wash"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spray",
+   "shred",
+   "wrap",
+   "cover",
+   "brush"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "22-28"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 362.0,
+   "fat_g": 8.0,
+   "carbs_g": 16.0,
+   "protein_g": 54.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/xl-buffalo-chicken-wrap-recipe/",
+  "exact_page": true
+ },
+ "photo": true
+}

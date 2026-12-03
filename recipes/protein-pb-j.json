@@ -1,0 +1,65 @@
+{
+ "slug": "protein-pb-j",
+ "name": "Protein PB&J",
+ "paprika_uid": "CB1DACAD-2438-40B9-A035-152C8211B66B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "15g Vegan Vanilla Protein Powder",
+   "original": "15g Vegan Vanilla Protein Powder"
+  },
+  {
+   "line": "15g PB Party Protein Cookie Butter Powder",
+   "original": "15g PB Party Protein Cookie Butter Powder"
+  },
+  {
+   "line": "100ml Unsweetened Almond Milk",
+   "original": "100ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "30g Creamy PB",
+   "original": "30g Creamy PB"
+  },
+  {
+   "line": "15g Vegan Chocolate Protein Powder",
+   "original": "15g Vegan Chocolate Protein Powder"
+  },
+  {
+   "line": "15g Brownie Batter Protein Cookie Butter Powder",
+   "original": "15g Brownie Batter Protein Cookie Butter Powder"
+  },
+  {
+   "line": "100ml Unsweetened Almond Milk",
+   "original": "100ml Unsweetened Almond Milk"
+  },
+  {
+   "line": "30g Creamy PB",
+   "original": "30g Creamy PB"
+  }
+ ],
+ "method_outline": {
+  "steps": [],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 217.0,
+   "fat_g": 6.0,
+   "carbs_g": 29.0,
+   "protein_g": 14.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-pbj-2/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "protein-churro-cheesecake-dip",
+ "name": "Protein Churro Cheesecake Dip",
+ "paprika_uid": "67F2F9A1-4529-4645-B80F-7AB04957C676",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 2 Bowls"
+  },
+  {
+   "line": "220g Fat Free Cream Cheese",
+   "original": "220g Fat Free Cream Cheese"
+  },
+  {
+   "line": "227g Plain NonFat Greek Yogurt",
+   "original": "227g Plain NonFat Greek Yogurt"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "30g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+   "original": "30g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Zero Cal Sweetener of your choice",
+   "original": "8g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "3g Ground Cinnamon",
+   "original": "3g Ground Cinnamon"
+  },
+  {
+   "line": "100ml Unsweetened Almond Milk",
+   "original": "100ml Unsweetened Almond Milk"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "combine",
+   "cool"
+  ],
+  "oven_temp_f": null,
+  "times_min": []
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 299.0,
+   "fat_g": 3.0,
+   "carbs_g": 18.0,
+   "protein_g": 50.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-churro-cheesecake-dip/",
+  "exact_page": true
+ },
+ "photo": true
+}

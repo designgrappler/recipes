@@ -1,0 +1,100 @@
+{
+ "slug": "298-cal-oreo-protein-waffle-ice-cream-sandwiches",
+ "name": "298 Cal OREO Protein Waffle Ice Cream Sandwiches",
+ "paprika_uid": "28E20C42-2F6D-41DE-ADEE-787E66E68F9B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Protein Waffles"
+  },
+  {
+   "line": "30g Chocolate Whey/Casein Blend Protein Powder",
+   "original": "30g Chocolate Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "15g Cookies & Cream Protein Cookie Butter Powder",
+   "original": "15g Cookies & Cream Protein Cookie Butter Powder"
+  },
+  {
+   "line": "8g Black Cocoa Powder",
+   "original": "8g Black Cocoa Powder"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "Pinch of Sea Salt",
+   "original": "Pinch of Sea Salt"
+  },
+  {
+   "line": "30g Egg Whites",
+   "original": "30g Egg Whites"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "Splash of Unsweetened Almond Milk",
+   "original": "Splash of Unsweetened Almond Milk"
+  },
+  {
+   "heading": "Ingredients for OREO Ice Cream Filling"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "3g Zero Cal Sweetener",
+   "original": "3g Zero Cal Sweetener"
+  },
+  {
+   "line": "100g Fat Free Cool Whip",
+   "original": "100g Fat Free Cool Whip"
+  },
+  {
+   "line": "2 Oreo Thins",
+   "original": "2 Oreo Thins"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "fill",
+   "mix",
+   "preheat",
+   "cook",
+   "cool",
+   "fill"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "2"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 298.0,
+   "fat_g": 6.0,
+   "carbs_g": 30.0,
+   "protein_g": 31.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/298-cal-oreo-protein-waffle-ice-cream-sandwiches/",
+  "exact_page": true
+ },
+ "photo": true
+}

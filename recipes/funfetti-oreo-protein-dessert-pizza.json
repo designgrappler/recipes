@@ -1,0 +1,111 @@
+{
+ "slug": "funfetti-oreo-protein-dessert-pizza",
+ "name": "Funfetti Oreo Protein Dessert Pizza",
+ "paprika_uid": "A04E90BA-42C8-49C1-811D-B7DD9543872D",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Birthday Cake Pizza Dough"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "3g Zero Cal Sweetener of your choice",
+   "original": "3g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "100g Plain Non Fat Greek Yogurt",
+   "original": "100g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites",
+   "original": "70g Egg Whites"
+  },
+  {
+   "line": "10g Sprinkles",
+   "original": "10g Sprinkles"
+  },
+  {
+   "heading": "Ingredients for Frosting"
+  },
+  {
+   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "10g Black Cocoa Powder",
+   "original": "10g Black Cocoa Powder"
+  },
+  {
+   "line": "1g Zero Cal Sweetener of your choice",
+   "original": "1g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "20g Plain Non Fat Greek Yogurt",
+   "original": "20g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "10-20ml Cold Water",
+   "original": "10-20ml Cold Water"
+  },
+  {
+   "heading": "Ingredients for Other Toppings"
+  },
+  {
+   "line": "10g Sprinkles",
+   "original": "10g Sprinkles"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "bake",
+   "cool",
+   "mix"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "8-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 336.0,
+   "fat_g": 4.0,
+   "carbs_g": 42.0,
+   "protein_g": 33.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/funfetti-oreo-protein-dessert-pizza-501-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

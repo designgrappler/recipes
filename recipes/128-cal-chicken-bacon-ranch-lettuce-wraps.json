@@ -1,0 +1,114 @@
+{
+ "slug": "128-cal-chicken-bacon-ranch-lettuce-wraps",
+ "name": "128 Cal Chicken, Bacon, Ranch Lettuce Wraps",
+ "paprika_uid": "DB558AAC-6897-4F48-B5E4-C86633C61FB0",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 5.0,
+ "servings_label": "5",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Homemade Ranch"
+  },
+  {
+   "line": "227g Plain Non Fat Greek Yogurt",
+   "original": "227g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Unsweetened Almond Milk (can use whatever milk you want!)",
+   "original": "70g Unsweetened Almond Milk (can use whatever milk you want!)"
+  },
+  {
+   "line": "30g White Vinegar",
+   "original": "30g White Vinegar"
+  },
+  {
+   "line": "10g Fresh Chives",
+   "original": "10g Fresh Chives"
+  },
+  {
+   "line": "5g Fresh Parsley",
+   "original": "5g Fresh Parsley"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Dill",
+   "original": "Dill"
+  },
+  {
+   "line": "*Don’t be shy with the seasonings!",
+   "original": "*Don’t be shy with the seasonings!"
+  },
+  {
+   "heading": "Ingredients for Wraps (makes 5)"
+  },
+  {
+   "line": "5 Romaine Lettuceeaves",
+   "original": "5 Romaine Lettuceeaves"
+  },
+  {
+   "line": "284 g Chicken Breast (10 oz)",
+   "original": "10oz Chicken Breast"
+  },
+  {
+   "line": "Your Favorite Chicken Seasoning Blend (I used a Blackened Seasoning)",
+   "original": "Your Favorite Chicken Seasoning Blend (I used a Blackened Seasoning)"
+  },
+  {
+   "line": "5 Slices Center Cut Bacon",
+   "original": "5 Slices Center Cut Bacon"
+  },
+  {
+   "line": "35g 2% Colby Jack Cheese",
+   "original": "35g 2% Colby Jack Cheese"
+  },
+  {
+   "line": "2 Roma Tomatoes",
+   "original": "2 Roma Tomatoes"
+  },
+  {
+   "line": "25 Red Onion Strips",
+   "original": "25 Red Onion Strips"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "season",
+   "cut"
+  ],
+  "oven_temp_f": "400",
+  "times_min": [
+   "15",
+   "8"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 128.0,
+   "fat_g": 4.0,
+   "carbs_g": 3.0,
+   "protein_g": 27.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/128-cal-chicken-bacon-ranch-lettuce-wraps/",
+  "exact_page": true
+ },
+ "photo": true
+}

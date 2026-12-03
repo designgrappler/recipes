@@ -1,0 +1,148 @@
+{
+ "slug": "egg-white-omelette-quesadilla",
+ "name": "Egg White Omelette Quesadilla",
+ "paprika_uid": "09723F29-70F9-4751-A40C-A884D6C05906",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "250g Egg Whites",
+   "original": "250g Egg Whites"
+  },
+  {
+   "line": "Everything Bagel Seasoning",
+   "original": "Everything Bagel Seasoning"
+  },
+  {
+   "line": "42g Part Skim Mozzarella",
+   "original": "42g Part Skim Mozzarella"
+  },
+  {
+   "line": "Green Onions",
+   "original": "Green Onions"
+  },
+  {
+   "line": "Roasted Red Peppers",
+   "original": "Roasted Red Peppers"
+  },
+  {
+   "line": "2 tablespoons vegetable oil",
+   "original": "2 tablespoons vegetable oil"
+  },
+  {
+   "line": "2 cups chopped onions",
+   "original": "2 cups chopped onions"
+  },
+  {
+   "line": "Salt",
+   "original": "Salt"
+  },
+  {
+   "line": "Cayenne",
+   "original": "Cayenne"
+  },
+  {
+   "line": "907 g stew meat, cut into cubes (2 lb)",
+   "original": "2 pounds stew meat, cut into cubes"
+  },
+  {
+   "line": "1 tablespoon chili powder",
+   "original": "1 tablespoon chili powder"
+  },
+  {
+   "line": "2 teaspoons ground cumin",
+   "original": "2 teaspoons ground cumin"
+  },
+  {
+   "line": "Crushed red pepper",
+   "original": "Crushed red pepper"
+  },
+  {
+   "line": "2 teaspoons dried oregano",
+   "original": "2 teaspoons dried oregano"
+  },
+  {
+   "line": "2 tablespoons chopped garlic",
+   "original": "2 tablespoons chopped garlic"
+  },
+  {
+   "line": "3 cups crushed tomatoes",
+   "original": "3 cups crushed tomatoes"
+  },
+  {
+   "line": "1/4 cup tomato paste",
+   "original": "1/4 cup tomato paste"
+  },
+  {
+   "line": "8 cups beef stock",
+   "original": "8 cups beef stock"
+  },
+  {
+   "line": "2 tablespoons masa flour",
+   "original": "2 tablespoons masa flour"
+  },
+  {
+   "line": "4 tablespoons water",
+   "original": "4 tablespoons water"
+  },
+  {
+   "line": "1 cup canned dark red kidney beans",
+   "original": "1 cup canned dark red kidney beans"
+  },
+  {
+   "line": "1 bag tortilla chips",
+   "original": "1 bag tortilla chips"
+  },
+  {
+   "line": "1 1/2 cups grated Monterey Jack cheese",
+   "original": "1 1/2 cups grated Monterey Jack cheese"
+  },
+  {
+   "line": "6 tablespoons sour cream",
+   "original": "6 tablespoons sour cream"
+  },
+  {
+   "line": "1 small jar jalapenos",
+   "original": "1 small jar jalapenos"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "cook",
+   "slice",
+   "heat",
+   "season",
+   "stir",
+   "brown",
+   "stir",
+   "boil",
+   "simmer"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "3-4",
+   "3-4",
+   "5"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 271.0,
+   "fat_g": 8.0,
+   "carbs_g": 3.0,
+   "protein_g": 39.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/egg-white-omelette-quesadilla/",
+  "exact_page": true
+ },
+ "photo": true
+}

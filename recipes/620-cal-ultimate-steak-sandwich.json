@@ -1,0 +1,111 @@
+{
+ "slug": "620-cal-ultimate-steak-sandwich",
+ "name": "620 Cal Ultimate Steak Sandwich",
+ "paprika_uid": "EA6310C7-6018-4A00-B7DA-03070CE3B628",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Sandwiches",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Steak Sandwich (makes 2 Sandwiches"
+  },
+  {
+   "line": "680 g Certified Angus Beef Ribeye (used 6oz per sandwich so some leftover) (1.5 lb)",
+   "original": "1.5lb Certified Angus Beef Ribeye (used 6oz per sandwich so some leftover)"
+  },
+  {
+   "line": "Kosher Salt, Black Pepper",
+   "original": "Kosher Salt, Black Pepper"
+  },
+  {
+   "line": "100g Sweet Onion",
+   "original": "100g Sweet Onion"
+  },
+  {
+   "line": "75g White Mushroom",
+   "original": "75g White Mushroom"
+  },
+  {
+   "line": "Garlic Powder, Sea Salt",
+   "original": "Garlic Powder, Sea Salt"
+  },
+  {
+   "line": "20g Chicken Broth",
+   "original": "20g Chicken Broth"
+  },
+  {
+   "line": "2 Ciabatta Buns",
+   "original": "2 Ciabatta Buns"
+  },
+  {
+   "line": "28g Horseradish Sauce per sandwich (see recipe below)",
+   "original": "28g Horseradish Sauce per sandwich (see recipe below)"
+  },
+  {
+   "line": "Handful Arugula Sprout",
+   "original": "Handful Arugula Sprout"
+  },
+  {
+   "heading": "Low Cal Horseradish Sauce (makes 6 28g Servings)"
+  },
+  {
+   "line": "113g Plain Non Fat Greek Yogurt",
+   "original": "113g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "28g Horseradish",
+   "original": "28g Horseradish"
+  },
+  {
+   "line": "28g Dijon Mustard",
+   "original": "28g Dijon Mustard"
+  },
+  {
+   "line": "3g White Wine Vinegar",
+   "original": "3g White Wine Vinegar"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Black Pepper",
+   "original": "Black Pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "season",
+   "sear"
+  ],
+  "oven_temp_f": "325",
+  "times_min": [
+   "30",
+   "2-3",
+   "8-10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 620.0,
+   "fat_g": 32.0,
+   "carbs_g": 42.0,
+   "protein_g": 41.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/620-cal-ultimate-steak-sandwich/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "everything-bagels",
+ "name": "Everything Bagels",
+ "paprika_uid": "50DBC13D-BA8C-405E-91FC-5DD4073D1F4C",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 6.0,
+ "servings_label": "Makes 6",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "line": "45g All Purpose Flour",
+   "original": "45g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "3g Everything Bagel Seasoning",
+   "original": "3g Everything Bagel Seasoning"
+  },
+  {
+   "line": "3g Baking Powder",
+   "original": "3g Baking Powder"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "50g Egg Whites",
+   "original": "50g Egg Whites"
+  },
+  {
+   "line": "1½ tsp. sugar",
+   "original": "1½ tsp. sugar"
+  },
+  {
+   "line": "¾ tsp. kosher salt",
+   "original": "¾ tsp. kosher salt"
+  },
+  {
+   "line": "1⅓ cups (180 g) all-purpose flour, plus more for surface",
+   "original": "1⅓ cups (180 g) all-purpose flour, plus more for surface"
+  },
+  {
+   "line": "¾ cup (1½ sticks) chilled unsalted butter",
+   "original": "¾ cup (1½ sticks) chilled unsalted butter"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "mix",
+   "spray",
+   "air fry",
+   "cool",
+   "slice",
+   "toast",
+   "whisk",
+   "cut",
+   "toss",
+   "roll"
+  ],
+  "oven_temp_f": "360",
+  "times_min": [
+   "8",
+   "4-6",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 55.0,
+   "fat_g": 0.0,
+   "carbs_g": 7.0,
+   "protein_g": 3.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/everything-bagels/",
+  "exact_page": true
+ },
+ "photo": true
+}

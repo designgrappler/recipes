@@ -1,0 +1,102 @@
+{
+ "slug": "oreo-protein-waffle-tacos",
+ "name": "Oreo Protein Waffle Tacos",
+ "paprika_uid": "EB97797A-BFF0-4B3E-9C6A-FE27C2AB91C5",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 7.0,
+ "servings_label": "7 Waffles",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients for 7 Tacos"
+  },
+  {
+   "line": "80g Pancake Mix of your choice",
+   "original": "80g Pancake Mix of your choice"
+  },
+  {
+   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "16g Black Cocoa Powder",
+   "original": "16g Black Cocoa Powder"
+  },
+  {
+   "line": "6g Zero Cal Sweetener of your choice",
+   "original": "6g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "125g Egg Whites",
+   "original": "125g Egg Whites"
+  },
+  {
+   "heading": "Ingredients for Protein Frosting"
+  },
+  {
+   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  },
+  {
+   "line": "15g Powdered Sugar",
+   "original": "15g Powdered Sugar"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice (optional)",
+   "original": "2g Zero Cal Sweetener of your choice (optional)"
+  },
+  {
+   "heading": "Toppings"
+  },
+  {
+   "line": "4 Crushed Oreo Thins",
+   "original": "4 Crushed Oreo Thins"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "spread",
+   "cook",
+   "fold",
+   "cool",
+   "freeze",
+   "cool",
+   "mix"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "1-2",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 122.0,
+   "fat_g": 2.0,
+   "carbs_g": 16.0,
+   "protein_g": 10.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/oreo-protein-waffle-tacos/",
+  "exact_page": true
+ },
+ "photo": true
+}

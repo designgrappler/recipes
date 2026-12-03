@@ -1,0 +1,91 @@
+{
+ "slug": "sugar-cookie-protein-cookie-butter-doughnut-206-cals",
+ "name": "Sugar Cookie Protein Cookie Butter Doughnut (206 Cals)",
+ "paprika_uid": "5ED76122-F5BB-4D4B-86A0-CD373E4C0A0B",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients"
+  },
+  {
+   "line": "90g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "90g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "24g Coconut Flour",
+   "original": "24g Coconut Flour"
+  },
+  {
+   "line": "5g Zero Cal Sweetener of your choice",
+   "original": "5g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "115g Plain Non Fat Greek Yogurt",
+   "original": "115g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "24g Sprinkles",
+   "original": "24g Sprinkles"
+  },
+  {
+   "line": "2 cups sushi or short grain rice",
+   "original": "2 cups sushi or short grain rice"
+  },
+  {
+   "line": "2 cups water, plus extra for rinsing rice",
+   "original": "2 cups water, plus extra for rinsing rice"
+  },
+  {
+   "line": "2 tablespoons rice vinegar",
+   "original": "2 tablespoons rice vinegar"
+  },
+  {
+   "line": "2 tablespoons sugar",
+   "original": "2 tablespoons sugar"
+  },
+  {
+   "line": "1 tablespoon kosher salt",
+   "original": "1 tablespoon kosher salt"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "pulse",
+   "cool",
+   "chill",
+   "roll",
+   "mix",
+   "pour",
+   "heat",
+   "boil",
+   "cook",
+   "combine"
+  ],
+  "oven_temp_f": null,
+  "times_min": [
+   "15",
+   "15-20",
+   "15"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 206.0,
+   "fat_g": 4.0,
+   "carbs_g": 14.5,
+   "protein_g": 28.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/sugar-cookie-protein-cookie-butter-doughnut-206-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "protein-cinnasticks-391-cals",
+ "name": "Protein Cinnasticks (391 Cals)",
+ "paprika_uid": "BFBBF410-1AE3-47D6-B8E4-B2130C795801",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 1,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "heading": "Ingredients for Cinnasticks"
+  },
+  {
+   "line": "30g All Purpose Flour",
+   "original": "30g All Purpose Flour"
+  },
+  {
+   "line": "8g Coconut Flour",
+   "original": "8g Coconut Flour"
+  },
+  {
+   "line": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "4g Zero Cal Sweetener of your choice",
+   "original": "4g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "4g Ground Cinnamon",
+   "original": "4g Ground Cinnamon"
+  },
+  {
+   "line": "4g Baking Powder",
+   "original": "4g Baking Powder"
+  },
+  {
+   "line": "100g Plain Non-Fat Greek Yogurt",
+   "original": "100g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "70g Egg Whites (Can sub 1 large egg)",
+   "original": "70g Egg Whites (Can sub 1 large egg)"
+  },
+  {
+   "line": "* If you want to make cinnasticks higher carb, sub out the vanilla protein with 15g more flour and then add in another 2g of sweetener to balance it out. Adding a 1-2g of vanilla extract would help to make up for the lack of vanilla flavor coming from the protein powder.",
+   "original": "* If you want to make cinnasticks higher carb, sub out the vanilla protein with 15g more flour and then add in another 2g of sweetener to balance it out. Adding a 1-2g of vanilla extract would help to make up for the lack of vanilla flavor coming from the protein powder."
+  },
+  {
+   "heading": "Ingredients for Protein Icing Dipping Station"
+  },
+  {
+   "line": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+   "original": "15g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+  },
+  {
+   "line": "5g Coconut Flour",
+   "original": "5g Coconut Flour"
+  },
+  {
+   "line": "2g Zero Cal Sweetener of your choice",
+   "original": "2g Zero Cal Sweetener of your choice"
+  },
+  {
+   "line": "45g Plain Non-Fat Greek Yogurt",
+   "original": "45g Plain Non-Fat Greek Yogurt"
+  },
+  {
+   "line": "20-30ml of Cold Water",
+   "original": "20-30ml of Cold Water"
+  },
+  {
+   "line": "*You can add 4g of SF/FF White Chocolate Pudding mix to make it even more THICCC. Not necessary and what you see in the picture is not with the pudding mix.",
+   "original": "*You can add 4g of SF/FF White Chocolate Pudding mix to make it even more THICCC. Not necessary and what you see in the picture is not with the pudding mix."
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "mix",
+   "combine",
+   "cover",
+   "spread",
+   "shape",
+   "top",
+   "mix"
+  ],
+  "oven_temp_f": "500",
+  "times_min": [
+   "8-10",
+   "10"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 391.0,
+   "fat_g": 3.0,
+   "carbs_g": 41.0,
+   "protein_g": 50.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/protein-cinnasticks-391-cals/",
+  "exact_page": true
+ },
+ "photo": true
+}

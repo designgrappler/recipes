@@ -1,0 +1,67 @@
+{
+ "slug": "191-cal-ny-style-personal-protein-cheesecake",
+ "name": "191 Cal NY Style Personal Protein Cheesecake",
+ "paprika_uid": "B6B4B70F-9DE0-45B6-892C-3538A71E5C7A",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 2.0,
+ "servings_label": "2 Cheesecake",
+ "servings_assumed": false,
+ "ingredients": [
+  {
+   "heading": "Ingredients (makes 2 Cheesecakes)"
+  },
+  {
+   "line": "150g Plain Non Fat Greek Yogurt",
+   "original": "150g Plain Non Fat Greek Yogurt"
+  },
+  {
+   "line": "150g Fat Free Cottage Cheese",
+   "original": "150g Fat Free Cottage Cheese"
+  },
+  {
+   "line": "1 Large Egg",
+   "original": "1 Large Egg"
+  },
+  {
+   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+  },
+  {
+   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+  },
+  {
+   "line": "5g Zero Cal Sweetener",
+   "original": "5g Zero Cal Sweetener"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "air fry",
+   "bake",
+   "cool"
+  ],
+  "oven_temp_f": "250",
+  "times_min": [
+   "20",
+   "20-30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 191.0,
+   "fat_g": 3.0,
+   "carbs_g": 11.0,
+   "protein_g": 30.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/191-cal-ny-style-personal-protein-cheesecake/",
+  "exact_page": true
+ },
+ "photo": true
+}

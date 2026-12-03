@@ -1,0 +1,124 @@
+{
+ "slug": "garlic-sea-salt-roasted-carrots",
+ "name": "Garlic Sea Salt Roasted Carrots",
+ "paprika_uid": "1837FE54-4C3D-4808-95D3-9E9C6942DCF9",
+ "category": "Flexible Dieting Lifestyle",
+ "servings": 4,
+ "servings_label": null,
+ "servings_assumed": true,
+ "ingredients": [
+  {
+   "line": "11 Fresh Carrots",
+   "original": "11 Fresh Carrots"
+  },
+  {
+   "line": "Non Stick Butter Spray",
+   "original": "Non Stick Butter Spray"
+  },
+  {
+   "line": "Sea Salt",
+   "original": "Sea Salt"
+  },
+  {
+   "line": "Garlic Powder",
+   "original": "Garlic Powder"
+  },
+  {
+   "line": "1 cup fresh basil leaves",
+   "original": "1 cup fresh basil leaves"
+  },
+  {
+   "line": "6 garlic cloves",
+   "original": "6 garlic cloves"
+  },
+  {
+   "line": "1/4 cup olive oil",
+   "original": "1/4 cup olive oil"
+  },
+  {
+   "line": "1/2 teaspoon kosher salt",
+   "original": "1/2 teaspoon kosher salt"
+  },
+  {
+   "line": "1 teaspoon pepper",
+   "original": "1 teaspoon pepper"
+  },
+  {
+   "line": "8 small chicken breast halves with bone and skin (5 lbs. total)",
+   "original": "8 small chicken breast halves with bone and skin (5 lbs. total)"
+  },
+  {
+   "line": "SALSA",
+   "original": "SALSA"
+  },
+  {
+   "line": "1 qt. mixed colors cherry and grape tomatoes, halved",
+   "original": "1 qt. mixed colors cherry and grape tomatoes, halved"
+  },
+  {
+   "line": "2 cups (12 oz. drained) fresh mozzarella balls such as perlini or small wedges of bocconcini",
+   "original": "2 cups (12 oz. drained) fresh mozzarella balls such as perlini or small wedges of bocconcini"
+  },
+  {
+   "line": "1 cup roughly chopped fresh basil leaves",
+   "original": "1 cup roughly chopped fresh basil leaves"
+  },
+  {
+   "line": "3/4 cup extra-virgin olive oil",
+   "original": "3/4 cup extra-virgin olive oil"
+  },
+  {
+   "line": "1/2 cup white balsamic vinegar",
+   "original": "1/2 cup white balsamic vinegar"
+  },
+  {
+   "line": "2 garlic cloves, minced",
+   "original": "2 garlic cloves, minced"
+  },
+  {
+   "line": "1 teaspoon kosher salt",
+   "original": "1 teaspoon kosher salt"
+  },
+  {
+   "line": "1 teaspoon pepper",
+   "original": "1 teaspoon pepper"
+  }
+ ],
+ "method_outline": {
+  "steps": [
+   "preheat",
+   "line",
+   "bake",
+   "spray",
+   "heat",
+   "pulse",
+   "mix",
+   "stir",
+   "grill",
+   "heat"
+  ],
+  "oven_temp_f": "425",
+  "times_min": [
+   "25",
+   "20-25",
+   "30"
+  ]
+ },
+ "macros": {
+  "status": "parsed",
+  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+  "per_serving": {
+   "calories": 41.0,
+   "fat_g": 1.0,
+   "carbs_g": 7.0,
+   "protein_g": 1.0
+  },
+  "note": null
+ },
+ "source": {
+  "name": "The Flexible Dieting Lifestyle",
+  "url": "https://flexibledietinglifestyle.com/garlic-sea-salt-roasted-carrots/",
+  "exact_page": true
+ },
+ "photo": true
+}
