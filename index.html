@@ -15,8 +15,7 @@
   <main class="wide">
     <div class="controls">
       <input id="q" type="search" placeholder="Search 797 recipes" aria-label="Search recipes">
-      <select id="cat" aria-label="Filter by Paprika category"><option value="">All Paprika categories</option></select>
-      <label class="toggle"><input type="checkbox" id="meal"> Meal plan</label>
+      <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
       <span id="count" class="note"></span>
     </div>
     <table id="tbl" class="recipes-table">
@@ -36,15 +35,15 @@
   <script>
   (function(){
     var D=JSON.parse(document.getElementById('data').textContent);
-    var q=document.getElementById('q'),cat=document.getElementById('cat'),meal=document.getElementById('meal'),cnt=document.getElementById('count');
+    var q=document.getElementById('q'),cat=document.getElementById('cat'),cnt=document.getElementById('count');
     var tb=document.querySelector('#tbl tbody'),ths=document.querySelectorAll('#tbl th');
-    var cats={};D.forEach(function(r){(r.cats||[]).forEach(function(c){cats[c]=1})});
+    var cats={};D.forEach(function(r){(r.cats||[]).forEach(function(c){cats[c]=1});if(r.meal_plan)cats['Meal plan']=1});
     Object.keys(cats).sort().forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=c;cat.appendChild(o)});
     var key='name',dir=1;
     function v(x){return x==null?'—':String(x)}
     function render(){
-      var s=q.value.trim().toLowerCase(),c=cat.value,mp=meal.checked;
-      var rows=D.filter(function(r){return (!s||r.name.toLowerCase().indexOf(s)>-1)&&(!c||(r.cats||[]).indexOf(c)>-1)&&(!mp||r.meal_plan)});
+      var s=q.value.trim().toLowerCase(),c=cat.value;
+      var rows=D.filter(function(r){return (!s||r.name.toLowerCase().indexOf(s)>-1)&&(!c||(c==='Meal plan'?r.meal_plan:(r.cats||[]).indexOf(c)>-1))});
       rows.sort(function(a,b){var x=a[key],y=b[key];
         if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;
         if(typeof x==='string')return x.localeCompare(y)*dir;return (x-y)*dir});
@@ -58,7 +57,7 @@
       var k=th.getAttribute('data-k');if(key===k)dir=-dir;else{key=k;dir=k==='name'?1:-1}
       ths.forEach(function(x){x.removeAttribute('aria-sort')});th.setAttribute('aria-sort',dir>0?'ascending':'descending');render()})});
     var tm;q.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(render,120)});
-    cat.addEventListener('change',render);meal.addEventListener('change',render);render();
+    cat.addEventListener('change',render);render();
   })();
   </script>
 </body>
