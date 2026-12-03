@@ -18,7 +18,7 @@ body {
 }
 a { color: var(--accent); }
 a:hover { color: #6c2c1c; }
-header, main, footer { width: min(760px, calc(100% - 2.4rem)); margin-inline: auto; }
+header, main, footer { width: min(800px, calc(100% - 2rem)); margin-inline: auto; }
 header { padding: 1.6rem 0 1rem; border-bottom: 1px solid var(--line); }
 header a.home { color: var(--muted); text-decoration: none; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.78rem; }
 h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.2; margin: 0.4rem 0 0.3rem; }
@@ -54,7 +54,7 @@ footer { padding: 0 0 2.5rem; font-size: 0.88rem; }
 .cards h2 { margin: 0 0 0.2rem; font-size: 1.2rem; }
 .cards p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .test-link { margin-top: 2rem; }
-main.wide { width: min(1000px, calc(100% - 2.4rem)); }
+main.wide { width: min(800px, calc(100% - 2rem)); }
 .controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.8rem; }
 .controls input, .controls select { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
 .controls input { flex: 1 1 14rem; }
@@ -79,3 +79,14 @@ figure.photo figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0
 .tags .tag { display: inline-block; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.6rem; font-size: 0.82rem; color: var(--muted); }
 .tags .tag-inferred { font-style: italic; }
 .tags .tag-meal { border-color: var(--accent); color: var(--accent); }
+
+/* Mobile */
+@media (max-width: 600px) {
+  header, main, footer, main.wide { width: calc(100% - 1.5rem); }
+  .controls input, .controls select { flex: 1 1 100%; }
+  .recipes-table { font-size: 0.85rem; }
+  .recipes-table th, .recipes-table td { padding: 0.35rem 0.25rem; }
+  .recipes-table td.ph, .recipes-table th.ph { width: 40px; }
+  .recipes-table td.ph img { width: 36px; height: 36px; }
+  .recipes-table td a { overflow-wrap: anywhere; }
+}
