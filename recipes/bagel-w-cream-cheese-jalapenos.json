@@ -1,45 +1,48 @@
 {
- "slug": "bagel-w-cream-cheese-jalapenos",
- "name": "Bagel w cream cheese, jalapeños",
- "paprika_uid": "15C2EA47-2E85-48B6-B572-463EB43DA415",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "20 g Cream Cheese",
-   "original": "20 g Cream Cheese"
+  "slug": "bagel-w-cream-cheese-jalapenos",
+  "name": "Bagel w cream cheese, jalapeños",
+  "paprika_uid": "15C2EA47-2E85-48B6-B572-463EB43DA415",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "20 g Cream Cheese",
+      "original": "20 g Cream Cheese"
+    },
+    {
+      "line": "10 g Jalapeno Peppers, Sliced Tamed",
+      "original": "10 g Jalapeno Peppers, Sliced Tamed"
+    },
+    {
+      "line": "1 bagel Everything Bagels",
+      "original": "1 bagel Everything Bagels"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "10 g Jalapeno Peppers, Sliced Tamed",
-   "original": "10 g Jalapeno Peppers, Sliced Tamed"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 397.0,
+      "fat_g": 7.0,
+      "carbs_g": 74.0,
+      "protein_g": 13.0
+    },
+    "note": null
   },
-  {
-   "line": "1 bagel Everything Bagels",
-   "original": "1 bagel Everything Bagels"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 397.0,
-   "fat_g": 7.0,
-   "carbs_g": 74.0,
-   "protein_g": 13.0
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Bagel%20w%20cream%20cheese%2C%20jalape%C3%B1os",
+    "exact_page": false
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Bagel%20w%20cream%20cheese%2C%20jalape%C3%B1os",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

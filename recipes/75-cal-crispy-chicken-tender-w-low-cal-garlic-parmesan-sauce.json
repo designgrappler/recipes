@@ -1,157 +1,160 @@
 {
- "slug": "75-cal-crispy-chicken-tender-w-low-cal-garlic-parmesan-sauce",
- "name": "75 Cal Crispy Chicken Tender w/ Low Cal Garlic Parmesan Sauce",
- "paprika_uid": "4F66B5B6-FA7F-49CD-8FFA-364EFE287034",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "16",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Chicken Tenders (makes 16)"
-  },
-  {
-   "line": "680 g Chicken Breast cut into Tenders (1.5 lb)",
-   "original": "1.5lb Chicken Breast cut into Tenders"
-  },
-  {
-   "line": "40g All Purpose Flour",
-   "original": "40g All Purpose Flour"
-  },
-  {
-   "line": "10g Corn Starch",
-   "original": "10g Corn Starch"
-  },
-  {
-   "line": "60g Panko",
-   "original": "60g Panko"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "30g Franks Red Hot Buffalo Sauce",
-   "original": "30g Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "heading": "Seasoning Mix (you’ll need two different batches of this)"
-  },
-  {
-   "line": "2 tsp Garlic Powder",
-   "original": "2 tsp Garlic Powder"
-  },
-  {
-   "line": "2 tsp Paprika",
-   "original": "2 tsp Paprika"
-  },
-  {
-   "line": "1 tsp Sea Salt",
-   "original": "1 tsp Sea Salt"
-  },
-  {
-   "line": "1 tsp Black Pepper",
-   "original": "1 tsp Black Pepper"
-  },
-  {
-   "line": "1 tsp Onion Powder",
-   "original": "1 tsp Onion Powder"
-  },
-  {
-   "line": "1 tsp Chili Powder",
-   "original": "1 tsp Chili Powder"
-  },
-  {
-   "heading": "Ingredients for Low Cal Garlic Parmesan Sauce"
-  },
-  {
-   "line": "120g Plain NonFat Greek Yogurt",
-   "original": "120g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "45g Light Mayo",
-   "original": "45g Light Mayo"
-  },
-  {
-   "line": "15g Apple Cider Vinegar",
-   "original": "15g Apple Cider Vinegar"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  },
-  {
-   "line": "1 Fresno Chile Pepper",
-   "original": "1 Fresno Chile Pepper"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  },
-  {
-   "line": "10g Grated Parmesan",
-   "original": "10g Grated Parmesan"
-  },
-  {
-   "line": "Juice from ½ Lemon",
-   "original": "Juice from ½ Lemon"
-  },
-  {
-   "line": "2 Whole Bulbs Roasted Garlic",
-   "original": "2 Whole Bulbs Roasted Garlic"
-  },
-  {
-   "line": "½ tsp Sea Salt",
-   "original": "½ tsp Sea Salt"
-  },
-  {
-   "line": "¼ tsp Black Pepper",
-   "original": "¼ tsp Black Pepper"
-  },
-  {
-   "line": "¼ tsp Red Pepper Flakes",
-   "original": "¼ tsp Red Pepper Flakes"
-  },
-  {
-   "line": "¼ tsp Oregano",
-   "original": "¼ tsp Oregano"
-  },
-  {
-   "line": "¼ tsp Basil",
-   "original": "¼ tsp Basil"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "roast",
-   "cut",
-   "wrap",
-   "season",
-   "air fry",
-   "roast"
+  "slug": "75-cal-crispy-chicken-tender-w-low-cal-garlic-parmesan-sauce",
+  "name": "75 Cal Crispy Chicken Tender w/ Low Cal Garlic Parmesan Sauce",
+  "paprika_uid": "4F66B5B6-FA7F-49CD-8FFA-364EFE287034",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "16",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Chicken Tenders (makes 16)"
+    },
+    {
+      "line": "680 g Chicken Breast cut into Tenders (1.5 lb)",
+      "original": "1.5lb Chicken Breast cut into Tenders"
+    },
+    {
+      "line": "40g All Purpose Flour",
+      "original": "40g All Purpose Flour"
+    },
+    {
+      "line": "10g Corn Starch",
+      "original": "10g Corn Starch"
+    },
+    {
+      "line": "60g Panko",
+      "original": "60g Panko"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "30g Franks Red Hot Buffalo Sauce",
+      "original": "30g Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "heading": "Seasoning Mix (you’ll need two different batches of this)"
+    },
+    {
+      "line": "2 tsp Garlic Powder",
+      "original": "2 tsp Garlic Powder"
+    },
+    {
+      "line": "2 tsp Paprika",
+      "original": "2 tsp Paprika"
+    },
+    {
+      "line": "1 tsp Sea Salt",
+      "original": "1 tsp Sea Salt"
+    },
+    {
+      "line": "1 tsp Black Pepper",
+      "original": "1 tsp Black Pepper"
+    },
+    {
+      "line": "1 tsp Onion Powder",
+      "original": "1 tsp Onion Powder"
+    },
+    {
+      "line": "1 tsp Chili Powder",
+      "original": "1 tsp Chili Powder"
+    },
+    {
+      "heading": "Ingredients for Low Cal Garlic Parmesan Sauce"
+    },
+    {
+      "line": "120g Plain NonFat Greek Yogurt",
+      "original": "120g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "45g Light Mayo",
+      "original": "45g Light Mayo"
+    },
+    {
+      "line": "15g Apple Cider Vinegar",
+      "original": "15g Apple Cider Vinegar"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    },
+    {
+      "line": "1 Fresno Chile Pepper",
+      "original": "1 Fresno Chile Pepper"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    },
+    {
+      "line": "10g Grated Parmesan",
+      "original": "10g Grated Parmesan"
+    },
+    {
+      "line": "Juice from ½ Lemon",
+      "original": "Juice from ½ Lemon"
+    },
+    {
+      "line": "2 Whole Bulbs Roasted Garlic",
+      "original": "2 Whole Bulbs Roasted Garlic"
+    },
+    {
+      "line": "½ tsp Sea Salt",
+      "original": "½ tsp Sea Salt"
+    },
+    {
+      "line": "¼ tsp Black Pepper",
+      "original": "¼ tsp Black Pepper"
+    },
+    {
+      "line": "¼ tsp Red Pepper Flakes",
+      "original": "¼ tsp Red Pepper Flakes"
+    },
+    {
+      "line": "¼ tsp Oregano",
+      "original": "¼ tsp Oregano"
+    },
+    {
+      "line": "¼ tsp Basil",
+      "original": "¼ tsp Basil"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "40-50",
-   "40-50",
-   "9-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 75.0,
-   "fat_g": 1.0,
-   "carbs_g": 5.5,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "roast",
+      "cut",
+      "wrap",
+      "season",
+      "air fry",
+      "roast"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "40-50",
+      "40-50",
+      "9-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/75-cal-crispy-chicken-tender-w-low-cal-garlic-parmesan-sauce/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 75.0,
+      "fat_g": 1.0,
+      "carbs_g": 5.5,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/75-cal-crispy-chicken-tender-w-low-cal-garlic-parmesan-sauce/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

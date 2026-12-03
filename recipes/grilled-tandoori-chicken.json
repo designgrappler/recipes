@@ -1,161 +1,164 @@
 {
- "slug": "grilled-tandoori-chicken",
- "name": "Grilled Tandoori Chicken",
- "paprika_uid": "92CCB05B-BCEB-4275-9F58-87EA0ACECD7C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 tsp Coriander, ground",
-   "original": "1 tsp Coriander, ground"
+  "slug": "grilled-tandoori-chicken",
+  "name": "Grilled Tandoori Chicken",
+  "paprika_uid": "92CCB05B-BCEB-4275-9F58-87EA0ACECD7C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 tsp Coriander, ground",
+      "original": "1 tsp Coriander, ground"
+    },
+    {
+      "line": "1 tsp Garam Masala",
+      "original": "1 tsp Garam Masala"
+    },
+    {
+      "line": "1 tsp Ground Nutmeg- Ca",
+      "original": "1 tsp Ground Nutmeg- Ca"
+    },
+    {
+      "line": "3 tsp Red Chili Powder (Kashmiri)",
+      "original": "3 tsp Red Chili Powder (Kashmiri)"
+    },
+    {
+      "line": "1 lemon Juice of 1 Lemon",
+      "original": "1 lemon Juice of 1 Lemon"
+    },
+    {
+      "line": "2 teaspoon Salt",
+      "original": "2 teaspoon Salt"
+    },
+    {
+      "line": "1 teaspoon Ginger, raw",
+      "original": "1 teaspoon Ginger, raw"
+    },
+    {
+      "line": "1 clove Garlic",
+      "original": "1 clove Garlic"
+    },
+    {
+      "line": "4 tbsp Greek yogurt, plain, low fat, 2%",
+      "original": "4 tbsp Greek yogurt, plain, low fat, 2%"
+    },
+    {
+      "line": "2 tablespoon Vegetable Oil",
+      "original": "2 tablespoon Vegetable Oil"
+    },
+    {
+      "line": "1 tsp ground Cardamom",
+      "original": "1 tsp ground Cardamom"
+    },
+    {
+      "line": "1 tsp Red Chili Powder (Kashmiri)",
+      "original": "1 tsp Red Chili Powder (Kashmiri)"
+    },
+    {
+      "line": "4 breast Boneless Skinless Chicken Breast",
+      "original": "4 breast Boneless Skinless Chicken Breast"
+    },
+    {
+      "line": "1 tsp Ground cinnamon",
+      "original": "1 tsp Ground cinnamon"
+    },
+    {
+      "line": "1 tsp whole Cumin",
+      "original": "1 tsp whole Cumin"
+    },
+    {
+      "line": "1 tsp Turmeric",
+      "original": "1 tsp Turmeric"
+    },
+    {
+      "line": "3 teaspoons Indian red chili powder (kashmiri chili powder)",
+      "original": "3 teaspoons Indian red chili powder (kashmiri chili powder)"
+    },
+    {
+      "line": "2 teaspoons salt",
+      "original": "2 teaspoons salt"
+    },
+    {
+      "line": "2 tablespoons vegetable oil",
+      "original": "2 tablespoons vegetable oil"
+    },
+    {
+      "line": "4 boneless, skinless chicken breasts, cut into 1 1/2 inch pieces",
+      "original": "4 boneless, skinless chicken breasts, cut into 1 1/2 inch pieces"
+    },
+    {
+      "line": "4 tablespoons Greek yogurt",
+      "original": "4 tablespoons Greek yogurt"
+    },
+    {
+      "line": "1 teaspoon Indian red chili powder",
+      "original": "1 teaspoon Indian red chili powder"
+    },
+    {
+      "line": "1/2 teaspoon garam masala",
+      "original": "1/2 teaspoon garam masala"
+    },
+    {
+      "line": "1/2 teaspoon ground coriander",
+      "original": "1/2 teaspoon ground coriander"
+    },
+    {
+      "line": "1/2 teaspoon cumin",
+      "original": "1/2 teaspoon cumin"
+    },
+    {
+      "line": "1 teaspoon turmeric",
+      "original": "1 teaspoon turmeric"
+    },
+    {
+      "line": "1/2 teaspoon cardamom",
+      "original": "1/2 teaspoon cardamom"
+    },
+    {
+      "line": "1/4 teaspoon cinnamon",
+      "original": "1/4 teaspoon cinnamon"
+    },
+    {
+      "line": "1/4 teaspoon ground nutmeg",
+      "original": "1/4 teaspoon ground nutmeg"
+    },
+    {
+      "line": "1 teaspoon fresh ginger, grated",
+      "original": "1 teaspoon fresh ginger, grated"
+    },
+    {
+      "line": "1 garlic clove, peeled and grated",
+      "original": "1 garlic clove, peeled and grated"
+    },
+    {
+      "line": "Juice of 1 lemon",
+      "original": "Juice of 1 lemon"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "1 tsp Garam Masala",
-   "original": "1 tsp Garam Masala"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 292.0,
+      "fat_g": 12.0,
+      "carbs_g": 5.0,
+      "protein_g": 39.0
+    },
+    "note": null
   },
-  {
-   "line": "1 tsp Ground Nutmeg- Ca",
-   "original": "1 tsp Ground Nutmeg- Ca"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Grilled%20Tandoori%20Chicken",
+    "exact_page": false
   },
-  {
-   "line": "3 tsp Red Chili Powder (Kashmiri)",
-   "original": "3 tsp Red Chili Powder (Kashmiri)"
-  },
-  {
-   "line": "1 lemon Juice of 1 Lemon",
-   "original": "1 lemon Juice of 1 Lemon"
-  },
-  {
-   "line": "2 teaspoon Salt",
-   "original": "2 teaspoon Salt"
-  },
-  {
-   "line": "1 teaspoon Ginger, raw",
-   "original": "1 teaspoon Ginger, raw"
-  },
-  {
-   "line": "1 clove Garlic",
-   "original": "1 clove Garlic"
-  },
-  {
-   "line": "4 tbsp Greek yogurt, plain, low fat, 2%",
-   "original": "4 tbsp Greek yogurt, plain, low fat, 2%"
-  },
-  {
-   "line": "2 tablespoon Vegetable Oil",
-   "original": "2 tablespoon Vegetable Oil"
-  },
-  {
-   "line": "1 tsp ground Cardamom",
-   "original": "1 tsp ground Cardamom"
-  },
-  {
-   "line": "1 tsp Red Chili Powder (Kashmiri)",
-   "original": "1 tsp Red Chili Powder (Kashmiri)"
-  },
-  {
-   "line": "4 breast Boneless Skinless Chicken Breast",
-   "original": "4 breast Boneless Skinless Chicken Breast"
-  },
-  {
-   "line": "1 tsp Ground cinnamon",
-   "original": "1 tsp Ground cinnamon"
-  },
-  {
-   "line": "1 tsp whole Cumin",
-   "original": "1 tsp whole Cumin"
-  },
-  {
-   "line": "1 tsp Turmeric",
-   "original": "1 tsp Turmeric"
-  },
-  {
-   "line": "3 teaspoons Indian red chili powder (kashmiri chili powder)",
-   "original": "3 teaspoons Indian red chili powder (kashmiri chili powder)"
-  },
-  {
-   "line": "2 teaspoons salt",
-   "original": "2 teaspoons salt"
-  },
-  {
-   "line": "2 tablespoons vegetable oil",
-   "original": "2 tablespoons vegetable oil"
-  },
-  {
-   "line": "4 boneless, skinless chicken breasts, cut into 1 1/2 inch pieces",
-   "original": "4 boneless, skinless chicken breasts, cut into 1 1/2 inch pieces"
-  },
-  {
-   "line": "4 tablespoons Greek yogurt",
-   "original": "4 tablespoons Greek yogurt"
-  },
-  {
-   "line": "1 teaspoon Indian red chili powder",
-   "original": "1 teaspoon Indian red chili powder"
-  },
-  {
-   "line": "1/2 teaspoon garam masala",
-   "original": "1/2 teaspoon garam masala"
-  },
-  {
-   "line": "1/2 teaspoon ground coriander",
-   "original": "1/2 teaspoon ground coriander"
-  },
-  {
-   "line": "1/2 teaspoon cumin",
-   "original": "1/2 teaspoon cumin"
-  },
-  {
-   "line": "1 teaspoon turmeric",
-   "original": "1 teaspoon turmeric"
-  },
-  {
-   "line": "1/2 teaspoon cardamom",
-   "original": "1/2 teaspoon cardamom"
-  },
-  {
-   "line": "1/4 teaspoon cinnamon",
-   "original": "1/4 teaspoon cinnamon"
-  },
-  {
-   "line": "1/4 teaspoon ground nutmeg",
-   "original": "1/4 teaspoon ground nutmeg"
-  },
-  {
-   "line": "1 teaspoon fresh ginger, grated",
-   "original": "1 teaspoon fresh ginger, grated"
-  },
-  {
-   "line": "1 garlic clove, peeled and grated",
-   "original": "1 garlic clove, peeled and grated"
-  },
-  {
-   "line": "Juice of 1 lemon",
-   "original": "Juice of 1 lemon"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 292.0,
-   "fat_g": 12.0,
-   "carbs_g": 5.0,
-   "protein_g": 39.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Grilled%20Tandoori%20Chicken",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

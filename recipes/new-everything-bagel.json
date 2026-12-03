@@ -1,69 +1,72 @@
 {
- "slug": "new-everything-bagel",
- "name": "New Everything Bagel",
- "paprika_uid": "DE4FF03C-6B98-47A6-8DCE-DF15DF4D102F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "60g All Purpose Flour",
-   "original": "60g All Purpose Flour"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
-   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
-  },
-  {
-   "line": "135g Plain NonFat Greek Yogurt",
-   "original": "135g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "line": "Everything But The Bagel Seasoning",
-   "original": "Everything But The Bagel Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "spray",
-   "broil"
+  "slug": "new-everything-bagel",
+  "name": "New Everything Bagel",
+  "paprika_uid": "DE4FF03C-6B98-47A6-8DCE-DF15DF4D102F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "60g All Purpose Flour",
+      "original": "60g All Purpose Flour"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+      "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+    },
+    {
+      "line": "135g Plain NonFat Greek Yogurt",
+      "original": "135g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "line": "Everything But The Bagel Seasoning",
+      "original": "Everything But The Bagel Seasoning"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 66,
-   "fat_g": 0.4,
-   "carbs_g": 10.6,
-   "protein_g": 5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "spray",
+      "broil"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 6 servings from the pan size in the directions."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/new-everything-bagel/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 66,
+      "fat_g": 0.4,
+      "carbs_g": 10.6,
+      "protein_g": 5
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 6 servings from the pan size in the directions."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/new-everything-bagel/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

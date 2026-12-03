@@ -1,63 +1,66 @@
 {
- "slug": "sugar-cookie-protein-cookie-butter-57-4-cals",
- "name": "Sugar Cookie Protein Cookie Butter (57.4 cals)",
- "paprika_uid": "654A5656-2BDB-4610-8DF8-DED5824C88AE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.5,
- "servings_label": "8.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "18g Powdered PB",
-   "original": "18g Powdered PB"
-  },
-  {
-   "line": "18g Coconut Flour",
-   "original": "18g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "150ml Cold Water",
-   "original": "150ml Cold Water"
-  },
-  {
-   "line": "24g Sprinkles",
-   "original": "24g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cook"
+  "slug": "sugar-cookie-protein-cookie-butter-57-4-cals",
+  "name": "Sugar Cookie Protein Cookie Butter (57.4 cals)",
+  "paprika_uid": "654A5656-2BDB-4610-8DF8-DED5824C88AE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.5,
+  "servings_label": "8.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "18g Powdered PB",
+      "original": "18g Powdered PB"
+    },
+    {
+      "line": "18g Coconut Flour",
+      "original": "18g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "150ml Cold Water",
+      "original": "150ml Cold Water"
+    },
+    {
+      "line": "24g Sprinkles",
+      "original": "24g Sprinkles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 57.4,
-   "fat_g": 1.4,
-   "carbs_g": 4.7,
-   "protein_g": 6.5
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/sugar-cookie-protein-cookie-butter-57-4-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 57.4,
+      "fat_g": 1.4,
+      "carbs_g": 4.7,
+      "protein_g": 6.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/sugar-cookie-protein-cookie-butter-57-4-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

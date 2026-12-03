@@ -1,101 +1,104 @@
 {
- "slug": "fruity-pebbles-pizza",
- "name": "Fruity Pebbles Pizza",
- "paprika_uid": "B6CF8E54-0AE7-4B7A-817A-3558A20C806F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Dessert Crust"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of Choice",
-   "original": "3g Zero Cal Sweetener of Choice"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "10g Crushed Fruity Pebbles",
-   "original": "10g Crushed Fruity Pebbles"
-  },
-  {
-   "heading": "Ingredients for Protein Icing"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Powdered Sugar",
-   "original": "8g Powdered Sugar"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of Choice",
-   "original": "2g Zero Cal Sweetener of Choice"
-  },
-  {
-   "line": "60g Plain Nonfat Greek Yogurt",
-   "original": "60g Plain Nonfat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "spread",
-   "brush",
-   "cool",
-   "spread"
+  "slug": "fruity-pebbles-pizza",
+  "name": "Fruity Pebbles Pizza",
+  "paprika_uid": "B6CF8E54-0AE7-4B7A-817A-3558A20C806F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Dessert Crust"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of Choice",
+      "original": "3g Zero Cal Sweetener of Choice"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "10g Crushed Fruity Pebbles",
+      "original": "10g Crushed Fruity Pebbles"
+    },
+    {
+      "heading": "Ingredients for Protein Icing"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Powdered Sugar",
+      "original": "8g Powdered Sugar"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of Choice",
+      "original": "2g Zero Cal Sweetener of Choice"
+    },
+    {
+      "line": "60g Plain Nonfat Greek Yogurt",
+      "original": "60g Plain Nonfat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8",
-   "2-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 465.0,
-   "fat_g": 3.0,
-   "carbs_g": 61.0,
-   "protein_g": 45.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "spread",
+      "brush",
+      "cool",
+      "spread"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8",
+      "2-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/fruity-pebbles-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 465.0,
+      "fat_g": 3.0,
+      "carbs_g": 61.0,
+      "protein_g": 45.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/fruity-pebbles-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

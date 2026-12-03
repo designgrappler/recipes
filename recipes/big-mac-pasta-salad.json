@@ -1,121 +1,124 @@
 {
- "slug": "big-mac-pasta-salad",
- "name": "Big Mac Pasta Salad",
- "paprika_uid": "C04A605A-63BC-47A8-9FB3-D8BA01B61CD4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Salad (makes 4 meal prep servings)"
-  },
-  {
-   "line": "300g Romaine",
-   "original": "300g Romaine"
-  },
-  {
-   "line": "224g Elbow Pasta",
-   "original": "224g Elbow Pasta"
-  },
-  {
-   "line": "4 Roma Tomatoes (about 140g)",
-   "original": "4 Roma Tomatoes (about 140g)"
-  },
-  {
-   "line": "1 Red Onion (about 140g)",
-   "original": "1 Red Onion (about 140g)"
-  },
-  {
-   "line": "20 Dill Pickles Slices",
-   "original": "20 Dill Pickles Slices"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
-   "original": "16oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "42g 2% Colby Jack Cheese",
-   "original": "42g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "heading": "Big Mac Sauce"
-  },
-  {
-   "line": "180g Plain Non Fat Greek Yogurt",
-   "original": "180g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "48g Sugar Free Ketchup",
-   "original": "48g Sugar Free Ketchup"
-  },
-  {
-   "line": "16g Dijon Mustard",
-   "original": "16g Dijon Mustard"
-  },
-  {
-   "line": "8g Pickle Juice (I used from the pickle jar)",
-   "original": "8g Pickle Juice (I used from the pickle jar)"
-  },
-  {
-   "line": "32g Water",
-   "original": "32g Water"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "pat",
-   "season",
-   "brown",
-   "toss"
+  "slug": "big-mac-pasta-salad",
+  "name": "Big Mac Pasta Salad",
+  "paprika_uid": "C04A605A-63BC-47A8-9FB3-D8BA01B61CD4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Salad (makes 4 meal prep servings)"
+    },
+    {
+      "line": "300g Romaine",
+      "original": "300g Romaine"
+    },
+    {
+      "line": "224g Elbow Pasta",
+      "original": "224g Elbow Pasta"
+    },
+    {
+      "line": "4 Roma Tomatoes (about 140g)",
+      "original": "4 Roma Tomatoes (about 140g)"
+    },
+    {
+      "line": "1 Red Onion (about 140g)",
+      "original": "1 Red Onion (about 140g)"
+    },
+    {
+      "line": "20 Dill Pickles Slices",
+      "original": "20 Dill Pickles Slices"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+      "original": "16oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "42g 2% Colby Jack Cheese",
+      "original": "42g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "heading": "Big Mac Sauce"
+    },
+    {
+      "line": "180g Plain Non Fat Greek Yogurt",
+      "original": "180g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "48g Sugar Free Ketchup",
+      "original": "48g Sugar Free Ketchup"
+    },
+    {
+      "line": "16g Dijon Mustard",
+      "original": "16g Dijon Mustard"
+    },
+    {
+      "line": "8g Pickle Juice (I used from the pickle jar)",
+      "original": "8g Pickle Juice (I used from the pickle jar)"
+    },
+    {
+      "line": "32g Water",
+      "original": "32g Water"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 427.0,
-   "fat_g": 7.0,
-   "carbs_g": 51.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "pat",
+      "season",
+      "brown",
+      "toss"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Big%20Mac%20Pasta%20Salad",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 427.0,
+      "fat_g": 7.0,
+      "carbs_g": 51.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Big%20Mac%20Pasta%20Salad",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

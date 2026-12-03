@@ -1,94 +1,97 @@
 {
- "slug": "low-carb-everything-bagel-breakfast-sandwich-211-cals",
- "name": "Low Carb Everything Bagel Breakfast Sandwich (211 Cals)",
- "paprika_uid": "2C37D5C1-DA80-488B-9692-4287EDC6A551",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2 Bagels)"
-  },
-  {
-   "line": "21g Trader Joe’s Light Shredded Mozzarella",
-   "original": "21g Trader Joe’s Light Shredded Mozzarella"
-  },
-  {
-   "line": "21g Fat Free Cream Cheese",
-   "original": "21g Fat Free Cream Cheese"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "15g All Purpose Flour (can use gluten free)",
-   "original": "15g All Purpose Flour (can use gluten free)"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "Trader Joe’s Everything Bagel Seasoning",
-   "original": "Trader Joe’s Everything Bagel Seasoning"
-  },
-  {
-   "heading": "Ingredients for rest of the Sandwich"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "14g (½ oz) Fresh Avocado",
-   "original": "14g (½ oz) Fresh Avocado"
-  },
-  {
-   "line": "5g Sriracha",
-   "original": "5g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "microwave",
-   "mix",
-   "spray",
-   "cook",
-   "pat",
-   "cool",
-   "slice"
+  "slug": "low-carb-everything-bagel-breakfast-sandwich-211-cals",
+  "name": "Low Carb Everything Bagel Breakfast Sandwich (211 Cals)",
+  "paprika_uid": "2C37D5C1-DA80-488B-9692-4287EDC6A551",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2 Bagels)"
+    },
+    {
+      "line": "21g Trader Joe’s Light Shredded Mozzarella",
+      "original": "21g Trader Joe’s Light Shredded Mozzarella"
+    },
+    {
+      "line": "21g Fat Free Cream Cheese",
+      "original": "21g Fat Free Cream Cheese"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "15g All Purpose Flour (can use gluten free)",
+      "original": "15g All Purpose Flour (can use gluten free)"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "Trader Joe’s Everything Bagel Seasoning",
+      "original": "Trader Joe’s Everything Bagel Seasoning"
+    },
+    {
+      "heading": "Ingredients for rest of the Sandwich"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "14g (½ oz) Fresh Avocado",
+      "original": "14g (½ oz) Fresh Avocado"
+    },
+    {
+      "line": "5g Sriracha",
+      "original": "5g Sriracha"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "10-12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 98.0,
-   "fat_g": 4.0,
-   "carbs_g": 8.0,
-   "protein_g": 7.5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "microwave",
+      "mix",
+      "spray",
+      "cook",
+      "pat",
+      "cool",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "10-12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-carb-everything-bagel-breakfast-sandwich-211-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 98.0,
+      "fat_g": 4.0,
+      "carbs_g": 8.0,
+      "protein_g": 7.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-carb-everything-bagel-breakfast-sandwich-211-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

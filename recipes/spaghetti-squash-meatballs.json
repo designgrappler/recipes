@@ -1,52 +1,55 @@
 {
- "slug": "spaghetti-squash-meatballs",
- "name": "Spaghetti Squash & Meatballs",
- "paprika_uid": "319F50E7-C79E-4218-9CCC-D8AA47E6B909",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Plate",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 Whole Spaghetti Squash",
-   "original": "1 Whole Spaghetti Squash"
-  },
-  {
-   "line": "Water to fill pan",
-   "original": "Water to fill pan"
-  },
-  {
-   "line": "Sea Salt + Garlic Powder to season Squash",
-   "original": "Sea Salt + Garlic Powder to season Squash"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cut",
-   "slice",
-   "fill"
+  "slug": "spaghetti-squash-meatballs",
+  "name": "Spaghetti Squash & Meatballs",
+  "paprika_uid": "319F50E7-C79E-4218-9CCC-D8AA47E6B909",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Plate",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 Whole Spaghetti Squash",
+      "original": "1 Whole Spaghetti Squash"
+    },
+    {
+      "line": "Water to fill pan",
+      "original": "Water to fill pan"
+    },
+    {
+      "line": "Sea Salt + Garlic Powder to season Squash",
+      "original": "Sea Salt + Garlic Powder to season Squash"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 294.0,
-   "fat_g": 6.0,
-   "carbs_g": 33.0,
-   "protein_g": 27.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cut",
+      "slice",
+      "fill"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/spaghetti-squash-meatballs/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 294.0,
+      "fat_g": 6.0,
+      "carbs_g": 33.0,
+      "protein_g": 27.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/spaghetti-squash-meatballs/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

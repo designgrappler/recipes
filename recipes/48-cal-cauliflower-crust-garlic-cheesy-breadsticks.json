@@ -1,89 +1,92 @@
 {
- "slug": "48-cal-cauliflower-crust-garlic-cheesy-breadsticks",
- "name": "48 Cal Cauliflower Crust Garlic Cheesy Breadsticks",
- "paprika_uid": "A3951AC6-FD6E-492D-BA2A-5F536B4F8275",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Batch",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients for Cauliflower Crust"
-  },
-  {
-   "line": "1 Bag Frozen Riced Cauliflower",
-   "original": "1 Bag Frozen Riced Cauliflower"
-  },
-  {
-   "line": "84g Part Skim Mozzarella",
-   "original": "84g Part Skim Mozzarella"
-  },
-  {
-   "line": "21g Parmesan Cheese",
-   "original": "21g Parmesan Cheese"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "2 Cloves Garlic (Minced)",
-   "original": "2 Cloves Garlic (Minced)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Oregano",
-   "original": "Oregano"
-  },
-  {
-   "heading": "✳️ Toppings"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  },
-  {
-   "line": "Fresh Chopped Parsley",
-   "original": "Fresh Chopped Parsley"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "microwave",
-   "drain",
-   "mix",
-   "line",
-   "spread",
-   "slice"
+  "slug": "48-cal-cauliflower-crust-garlic-cheesy-breadsticks",
+  "name": "48 Cal Cauliflower Crust Garlic Cheesy Breadsticks",
+  "paprika_uid": "A3951AC6-FD6E-492D-BA2A-5F536B4F8275",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Batch",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients for Cauliflower Crust"
+    },
+    {
+      "line": "1 Bag Frozen Riced Cauliflower",
+      "original": "1 Bag Frozen Riced Cauliflower"
+    },
+    {
+      "line": "84g Part Skim Mozzarella",
+      "original": "84g Part Skim Mozzarella"
+    },
+    {
+      "line": "21g Parmesan Cheese",
+      "original": "21g Parmesan Cheese"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "2 Cloves Garlic (Minced)",
+      "original": "2 Cloves Garlic (Minced)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Oregano",
+      "original": "Oregano"
+    },
+    {
+      "heading": "✳️ Toppings"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    },
+    {
+      "line": "Fresh Chopped Parsley",
+      "original": "Fresh Chopped Parsley"
+    }
   ],
-  "oven_temp_f": "425",
-  "times_min": [
-   "15",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 49.0,
-   "fat_g": 2.5,
-   "carbs_g": 1.5,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "microwave",
+      "drain",
+      "mix",
+      "line",
+      "spread",
+      "slice"
+    ],
+    "oven_temp_f": "425",
+    "times_min": [
+      "15",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/8-cal-cauliflower-crust-garlic-cheesy-breadsticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 49.0,
+      "fat_g": 2.5,
+      "carbs_g": 1.5,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/8-cal-cauliflower-crust-garlic-cheesy-breadsticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

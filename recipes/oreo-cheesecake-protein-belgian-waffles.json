@@ -1,94 +1,97 @@
 {
- "slug": "oreo-cheesecake-protein-belgian-waffles",
- "name": "Oreo Cheesecake Protein Belgian Waffles",
- "paprika_uid": "C7E9A069-2DB8-4637-A727-C62CA4A4A748",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Belgian Waffles (Makes 2)"
-  },
-  {
-   "line": "40g Pancake Mix of your Choice (can sub 40g All Purpose Flour)",
-   "original": "40g Pancake Mix of your Choice (can sub 40g All Purpose Flour)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Black Cocoa Powder",
-   "original": "20g Black Cocoa Powder"
-  },
-  {
-   "line": "10g Zero Calorie Sweetener of your choice",
-   "original": "10g Zero Calorie Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "100ml Egg Whites",
-   "original": "100ml Egg Whites"
-  },
-  {
-   "line": "Water to consistency of batter",
-   "original": "Water to consistency of batter"
-  },
-  {
-   "heading": "Ingredients for Protein Icing"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g SF/FF White Chocolate Pudding Mix",
-   "original": "8g SF/FF White Chocolate Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "20g Plain NonFat Greek Yogurt",
-   "original": "20g Plain NonFat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "whisk",
-   "stir",
-   "mix",
-   "preheat",
-   "spray",
-   "cook",
-   "rest",
-   "cover"
+  "slug": "oreo-cheesecake-protein-belgian-waffles",
+  "name": "Oreo Cheesecake Protein Belgian Waffles",
+  "paprika_uid": "C7E9A069-2DB8-4637-A727-C62CA4A4A748",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Belgian Waffles (Makes 2)"
+    },
+    {
+      "line": "40g Pancake Mix of your Choice (can sub 40g All Purpose Flour)",
+      "original": "40g Pancake Mix of your Choice (can sub 40g All Purpose Flour)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Black Cocoa Powder",
+      "original": "20g Black Cocoa Powder"
+    },
+    {
+      "line": "10g Zero Calorie Sweetener of your choice",
+      "original": "10g Zero Calorie Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "100ml Egg Whites",
+      "original": "100ml Egg Whites"
+    },
+    {
+      "line": "Water to consistency of batter",
+      "original": "Water to consistency of batter"
+    },
+    {
+      "heading": "Ingredients for Protein Icing"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g SF/FF White Chocolate Pudding Mix",
+      "original": "8g SF/FF White Chocolate Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "20g Plain NonFat Greek Yogurt",
+      "original": "20g Plain NonFat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 183.0,
-   "fat_g": 3.0,
-   "carbs_g": 19.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "whisk",
+      "stir",
+      "mix",
+      "preheat",
+      "spray",
+      "cook",
+      "rest",
+      "cover"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-belgian-waffles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 183.0,
+      "fat_g": 3.0,
+      "carbs_g": 19.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-belgian-waffles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

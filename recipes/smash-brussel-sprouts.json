@@ -1,63 +1,66 @@
 {
- "slug": "smash-brussel-sprouts",
- "name": "Smash Brussel Sprouts",
- "paprika_uid": "CD86CDA0-A0CF-44A4-9E9A-45468DC655FA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Bag Brussel Sprouts",
-   "original": "1 Bag Brussel Sprouts"
-  },
-  {
-   "line": "Water",
-   "original": "Water"
-  },
-  {
-   "line": "30ml Vinegar",
-   "original": "30ml Vinegar"
-  },
-  {
-   "line": "4g Sea Salt",
-   "original": "4g Sea Salt"
-  },
-  {
-   "line": "Non Stick Olive Oil Spray (added 4g Fat from spray into macros)",
-   "original": "Non Stick Olive Oil Spray (added 4g Fat from spray into macros)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "prep",
-   "spray",
-   "pour",
-   "spray"
+  "slug": "smash-brussel-sprouts",
+  "name": "Smash Brussel Sprouts",
+  "paprika_uid": "CD86CDA0-A0CF-44A4-9E9A-45468DC655FA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Bag Brussel Sprouts",
+      "original": "1 Bag Brussel Sprouts"
+    },
+    {
+      "line": "Water",
+      "original": "Water"
+    },
+    {
+      "line": "30ml Vinegar",
+      "original": "30ml Vinegar"
+    },
+    {
+      "line": "4g Sea Salt",
+      "original": "4g Sea Salt"
+    },
+    {
+      "line": "Non Stick Olive Oil Spray (added 4g Fat from spray into macros)",
+      "original": "Non Stick Olive Oil Spray (added 4g Fat from spray into macros)"
+    }
   ],
-  "oven_temp_f": "425",
-  "times_min": [
-   "15",
-   "1-2",
-   "12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 113.0,
-   "fat_g": 3.0,
-   "carbs_g": 7.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "prep",
+      "spray",
+      "pour",
+      "spray"
+    ],
+    "oven_temp_f": "425",
+    "times_min": [
+      "15",
+      "1-2",
+      "12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/smash-brussel-sprouts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 113.0,
+      "fat_g": 3.0,
+      "carbs_g": 7.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/smash-brussel-sprouts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

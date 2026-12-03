@@ -1,66 +1,69 @@
 {
- "slug": "breakfast-bacon-egg-cheese-english-muffin-sandwich",
- "name": "Breakfast Bacon, Egg & Cheese English Muffin Sandwich",
- "paprika_uid": "E70C08CD-BDA5-494C-BAF7-C6FE4C2972DA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Sandwiches"
-  },
-  {
-   "line": "2 English Muffin",
-   "original": "2 English Muffin"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "1 Slice Turkey Bacon",
-   "original": "1 Slice Turkey Bacon"
-  },
-  {
-   "line": "2 Swiss Laughing Cow Cheese Wedges",
-   "original": "2 Swiss Laughing Cow Cheese Wedges"
-  },
-  {
-   "line": "40g Reduced Guilt Guac from Trader Joe’s. (Can sub mashed Avocado as well.)",
-   "original": "40g Reduced Guilt Guac from Trader Joe’s. (Can sub mashed Avocado as well.)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray",
-   "cook",
-   "fold",
-   "slice",
-   "cook",
-   "toast"
+  "slug": "breakfast-bacon-egg-cheese-english-muffin-sandwich",
+  "name": "Breakfast Bacon, Egg & Cheese English Muffin Sandwich",
+  "paprika_uid": "E70C08CD-BDA5-494C-BAF7-C6FE4C2972DA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Sandwiches"
+    },
+    {
+      "line": "2 English Muffin",
+      "original": "2 English Muffin"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "1 Slice Turkey Bacon",
+      "original": "1 Slice Turkey Bacon"
+    },
+    {
+      "line": "2 Swiss Laughing Cow Cheese Wedges",
+      "original": "2 Swiss Laughing Cow Cheese Wedges"
+    },
+    {
+      "line": "40g Reduced Guilt Guac from Trader Joe’s. (Can sub mashed Avocado as well.)",
+      "original": "40g Reduced Guilt Guac from Trader Joe’s. (Can sub mashed Avocado as well.)"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 309.0,
-   "fat_g": 9.0,
-   "carbs_g": 30.0,
-   "protein_g": 27.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray",
+      "cook",
+      "fold",
+      "slice",
+      "cook",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/breakfast-bacon-egg-cheese-english-muffin-sandwich-307-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 309.0,
+      "fat_g": 9.0,
+      "carbs_g": 30.0,
+      "protein_g": 27.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/breakfast-bacon-egg-cheese-english-muffin-sandwich-307-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

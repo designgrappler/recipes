@@ -1,110 +1,113 @@
 {
- "slug": "cinnamon-roll-protein-pancakes",
- "name": "Cinnamon Roll Protein Pancakes",
- "paprika_uid": "2FA165BA-D7F3-47D4-9BDB-F0E4B86521CC",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 servings (serving size: 1 pancake)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Pancake Mixture"
-  },
-  {
-   "line": "100g Pancake Mix",
-   "original": "100g Pancake Mix"
-  },
-  {
-   "line": "65g Vanilla Whey/Casein Protein Powder",
-   "original": "65g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "240g Fat Free Fairlife Milk",
-   "original": "240g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "20g Coconut Flour",
-   "original": "20g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetner",
-   "original": "8g Zero Cal Sweetner"
-  },
-  {
-   "line": "125g Egg Whites",
-   "original": "125g Egg Whites"
-  },
-  {
-   "line": "60g Sugar Free Maple Syrup",
-   "original": "60g Sugar Free Maple Syrup"
-  },
-  {
-   "heading": "Cinnamon Swirl"
-  },
-  {
-   "line": "20g I Can’t Believe It’s Not Butter Light",
-   "original": "20g I Can’t Believe It’s Not Butter Light"
-  },
-  {
-   "line": "12g Light Brown Sugar",
-   "original": "12g Light Brown Sugar"
-  },
-  {
-   "line": "10g Swerve Brown Sugar",
-   "original": "10g Swerve Brown Sugar"
-  },
-  {
-   "line": "7g Sugar Free Maple Syrup",
-   "original": "7g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 tsp Ground Cinnamon",
-   "original": "1 tsp Ground Cinnamon"
-  },
-  {
-   "line": "Pinch salt",
-   "original": "Pinch salt"
-  },
-  {
-   "heading": "Icing"
-  },
-  {
-   "line": "60g Zero Cal Powdered Sugar",
-   "original": "60g Zero Cal Powdered Sugar"
-  },
-  {
-   "line": "Water to consistency",
-   "original": "Water to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "preheat",
-   "spray",
-   "top",
-   "mix"
+  "slug": "cinnamon-roll-protein-pancakes",
+  "name": "Cinnamon Roll Protein Pancakes",
+  "paprika_uid": "2FA165BA-D7F3-47D4-9BDB-F0E4B86521CC",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 servings (serving size: 1 pancake)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Pancake Mixture"
+    },
+    {
+      "line": "100g Pancake Mix",
+      "original": "100g Pancake Mix"
+    },
+    {
+      "line": "65g Vanilla Whey/Casein Protein Powder",
+      "original": "65g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "240g Fat Free Fairlife Milk",
+      "original": "240g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "20g Coconut Flour",
+      "original": "20g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetner",
+      "original": "8g Zero Cal Sweetner"
+    },
+    {
+      "line": "125g Egg Whites",
+      "original": "125g Egg Whites"
+    },
+    {
+      "line": "60g Sugar Free Maple Syrup",
+      "original": "60g Sugar Free Maple Syrup"
+    },
+    {
+      "heading": "Cinnamon Swirl"
+    },
+    {
+      "line": "20g I Can’t Believe It’s Not Butter Light",
+      "original": "20g I Can’t Believe It’s Not Butter Light"
+    },
+    {
+      "line": "12g Light Brown Sugar",
+      "original": "12g Light Brown Sugar"
+    },
+    {
+      "line": "10g Swerve Brown Sugar",
+      "original": "10g Swerve Brown Sugar"
+    },
+    {
+      "line": "7g Sugar Free Maple Syrup",
+      "original": "7g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 tsp Ground Cinnamon",
+      "original": "1 tsp Ground Cinnamon"
+    },
+    {
+      "line": "Pinch salt",
+      "original": "Pinch salt"
+    },
+    {
+      "heading": "Icing"
+    },
+    {
+      "line": "60g Zero Cal Powdered Sugar",
+      "original": "60g Zero Cal Powdered Sugar"
+    },
+    {
+      "line": "Water to consistency",
+      "original": "Water to consistency"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "1-2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 239.0,
-   "fat_g": 5.0,
-   "carbs_g": 39.0,
-   "protein_g": 22.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "preheat",
+      "spray",
+      "top",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "1-2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Cinnamon%20Roll%20Protein%20Pancakes",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 239.0,
+      "fat_g": 5.0,
+      "carbs_g": 39.0,
+      "protein_g": 22.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Cinnamon%20Roll%20Protein%20Pancakes",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

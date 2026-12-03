@@ -1,64 +1,67 @@
 {
- "slug": "protein-oreo-cookie-dough-bites",
- "name": "Protein Oreo Cookie Dough Bites",
- "paprika_uid": "2EDC1D94-2D47-4C48-93DF-1F48358DE29D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 45.0,
- "servings_label": "Makes 45 Bites",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 45 Bites"
-  },
-  {
-   "line": "45g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "45g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "45g Brownie Batter Protein Cookie Butter Powder",
-   "original": "45g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "25g Black Cocoa Powder",
-   "original": "25g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "115g Plain Nonfat Greek Yogurt",
-   "original": "115g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "4 Oreo Thins",
-   "original": "4 Oreo Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "top"
+  "slug": "protein-oreo-cookie-dough-bites",
+  "name": "Protein Oreo Cookie Dough Bites",
+  "paprika_uid": "2EDC1D94-2D47-4C48-93DF-1F48358DE29D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 45.0,
+  "servings_label": "Makes 45 Bites",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 45 Bites"
+    },
+    {
+      "line": "45g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "45g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "45g Brownie Batter Protein Cookie Butter Powder",
+      "original": "45g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "25g Black Cocoa Powder",
+      "original": "25g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "115g Plain Nonfat Greek Yogurt",
+      "original": "115g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "4 Oreo Thins",
+      "original": "4 Oreo Thins"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "45-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 85.0,
-   "fat_g": 2.0,
-   "carbs_g": 7.0,
-   "protein_g": 10.5
+  "method_outline": {
+    "steps": [
+      "top"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "45-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-oreo-cookie-dough-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 85.0,
+      "fat_g": 2.0,
+      "carbs_g": 7.0,
+      "protein_g": 10.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-oreo-cookie-dough-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

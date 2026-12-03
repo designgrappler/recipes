@@ -1,72 +1,75 @@
 {
- "slug": "protein-chocolate-chip-cookie-dough-taquitos",
- "name": "Protein Chocolate Chip Cookie Dough Taquitos",
- "paprika_uid": "C08DF1E7-9AD3-4C8D-8562-AA8AA3673FD8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 14 Taquiitos"
-  },
-  {
-   "line": "14 Fajita Style Tortillas (can use smaller ones as well)",
-   "original": "14 Fajita Style Tortillas (can use smaller ones as well)"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "90g Plain Non-Fat Greek Yogurt",
-   "original": "90g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  },
-  {
-   "line": "Unsweetened Vanilla Almond Milk to consistency",
-   "original": "Unsweetened Vanilla Almond Milk to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "freeze",
-   "roll",
-   "cook"
+  "slug": "protein-chocolate-chip-cookie-dough-taquitos",
+  "name": "Protein Chocolate Chip Cookie Dough Taquitos",
+  "paprika_uid": "C08DF1E7-9AD3-4C8D-8562-AA8AA3673FD8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 14 Taquiitos"
+    },
+    {
+      "line": "14 Fajita Style Tortillas (can use smaller ones as well)",
+      "original": "14 Fajita Style Tortillas (can use smaller ones as well)"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "90g Plain Non-Fat Greek Yogurt",
+      "original": "90g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    },
+    {
+      "line": "Unsweetened Vanilla Almond Milk to consistency",
+      "original": "Unsweetened Vanilla Almond Milk to consistency"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5-10",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 131.0,
-   "fat_g": 3.0,
-   "carbs_g": 18.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "freeze",
+      "roll",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5-10",
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-dough-taquitos/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 131.0,
+      "fat_g": 3.0,
+      "carbs_g": 18.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-dough-taquitos/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

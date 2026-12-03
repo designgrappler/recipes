@@ -1,75 +1,78 @@
 {
- "slug": "246-cal-frosted-lemonade-protein-ice-cream",
- "name": "246 Cal Frosted Lemonade Protein Ice Cream",
- "paprika_uid": "2002F8B0-306E-4B88-81B0-558F15AD955C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "220g Diet Lemonade of your choice",
-   "original": "220g Diet Lemonade of your choice"
-  },
-  {
-   "line": "Juice from ½ Lemon",
-   "original": "Juice from ½ Lemon"
-  },
-  {
-   "line": "Zest from ½ Lemon",
-   "original": "Zest from ½ Lemon"
-  },
-  {
-   "line": "240g Fairlife Fat Free Milk",
-   "original": "240g Fairlife Fat Free Milk"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "* I went and got a large diet lemonade (no ice) from Chick-Fil-A to make this as authentic as possible. You can sub any diet lemonade.",
-   "original": "* I went and got a large diet lemonade (no ice) from Chick-Fil-A to make this as authentic as possible. You can sub any diet lemonade."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze"
+  "slug": "246-cal-frosted-lemonade-protein-ice-cream",
+  "name": "246 Cal Frosted Lemonade Protein Ice Cream",
+  "paprika_uid": "2002F8B0-306E-4B88-81B0-558F15AD955C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "220g Diet Lemonade of your choice",
+      "original": "220g Diet Lemonade of your choice"
+    },
+    {
+      "line": "Juice from ½ Lemon",
+      "original": "Juice from ½ Lemon"
+    },
+    {
+      "line": "Zest from ½ Lemon",
+      "original": "Zest from ½ Lemon"
+    },
+    {
+      "line": "240g Fairlife Fat Free Milk",
+      "original": "240g Fairlife Fat Free Milk"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "* I went and got a large diet lemonade (no ice) from Chick-Fil-A to make this as authentic as possible. You can sub any diet lemonade.",
+      "original": "* I went and got a large diet lemonade (no ice) from Chick-Fil-A to make this as authentic as possible. You can sub any diet lemonade."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 246.0,
-   "fat_g": 2.0,
-   "carbs_g": 22.0,
-   "protein_g": 35.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/246-cal-frosted-lemonade-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 246.0,
+      "fat_g": 2.0,
+      "carbs_g": 22.0,
+      "protein_g": 35.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/246-cal-frosted-lemonade-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

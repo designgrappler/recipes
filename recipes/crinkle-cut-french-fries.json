@@ -1,53 +1,56 @@
 {
- "slug": "crinkle-cut-french-fries",
- "name": "Crinkle Cut French Fries",
- "paprika_uid": "16295232-46A0-4136-AAF4-72FDDA59AA7D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "3 Medium Sized Russet Potatoes (about 1000g in total)",
-   "original": "3 Medium Sized Russet Potatoes (about 1000g in total)"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fill",
-   "slice",
-   "spray",
-   "toss"
+  "slug": "crinkle-cut-french-fries",
+  "name": "Crinkle Cut French Fries",
+  "paprika_uid": "16295232-46A0-4136-AAF4-72FDDA59AA7D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "3 Medium Sized Russet Potatoes (about 1000g in total)",
+      "original": "3 Medium Sized Russet Potatoes (about 1000g in total)"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "12",
-   "7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 205.0,
-   "fat_g": 1.0,
-   "carbs_g": 45.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "fill",
+      "slice",
+      "spray",
+      "toss"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "12",
+      "7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crinkle-cut-french-fries-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 205.0,
+      "fat_g": 1.0,
+      "carbs_g": 45.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crinkle-cut-french-fries-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

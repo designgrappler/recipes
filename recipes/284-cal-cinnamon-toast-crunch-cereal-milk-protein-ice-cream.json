@@ -1,84 +1,87 @@
 {
- "slug": "284-cal-cinnamon-toast-crunch-cereal-milk-protein-ice-cream",
- "name": "284 Cal Cinnamon Toast Crunch Cereal Milk Protein Ice Cream",
- "paprika_uid": "FC6F0C9A-2087-41A1-92D0-1B56EA51F28D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "240g Fairlife Fat Free Milk",
-   "original": "240g Fairlife Fat Free Milk"
-  },
-  {
-   "line": "240g Unsweetened Vanilla Almond Milk",
-   "original": "240g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "56g Cinnamon Toast Crunch (not all in macros. See below)",
-   "original": "56g Cinnamon Toast Crunch (not all in macros. See below)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Ground Cinnamon",
-   "original": "Ground Cinnamon"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "100g More Fairlife Fat Free Milk",
-   "original": "100g More Fairlife Fat Free Milk"
-  },
-  {
-   "line": "21g More Cinnamon Toast Crunch for Mix-Ins",
-   "original": "21g More Cinnamon Toast Crunch for Mix-Ins"
-  },
-  {
-   "line": "*Since there will be caloires added from the Cinnamon Toast Crunch to the cereal milk, I equated to about 10g of Cinnamon Toast Crunch into the macros. Most def could be more but about 1/5th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!",
-   "original": "*Since there will be caloires added from the Cinnamon Toast Crunch to the cereal milk, I equated to about 10g of Cinnamon Toast Crunch into the macros. Most def could be more but about 1/5th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!"
-  },
-  {
-   "line": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. About the same amount of milk in total was used for the macros so no need to add the extra 100g of each milk to the macros.",
-   "original": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. About the same amount of milk in total was used for the macros so no need to add the extra 100g of each milk to the macros."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "toast"
+  "slug": "284-cal-cinnamon-toast-crunch-cereal-milk-protein-ice-cream",
+  "name": "284 Cal Cinnamon Toast Crunch Cereal Milk Protein Ice Cream",
+  "paprika_uid": "FC6F0C9A-2087-41A1-92D0-1B56EA51F28D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "240g Fairlife Fat Free Milk",
+      "original": "240g Fairlife Fat Free Milk"
+    },
+    {
+      "line": "240g Unsweetened Vanilla Almond Milk",
+      "original": "240g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "56g Cinnamon Toast Crunch (not all in macros. See below)",
+      "original": "56g Cinnamon Toast Crunch (not all in macros. See below)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Ground Cinnamon",
+      "original": "Ground Cinnamon"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "100g More Fairlife Fat Free Milk",
+      "original": "100g More Fairlife Fat Free Milk"
+    },
+    {
+      "line": "21g More Cinnamon Toast Crunch for Mix-Ins",
+      "original": "21g More Cinnamon Toast Crunch for Mix-Ins"
+    },
+    {
+      "line": "*Since there will be caloires added from the Cinnamon Toast Crunch to the cereal milk, I equated to about 10g of Cinnamon Toast Crunch into the macros. Most def could be more but about 1/5th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!",
+      "original": "*Since there will be caloires added from the Cinnamon Toast Crunch to the cereal milk, I equated to about 10g of Cinnamon Toast Crunch into the macros. Most def could be more but about 1/5th of the cereal used is what I thought was a good estimate. This won’t be perfect but good enough!"
+    },
+    {
+      "line": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. About the same amount of milk in total was used for the macros so no need to add the extra 100g of each milk to the macros.",
+      "original": "*Since there was only 300g of the 480g of milk left after the cereal milk, I had to add extra milk to make up the difference. About the same amount of milk in total was used for the macros so no need to add the extra 100g of each milk to the macros."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 284.0,
-   "fat_g": 4.0,
-   "carbs_g": 26.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/284-cal-cinnamon-toast-crunch-cereal-milk-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 284.0,
+      "fat_g": 4.0,
+      "carbs_g": 26.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/284-cal-cinnamon-toast-crunch-cereal-milk-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

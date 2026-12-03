@@ -1,70 +1,73 @@
 {
- "slug": "if-reeses-and-butterfinger-had-a-baby-protein-frosty",
- "name": "If Reese’s and Butterfinger Had a Baby Protein Frosty",
- "paprika_uid": "2753782C-0A2A-436B-B983-9C620F661BE3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Frosty",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Whole Frosty"
+  "slug": "if-reeses-and-butterfinger-had-a-baby-protein-frosty",
+  "name": "If Reese’s and Butterfinger Had a Baby Protein Frosty",
+  "paprika_uid": "2753782C-0A2A-436B-B983-9C620F661BE3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Frosty",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Whole Frosty"
+    },
+    {
+      "line": "30g Flex Brand Vanilla Whey Protein (“FDL” Saves 15%)",
+      "original": "30g Flex Brand Vanilla Whey Protein (“FDL” Saves 15%)"
+    },
+    {
+      "line": "12g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "12g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "12g Powdered PB",
+      "original": "12g Powdered PB"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1-2g Xanthan Gum",
+      "original": "1-2g Xanthan Gum"
+    },
+    {
+      "line": "200g Unsweetened Vanilla Almond Milk",
+      "original": "200g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "300g Crushed Ice",
+      "original": "300g Crushed Ice"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4"
+    ]
   },
-  {
-   "line": "30g Flex Brand Vanilla Whey Protein (“FDL” Saves 15%)",
-   "original": "30g Flex Brand Vanilla Whey Protein (“FDL” Saves 15%)"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 270.0,
+      "fat_g": 6.0,
+      "carbs_g": 19.0,
+      "protein_g": 35.0
+    },
+    "note": null
   },
-  {
-   "line": "12g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "12g Peanut Butter Party Protein Cookie Butter Powder"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/if-reeses-butterfinger-had-a-baby-protein-frosty/",
+    "exact_page": true
   },
-  {
-   "line": "12g Powdered PB",
-   "original": "12g Powdered PB"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1-2g Xanthan Gum",
-   "original": "1-2g Xanthan Gum"
-  },
-  {
-   "line": "200g Unsweetened Vanilla Almond Milk",
-   "original": "200g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "300g Crushed Ice",
-   "original": "300g Crushed Ice"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 270.0,
-   "fat_g": 6.0,
-   "carbs_g": 19.0,
-   "protein_g": 35.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/if-reeses-butterfinger-had-a-baby-protein-frosty/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

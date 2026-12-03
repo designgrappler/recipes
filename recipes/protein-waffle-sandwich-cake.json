@@ -1,105 +1,108 @@
 {
- "slug": "protein-waffle-sandwich-cake",
- "name": "Protein Waffle Sandwich Cake",
- "paprika_uid": "1016B20C-5F09-4EB1-A8D5-B4A489129B26",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Waffles (makes 2 Belgian Waffles)"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "40g Pancake Mix of your choice",
-   "original": "40g Pancake Mix of your choice"
-  },
-  {
-   "line": "20g Coconut Flour",
-   "original": "20g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "140ml Egg Whites",
-   "original": "140ml Egg Whites"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Oreo Protein Frosting"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Black Cocoa Powder",
-   "original": "20g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "60g Plain Non Fat Greek Yogurt",
-   "original": "60g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "heading": "Extra Toppings (not in macros)"
-  },
-  {
-   "line": "20g Fat Free Whipped Cream",
-   "original": "20g Fat Free Whipped Cream"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pour",
-   "preheat",
-   "spray",
-   "spread",
-   "rest",
-   "cool",
-   "mix",
-   "spread"
+  "slug": "protein-waffle-sandwich-cake",
+  "name": "Protein Waffle Sandwich Cake",
+  "paprika_uid": "1016B20C-5F09-4EB1-A8D5-B4A489129B26",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Waffles (makes 2 Belgian Waffles)"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "40g Pancake Mix of your choice",
+      "original": "40g Pancake Mix of your choice"
+    },
+    {
+      "line": "20g Coconut Flour",
+      "original": "20g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "140ml Egg Whites",
+      "original": "140ml Egg Whites"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Oreo Protein Frosting"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Black Cocoa Powder",
+      "original": "20g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "60g Plain Non Fat Greek Yogurt",
+      "original": "60g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "heading": "Extra Toppings (not in macros)"
+    },
+    {
+      "line": "20g Fat Free Whipped Cream",
+      "original": "20g Fat Free Whipped Cream"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 183.0,
-   "fat_g": 3.0,
-   "carbs_g": 14.0,
-   "protein_g": 25.0
+  "method_outline": {
+    "steps": [
+      "pour",
+      "preheat",
+      "spray",
+      "spread",
+      "rest",
+      "cool",
+      "mix",
+      "spread"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-waffle-sandwich-cake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 183.0,
+      "fat_g": 3.0,
+      "carbs_g": 14.0,
+      "protein_g": 25.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-waffle-sandwich-cake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

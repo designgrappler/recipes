@@ -1,99 +1,102 @@
 {
- "slug": "egg-roll-in-a-bowl",
- "name": "Egg Roll in a Bowl",
- "paprika_uid": "DAE44E4F-B051-4CCF-8221-BD549AC7AB50",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Egg Roll Bowls"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (1 lb)",
-   "original": "1 lb 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "1 Sweet Onion",
-   "original": "1 Sweet Onion"
-  },
-  {
-   "line": "2 Carrots",
-   "original": "2 Carrots"
-  },
-  {
-   "line": "2g Minced Ginger",
-   "original": "2g Minced Ginger"
-  },
-  {
-   "line": "3 Cloves Minced Garlic",
-   "original": "3 Cloves Minced Garlic"
-  },
-  {
-   "line": "60ml Chicken Broth",
-   "original": "60ml Chicken Broth"
-  },
-  {
-   "line": "500g Shredded Cabbage",
-   "original": "500g Shredded Cabbage"
-  },
-  {
-   "line": "28g Soy Sauce (I used Reduced Sodium)",
-   "original": "28g Soy Sauce (I used Reduced Sodium)"
-  },
-  {
-   "line": "6g Rice Vinegar",
-   "original": "6g Rice Vinegar"
-  },
-  {
-   "line": "Salt",
-   "original": "Salt"
-  },
-  {
-   "line": "Pepper",
-   "original": "Pepper"
-  },
-  {
-   "line": "4g Toasted Sesame Oil",
-   "original": "4g Toasted Sesame Oil"
-  },
-  {
-   "line": "Green Onions",
-   "original": "Green Onions"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "chop",
-   "dice",
-   "cut",
-   "preheat",
-   "cook",
-   "mix"
+  "slug": "egg-roll-in-a-bowl",
+  "name": "Egg Roll in a Bowl",
+  "paprika_uid": "DAE44E4F-B051-4CCF-8221-BD549AC7AB50",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Egg Roll Bowls"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (1 lb)",
+      "original": "1 lb 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "1 Sweet Onion",
+      "original": "1 Sweet Onion"
+    },
+    {
+      "line": "2 Carrots",
+      "original": "2 Carrots"
+    },
+    {
+      "line": "2g Minced Ginger",
+      "original": "2g Minced Ginger"
+    },
+    {
+      "line": "3 Cloves Minced Garlic",
+      "original": "3 Cloves Minced Garlic"
+    },
+    {
+      "line": "60ml Chicken Broth",
+      "original": "60ml Chicken Broth"
+    },
+    {
+      "line": "500g Shredded Cabbage",
+      "original": "500g Shredded Cabbage"
+    },
+    {
+      "line": "28g Soy Sauce (I used Reduced Sodium)",
+      "original": "28g Soy Sauce (I used Reduced Sodium)"
+    },
+    {
+      "line": "6g Rice Vinegar",
+      "original": "6g Rice Vinegar"
+    },
+    {
+      "line": "Salt",
+      "original": "Salt"
+    },
+    {
+      "line": "Pepper",
+      "original": "Pepper"
+    },
+    {
+      "line": "4g Toasted Sesame Oil",
+      "original": "4g Toasted Sesame Oil"
+    },
+    {
+      "line": "Green Onions",
+      "original": "Green Onions"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2-3",
-   "3-4",
-   "2-3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 205.0,
-   "fat_g": 5.0,
-   "carbs_g": 14.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "chop",
+      "dice",
+      "cut",
+      "preheat",
+      "cook",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2-3",
+      "3-4",
+      "2-3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/egg-roll-in-a-bowl/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 205.0,
+      "fat_g": 5.0,
+      "carbs_g": 14.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/egg-roll-in-a-bowl/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

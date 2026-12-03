@@ -1,83 +1,86 @@
 {
- "slug": "26-calorie-protein-donut-holes",
- "name": "26 Calorie Protein Donut Holes",
- "paprika_uid": "3FA00939-1A85-41B7-8EB9-02DF39926FF2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "120g Self Rising Flour",
-   "original": "120g Self Rising Flour"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g Maple Glazed Donut Protein Cookie Butter Powder (can sub with 30g more whey/casein blend protein)",
-   "original": "30g Maple Glazed Donut Protein Cookie Butter Powder (can sub with 30g more whey/casein blend protein)"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Nutmeg",
-   "original": "3g Nutmeg"
-  },
-  {
-   "line": "280g Plain Non Fat Greek Yogurt",
-   "original": "280g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "heading": "Glaze"
-  },
-  {
-   "line": "120g Powdered Sugar",
-   "original": "120g Powdered Sugar"
-  },
-  {
-   "line": "20ml Unsweetened Vanilla Almond Milk",
-   "original": "20ml Unsweetened Vanilla Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "rest",
-   "roll",
-   "spray",
-   "cook",
-   "cool"
+  "slug": "26-calorie-protein-donut-holes",
+  "name": "26 Calorie Protein Donut Holes",
+  "paprika_uid": "3FA00939-1A85-41B7-8EB9-02DF39926FF2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "120g Self Rising Flour",
+      "original": "120g Self Rising Flour"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g Maple Glazed Donut Protein Cookie Butter Powder (can sub with 30g more whey/casein blend protein)",
+      "original": "30g Maple Glazed Donut Protein Cookie Butter Powder (can sub with 30g more whey/casein blend protein)"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Nutmeg",
+      "original": "3g Nutmeg"
+    },
+    {
+      "line": "280g Plain Non Fat Greek Yogurt",
+      "original": "280g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "heading": "Glaze"
+    },
+    {
+      "line": "120g Powdered Sugar",
+      "original": "120g Powdered Sugar"
+    },
+    {
+      "line": "20ml Unsweetened Vanilla Almond Milk",
+      "original": "20ml Unsweetened Vanilla Almond Milk"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "15-20",
-   "5",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 26.0,
-   "fat_g": 0.2,
-   "carbs_g": 4.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "rest",
+      "roll",
+      "spray",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "15-20",
+      "5",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/26-calorie-protein-donut-holes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 26.0,
+      "fat_g": 0.2,
+      "carbs_g": 4.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/26-calorie-protein-donut-holes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

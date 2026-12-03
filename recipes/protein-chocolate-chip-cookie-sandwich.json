@@ -1,113 +1,116 @@
 {
- "slug": "protein-chocolate-chip-cookie-sandwich",
- "name": "Protein Chocolate Chip Cookie Sandwich",
- "paprika_uid": "EE27E294-3335-4DFE-A9C1-B5008EBBAF2E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 Cookies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Cookies"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "12g Powdered PB",
-   "original": "12g Powdered PB"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "2g Maple Extract",
-   "original": "2g Maple Extract"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Soda",
-   "original": "4g Baking Soda"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "40g Plain Nonfat Greek Yogurt",
-   "original": "40g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Pumpkin Frosting (enough for 3 Sandwiches)"
-  },
-  {
-   "line": "100g Canned Pure Pure Pumpkin",
-   "original": "100g Canned Pure Pure Pumpkin"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
-   "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cook",
-   "freeze",
-   "mix",
-   "line",
-   "cook",
-   "freeze",
-   "cook"
+  "slug": "protein-chocolate-chip-cookie-sandwich",
+  "name": "Protein Chocolate Chip Cookie Sandwich",
+  "paprika_uid": "EE27E294-3335-4DFE-A9C1-B5008EBBAF2E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 Cookies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Cookies"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "12g Powdered PB",
+      "original": "12g Powdered PB"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "2g Maple Extract",
+      "original": "2g Maple Extract"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Soda",
+      "original": "4g Baking Soda"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "40g Plain Nonfat Greek Yogurt",
+      "original": "40g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Pumpkin Frosting (enough for 3 Sandwiches)"
+    },
+    {
+      "line": "100g Canned Pure Pure Pumpkin",
+      "original": "100g Canned Pure Pure Pumpkin"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
+      "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5-7",
-   "4-6",
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 65.0,
-   "fat_g": 1.0,
-   "carbs_g": 5.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cook",
+      "freeze",
+      "mix",
+      "line",
+      "cook",
+      "freeze",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5-7",
+      "4-6",
+      "4-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-sandwich-w-protein-pumpkin-frosting-filling/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 65.0,
+      "fat_g": 1.0,
+      "carbs_g": 5.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-sandwich-w-protein-pumpkin-frosting-filling/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,102 +1,105 @@
 {
- "slug": "frosted-animal-cracker-protein-pretzel-sticks",
- "name": "Frosted Animal Cracker Protein Pretzel Sticks",
- "paprika_uid": "97771059-DFD1-41D6-9A54-0BB093EC07F5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 17,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pretzel Dough (makes 17 Pretzel Sticks)"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "140g Plain Non-Fat Greek Yogurt",
-   "original": "140g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "30g Frosted Animal Crackers",
-   "original": "30g Frosted Animal Crackers"
-  },
-  {
-   "heading": "Ingredients for Protein Icing Dip"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "60g Plain NonFat Greek Yogurt",
-   "original": "60g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "Cold Water to consistency.",
-   "original": "Cold Water to consistency."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "freeze",
-   "cool",
-   "roll",
-   "spray",
-   "air fry",
-   "dip"
+  "slug": "frosted-animal-cracker-protein-pretzel-sticks",
+  "name": "Frosted Animal Cracker Protein Pretzel Sticks",
+  "paprika_uid": "97771059-DFD1-41D6-9A54-0BB093EC07F5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 17,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pretzel Dough (makes 17 Pretzel Sticks)"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "140g Plain Non-Fat Greek Yogurt",
+      "original": "140g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "30g Frosted Animal Crackers",
+      "original": "30g Frosted Animal Crackers"
+    },
+    {
+      "heading": "Ingredients for Protein Icing Dip"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "60g Plain NonFat Greek Yogurt",
+      "original": "60g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "Cold Water to consistency.",
+      "original": "Cold Water to consistency."
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10",
-   "6",
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 49.0,
-   "fat_g": 1.0,
-   "carbs_g": 6.0,
-   "protein_g": 4.0
+  "method_outline": {
+    "steps": [
+      "freeze",
+      "cool",
+      "roll",
+      "spray",
+      "air fry",
+      "dip"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10",
+      "6",
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-protein-pretzel-sticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 49.0,
+      "fat_g": 1.0,
+      "carbs_g": 6.0,
+      "protein_g": 4.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-protein-pretzel-sticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

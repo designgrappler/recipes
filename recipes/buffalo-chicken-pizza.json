@@ -1,100 +1,103 @@
 {
- "slug": "buffalo-chicken-pizza",
- "name": "Buffalo Chicken Pizza",
- "paprika_uid": "1CAFACD8-FEE9-4458-988A-773C0371B182",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "70g All Purpose Flour",
-   "original": "70g All Purpose Flour"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "5g Garlic Powder",
-   "original": "5g Garlic Powder"
-  },
-  {
-   "line": "1g Sea Salt",
-   "original": "1g Sea Salt"
-  },
-  {
-   "line": "150g Plain NonFat Greek Yogurt",
-   "original": "150g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "120g Pizza Sauce",
-   "original": "120g Pizza Sauce"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "113 g (weighed raw) Chicken Breast (4 oz)",
-   "original": "4oz (weighed raw) Chicken Breast"
-  },
-  {
-   "line": "14g Fat Free Feta (can sub blue cheese crumbles)",
-   "original": "14g Fat Free Feta (can sub blue cheese crumbles)"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "bake",
-   "slice",
-   "toss",
-   "slice"
+  "slug": "buffalo-chicken-pizza",
+  "name": "Buffalo Chicken Pizza",
+  "paprika_uid": "1CAFACD8-FEE9-4458-988A-773C0371B182",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "70g All Purpose Flour",
+      "original": "70g All Purpose Flour"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "5g Garlic Powder",
+      "original": "5g Garlic Powder"
+    },
+    {
+      "line": "1g Sea Salt",
+      "original": "1g Sea Salt"
+    },
+    {
+      "line": "150g Plain NonFat Greek Yogurt",
+      "original": "150g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "120g Pizza Sauce",
+      "original": "120g Pizza Sauce"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "113 g (weighed raw) Chicken Breast (4 oz)",
+      "original": "4oz (weighed raw) Chicken Breast"
+    },
+    {
+      "line": "14g Fat Free Feta (can sub blue cheese crumbles)",
+      "original": "14g Fat Free Feta (can sub blue cheese crumbles)"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 81.0,
-   "fat_g": 1.0,
-   "carbs_g": 10.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "bake",
+      "slice",
+      "toss",
+      "slice"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 81.0,
+      "fat_g": 1.0,
+      "carbs_g": 10.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

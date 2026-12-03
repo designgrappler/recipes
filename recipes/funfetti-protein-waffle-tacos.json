@@ -1,164 +1,167 @@
 {
- "slug": "funfetti-protein-waffle-tacos",
- "name": "Funfetti Protein Waffle Tacos",
- "paprika_uid": "E9A132F2-6EA9-4753-943A-88E10E1D06A5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 7.0,
- "servings_label": "7 Waffle Tacos:",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "80g Pancake Mix of your choice",
-   "original": "80g Pancake Mix of your choice"
-  },
-  {
-   "line": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "125g Egg Whites",
-   "original": "125g Egg Whites"
-  },
-  {
-   "line": "15g Sprinkles",
-   "original": "15g Sprinkles"
-  },
-  {
-   "heading": "Ingredients for Protein Funfetti Frosting"
-  },
-  {
-   "line": "30g PEScience Gourmet Vanilla Select Protein",
-   "original": "30g PEScience Gourmet Vanilla Select Protein"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice (optional)",
-   "original": "2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "20g Sprinkles",
-   "original": "20g Sprinkles"
-  },
-  {
-   "heading": "For the chicken"
-  },
-  {
-   "line": "1 whole chicken, 4 to 5 pounds (1.8 to 2.3kg)",
-   "original": "1 whole chicken, 4 to 5 pounds (1.8 to 2.3kg)"
-  },
-  {
-   "line": "4 to 10 cloves of garlic",
-   "original": "4 to 10 cloves of garlic"
-  },
-  {
-   "line": "12 sprigs cilantro, including the thick stems",
-   "original": "12 sprigs cilantro, including the thick stems"
-  },
-  {
-   "line": "2 teaspoons (5g) whole white peppercorns",
-   "original": "2 teaspoons (5g) whole white peppercorns"
-  },
-  {
-   "line": "2 teaspoons (5g) coriander seeds",
-   "original": "2 teaspoons (5g) coriander seeds"
-  },
-  {
-   "line": "2 tablespoons (30ml) fish sauce",
-   "original": "2 tablespoons (30ml) fish sauce"
-  },
-  {
-   "line": "2 teaspoons (10ml) dark soy sauce",
-   "original": "2 teaspoons (10ml) dark soy sauce"
-  },
-  {
-   "line": "3 tablespoons (40g) light brown sugar or palm sugar",
-   "original": "3 tablespoons (40g) light brown sugar or palm sugar"
-  },
-  {
-   "line": "1 (2-inch / 5cm) piece lemongrass, tender inner portion only, finely chopped (optional)",
-   "original": "1 (2-inch / 5cm) piece lemongrass, tender inner portion only, finely chopped (optional)"
-  },
-  {
-   "heading": "For the dipping sauce"
-  },
-  {
-   "line": "3 cloves garlic",
-   "original": "3 cloves garlic"
-  },
-  {
-   "line": "2 to 6 Thai bird chiles, thinly sliced",
-   "original": "2 to 6 Thai bird chiles, thinly sliced"
-  },
-  {
-   "line": "1/4 cup (50g) light brown sugar or palm sugar",
-   "original": "1/4 cup (50g) light brown sugar or palm sugar"
-  },
-  {
-   "line": "1/4 cup (60ml) fish sauce",
-   "original": "1/4 cup (60ml) fish sauce"
-  },
-  {
-   "line": "1/4 cup (60ml) fresh lime juice",
-   "original": "1/4 cup (60ml) fresh lime juice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spread",
-   "cook",
-   "fold",
-   "cool",
-   "combine",
-   "refrigerate",
-   "dip",
-   "stir",
-   "prep"
+  "slug": "funfetti-protein-waffle-tacos",
+  "name": "Funfetti Protein Waffle Tacos",
+  "paprika_uid": "E9A132F2-6EA9-4753-943A-88E10E1D06A5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 7.0,
+  "servings_label": "7 Waffle Tacos:",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "80g Pancake Mix of your choice",
+      "original": "80g Pancake Mix of your choice"
+    },
+    {
+      "line": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "125g Egg Whites",
+      "original": "125g Egg Whites"
+    },
+    {
+      "line": "15g Sprinkles",
+      "original": "15g Sprinkles"
+    },
+    {
+      "heading": "Ingredients for Protein Funfetti Frosting"
+    },
+    {
+      "line": "30g PEScience Gourmet Vanilla Select Protein",
+      "original": "30g PEScience Gourmet Vanilla Select Protein"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice (optional)",
+      "original": "2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "20g Sprinkles",
+      "original": "20g Sprinkles"
+    },
+    {
+      "heading": "For the chicken"
+    },
+    {
+      "line": "1 whole chicken, 4 to 5 pounds (1.8 to 2.3kg)",
+      "original": "1 whole chicken, 4 to 5 pounds (1.8 to 2.3kg)"
+    },
+    {
+      "line": "4 to 10 cloves of garlic",
+      "original": "4 to 10 cloves of garlic"
+    },
+    {
+      "line": "12 sprigs cilantro, including the thick stems",
+      "original": "12 sprigs cilantro, including the thick stems"
+    },
+    {
+      "line": "2 teaspoons (5g) whole white peppercorns",
+      "original": "2 teaspoons (5g) whole white peppercorns"
+    },
+    {
+      "line": "2 teaspoons (5g) coriander seeds",
+      "original": "2 teaspoons (5g) coriander seeds"
+    },
+    {
+      "line": "2 tablespoons (30ml) fish sauce",
+      "original": "2 tablespoons (30ml) fish sauce"
+    },
+    {
+      "line": "2 teaspoons (10ml) dark soy sauce",
+      "original": "2 teaspoons (10ml) dark soy sauce"
+    },
+    {
+      "line": "3 tablespoons (40g) light brown sugar or palm sugar",
+      "original": "3 tablespoons (40g) light brown sugar or palm sugar"
+    },
+    {
+      "line": "1 (2-inch / 5cm) piece lemongrass, tender inner portion only, finely chopped (optional)",
+      "original": "1 (2-inch / 5cm) piece lemongrass, tender inner portion only, finely chopped (optional)"
+    },
+    {
+      "heading": "For the dipping sauce"
+    },
+    {
+      "line": "3 cloves garlic",
+      "original": "3 cloves garlic"
+    },
+    {
+      "line": "2 to 6 Thai bird chiles, thinly sliced",
+      "original": "2 to 6 Thai bird chiles, thinly sliced"
+    },
+    {
+      "line": "1/4 cup (50g) light brown sugar or palm sugar",
+      "original": "1/4 cup (50g) light brown sugar or palm sugar"
+    },
+    {
+      "line": "1/4 cup (60ml) fish sauce",
+      "original": "1/4 cup (60ml) fish sauce"
+    },
+    {
+      "line": "1/4 cup (60ml) fresh lime juice",
+      "original": "1/4 cup (60ml) fresh lime juice"
+    }
   ],
-  "oven_temp_f": "140",
-  "times_min": [
-   "1-2",
-   "30",
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 121.1,
-   "fat_g": 1.14,
-   "carbs_g": 17.71,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spread",
+      "cook",
+      "fold",
+      "cool",
+      "combine",
+      "refrigerate",
+      "dip",
+      "stir",
+      "prep"
+    ],
+    "oven_temp_f": "140",
+    "times_min": [
+      "1-2",
+      "30",
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-protein-waffle-tacos/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 121.1,
+      "fat_g": 1.14,
+      "carbs_g": 17.71,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-protein-waffle-tacos/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

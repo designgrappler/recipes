@@ -1,71 +1,74 @@
 {
- "slug": "the-classic-1-2-lb-cheeseburger",
- "name": "The Classic 1/2 lb Cheeseburger",
- "paprika_uid": "ED7BA04E-7040-4FA4-84D5-0076B3574A21",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Brioche Buns",
-   "original": "2 Brioche Buns"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
-   "original": "16oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "2 Slices 2% Colby Jack Cheese",
-   "original": "2 Slices 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Fresh Sliced Tomato",
-   "original": "Fresh Sliced Tomato"
-  },
-  {
-   "line": "Hamburger Pickle Slices",
-   "original": "Hamburger Pickle Slices"
-  },
-  {
-   "line": "Green Leaf Lettuce",
-   "original": "Green Leaf Lettuce"
-  },
-  {
-   "line": "Sea Salt & Garlic Powder",
-   "original": "Sea Salt & Garlic Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pat",
-   "season",
-   "spray",
-   "air fry",
-   "cook"
+  "slug": "the-classic-1-2-lb-cheeseburger",
+  "name": "The Classic 1/2 lb Cheeseburger",
+  "paprika_uid": "ED7BA04E-7040-4FA4-84D5-0076B3574A21",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Brioche Buns",
+      "original": "2 Brioche Buns"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+      "original": "16oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "2 Slices 2% Colby Jack Cheese",
+      "original": "2 Slices 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Fresh Sliced Tomato",
+      "original": "Fresh Sliced Tomato"
+    },
+    {
+      "line": "Hamburger Pickle Slices",
+      "original": "Hamburger Pickle Slices"
+    },
+    {
+      "line": "Green Leaf Lettuce",
+      "original": "Green Leaf Lettuce"
+    },
+    {
+      "line": "Sea Salt & Garlic Powder",
+      "original": "Sea Salt & Garlic Powder"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "12",
-   "4",
-   "9-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 464.0,
-   "fat_g": 16.0,
-   "carbs_g": 27.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "pat",
+      "season",
+      "spray",
+      "air fry",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "12",
+      "4",
+      "9-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/the-classic-1-2-lb-cheeseburger/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 464.0,
+      "fat_g": 16.0,
+      "carbs_g": 27.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/the-classic-1-2-lb-cheeseburger/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

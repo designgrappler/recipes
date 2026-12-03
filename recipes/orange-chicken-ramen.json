@@ -139,17 +139,18 @@
     }
   ],
   "macros": {
-    "source": "paprika",
+    "source": "estimate",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 513,
-      "fat_g": 13,
-      "carbs_g": 52,
-      "protein_g": 47
+      "calories": 579,
+      "fat_g": 16.2,
+      "carbs_g": 56.9,
+      "protein_g": 48
     },
     "parseable": true,
-    "estimate": false,
-    "note": null
+    "estimate": true,
+    "note": "Estimated from the gram ingredient lines with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein).",
+    "status": "estimate"
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
@@ -191,5 +192,14 @@
     "Sesame seeds had no amount; 4 g is an estimate.",
     "Juice and zest of whole fruit are estimates (orange size varies)."
   ],
-  "image": "https://designgrappler.github.io/recipes/orange-chicken-ramen/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/orange-chicken-ramen/photo.jpg",
+  "categories": [
+    "Asian",
+    "Chicken",
+    "Dinner",
+    "Meal prep",
+    "Soup"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

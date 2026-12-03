@@ -1,53 +1,56 @@
 {
- "slug": "berry-smoothie",
- "name": "Berry Smoothie",
- "paprika_uid": "054A3553-A839-403B-9A78-4764F4929BC8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 cup Organic Four Berry Blend",
-   "original": "1 cup Organic Four Berry Blend"
+  "slug": "berry-smoothie",
+  "name": "Berry Smoothie",
+  "paprika_uid": "054A3553-A839-403B-9A78-4764F4929BC8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 cup Organic Four Berry Blend",
+      "original": "1 cup Organic Four Berry Blend"
+    },
+    {
+      "line": "0.5 cup Ice, Crushed",
+      "original": "0.5 cup Ice, Crushed"
+    },
+    {
+      "line": "2 scoops 50 Superfoods Protein Powder, Creamy Chocolate Fudge",
+      "original": "2 scoops 50 Superfoods Protein Powder, Creamy Chocolate Fudge"
+    },
+    {
+      "line": "1 tbsp Organic Black Chia Seed",
+      "original": "1 tbsp Organic Black Chia Seed"
+    },
+    {
+      "line": "1 cup Water",
+      "original": "1 cup Water"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "0.5 cup Ice, Crushed",
-   "original": "0.5 cup Ice, Crushed"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 270.0,
+      "fat_g": 9.0,
+      "carbs_g": 36.0,
+      "protein_g": 24.0
+    },
+    "note": null
   },
-  {
-   "line": "2 scoops 50 Superfoods Protein Powder, Creamy Chocolate Fudge",
-   "original": "2 scoops 50 Superfoods Protein Powder, Creamy Chocolate Fudge"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Berry%20Smoothie",
+    "exact_page": false
   },
-  {
-   "line": "1 tbsp Organic Black Chia Seed",
-   "original": "1 tbsp Organic Black Chia Seed"
-  },
-  {
-   "line": "1 cup Water",
-   "original": "1 cup Water"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 270.0,
-   "fat_g": 9.0,
-   "carbs_g": 36.0,
-   "protein_g": 24.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Berry%20Smoothie",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

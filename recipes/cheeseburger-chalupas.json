@@ -1,81 +1,84 @@
 {
- "slug": "cheeseburger-chalupas",
- "name": "Cheeseburger Chalupas",
- "paprika_uid": "E25CF902-C4D1-483A-8CAF-45660DFBC036",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Chalupas",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Chalupas"
-  },
-  {
-   "line": "2 Josephs Pita",
-   "original": "2 Josephs Pita"
-  },
-  {
-   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
-   "original": "8oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "Sea Salt, Garlic Powder",
-   "original": "Sea Salt, Garlic Powder"
-  },
-  {
-   "line": "Yellow Mustard",
-   "original": "Yellow Mustard"
-  },
-  {
-   "line": "42g 2% Colby Jack Cheese",
-   "original": "42g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Roma Tomato",
-   "original": "Roma Tomato"
-  },
-  {
-   "line": "Red Onion",
-   "original": "Red Onion"
-  },
-  {
-   "line": "Pickles",
-   "original": "Pickles"
-  },
-  {
-   "line": "Lettuce",
-   "original": "Lettuce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pat",
-   "preheat",
-   "chop",
-   "brown",
-   "air fry",
-   "dip"
+  "slug": "cheeseburger-chalupas",
+  "name": "Cheeseburger Chalupas",
+  "paprika_uid": "E25CF902-C4D1-483A-8CAF-45660DFBC036",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Chalupas",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Chalupas"
+    },
+    {
+      "line": "2 Josephs Pita",
+      "original": "2 Josephs Pita"
+    },
+    {
+      "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+      "original": "8oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "Sea Salt, Garlic Powder",
+      "original": "Sea Salt, Garlic Powder"
+    },
+    {
+      "line": "Yellow Mustard",
+      "original": "Yellow Mustard"
+    },
+    {
+      "line": "42g 2% Colby Jack Cheese",
+      "original": "42g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Roma Tomato",
+      "original": "Roma Tomato"
+    },
+    {
+      "line": "Red Onion",
+      "original": "Red Onion"
+    },
+    {
+      "line": "Pickles",
+      "original": "Pickles"
+    },
+    {
+      "line": "Lettuce",
+      "original": "Lettuce"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 239.0,
-   "fat_g": 9.0,
-   "carbs_g": 12.0,
-   "protein_g": 31.0
+  "method_outline": {
+    "steps": [
+      "pat",
+      "preheat",
+      "chop",
+      "brown",
+      "air fry",
+      "dip"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cheeseburger-chalupas/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 239.0,
+      "fat_g": 9.0,
+      "carbs_g": 12.0,
+      "protein_g": 31.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cheeseburger-chalupas/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

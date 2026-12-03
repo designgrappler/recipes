@@ -1,100 +1,103 @@
 {
- "slug": "low-carb-cinnamon-brown-sugar-bagel",
- "name": "Low Carb Cinnamon Brown Sugar Bagel",
- "paprika_uid": "9FD1F3C6-2B1E-4281-8D5D-55029E479AB7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 2 Bagels)"
-  },
-  {
-   "line": "21g Trader Joe’s Light Shredded Mozzarella",
-   "original": "21g Trader Joe’s Light Shredded Mozzarella"
-  },
-  {
-   "line": "21g Fat Free Cream Cheese",
-   "original": "21g Fat Free Cream Cheese"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "1g Ground Cinnamon",
-   "original": "1g Ground Cinnamon"
-  },
-  {
-   "line": "1g Vanilla Extract",
-   "original": "1g Vanilla Extract"
-  },
-  {
-   "line": "Ingredients for Cinnamon Brown Sugar Coating on outside (for 2 Bagels:",
-   "original": "Ingredients for Cinnamon Brown Sugar Coating on outside (for 2 Bagels:"
-  },
-  {
-   "line": "5g Cinnamon Brown Sugar",
-   "original": "5g Cinnamon Brown Sugar"
-  },
-  {
-   "line": "5g Ground Cinnamon",
-   "original": "5g Ground Cinnamon"
-  },
-  {
-   "line": "5g Stevia",
-   "original": "5g Stevia"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "microwave",
-   "mix",
-   "spray",
-   "brown",
-   "cool",
-   "spray",
-   "slice"
+  "slug": "low-carb-cinnamon-brown-sugar-bagel",
+  "name": "Low Carb Cinnamon Brown Sugar Bagel",
+  "paprika_uid": "9FD1F3C6-2B1E-4281-8D5D-55029E479AB7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 2 Bagels)"
+    },
+    {
+      "line": "21g Trader Joe’s Light Shredded Mozzarella",
+      "original": "21g Trader Joe’s Light Shredded Mozzarella"
+    },
+    {
+      "line": "21g Fat Free Cream Cheese",
+      "original": "21g Fat Free Cream Cheese"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "1g Ground Cinnamon",
+      "original": "1g Ground Cinnamon"
+    },
+    {
+      "line": "1g Vanilla Extract",
+      "original": "1g Vanilla Extract"
+    },
+    {
+      "line": "Ingredients for Cinnamon Brown Sugar Coating on outside (for 2 Bagels:",
+      "original": "Ingredients for Cinnamon Brown Sugar Coating on outside (for 2 Bagels:"
+    },
+    {
+      "line": "5g Cinnamon Brown Sugar",
+      "original": "5g Cinnamon Brown Sugar"
+    },
+    {
+      "line": "5g Ground Cinnamon",
+      "original": "5g Ground Cinnamon"
+    },
+    {
+      "line": "5g Stevia",
+      "original": "5g Stevia"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10-12",
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 72.0,
-   "fat_g": 0.0,
-   "carbs_g": 11.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "microwave",
+      "mix",
+      "spray",
+      "brown",
+      "cool",
+      "spray",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10-12",
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-carb-cinnamon-brown-sugar-bagel/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 72.0,
+      "fat_g": 0.0,
+      "carbs_g": 11.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-carb-cinnamon-brown-sugar-bagel/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,57 +1,60 @@
 {
- "slug": "oreo-protein-icing",
- "name": "Oreo Protein Icing",
- "paprika_uid": "2E762EE4-0A8D-4481-8E0F-8E8482B42E6A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 5.0,
- "servings_label": "5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  "slug": "oreo-protein-icing",
+  "name": "Oreo Protein Icing",
+  "paprika_uid": "2E762EE4-0A8D-4481-8E0F-8E8482B42E6A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 5.0,
+  "servings_label": "5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "8g Powdered Sugar",
+      "original": "8g Powdered Sugar"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Cold Water",
+      "original": "100g Cold Water"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 36.0,
+      "fat_g": 0.5,
+      "carbs_g": 4.0,
+      "protein_g": 5.0
+    },
+    "note": null
   },
-  {
-   "line": "8g Powdered Sugar",
-   "original": "8g Powdered Sugar"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-protein-icing/",
+    "exact_page": true
   },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Cold Water",
-   "original": "100g Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 36.0,
-   "fat_g": 0.5,
-   "carbs_g": 4.0,
-   "protein_g": 5.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-protein-icing/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

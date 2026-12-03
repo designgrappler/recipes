@@ -1,73 +1,76 @@
 {
- "slug": "vanilla-mini-protein-cake-donuts",
- "name": "Vanilla Mini Protein Cake Donuts",
- "paprika_uid": "EB29F6B4-6D40-4CD5-8B21-0FFA5FECFB6C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 27,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "75g All Purpose Flour",
-   "original": "75g All Purpose Flour"
-  },
-  {
-   "line": "36g Birthday Cake Batter Protein Cookie Butter Powder",
-   "original": "36g Birthday Cake Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g Coconut Flour",
-   "original": "30g Coconut Flour"
-  },
-  {
-   "line": "15g Zero Cal Sweetener of your choice",
-   "original": "15g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "15g Baking Powder",
-   "original": "15g Baking Powder"
-  },
-  {
-   "line": "412g Plain Nonfat Greek Yogurt",
-   "original": "412g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "412g Egg Whites",
-   "original": "412g Egg Whites"
-  },
-  {
-   "line": "150g Unsweetened Apple Sauce",
-   "original": "150g Unsweetened Apple Sauce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry"
+  "slug": "vanilla-mini-protein-cake-donuts",
+  "name": "Vanilla Mini Protein Cake Donuts",
+  "paprika_uid": "EB29F6B4-6D40-4CD5-8B21-0FFA5FECFB6C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 27,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "75g All Purpose Flour",
+      "original": "75g All Purpose Flour"
+    },
+    {
+      "line": "36g Birthday Cake Batter Protein Cookie Butter Powder",
+      "original": "36g Birthday Cake Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g Coconut Flour",
+      "original": "30g Coconut Flour"
+    },
+    {
+      "line": "15g Zero Cal Sweetener of your choice",
+      "original": "15g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "15g Baking Powder",
+      "original": "15g Baking Powder"
+    },
+    {
+      "line": "412g Plain Nonfat Greek Yogurt",
+      "original": "412g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "412g Egg Whites",
+      "original": "412g Egg Whites"
+    },
+    {
+      "line": "150g Unsweetened Apple Sauce",
+      "original": "150g Unsweetened Apple Sauce"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "15"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 49,
-   "fat_g": 0.4,
-   "carbs_g": 4.9,
-   "protein_g": 6.4
+  "method_outline": {
+    "steps": [
+      "air fry"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "15"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 27 servings from the directions."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/vanilla-mini-protein-cake-donuts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 49,
+      "fat_g": 0.4,
+      "carbs_g": 4.9,
+      "protein_g": 6.4
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 27 servings from the directions."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/vanilla-mini-protein-cake-donuts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

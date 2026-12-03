@@ -1,96 +1,99 @@
 {
- "slug": "dairy-free-chocolate-chip-cookie-dough-protein-dessert-pizza",
- "name": "Dairy Free Chocolate Chip Cookie Dough Protein Dessert Pizza",
- "paprika_uid": "9027D475-6138-4B58-96B9-0F05D3CA2007",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Crust"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "15g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "15g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "90g Dairy Free Yogurt of your choice (I used Silk Soy Yogurt)",
-   "original": "90g Dairy Free Yogurt of your choice (I used Silk Soy Yogurt)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "10g Mini Chocolate Chips",
-   "original": "10g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Cookie Dough Frosting"
-  },
-  {
-   "line": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Peanut B Party Protein Cookie Butter Powder",
-   "original": "15g Peanut B Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice (optional)",
-   "original": "2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "line": "10g Mini Chocolate Chips",
-   "original": "10g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cover",
-   "spread",
-   "bake",
-   "spread",
-   "cool",
-   "cook",
-   "cool",
-   "mix"
+  "slug": "dairy-free-chocolate-chip-cookie-dough-protein-dessert-pizza",
+  "name": "Dairy Free Chocolate Chip Cookie Dough Protein Dessert Pizza",
+  "paprika_uid": "9027D475-6138-4B58-96B9-0F05D3CA2007",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Crust"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "15g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "15g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "90g Dairy Free Yogurt of your choice (I used Silk Soy Yogurt)",
+      "original": "90g Dairy Free Yogurt of your choice (I used Silk Soy Yogurt)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "10g Mini Chocolate Chips",
+      "original": "10g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Cookie Dough Frosting"
+    },
+    {
+      "line": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Peanut B Party Protein Cookie Butter Powder",
+      "original": "15g Peanut B Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice (optional)",
+      "original": "2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "line": "10g Mini Chocolate Chips",
+      "original": "10g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 509.0,
-   "fat_g": 11.0,
-   "carbs_g": 52.0,
-   "protein_g": 46.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cover",
+      "spread",
+      "bake",
+      "spread",
+      "cool",
+      "cook",
+      "cool",
+      "mix"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/dairy-free-chocolate-chip-cookie-dough-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 509.0,
+      "fat_g": 11.0,
+      "carbs_g": 52.0,
+      "protein_g": 46.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/dairy-free-chocolate-chip-cookie-dough-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,148 +1,151 @@
 {
- "slug": "456-cal-big-as-chicken-caesar-salad",
- "name": "456 Cal Big As* Chicken Caesar Salad",
- "paprika_uid": "BE6F84C8-F97A-4C2D-9573-5EB7ABC79F60",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
-   "original": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
-  },
-  {
-   "line": "227g Plain Non Fat Greek yogurt",
-   "original": "227g Plain Non Fat Greek yogurt"
-  },
-  {
-   "line": "Juice from ½ Fresh Lemon",
-   "original": "Juice from ½ Fresh Lemon"
-  },
-  {
-   "line": "14g Olive Oil",
-   "original": "14g Olive Oil"
-  },
-  {
-   "line": "30g Worcestershire sauce",
-   "original": "30g Worcestershire sauce"
-  },
-  {
-   "line": "10g Dijon Mustard",
-   "original": "10g Dijon Mustard"
-  },
-  {
-   "line": "24g Grated parmesan cheese",
-   "original": "24g Grated parmesan cheese"
-  },
-  {
-   "line": "3 garlic cloves, minced",
-   "original": "3 garlic cloves, minced"
-  },
-  {
-   "line": "1/4 teaspoon Kosher salt",
-   "original": "1/4 teaspoon Kosher salt"
-  },
-  {
-   "heading": "Lemon Basil Chicken Marinade"
-  },
-  {
-   "line": "Juice from 1 Lemon",
-   "original": "Juice from 1 Lemon"
-  },
-  {
-   "line": "20g Honey",
-   "original": "20g Honey"
-  },
-  {
-   "line": "20g Yellow Mustard",
-   "original": "20g Yellow Mustard"
-  },
-  {
-   "line": "1 Tsp Dried Basil",
-   "original": "1 Tsp Dried Basil"
-  },
-  {
-   "line": "1 Tsp Dried Oregano",
-   "original": "1 Tsp Dried Oregano"
-  },
-  {
-   "line": "1 Tsp Garlic Powder",
-   "original": "1 Tsp Garlic Powder"
-  },
-  {
-   "line": "1 Tsp Onion Powder",
-   "original": "1 Tsp Onion Powder"
-  },
-  {
-   "line": "1 Tsp Sea Salt",
-   "original": "1 Tsp Sea Salt"
-  },
-  {
-   "line": "1 Tsp Black Pepper",
-   "original": "1 Tsp Black Pepper"
-  },
-  {
-   "line": "½ Tsp Red Pepper Flakes",
-   "original": "½ Tsp Red Pepper Flakes"
-  },
-  {
-   "heading": "Salad Ingredients"
-  },
-  {
-   "line": "300g Romaine",
-   "original": "300g Romaine"
-  },
-  {
-   "line": "150g Yellow Peppers",
-   "original": "150g Yellow Peppers"
-  },
-  {
-   "line": "150g Orange Peppers",
-   "original": "150g Orange Peppers"
-  },
-  {
-   "line": "200g Baby Cucumbers",
-   "original": "200g Baby Cucumbers"
-  },
-  {
-   "line": "200g Grape Tomatoes",
-   "original": "200g Grape Tomatoes"
-  },
-  {
-   "line": "680 g Chicken Breast (weighed raw) (24 oz)",
-   "original": "24oz Chicken Breast (weighed raw)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "combine",
-   "marinate",
-   "air fry",
-   "mix",
-   "toss",
-   "prep"
+  "slug": "456-cal-big-as-chicken-caesar-salad",
+  "name": "456 Cal Big As* Chicken Caesar Salad",
+  "paprika_uid": "BE6F84C8-F97A-4C2D-9573-5EB7ABC79F60",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
+      "original": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
+    },
+    {
+      "line": "227g Plain Non Fat Greek yogurt",
+      "original": "227g Plain Non Fat Greek yogurt"
+    },
+    {
+      "line": "Juice from ½ Fresh Lemon",
+      "original": "Juice from ½ Fresh Lemon"
+    },
+    {
+      "line": "14g Olive Oil",
+      "original": "14g Olive Oil"
+    },
+    {
+      "line": "30g Worcestershire sauce",
+      "original": "30g Worcestershire sauce"
+    },
+    {
+      "line": "10g Dijon Mustard",
+      "original": "10g Dijon Mustard"
+    },
+    {
+      "line": "24g Grated parmesan cheese",
+      "original": "24g Grated parmesan cheese"
+    },
+    {
+      "line": "3 garlic cloves, minced",
+      "original": "3 garlic cloves, minced"
+    },
+    {
+      "line": "1/4 teaspoon Kosher salt",
+      "original": "1/4 teaspoon Kosher salt"
+    },
+    {
+      "heading": "Lemon Basil Chicken Marinade"
+    },
+    {
+      "line": "Juice from 1 Lemon",
+      "original": "Juice from 1 Lemon"
+    },
+    {
+      "line": "20g Honey",
+      "original": "20g Honey"
+    },
+    {
+      "line": "20g Yellow Mustard",
+      "original": "20g Yellow Mustard"
+    },
+    {
+      "line": "1 Tsp Dried Basil",
+      "original": "1 Tsp Dried Basil"
+    },
+    {
+      "line": "1 Tsp Dried Oregano",
+      "original": "1 Tsp Dried Oregano"
+    },
+    {
+      "line": "1 Tsp Garlic Powder",
+      "original": "1 Tsp Garlic Powder"
+    },
+    {
+      "line": "1 Tsp Onion Powder",
+      "original": "1 Tsp Onion Powder"
+    },
+    {
+      "line": "1 Tsp Sea Salt",
+      "original": "1 Tsp Sea Salt"
+    },
+    {
+      "line": "1 Tsp Black Pepper",
+      "original": "1 Tsp Black Pepper"
+    },
+    {
+      "line": "½ Tsp Red Pepper Flakes",
+      "original": "½ Tsp Red Pepper Flakes"
+    },
+    {
+      "heading": "Salad Ingredients"
+    },
+    {
+      "line": "300g Romaine",
+      "original": "300g Romaine"
+    },
+    {
+      "line": "150g Yellow Peppers",
+      "original": "150g Yellow Peppers"
+    },
+    {
+      "line": "150g Orange Peppers",
+      "original": "150g Orange Peppers"
+    },
+    {
+      "line": "200g Baby Cucumbers",
+      "original": "200g Baby Cucumbers"
+    },
+    {
+      "line": "200g Grape Tomatoes",
+      "original": "200g Grape Tomatoes"
+    },
+    {
+      "line": "680 g Chicken Breast (weighed raw) (24 oz)",
+      "original": "24oz Chicken Breast (weighed raw)"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 456.0,
-   "fat_g": 10.5,
-   "carbs_g": 17.0,
-   "protein_g": 66.0
+  "method_outline": {
+    "steps": [
+      "combine",
+      "marinate",
+      "air fry",
+      "mix",
+      "toss",
+      "prep"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/456-cal-big-as-chicken-caesar-salad/",
-  "exact_page": true
- },
- "photo": false
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 456.0,
+      "fat_g": 10.5,
+      "carbs_g": 17.0,
+      "protein_g": 66.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/456-cal-big-as-chicken-caesar-salad/",
+    "exact_page": true
+  },
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

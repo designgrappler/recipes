@@ -1,75 +1,78 @@
 {
- "slug": "low-cal-version-pasta-and-garlic-breadsticks",
- "name": "Low Cal Version Pasta and Garlic Breadsticks",
- "paprika_uid": "389744BF-5F6C-4E8C-BFF8-8AF15D5530B4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "200g Yellow Squash Noodles",
-   "original": "200g Yellow Squash Noodles"
-  },
-  {
-   "line": "200g Zucchini Noodles",
-   "original": "200g Zucchini Noodles"
-  },
-  {
-   "line": "200 Cucumber Noodles",
-   "original": "200 Cucumber Noodles"
-  },
-  {
-   "line": "125g Pasta Sauce",
-   "original": "125g Pasta Sauce"
-  },
-  {
-   "line": "14g Fat Free Feta",
-   "original": "14g Fat Free Feta"
-  },
-  {
-   "line": "Basil and Oregano",
-   "original": "Basil and Oregano"
-  },
-  {
-   "heading": "Ingredients for Rice Cake Option for Garlic Breadsticks"
-  },
-  {
-   "line": "3 Quaker Plain Rice Cakes",
-   "original": "3 Quaker Plain Rice Cakes"
-  },
-  {
-   "line": "3 Laughing Cow Garlic & Herb Cheese Wedges",
-   "original": "3 Laughing Cow Garlic & Herb Cheese Wedges"
-  },
-  {
-   "line": "Sprinkle of Garlic Powder and Everything But The Bagel Seasoning",
-   "original": "Sprinkle of Garlic Powder and Everything But The Bagel Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "top"
+  "slug": "low-cal-version-pasta-and-garlic-breadsticks",
+  "name": "Low Cal Version Pasta and Garlic Breadsticks",
+  "paprika_uid": "389744BF-5F6C-4E8C-BFF8-8AF15D5530B4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "200g Yellow Squash Noodles",
+      "original": "200g Yellow Squash Noodles"
+    },
+    {
+      "line": "200g Zucchini Noodles",
+      "original": "200g Zucchini Noodles"
+    },
+    {
+      "line": "200 Cucumber Noodles",
+      "original": "200 Cucumber Noodles"
+    },
+    {
+      "line": "125g Pasta Sauce",
+      "original": "125g Pasta Sauce"
+    },
+    {
+      "line": "14g Fat Free Feta",
+      "original": "14g Fat Free Feta"
+    },
+    {
+      "line": "Basil and Oregano",
+      "original": "Basil and Oregano"
+    },
+    {
+      "heading": "Ingredients for Rice Cake Option for Garlic Breadsticks"
+    },
+    {
+      "line": "3 Quaker Plain Rice Cakes",
+      "original": "3 Quaker Plain Rice Cakes"
+    },
+    {
+      "line": "3 Laughing Cow Garlic & Herb Cheese Wedges",
+      "original": "3 Laughing Cow Garlic & Herb Cheese Wedges"
+    },
+    {
+      "line": "Sprinkle of Garlic Powder and Everything But The Bagel Seasoning",
+      "original": "Sprinkle of Garlic Powder and Everything But The Bagel Seasoning"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 356.0,
-   "fat_g": 8.0,
-   "carbs_g": 50.0,
-   "protein_g": 21.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "top"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-cal-version-pasta-and-garlic-breadsticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 356.0,
+      "fat_g": 8.0,
+      "carbs_g": 50.0,
+      "protein_g": 21.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-cal-version-pasta-and-garlic-breadsticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,108 +1,111 @@
 {
- "slug": "cheesy-chicken-enchilada-pockets",
- "name": "Cheesy Chicken Enchilada Pockets",
- "paprika_uid": "0840213A-53AC-46A4-9A6C-621573F6EC47",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 (1 pocket)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "**Chicken Taco Filling**",
-   "original": "**Chicken Taco Filling**"
-  },
-  {
-   "line": "680 g Chicken Breast (weighed raw) (1.5 lb)",
-   "original": "1.5 lb Chicken Breast (weighed raw)"
-  },
-  {
-   "line": "21 g Taco Seasoning",
-   "original": "21 g Taco Seasoning"
-  },
-  {
-   "line": "200 g Red Enchilada Sauce",
-   "original": "200 g Red Enchilada Sauce"
-  },
-  {
-   "line": "84 g 2% Mexican Cheese",
-   "original": "84 g 2% Mexican Cheese"
-  },
-  {
-   "line": "Cooking Spray",
-   "original": "Cooking Spray"
-  },
-  {
-   "line": "**Pockets Assembly**",
-   "original": "**Pockets Assembly**"
-  },
-  {
-   "line": "3 Large Low-Carb Flour Tortillas",
-   "original": "3 Large Low-Carb Flour Tortillas"
-  },
-  {
-   "line": "200 g Red Enchilada Sauce",
-   "original": "200 g Red Enchilada Sauce"
-  },
-  {
-   "line": "84 g 2% Mexican Cheese",
-   "original": "84 g 2% Mexican Cheese"
-  },
-  {
-   "line": "**Optional Toppings**",
-   "original": "**Optional Toppings**"
-  },
-  {
-   "line": "90 g Guacamole (15g per pocket)",
-   "original": "90 g Guacamole (15g per pocket)"
-  },
-  {
-   "line": "90 g Nonfat Greek Yogurt (15g per pocket)",
-   "original": "90 g Nonfat Greek Yogurt (15g per pocket)"
-  },
-  {
-   "line": "Jalapenos, thinly sliced",
-   "original": "Jalapenos, thinly sliced"
-  },
-  {
-   "line": "Fresh Cilantro, chopped",
-   "original": "Fresh Cilantro, chopped"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pat",
-   "air fry",
-   "cool",
-   "mix",
-   "cut",
-   "fill",
-   "spread",
-   "top",
-   "bake",
-   "cool"
+  "slug": "cheesy-chicken-enchilada-pockets",
+  "name": "Cheesy Chicken Enchilada Pockets",
+  "paprika_uid": "0840213A-53AC-46A4-9A6C-621573F6EC47",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 (1 pocket)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "**Chicken Taco Filling**",
+      "original": "**Chicken Taco Filling**"
+    },
+    {
+      "line": "680 g Chicken Breast (weighed raw) (1.5 lb)",
+      "original": "1.5 lb Chicken Breast (weighed raw)"
+    },
+    {
+      "line": "21 g Taco Seasoning",
+      "original": "21 g Taco Seasoning"
+    },
+    {
+      "line": "200 g Red Enchilada Sauce",
+      "original": "200 g Red Enchilada Sauce"
+    },
+    {
+      "line": "84 g 2% Mexican Cheese",
+      "original": "84 g 2% Mexican Cheese"
+    },
+    {
+      "line": "Cooking Spray",
+      "original": "Cooking Spray"
+    },
+    {
+      "line": "**Pockets Assembly**",
+      "original": "**Pockets Assembly**"
+    },
+    {
+      "line": "3 Large Low-Carb Flour Tortillas",
+      "original": "3 Large Low-Carb Flour Tortillas"
+    },
+    {
+      "line": "200 g Red Enchilada Sauce",
+      "original": "200 g Red Enchilada Sauce"
+    },
+    {
+      "line": "84 g 2% Mexican Cheese",
+      "original": "84 g 2% Mexican Cheese"
+    },
+    {
+      "line": "**Optional Toppings**",
+      "original": "**Optional Toppings**"
+    },
+    {
+      "line": "90 g Guacamole (15g per pocket)",
+      "original": "90 g Guacamole (15g per pocket)"
+    },
+    {
+      "line": "90 g Nonfat Greek Yogurt (15g per pocket)",
+      "original": "90 g Nonfat Greek Yogurt (15g per pocket)"
+    },
+    {
+      "line": "Jalapenos, thinly sliced",
+      "original": "Jalapenos, thinly sliced"
+    },
+    {
+      "line": "Fresh Cilantro, chopped",
+      "original": "Fresh Cilantro, chopped"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9-10",
-   "10",
-   "20-25"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 337,
-   "fat_g": 14.4,
-   "carbs_g": 19.2,
-   "protein_g": 38.4
+  "method_outline": {
+    "steps": [
+      "pat",
+      "air fry",
+      "cool",
+      "mix",
+      "cut",
+      "fill",
+      "spread",
+      "top",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9-10",
+      "10",
+      "20-25"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Cheesy%20Chicken%20Enchilada%20Pockets",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 337,
+      "fat_g": 14.4,
+      "carbs_g": 19.2,
+      "protein_g": 38.4
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Cheesy%20Chicken%20Enchilada%20Pockets",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

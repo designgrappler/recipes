@@ -1,75 +1,78 @@
 {
- "slug": "86-cal-crispy-apple-turnovers",
- "name": "86 Cal Crispy Apple Turnovers",
- "paprika_uid": "BCCD6D65-AB74-4C86-9A7C-D3CA5D3D27B1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "*Added an extra 1g to the macros for the cooking spray",
-   "original": "*Added an extra 1g to the macros for the cooking spray"
-  },
-  {
-   "heading": "Ingredients (Make 8 Turnovers)"
-  },
-  {
-   "line": "1 Can No Sugar Added Apple Pie Filling (can find at pretty much any grocery store)",
-   "original": "1 Can No Sugar Added Apple Pie Filling (can find at pretty much any grocery store)"
-  },
-  {
-   "line": "Ground Cinnamon (don’t be shy)",
-   "original": "Ground Cinnamon (don’t be shy)"
-  },
-  {
-   "line": "4 Low Carb Tortillas",
-   "original": "4 Low Carb Tortillas"
-  },
-  {
-   "heading": "Protein Icing Ingredients"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Protein Powder",
-   "original": "30g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
-   "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "cool",
-   "cut",
-   "spray",
-   "mix"
+  "slug": "86-cal-crispy-apple-turnovers",
+  "name": "86 Cal Crispy Apple Turnovers",
+  "paprika_uid": "BCCD6D65-AB74-4C86-9A7C-D3CA5D3D27B1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "*Added an extra 1g to the macros for the cooking spray",
+      "original": "*Added an extra 1g to the macros for the cooking spray"
+    },
+    {
+      "heading": "Ingredients (Make 8 Turnovers)"
+    },
+    {
+      "line": "1 Can No Sugar Added Apple Pie Filling (can find at pretty much any grocery store)",
+      "original": "1 Can No Sugar Added Apple Pie Filling (can find at pretty much any grocery store)"
+    },
+    {
+      "line": "Ground Cinnamon (don’t be shy)",
+      "original": "Ground Cinnamon (don’t be shy)"
+    },
+    {
+      "line": "4 Low Carb Tortillas",
+      "original": "4 Low Carb Tortillas"
+    },
+    {
+      "heading": "Protein Icing Ingredients"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Protein Powder",
+      "original": "30g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
+      "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 86.0,
-   "fat_g": 2.0,
-   "carbs_g": 15.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "cool",
+      "cut",
+      "spray",
+      "mix"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/86-cal-crispy-apple-turnovers/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 86.0,
+      "fat_g": 2.0,
+      "carbs_g": 15.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/86-cal-crispy-apple-turnovers/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

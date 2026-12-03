@@ -1,62 +1,65 @@
 {
- "slug": "buffalo-chicken-wings",
- "name": "Buffalo Chicken Wings",
- "paprika_uid": "23374E6E-92CD-4C36-A307-C33729A4F5DA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 20,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "907 g Frozen Chicken Wings (2 lbs)",
-   "original": "2lbs Frozen Chicken Wings"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "toss",
-   "season",
-   "toss"
+  "slug": "buffalo-chicken-wings",
+  "name": "Buffalo Chicken Wings",
+  "paprika_uid": "23374E6E-92CD-4C36-A307-C33729A4F5DA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 20,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "907 g Frozen Chicken Wings (2 lbs)",
+      "original": "2lbs Frozen Chicken Wings"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    }
   ],
-  "oven_temp_f": "390",
-  "times_min": [
-   "5",
-   "15",
-   "18-20"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 87,
-   "fat_g": 6.1,
-   "carbs_g": 0.1,
-   "protein_g": 8
+  "method_outline": {
+    "steps": [
+      "season",
+      "toss",
+      "season",
+      "toss"
+    ],
+    "oven_temp_f": "390",
+    "times_min": [
+      "5",
+      "15",
+      "18-20"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 20 wings from a 2 lb bag; Paprika did not list a serving count."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-wings/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 87,
+      "fat_g": 6.1,
+      "carbs_g": 0.1,
+      "protein_g": 8
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 20 wings from a 2 lb bag; Paprika did not list a serving count."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-wings/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

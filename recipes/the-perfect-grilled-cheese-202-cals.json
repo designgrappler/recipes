@@ -1,57 +1,60 @@
 {
- "slug": "the-perfect-grilled-cheese-202-cals",
- "name": "The Perfect Grilled Cheese (202 Cals)",
- "paprika_uid": "2232BD6A-8110-4AE6-8150-B394F9799D08",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2 Grilled Cheese’s)"
-  },
-  {
-   "line": "4 Slices of Bread of your choice (I used White Butterbread)",
-   "original": "4 Slices of Bread of your choice (I used White Butterbread)"
-  },
-  {
-   "line": "4 Slices Fat Free American Cheese",
-   "original": "4 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "20g Light Shredded Mozzarella",
-   "original": "20g Light Shredded Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "bread",
-   "grill",
-   "spray",
-   "cook"
+  "slug": "the-perfect-grilled-cheese-202-cals",
+  "name": "The Perfect Grilled Cheese (202 Cals)",
+  "paprika_uid": "2232BD6A-8110-4AE6-8150-B394F9799D08",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2 Grilled Cheese’s)"
+    },
+    {
+      "line": "4 Slices of Bread of your choice (I used White Butterbread)",
+      "original": "4 Slices of Bread of your choice (I used White Butterbread)"
+    },
+    {
+      "line": "4 Slices Fat Free American Cheese",
+      "original": "4 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "20g Light Shredded Mozzarella",
+      "original": "20g Light Shredded Mozzarella"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2-3",
-   "2-3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 202.0,
-   "fat_g": 2.0,
-   "carbs_g": 32.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "bread",
+      "grill",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2-3",
+      "2-3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/the-perfect-grilled-cheese-202-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 202.0,
+      "fat_g": 2.0,
+      "carbs_g": 32.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/the-perfect-grilled-cheese-202-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,52 +1,55 @@
 {
- "slug": "5-minute-sweet-potato-bites",
- "name": "5 Minute Sweet Potato Bites",
- "paprika_uid": "82B0D26C-098B-442C-B28D-D1807EE830F9",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Medium Sweet Potatoes (about 250g each)",
-   "original": "2 Medium Sweet Potatoes (about 250g each)"
-  },
-  {
-   "line": "Non Stick Cooking Spray (I used Butter Spray)",
-   "original": "Non Stick Cooking Spray (I used Butter Spray)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "toss",
-   "air fry"
+  "slug": "5-minute-sweet-potato-bites",
+  "name": "5 Minute Sweet Potato Bites",
+  "paprika_uid": "82B0D26C-098B-442C-B28D-D1807EE830F9",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Medium Sweet Potatoes (about 250g each)",
+      "original": "2 Medium Sweet Potatoes (about 250g each)"
+    },
+    {
+      "line": "Non Stick Cooking Spray (I used Butter Spray)",
+      "original": "Non Stick Cooking Spray (I used Butter Spray)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    }
   ],
-  "oven_temp_f": "390",
-  "times_min": [
-   "15-17",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 152.0,
-   "fat_g": 1.25,
-   "carbs_g": 33.0,
-   "protein_g": 3.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "toss",
+      "air fry"
+    ],
+    "oven_temp_f": "390",
+    "times_min": [
+      "15-17",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/5-minute-sweet-potato-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 152.0,
+      "fat_g": 1.25,
+      "carbs_g": 33.0,
+      "protein_g": 3.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/5-minute-sweet-potato-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,73 +1,76 @@
 {
- "slug": "one-pot-protein-mac-cheese",
- "name": "One Pot Protein Mac & Cheese",
- "paprika_uid": "9C889172-11D9-40D0-95ED-5E3E67FB265C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Entire Pot"
-  },
-  {
-   "line": "8oz (224g) Banza Elbows",
-   "original": "8oz (224g) Banza Elbows"
-  },
-  {
-   "line": "400g (ml) Water",
-   "original": "400g (ml) Water"
-  },
-  {
-   "line": "240ml Unsweetened Almond Milk (can sub with whatever milk you like)",
-   "original": "240ml Unsweetened Almond Milk (can sub with whatever milk you like)"
-  },
-  {
-   "line": "40g All Purpose Flour",
-   "original": "40g All Purpose Flour"
-  },
-  {
-   "line": "10g Nutritional Yeast",
-   "original": "10g Nutritional Yeast"
-  },
-  {
-   "line": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)",
-   "original": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)"
-  },
-  {
-   "line": "112g 2% Sharp Cheddar Cheese",
-   "original": "112g 2% Sharp Cheddar Cheese"
-  },
-  {
-   "line": "68g Part Skim Mozzarella",
-   "original": "68g Part Skim Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "mix"
+  "slug": "one-pot-protein-mac-cheese",
+  "name": "One Pot Protein Mac & Cheese",
+  "paprika_uid": "9C889172-11D9-40D0-95ED-5E3E67FB265C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Entire Pot"
+    },
+    {
+      "line": "8oz (224g) Banza Elbows",
+      "original": "8oz (224g) Banza Elbows"
+    },
+    {
+      "line": "400g (ml) Water",
+      "original": "400g (ml) Water"
+    },
+    {
+      "line": "240ml Unsweetened Almond Milk (can sub with whatever milk you like)",
+      "original": "240ml Unsweetened Almond Milk (can sub with whatever milk you like)"
+    },
+    {
+      "line": "40g All Purpose Flour",
+      "original": "40g All Purpose Flour"
+    },
+    {
+      "line": "10g Nutritional Yeast",
+      "original": "10g Nutritional Yeast"
+    },
+    {
+      "line": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)",
+      "original": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)"
+    },
+    {
+      "line": "112g 2% Sharp Cheddar Cheese",
+      "original": "112g 2% Sharp Cheddar Cheese"
+    },
+    {
+      "line": "68g Part Skim Mozzarella",
+      "original": "68g Part Skim Mozzarella"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 377.0,
-   "fat_g": 12.25,
-   "carbs_g": 42.0,
-   "protein_g": 24.5
+  "method_outline": {
+    "steps": [
+      "heat",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/one-pot-protein-mac-cheese/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 377.0,
+      "fat_g": 12.25,
+      "carbs_g": 42.0,
+      "protein_g": 24.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/one-pot-protein-mac-cheese/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

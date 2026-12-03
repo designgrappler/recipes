@@ -1,84 +1,87 @@
 {
- "slug": "microwave-protein-chocolate-sugar-cookie-mug-cookie",
- "name": "Microwave Protein Chocolate Sugar Cookie Mug Cookie",
- "paprika_uid": "3D0D6F6D-74EA-4BAD-A169-519D86CB927E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 3 Mug Cookies"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "18g Black Cocoa Powder",
-   "original": "18g Black Cocoa Powder"
-  },
-  {
-   "line": "6g Coconut Flour",
-   "original": "6g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Soda",
-   "original": "4g Baking Soda"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "40g Plain Nonfat Greek Yogurt",
-   "original": "40g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "15g Sprinkles",
-   "original": "15g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "freeze",
-   "mix",
-   "spray",
-   "dip",
-   "cook",
-   "cover",
-   "microwave",
-   "cook"
+  "slug": "microwave-protein-chocolate-sugar-cookie-mug-cookie",
+  "name": "Microwave Protein Chocolate Sugar Cookie Mug Cookie",
+  "paprika_uid": "3D0D6F6D-74EA-4BAD-A169-519D86CB927E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 3 Mug Cookies"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "18g Black Cocoa Powder",
+      "original": "18g Black Cocoa Powder"
+    },
+    {
+      "line": "6g Coconut Flour",
+      "original": "6g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Soda",
+      "original": "4g Baking Soda"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "40g Plain Nonfat Greek Yogurt",
+      "original": "40g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "15g Sprinkles",
+      "original": "15g Sprinkles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "5-7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 117.0,
-   "fat_g": 1.0,
-   "carbs_g": 11.0,
-   "protein_g": 16.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "freeze",
+      "mix",
+      "spray",
+      "dip",
+      "cook",
+      "cover",
+      "microwave",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "5-7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/microwave-protein-chocolate-sugar-cookie-mug-cookie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 117.0,
+      "fat_g": 1.0,
+      "carbs_g": 11.0,
+      "protein_g": 16.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/microwave-protein-chocolate-sugar-cookie-mug-cookie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

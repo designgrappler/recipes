@@ -1,149 +1,152 @@
 {
- "slug": "455-cal-chicken-caesar-salad-wraps",
- "name": "455 Cal Chicken Caesar Salad Wraps",
- "paprika_uid": "C31F8A1F-E7D3-4595-B736-F49F1F5A6901",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 Wraps",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
-   "original": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
-  },
-  {
-   "line": "227g Plain Non Fat Greek yogurt",
-   "original": "227g Plain Non Fat Greek yogurt"
-  },
-  {
-   "line": "Juice from ½ Fresh Lemon",
-   "original": "Juice from ½ Fresh Lemon"
-  },
-  {
-   "line": "14g Olive Oil",
-   "original": "14g Olive Oil"
-  },
-  {
-   "line": "30g Worcestershire sauce",
-   "original": "30g Worcestershire sauce"
-  },
-  {
-   "line": "5g Dijon Mustard",
-   "original": "5g Dijon Mustard"
-  },
-  {
-   "line": "24g Grated parmesan cheese",
-   "original": "24g Grated parmesan cheese"
-  },
-  {
-   "line": "2 garlic cloves, minced",
-   "original": "2 garlic cloves, minced"
-  },
-  {
-   "line": "1/4 teaspoon Kosher salt",
-   "original": "1/4 teaspoon Kosher salt"
-  },
-  {
-   "heading": "Lemon Basil Chicken Marinade"
-  },
-  {
-   "line": "907 g Chicken Breast (weighed raw) (2 lbs)",
-   "original": "2lbs Chicken Breast (weighed raw)"
-  },
-  {
-   "line": "1 Lemon",
-   "original": "1 Lemon"
-  },
-  {
-   "line": "10g Honey",
-   "original": "10g Honey"
-  },
-  {
-   "line": "10g Yellow Mustard",
-   "original": "10g Yellow Mustard"
-  },
-  {
-   "line": "Dried Basil",
-   "original": "Dried Basil"
-  },
-  {
-   "line": "Dried Oregano",
-   "original": "Dried Oregano"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Red Pepper Flakes",
-   "original": "Red Pepper Flakes"
-  },
-  {
-   "heading": "Salad Ingredients"
-  },
-  {
-   "line": "300g Romaine",
-   "original": "300g Romaine"
-  },
-  {
-   "line": "200g Yellow Peppers",
-   "original": "200g Yellow Peppers"
-  },
-  {
-   "line": "200g Orange Peppers",
-   "original": "200g Orange Peppers"
-  },
-  {
-   "line": "200g Baby Cucumbers",
-   "original": "200g Baby Cucumbers"
-  },
-  {
-   "line": "200g Grape Tomatoes",
-   "original": "200g Grape Tomatoes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "marinate",
-   "cook",
-   "mix",
-   "toss",
-   "wrap",
-   "roll",
-   "slice"
+  "slug": "455-cal-chicken-caesar-salad-wraps",
+  "name": "455 Cal Chicken Caesar Salad Wraps",
+  "paprika_uid": "C31F8A1F-E7D3-4595-B736-F49F1F5A6901",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 Wraps",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
+      "original": "Ingredients for Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
+    },
+    {
+      "line": "227g Plain Non Fat Greek yogurt",
+      "original": "227g Plain Non Fat Greek yogurt"
+    },
+    {
+      "line": "Juice from ½ Fresh Lemon",
+      "original": "Juice from ½ Fresh Lemon"
+    },
+    {
+      "line": "14g Olive Oil",
+      "original": "14g Olive Oil"
+    },
+    {
+      "line": "30g Worcestershire sauce",
+      "original": "30g Worcestershire sauce"
+    },
+    {
+      "line": "5g Dijon Mustard",
+      "original": "5g Dijon Mustard"
+    },
+    {
+      "line": "24g Grated parmesan cheese",
+      "original": "24g Grated parmesan cheese"
+    },
+    {
+      "line": "2 garlic cloves, minced",
+      "original": "2 garlic cloves, minced"
+    },
+    {
+      "line": "1/4 teaspoon Kosher salt",
+      "original": "1/4 teaspoon Kosher salt"
+    },
+    {
+      "heading": "Lemon Basil Chicken Marinade"
+    },
+    {
+      "line": "907 g Chicken Breast (weighed raw) (2 lbs)",
+      "original": "2lbs Chicken Breast (weighed raw)"
+    },
+    {
+      "line": "1 Lemon",
+      "original": "1 Lemon"
+    },
+    {
+      "line": "10g Honey",
+      "original": "10g Honey"
+    },
+    {
+      "line": "10g Yellow Mustard",
+      "original": "10g Yellow Mustard"
+    },
+    {
+      "line": "Dried Basil",
+      "original": "Dried Basil"
+    },
+    {
+      "line": "Dried Oregano",
+      "original": "Dried Oregano"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Red Pepper Flakes",
+      "original": "Red Pepper Flakes"
+    },
+    {
+      "heading": "Salad Ingredients"
+    },
+    {
+      "line": "300g Romaine",
+      "original": "300g Romaine"
+    },
+    {
+      "line": "200g Yellow Peppers",
+      "original": "200g Yellow Peppers"
+    },
+    {
+      "line": "200g Orange Peppers",
+      "original": "200g Orange Peppers"
+    },
+    {
+      "line": "200g Baby Cucumbers",
+      "original": "200g Baby Cucumbers"
+    },
+    {
+      "line": "200g Grape Tomatoes",
+      "original": "200g Grape Tomatoes"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 455.0,
-   "fat_g": 11.0,
-   "carbs_g": 29.0,
-   "protein_g": 60.0
+  "method_outline": {
+    "steps": [
+      "marinate",
+      "cook",
+      "mix",
+      "toss",
+      "wrap",
+      "roll",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/455-cal-chicken-caesar-salad-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 455.0,
+      "fat_g": 11.0,
+      "carbs_g": 29.0,
+      "protein_g": 60.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/455-cal-chicken-caesar-salad-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

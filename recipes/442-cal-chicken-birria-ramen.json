@@ -1,119 +1,122 @@
 {
- "slug": "442-cal-chicken-birria-ramen",
- "name": "442 Cal Chicken Birria Ramen",
- "paprika_uid": "98067829-4D68-4B39-B6F1-74910CD29D1A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "907 g Chicken Breast (2 lbs)",
-   "original": "2lbs Chicken Breast"
-  },
-  {
-   "line": "1 Tbsp Paprika",
-   "original": "1 Tbsp Paprika"
-  },
-  {
-   "line": "1 Tbsp Oregano",
-   "original": "1 Tbsp Oregano"
-  },
-  {
-   "line": "1 Tsp Cinnamon",
-   "original": "1 Tsp Cinnamon"
-  },
-  {
-   "line": "1 Tsp Black Pepper",
-   "original": "1 Tsp Black Pepper"
-  },
-  {
-   "line": "1 Tsp Cumin",
-   "original": "1 Tsp Cumin"
-  },
-  {
-   "line": "150g Green & Red Peppers",
-   "original": "150g Green & Red Peppers"
-  },
-  {
-   "line": "150g Onion",
-   "original": "150g Onion"
-  },
-  {
-   "line": "20g Jalapénos",
-   "original": "20g Jalapénos"
-  },
-  {
-   "line": "2 Packets Ramen (nothing special. Just the Maruchan ones without the seasoning)",
-   "original": "2 Packets Ramen (nothing special. Just the Maruchan ones without the seasoning)"
-  },
-  {
-   "heading": "Birria Marinade"
-  },
-  {
-   "line": "2 Whole Red Onions",
-   "original": "2 Whole Red Onions"
-  },
-  {
-   "line": "6 Garlic Cloves",
-   "original": "6 Garlic Cloves"
-  },
-  {
-   "line": "1 Can Chipotle Peppers in Adobo Sauce",
-   "original": "1 Can Chipotle Peppers in Adobo Sauce"
-  },
-  {
-   "line": "450g Liquid from Rehydrated Peppers",
-   "original": "450g Liquid from Rehydrated Peppers"
-  },
-  {
-   "line": "2 Whole Pasilla Peppers",
-   "original": "2 Whole Pasilla Peppers"
-  },
-  {
-   "line": "2 Whole Guajillo Peppers",
-   "original": "2 Whole Guajillo Peppers"
-  },
-  {
-   "line": "1 Tbsp Red Wine Vinegar",
-   "original": "1 Tbsp Red Wine Vinegar"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "cook",
-   "rest",
-   "shred",
-   "rest",
-   "heat",
-   "season",
-   "mix"
+  "slug": "442-cal-chicken-birria-ramen",
+  "name": "442 Cal Chicken Birria Ramen",
+  "paprika_uid": "98067829-4D68-4B39-B6F1-74910CD29D1A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "907 g Chicken Breast (2 lbs)",
+      "original": "2lbs Chicken Breast"
+    },
+    {
+      "line": "1 Tbsp Paprika",
+      "original": "1 Tbsp Paprika"
+    },
+    {
+      "line": "1 Tbsp Oregano",
+      "original": "1 Tbsp Oregano"
+    },
+    {
+      "line": "1 Tsp Cinnamon",
+      "original": "1 Tsp Cinnamon"
+    },
+    {
+      "line": "1 Tsp Black Pepper",
+      "original": "1 Tsp Black Pepper"
+    },
+    {
+      "line": "1 Tsp Cumin",
+      "original": "1 Tsp Cumin"
+    },
+    {
+      "line": "150g Green & Red Peppers",
+      "original": "150g Green & Red Peppers"
+    },
+    {
+      "line": "150g Onion",
+      "original": "150g Onion"
+    },
+    {
+      "line": "20g Jalapénos",
+      "original": "20g Jalapénos"
+    },
+    {
+      "line": "2 Packets Ramen (nothing special. Just the Maruchan ones without the seasoning)",
+      "original": "2 Packets Ramen (nothing special. Just the Maruchan ones without the seasoning)"
+    },
+    {
+      "heading": "Birria Marinade"
+    },
+    {
+      "line": "2 Whole Red Onions",
+      "original": "2 Whole Red Onions"
+    },
+    {
+      "line": "6 Garlic Cloves",
+      "original": "6 Garlic Cloves"
+    },
+    {
+      "line": "1 Can Chipotle Peppers in Adobo Sauce",
+      "original": "1 Can Chipotle Peppers in Adobo Sauce"
+    },
+    {
+      "line": "450g Liquid from Rehydrated Peppers",
+      "original": "450g Liquid from Rehydrated Peppers"
+    },
+    {
+      "line": "2 Whole Pasilla Peppers",
+      "original": "2 Whole Pasilla Peppers"
+    },
+    {
+      "line": "2 Whole Guajillo Peppers",
+      "original": "2 Whole Guajillo Peppers"
+    },
+    {
+      "line": "1 Tbsp Red Wine Vinegar",
+      "original": "1 Tbsp Red Wine Vinegar"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10",
-   "40"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 442.0,
-   "fat_g": 10.0,
-   "carbs_g": 32.0,
-   "protein_g": 56.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "cook",
+      "rest",
+      "shred",
+      "rest",
+      "heat",
+      "season",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10",
+      "40"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/442-cal-chicken-birria-ramen/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 442.0,
+      "fat_g": 10.0,
+      "carbs_g": 32.0,
+      "protein_g": 56.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/442-cal-chicken-birria-ramen/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,69 +1,72 @@
 {
- "slug": "frosted-blueberry-bread-pop-tart",
- "name": "Frosted Blueberry Bread Pop Tart",
- "paprika_uid": "1FFA3738-4C64-4AF9-B1DF-6CAA9E232036",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "Makes 6 Pop Tarts",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 6 Bread Pop Tarts)"
-  },
-  {
-   "line": "12 Slices of Bread of your choice (I used Butterbread)",
-   "original": "12 Slices of Bread of your choice (I used Butterbread)"
-  },
-  {
-   "line": "120g No Sugar Added Blueberry Jam",
-   "original": "120g No Sugar Added Blueberry Jam"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "32g Protein Cheesecake Frosting per Pop Tart",
-   "original": "32g Protein Cheesecake Frosting per Pop Tart"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "slice",
-   "roll",
-   "slice",
-   "coat",
-   "brush",
-   "top",
-   "spray",
-   "cool",
-   "prep"
+  "slug": "frosted-blueberry-bread-pop-tart",
+  "name": "Frosted Blueberry Bread Pop Tart",
+  "paprika_uid": "1FFA3738-4C64-4AF9-B1DF-6CAA9E232036",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "Makes 6 Pop Tarts",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 6 Bread Pop Tarts)"
+    },
+    {
+      "line": "12 Slices of Bread of your choice (I used Butterbread)",
+      "original": "12 Slices of Bread of your choice (I used Butterbread)"
+    },
+    {
+      "line": "120g No Sugar Added Blueberry Jam",
+      "original": "120g No Sugar Added Blueberry Jam"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "32g Protein Cheesecake Frosting per Pop Tart",
+      "original": "32g Protein Cheesecake Frosting per Pop Tart"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "4-5",
-   "2-3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 174.0,
-   "fat_g": 2.0,
-   "carbs_g": 33.0,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "slice",
+      "roll",
+      "slice",
+      "coat",
+      "brush",
+      "top",
+      "spray",
+      "cool",
+      "prep"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "4-5",
+      "2-3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-blueberry-bread-pop-tart/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 174.0,
+      "fat_g": 2.0,
+      "carbs_g": 33.0,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-blueberry-bread-pop-tart/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,99 +1,105 @@
 {
- "slug": "high-protein-garlic-cilantro-chili-meatballs",
- "name": "High-Protein Garlic, Cilantro & Chili Meatballs",
- "paprika_uid": "01A1BDE4-2A0E-7000-8B9F-DE81F0BB1D65",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1219 g Kirkland 85/15 organic ground beef (43 oz)",
-   "original": "43 oz Kirkland 85/15 organic ground beef"
-  },
-  {
-   "line": "454 g 365 Organic Cottage Cheese (4% milkfat), excess whey drained (16 oz)",
-   "original": "16 oz 365 Organic Cottage Cheese (4% milkfat), excess whey drained"
-  },
-  {
-   "line": "1 cup liquid egg whites",
-   "original": "1 cup liquid egg whites"
-  },
-  {
-   "line": "1 1/2 cups panko breadcrumbs (plus 2-3 tbsp extra if needed)",
-   "original": "1 1/2 cups panko breadcrumbs (plus 2-3 tbsp extra if needed)"
-  },
-  {
-   "line": "1/3 cup grated Parmesan cheese",
-   "original": "1/3 cup grated Parmesan cheese"
-  },
-  {
-   "line": "1/2 cup fresh cilantro, finely chopped",
-   "original": "1/2 cup fresh cilantro, finely chopped"
-  },
-  {
-   "line": "6 cloves garlic, minced",
-   "original": "6 cloves garlic, minced"
-  },
-  {
-   "line": "2 tsp onion powder",
-   "original": "2 tsp onion powder"
-  },
-  {
-   "line": "1 1/2 tsp ground cumin",
-   "original": "1 1/2 tsp ground cumin"
-  },
-  {
-   "line": "1 tsp smoked paprika",
-   "original": "1 tsp smoked paprika"
-  },
-  {
-   "line": "1 tsp crushed red chili flakes",
-   "original": "1 tsp crushed red chili flakes"
-  },
-  {
-   "line": "1 1/2 tsp kosher salt",
-   "original": "1 1/2 tsp kosher salt"
-  },
-  {
-   "line": "3/4 tsp black pepper",
-   "original": "3/4 tsp black pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pour",
-   "blend",
-   "whisk",
-   "cover",
-   "roll",
-   "line",
-   "roll",
-   "bake",
-   "line"
+  "slug": "high-protein-garlic-cilantro-chili-meatballs",
+  "name": "High-Protein Garlic, Cilantro & Chili Meatballs",
+  "paprika_uid": "01A1BDE4-2A0E-7000-8B9F-DE81F0BB1D65",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1219 g Kirkland 85/15 organic ground beef (43 oz)",
+      "original": "43 oz Kirkland 85/15 organic ground beef"
+    },
+    {
+      "line": "454 g 365 Organic Cottage Cheese (4% milkfat), excess whey drained (16 oz)",
+      "original": "16 oz 365 Organic Cottage Cheese (4% milkfat), excess whey drained"
+    },
+    {
+      "line": "1 cup liquid egg whites",
+      "original": "1 cup liquid egg whites"
+    },
+    {
+      "line": "1 1/2 cups panko breadcrumbs (plus 2-3 tbsp extra if needed)",
+      "original": "1 1/2 cups panko breadcrumbs (plus 2-3 tbsp extra if needed)"
+    },
+    {
+      "line": "1/3 cup grated Parmesan cheese",
+      "original": "1/3 cup grated Parmesan cheese"
+    },
+    {
+      "line": "1/2 cup fresh cilantro, finely chopped",
+      "original": "1/2 cup fresh cilantro, finely chopped"
+    },
+    {
+      "line": "6 cloves garlic, minced",
+      "original": "6 cloves garlic, minced"
+    },
+    {
+      "line": "2 tsp onion powder",
+      "original": "2 tsp onion powder"
+    },
+    {
+      "line": "1 1/2 tsp ground cumin",
+      "original": "1 1/2 tsp ground cumin"
+    },
+    {
+      "line": "1 tsp smoked paprika",
+      "original": "1 tsp smoked paprika"
+    },
+    {
+      "line": "1 tsp crushed red chili flakes",
+      "original": "1 tsp crushed red chili flakes"
+    },
+    {
+      "line": "1 1/2 tsp kosher salt",
+      "original": "1 1/2 tsp kosher salt"
+    },
+    {
+      "line": "3/4 tsp black pepper",
+      "original": "3/4 tsp black pepper"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3",
-   "30",
-   "16-18"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 400.0,
-   "fat_g": 24.0,
-   "carbs_g": 9.0,
-   "protein_g": 36.5
+  "method_outline": {
+    "steps": [
+      "pour",
+      "blend",
+      "whisk",
+      "cover",
+      "roll",
+      "line",
+      "roll",
+      "bake",
+      "line"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3",
+      "30",
+      "16-18"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=High-Protein%20Garlic%2C%20Cilantro%20%26%20Chili%20Meatballs",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 400.0,
+      "fat_g": 24.0,
+      "carbs_g": 9.0,
+      "protein_g": 36.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=High-Protein%20Garlic%2C%20Cilantro%20%26%20Chili%20Meatballs",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [
+    "Beef",
+    "Italian"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

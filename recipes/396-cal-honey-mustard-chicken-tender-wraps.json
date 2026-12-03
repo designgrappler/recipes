@@ -1,124 +1,127 @@
 {
- "slug": "396-cal-honey-mustard-chicken-tender-wraps",
- "name": "396 Cal Honey Mustard Chicken Tender Wraps",
- "paprika_uid": "06007E43-2DAC-4A15-B6BF-99F27B7CF38F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "Whole Wrap (2 halves)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients for Spicy Honey Mustard Sauce"
-  },
-  {
-   "line": "113g Plain Non Fat Greek Yogurt",
-   "original": "113g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "28g Honey Mustard",
-   "original": "28g Honey Mustard"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  },
-  {
-   "line": "Water to consistency",
-   "original": "Water to consistency"
-  },
-  {
-   "heading": "✳️ Honey Mustard Slaw Ingredients"
-  },
-  {
-   "line": "250g Green Cabbage",
-   "original": "250g Green Cabbage"
-  },
-  {
-   "line": "75g Shredded Carrots",
-   "original": "75g Shredded Carrots"
-  },
-  {
-   "line": "Batch of Spicy Honey Mustard",
-   "original": "Batch of Spicy Honey Mustard"
-  },
-  {
-   "heading": "✳️ Honey Mustard Chicken Tender Recipe"
-  },
-  {
-   "line": "567 g Chicken Breast cut into 2oz Tenders (20 oz)",
-   "original": "20oz Chicken Breast cut into 2oz Tenders"
-  },
-  {
-   "line": "60g Panko",
-   "original": "60g Panko"
-  },
-  {
-   "line": "Sea Salt/Black Pepper/Garlic Powder/Paprika",
-   "original": "Sea Salt/Black Pepper/Garlic Powder/Paprika"
-  },
-  {
-   "line": "Batch of the Spicy Honey Mustard Sauce",
-   "original": "Batch of the Spicy Honey Mustard Sauce"
-  },
-  {
-   "heading": "✳️ Rest of Wrap Ingredients"
-  },
-  {
-   "line": "1 Josephs Lavash",
-   "original": "1 Josephs Lavash"
-  },
-  {
-   "line": "14g 2% Colby Jack Cheese",
-   "original": "14g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Roma Tomato",
-   "original": "Roma Tomato"
-  },
-  {
-   "line": "Dill Pickles",
-   "original": "Dill Pickles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "coat",
-   "air fry",
-   "wrap"
+  "slug": "396-cal-honey-mustard-chicken-tender-wraps",
+  "name": "396 Cal Honey Mustard Chicken Tender Wraps",
+  "paprika_uid": "06007E43-2DAC-4A15-B6BF-99F27B7CF38F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "Whole Wrap (2 halves)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients for Spicy Honey Mustard Sauce"
+    },
+    {
+      "line": "113g Plain Non Fat Greek Yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "28g Honey Mustard",
+      "original": "28g Honey Mustard"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    },
+    {
+      "line": "Water to consistency",
+      "original": "Water to consistency"
+    },
+    {
+      "heading": "✳️ Honey Mustard Slaw Ingredients"
+    },
+    {
+      "line": "250g Green Cabbage",
+      "original": "250g Green Cabbage"
+    },
+    {
+      "line": "75g Shredded Carrots",
+      "original": "75g Shredded Carrots"
+    },
+    {
+      "line": "Batch of Spicy Honey Mustard",
+      "original": "Batch of Spicy Honey Mustard"
+    },
+    {
+      "heading": "✳️ Honey Mustard Chicken Tender Recipe"
+    },
+    {
+      "line": "567 g Chicken Breast cut into 2oz Tenders (20 oz)",
+      "original": "20oz Chicken Breast cut into 2oz Tenders"
+    },
+    {
+      "line": "60g Panko",
+      "original": "60g Panko"
+    },
+    {
+      "line": "Sea Salt/Black Pepper/Garlic Powder/Paprika",
+      "original": "Sea Salt/Black Pepper/Garlic Powder/Paprika"
+    },
+    {
+      "line": "Batch of the Spicy Honey Mustard Sauce",
+      "original": "Batch of the Spicy Honey Mustard Sauce"
+    },
+    {
+      "heading": "✳️ Rest of Wrap Ingredients"
+    },
+    {
+      "line": "1 Josephs Lavash",
+      "original": "1 Josephs Lavash"
+    },
+    {
+      "line": "14g 2% Colby Jack Cheese",
+      "original": "14g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Roma Tomato",
+      "original": "Roma Tomato"
+    },
+    {
+      "line": "Dill Pickles",
+      "original": "Dill Pickles"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "10-11"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 396.0,
-   "fat_g": 8.0,
-   "carbs_g": 31.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "season",
+      "coat",
+      "air fry",
+      "wrap"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "10-11"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/396-cal-honey-mustard-chicken-tender-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 396.0,
+      "fat_g": 8.0,
+      "carbs_g": 31.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/396-cal-honey-mustard-chicken-tender-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

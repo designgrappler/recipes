@@ -1,65 +1,68 @@
 {
- "slug": "salmon-fish-sticks",
- "name": "Salmon Fish Sticks",
- "paprika_uid": "71129D14-B56E-449A-9A9E-BA989A6DDE2F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "737 g Fresh Atlantic Salmon (26 oz)",
-   "original": "26oz Fresh Atlantic Salmon"
-  },
-  {
-   "line": "50g All-Purpose Flour",
-   "original": "50g All-Purpose Flour"
-  },
-  {
-   "line": "60g Panko Bread Crumbs",
-   "original": "60g Panko Bread Crumbs"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "21 Seasoning Salute Seasoning",
-   "original": "21 Seasoning Salute Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "cut",
-   "dredge",
-   "line",
-   "dip",
-   "air fry",
-   "spray",
-   "cook"
+  "slug": "salmon-fish-sticks",
+  "name": "Salmon Fish Sticks",
+  "paprika_uid": "71129D14-B56E-449A-9A9E-BA989A6DDE2F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "737 g Fresh Atlantic Salmon (26 oz)",
+      "original": "26oz Fresh Atlantic Salmon"
+    },
+    {
+      "line": "50g All-Purpose Flour",
+      "original": "50g All-Purpose Flour"
+    },
+    {
+      "line": "60g Panko Bread Crumbs",
+      "original": "60g Panko Bread Crumbs"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "21 Seasoning Salute Seasoning",
+      "original": "21 Seasoning Salute Seasoning"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "9",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 110.0,
-   "fat_g": 6.0,
-   "carbs_g": 3.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "cut",
+      "dredge",
+      "line",
+      "dip",
+      "air fry",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "9",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/salmon-fish-sticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 110.0,
+      "fat_g": 6.0,
+      "carbs_g": 3.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/salmon-fish-sticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

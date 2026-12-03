@@ -1,67 +1,70 @@
 {
- "slug": "pita-pizza",
- "name": "Pita Pizza",
- "paprika_uid": "6D547CC9-4A91-416F-B26C-622037AAB615",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Pita of your choice (mine had 36g Carbs)",
-   "original": "1 Pita of your choice (mine had 36g Carbs)"
-  },
-  {
-   "line": "60g Marinara",
-   "original": "60g Marinara"
-  },
-  {
-   "line": "28g Part Skim Mozzarella",
-   "original": "28g Part Skim Mozzarella"
-  },
-  {
-   "line": "Fresh Chopped Cilantro & Basil",
-   "original": "Fresh Chopped Cilantro & Basil"
-  },
-  {
-   "line": "7 Turkey Pepperonis",
-   "original": "7 Turkey Pepperonis"
-  },
-  {
-   "line": "10g Egg Whites for Egg White Wash",
-   "original": "10g Egg Whites for Egg White Wash"
-  },
-  {
-   "line": "Garlic Powder to Season Pita",
-   "original": "Garlic Powder to Season Pita"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "brush",
-   "slice"
+  "slug": "pita-pizza",
+  "name": "Pita Pizza",
+  "paprika_uid": "6D547CC9-4A91-416F-B26C-622037AAB615",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Pita of your choice (mine had 36g Carbs)",
+      "original": "1 Pita of your choice (mine had 36g Carbs)"
+    },
+    {
+      "line": "60g Marinara",
+      "original": "60g Marinara"
+    },
+    {
+      "line": "28g Part Skim Mozzarella",
+      "original": "28g Part Skim Mozzarella"
+    },
+    {
+      "line": "Fresh Chopped Cilantro & Basil",
+      "original": "Fresh Chopped Cilantro & Basil"
+    },
+    {
+      "line": "7 Turkey Pepperonis",
+      "original": "7 Turkey Pepperonis"
+    },
+    {
+      "line": "10g Egg Whites for Egg White Wash",
+      "original": "10g Egg Whites for Egg White Wash"
+    },
+    {
+      "line": "Garlic Powder to Season Pita",
+      "original": "Garlic Powder to Season Pita"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 352.0,
-   "fat_g": 9.0,
-   "carbs_g": 38.0,
-   "protein_g": 25.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "brush",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pita-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 352.0,
+      "fat_g": 9.0,
+      "carbs_g": 38.0,
+      "protein_g": 25.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pita-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

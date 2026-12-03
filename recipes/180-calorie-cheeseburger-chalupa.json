@@ -1,69 +1,72 @@
 {
- "slug": "180-calorie-cheeseburger-chalupa",
- "name": "180 Calorie Cheeseburger Chalupa",
- "paprika_uid": "BA7DF421-F644-44E0-A33D-11C663431B01",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "4 Pitas (I use Josephs Brand which have 9g carbs per pita)",
-   "original": "4 Pitas (I use Josephs Brand which have 9g carbs per pita)"
-  },
-  {
-   "line": "284 g 96/4 Lean Ground Beef (10 oz)",
-   "original": "10oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "4 Slices Fat Free American Cheese",
-   "original": "4 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "50g Shredded Lettuce",
-   "original": "50g Shredded Lettuce"
-  },
-  {
-   "line": "24 Pickle Slices",
-   "original": "24 Pickle Slices"
-  },
-  {
-   "line": "Sea Salt/Garlic Powder to season Ground Beef",
-   "original": "Sea Salt/Garlic Powder to season Ground Beef"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "season",
-   "cook",
-   "line",
-   "spray",
-   "cut",
-   "top",
-   "fold",
-   "brush"
+  "slug": "180-calorie-cheeseburger-chalupa",
+  "name": "180 Calorie Cheeseburger Chalupa",
+  "paprika_uid": "BA7DF421-F644-44E0-A33D-11C663431B01",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "4 Pitas (I use Josephs Brand which have 9g carbs per pita)",
+      "original": "4 Pitas (I use Josephs Brand which have 9g carbs per pita)"
+    },
+    {
+      "line": "284 g 96/4 Lean Ground Beef (10 oz)",
+      "original": "10oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "4 Slices Fat Free American Cheese",
+      "original": "4 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "50g Shredded Lettuce",
+      "original": "50g Shredded Lettuce"
+    },
+    {
+      "line": "24 Pickle Slices",
+      "original": "24 Pickle Slices"
+    },
+    {
+      "line": "Sea Salt/Garlic Powder to season Ground Beef",
+      "original": "Sea Salt/Garlic Powder to season Ground Beef"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 180.0,
-   "fat_g": 4.0,
-   "carbs_g": 13.0,
-   "protein_g": 23.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "season",
+      "cook",
+      "line",
+      "spray",
+      "cut",
+      "top",
+      "fold",
+      "brush"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/180-calorie-cheeseburger-chalupa/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 180.0,
+      "fat_g": 4.0,
+      "carbs_g": 13.0,
+      "protein_g": 23.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/180-calorie-cheeseburger-chalupa/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

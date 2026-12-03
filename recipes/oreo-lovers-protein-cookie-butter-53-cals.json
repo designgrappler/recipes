@@ -1,63 +1,66 @@
 {
- "slug": "oreo-lovers-protein-cookie-butter-53-cals",
- "name": "Oreo Lovers Protein Cookie Butter (53 cals)",
- "paprika_uid": "A4AA2F84-4CCF-41FB-8D4F-2FA7351E724C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.5,
- "servings_label": "10.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "24g Black Cocoa Powder",
-   "original": "24g Black Cocoa Powder"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "150ml Cold Water",
-   "original": "150ml Cold Water"
-  },
-  {
-   "line": "2 Reduced Fat Oreos",
-   "original": "2 Reduced Fat Oreos"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cook"
+  "slug": "oreo-lovers-protein-cookie-butter-53-cals",
+  "name": "Oreo Lovers Protein Cookie Butter (53 cals)",
+  "paprika_uid": "A4AA2F84-4CCF-41FB-8D4F-2FA7351E724C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.5,
+  "servings_label": "10.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "24g Black Cocoa Powder",
+      "original": "24g Black Cocoa Powder"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "150ml Cold Water",
+      "original": "150ml Cold Water"
+    },
+    {
+      "line": "2 Reduced Fat Oreos",
+      "original": "2 Reduced Fat Oreos"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 53.0,
-   "fat_g": 1.0,
-   "carbs_g": 4.8,
-   "protein_g": 6.2
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-cookie-butter-53-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 53.0,
+      "fat_g": 1.0,
+      "carbs_g": 4.8,
+      "protein_g": 6.2
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-cookie-butter-53-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

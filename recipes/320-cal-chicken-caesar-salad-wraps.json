@@ -1,130 +1,133 @@
 {
- "slug": "320-cal-chicken-caesar-salad-wraps",
- "name": "320 Cal Chicken Caesar Salad Wraps",
- "paprika_uid": "BAE3258C-613A-4401-89BF-893242054B32",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for High Protein Wrap"
-  },
-  {
-   "line": "12g All Purpose Flour",
-   "original": "12g All Purpose Flour"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "5g Nutritional Yeast",
-   "original": "5g Nutritional Yeast"
-  },
-  {
-   "line": "2g Italian Seasoning",
-   "original": "2g Italian Seasoning"
-  },
-  {
-   "line": "150g 2% Cottage Cheese",
-   "original": "150g 2% Cottage Cheese"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "454 g Chicken Breast (1 lb)",
-   "original": "1lb Chicken Breast"
-  },
-  {
-   "line": "All Purpose Seasoning",
-   "original": "All Purpose Seasoning"
-  },
-  {
-   "line": "250g Romaine",
-   "original": "250g Romaine"
-  },
-  {
-   "line": "100g Grape Tomatoes",
-   "original": "100g Grape Tomatoes"
-  },
-  {
-   "line": "6 Tbsp (96g) Low Cal Caesar Dressing",
-   "original": "6 Tbsp (96g) Low Cal Caesar Dressing"
-  },
-  {
-   "line": "Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
-   "original": "Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
-  },
-  {
-   "line": "227g Plain Non Fat Greek yogurt",
-   "original": "227g Plain Non Fat Greek yogurt"
-  },
-  {
-   "line": "Juice from ½ Fresh Lemon",
-   "original": "Juice from ½ Fresh Lemon"
-  },
-  {
-   "line": "14g Olive Oil",
-   "original": "14g Olive Oil"
-  },
-  {
-   "line": "30g Worcestershire sauce",
-   "original": "30g Worcestershire sauce"
-  },
-  {
-   "line": "10g Dijon Mustard",
-   "original": "10g Dijon Mustard"
-  },
-  {
-   "line": "24g Grated parmesan cheese",
-   "original": "24g Grated parmesan cheese"
-  },
-  {
-   "line": "3 garlic cloves, minced",
-   "original": "3 garlic cloves, minced"
-  },
-  {
-   "line": "1/4 teaspoon Kosher salt",
-   "original": "1/4 teaspoon Kosher salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "combine",
-   "season",
-   "air fry",
-   "toss",
-   "wrap",
-   "slice"
+  "slug": "320-cal-chicken-caesar-salad-wraps",
+  "name": "320 Cal Chicken Caesar Salad Wraps",
+  "paprika_uid": "BAE3258C-613A-4401-89BF-893242054B32",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for High Protein Wrap"
+    },
+    {
+      "line": "12g All Purpose Flour",
+      "original": "12g All Purpose Flour"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "5g Nutritional Yeast",
+      "original": "5g Nutritional Yeast"
+    },
+    {
+      "line": "2g Italian Seasoning",
+      "original": "2g Italian Seasoning"
+    },
+    {
+      "line": "150g 2% Cottage Cheese",
+      "original": "150g 2% Cottage Cheese"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "454 g Chicken Breast (1 lb)",
+      "original": "1lb Chicken Breast"
+    },
+    {
+      "line": "All Purpose Seasoning",
+      "original": "All Purpose Seasoning"
+    },
+    {
+      "line": "250g Romaine",
+      "original": "250g Romaine"
+    },
+    {
+      "line": "100g Grape Tomatoes",
+      "original": "100g Grape Tomatoes"
+    },
+    {
+      "line": "6 Tbsp (96g) Low Cal Caesar Dressing",
+      "original": "6 Tbsp (96g) Low Cal Caesar Dressing"
+    },
+    {
+      "line": "Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)",
+      "original": "Low Cal Caesar Dressing (total weight 400g aka 12.5 32g Servings)"
+    },
+    {
+      "line": "227g Plain Non Fat Greek yogurt",
+      "original": "227g Plain Non Fat Greek yogurt"
+    },
+    {
+      "line": "Juice from ½ Fresh Lemon",
+      "original": "Juice from ½ Fresh Lemon"
+    },
+    {
+      "line": "14g Olive Oil",
+      "original": "14g Olive Oil"
+    },
+    {
+      "line": "30g Worcestershire sauce",
+      "original": "30g Worcestershire sauce"
+    },
+    {
+      "line": "10g Dijon Mustard",
+      "original": "10g Dijon Mustard"
+    },
+    {
+      "line": "24g Grated parmesan cheese",
+      "original": "24g Grated parmesan cheese"
+    },
+    {
+      "line": "3 garlic cloves, minced",
+      "original": "3 garlic cloves, minced"
+    },
+    {
+      "line": "1/4 teaspoon Kosher salt",
+      "original": "1/4 teaspoon Kosher salt"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "7-8",
-   "9"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 320.0,
-   "fat_g": 7.0,
-   "carbs_g": 17.0,
-   "protein_g": 46.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "combine",
+      "season",
+      "air fry",
+      "toss",
+      "wrap",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "7-8",
+      "9"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/320-cal-chicken-caesar-salad-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 320.0,
+      "fat_g": 7.0,
+      "carbs_g": 17.0,
+      "protein_g": 46.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/320-cal-chicken-caesar-salad-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

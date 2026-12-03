@@ -1,69 +1,72 @@
 {
- "slug": "chocolate-chip-cookie-butter-strawberry-jelly-sandwich-200-cals",
- "name": "Chocolate Chip Cookie Butter & Strawberry Jelly Sandwich (200 Cals)",
- "paprika_uid": "5E90819D-CF32-4FBA-B4F7-3D80E49B17ED",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)",
-   "original": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Mini Chocolate Chips",
-   "original": "5g Mini Chocolate Chips"
-  },
-  {
-   "line": "32g No Sugar Added Blueberry Jelly Recipe",
-   "original": "32g No Sugar Added Blueberry Jelly Recipe"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "spread"
+  "slug": "chocolate-chip-cookie-butter-strawberry-jelly-sandwich-200-cals",
+  "name": "Chocolate Chip Cookie Butter & Strawberry Jelly Sandwich (200 Cals)",
+  "paprika_uid": "5E90819D-CF32-4FBA-B4F7-3D80E49B17ED",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)",
+      "original": "2 Slices of Bread of your choice (I used Sara Lee 45 Cal Bread)"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Mini Chocolate Chips",
+      "original": "5g Mini Chocolate Chips"
+    },
+    {
+      "line": "32g No Sugar Added Blueberry Jelly Recipe",
+      "original": "32g No Sugar Added Blueberry Jelly Recipe"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "5-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 200.0,
-   "fat_g": 4.0,
-   "carbs_g": 25.0,
-   "protein_g": 16.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "spread"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "5-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-strawberry-jelly-sandwich-200-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 200.0,
+      "fat_g": 4.0,
+      "carbs_g": 25.0,
+      "protein_g": 16.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-strawberry-jelly-sandwich-200-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

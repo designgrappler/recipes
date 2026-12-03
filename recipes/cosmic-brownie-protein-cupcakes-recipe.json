@@ -1,110 +1,113 @@
 {
- "slug": "cosmic-brownie-protein-cupcakes-recipe",
- "name": "Cosmic Brownie Protein Cupcakes Recipe",
- "paprika_uid": "ED9D464D-6133-40ED-9B3A-0554587F1971",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cupcakes (makes 16)"
-  },
-  {
-   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "36g Black Cocoa Powder",
-   "original": "36g Black Cocoa Powder"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "2 Cups @lightandfit Vanilla Greek yogurt",
-   "original": "2 Cups @lightandfit Vanilla Greek yogurt"
-  },
-  {
-   "line": "275g Egg Whites",
-   "original": "275g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Apple Sauce",
-   "original": "100g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "–",
-   "original": "–"
-  },
-  {
-   "line": "Protein Frosting",
-   "original": "Protein Frosting"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "22g Black Cocoa Powder",
-   "original": "22g Black Cocoa Powder"
-  },
-  {
-   "line": "12g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "12g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "1-2g Zero Cal Sweetener of your choice (optional)",
-   "original": "1-2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "line": "–",
-   "original": "–"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "40g Rainbow Chips",
-   "original": "40g Rainbow Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray",
-   "cook",
-   "cool"
+  "slug": "cosmic-brownie-protein-cupcakes-recipe",
+  "name": "Cosmic Brownie Protein Cupcakes Recipe",
+  "paprika_uid": "ED9D464D-6133-40ED-9B3A-0554587F1971",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cupcakes (makes 16)"
+    },
+    {
+      "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "36g Black Cocoa Powder",
+      "original": "36g Black Cocoa Powder"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "2 Cups @lightandfit Vanilla Greek yogurt",
+      "original": "2 Cups @lightandfit Vanilla Greek yogurt"
+    },
+    {
+      "line": "275g Egg Whites",
+      "original": "275g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Apple Sauce",
+      "original": "100g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "–",
+      "original": "–"
+    },
+    {
+      "line": "Protein Frosting",
+      "original": "Protein Frosting"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "22g Black Cocoa Powder",
+      "original": "22g Black Cocoa Powder"
+    },
+    {
+      "line": "12g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "12g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "1-2g Zero Cal Sweetener of your choice (optional)",
+      "original": "1-2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "line": "–",
+      "original": "–"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "40g Rainbow Chips",
+      "original": "40g Rainbow Chips"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "20-25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 90.0,
-   "fat_g": 2.0,
-   "carbs_g": 8.0,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "20-25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cosmic-brownie-protein-cupcakes-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 90.0,
+      "fat_g": 2.0,
+      "carbs_g": 8.0,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cosmic-brownie-protein-cupcakes-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,87 +1,90 @@
 {
- "slug": "protein-crepes",
- "name": "Protein Crepes",
- "paprika_uid": "08DD4896-FD10-4B69-B492-16154EF21BE5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 Crepes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Crepes"
-  },
-  {
-   "line": "30g AP Flour",
-   "original": "30g AP Flour"
-  },
-  {
-   "line": "30g Whey/Casein Vanilla Protein Powder",
-   "original": "30g Whey/Casein Vanilla Protein Powder"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "160ml Unsweetened Vanilla Almond Milk",
-   "original": "160ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "heading": "Ingredients for Protein PB Filling"
-  },
-  {
-   "line": "15g Vegan Vanilla Protein Powder",
-   "original": "15g Vegan Vanilla Protein Powder"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "1g Zero Cal Sweetener",
-   "original": "1g Zero Cal Sweetener"
-  },
-  {
-   "line": "Dash of Cinnamon & Nutmeg",
-   "original": "Dash of Cinnamon & Nutmeg"
-  },
-  {
-   "line": "Unsweetened Vanilla Almond Milk to consistency",
-   "original": "Unsweetened Vanilla Almond Milk to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "spread"
+  "slug": "protein-crepes",
+  "name": "Protein Crepes",
+  "paprika_uid": "08DD4896-FD10-4B69-B492-16154EF21BE5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 Crepes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Crepes"
+    },
+    {
+      "line": "30g AP Flour",
+      "original": "30g AP Flour"
+    },
+    {
+      "line": "30g Whey/Casein Vanilla Protein Powder",
+      "original": "30g Whey/Casein Vanilla Protein Powder"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "160ml Unsweetened Vanilla Almond Milk",
+      "original": "160ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "heading": "Ingredients for Protein PB Filling"
+    },
+    {
+      "line": "15g Vegan Vanilla Protein Powder",
+      "original": "15g Vegan Vanilla Protein Powder"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "1g Zero Cal Sweetener",
+      "original": "1g Zero Cal Sweetener"
+    },
+    {
+      "line": "Dash of Cinnamon & Nutmeg",
+      "original": "Dash of Cinnamon & Nutmeg"
+    },
+    {
+      "line": "Unsweetened Vanilla Almond Milk to consistency",
+      "original": "Unsweetened Vanilla Almond Milk to consistency"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 276.0,
-   "fat_g": 4.0,
-   "carbs_g": 28.0,
-   "protein_g": 32.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "spread"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-crepes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 276.0,
+      "fat_g": 4.0,
+      "carbs_g": 28.0,
+      "protein_g": 32.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-crepes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,75 +1,78 @@
 {
- "slug": "oreo-protein-pop-tart-dough-162-5-cals",
- "name": "Oreo Protein Pop Tart Dough (162.5 Cals)",
- "paprika_uid": "3EDDBFF5-F66D-4B8D-8974-D357D36DB6F3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (Enough for 4 Protein Pop Tarts)"
-  },
-  {
-   "line": "70g All Purpose Flour",
-   "original": "70g All Purpose Flour"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "24g Black Cocoa Powder",
-   "original": "24g Black Cocoa Powder"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "140 Plain Non Fat Greek Yogurt",
-   "original": "140 Plain Non Fat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "top",
-   "roll",
-   "pat",
-   "roll",
-   "brush",
-   "cut",
-   "top",
-   "cool",
-   "bake",
-   "cook"
+  "slug": "oreo-protein-pop-tart-dough-162-5-cals",
+  "name": "Oreo Protein Pop Tart Dough (162.5 Cals)",
+  "paprika_uid": "3EDDBFF5-F66D-4B8D-8974-D357D36DB6F3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Enough for 4 Protein Pop Tarts)"
+    },
+    {
+      "line": "70g All Purpose Flour",
+      "original": "70g All Purpose Flour"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "24g Black Cocoa Powder",
+      "original": "24g Black Cocoa Powder"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "140 Plain Non Fat Greek Yogurt",
+      "original": "140 Plain Non Fat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15-20",
-   "7",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 162.5,
-   "fat_g": 2.75,
-   "carbs_g": 19.0,
-   "protein_g": 15.5
+  "method_outline": {
+    "steps": [
+      "top",
+      "roll",
+      "pat",
+      "roll",
+      "brush",
+      "cut",
+      "top",
+      "cool",
+      "bake",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15-20",
+      "7",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-protein-pop-tart-dough-162-5-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 162.5,
+      "fat_g": 2.75,
+      "carbs_g": 19.0,
+      "protein_g": 15.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-protein-pop-tart-dough-162-5-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

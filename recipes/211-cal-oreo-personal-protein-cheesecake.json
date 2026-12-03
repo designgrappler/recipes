@@ -1,83 +1,86 @@
 {
- "slug": "211-cal-oreo-personal-protein-cheesecake",
- "name": "211 Cal OREO Personal Protein Cheesecake",
- "paprika_uid": "1DF02DA1-F69A-4D7B-8D7C-17B53DE2E3FE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2 Cheesecakes)"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "150g Fat Free Cottage Cheese",
-   "original": "150g Fat Free Cottage Cheese"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "15g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "*If you don’t have cookie butter powder, just sub more an equal amount of protein powder and black cocoa powder to make up the difference! So 7-8g of each.",
-   "original": "*If you don’t have cookie butter powder, just sub more an equal amount of protein powder and black cocoa powder to make up the difference! So 7-8g of each."
-  },
-  {
-   "line": "*And if you don’t have black cocoa powder, then you can use regular unsweetened baking cocoa but expect more of a brownie instead of an oreo.",
-   "original": "*And if you don’t have black cocoa powder, then you can use regular unsweetened baking cocoa but expect more of a brownie instead of an oreo."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "211-cal-oreo-personal-protein-cheesecake",
+  "name": "211 Cal OREO Personal Protein Cheesecake",
+  "paprika_uid": "1DF02DA1-F69A-4D7B-8D7C-17B53DE2E3FE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2 Cheesecakes)"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "150g Fat Free Cottage Cheese",
+      "original": "150g Fat Free Cottage Cheese"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "15g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "*If you don’t have cookie butter powder, just sub more an equal amount of protein powder and black cocoa powder to make up the difference! So 7-8g of each.",
+      "original": "*If you don’t have cookie butter powder, just sub more an equal amount of protein powder and black cocoa powder to make up the difference! So 7-8g of each."
+    },
+    {
+      "line": "*And if you don’t have black cocoa powder, then you can use regular unsweetened baking cocoa but expect more of a brownie instead of an oreo.",
+      "original": "*And if you don’t have black cocoa powder, then you can use regular unsweetened baking cocoa but expect more of a brownie instead of an oreo."
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "20",
-   "20-30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 211.0,
-   "fat_g": 3.5,
-   "carbs_g": 15.0,
-   "protein_g": 30.0
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "20",
+      "20-30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/11-cal-oreo-personal-protein-cheesecake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 211.0,
+      "fat_g": 3.5,
+      "carbs_g": 15.0,
+      "protein_g": 30.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/11-cal-oreo-personal-protein-cheesecake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

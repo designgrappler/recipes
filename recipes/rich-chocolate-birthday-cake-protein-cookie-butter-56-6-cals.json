@@ -1,67 +1,70 @@
 {
- "slug": "rich-chocolate-birthday-cake-protein-cookie-butter-56-6-cals",
- "name": "Rich Chocolate Birthday Cake Protein Cookie Butter (56.6 cals)",
- "paprika_uid": "69E5CFFA-7B89-44B7-9D0A-6A1FC0F663D1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.5,
- "servings_label": "8.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "15g Unsweetened Baking Cocoa",
-   "original": "15g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "6g Black Cocoa Powder",
-   "original": "6g Black Cocoa Powder"
-  },
-  {
-   "line": "14g Coconut Flour",
-   "original": "14g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "150ml Cold Water",
-   "original": "150ml Cold Water"
-  },
-  {
-   "line": "24g Sprinkles",
-   "original": "24g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cook"
+  "slug": "rich-chocolate-birthday-cake-protein-cookie-butter-56-6-cals",
+  "name": "Rich Chocolate Birthday Cake Protein Cookie Butter (56.6 cals)",
+  "paprika_uid": "69E5CFFA-7B89-44B7-9D0A-6A1FC0F663D1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.5,
+  "servings_label": "8.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "60g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "15g Unsweetened Baking Cocoa",
+      "original": "15g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "6g Black Cocoa Powder",
+      "original": "6g Black Cocoa Powder"
+    },
+    {
+      "line": "14g Coconut Flour",
+      "original": "14g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "150ml Cold Water",
+      "original": "150ml Cold Water"
+    },
+    {
+      "line": "24g Sprinkles",
+      "original": "24g Sprinkles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 56.6,
-   "fat_g": 1.4,
-   "carbs_g": 4.9,
-   "protein_g": 6.1
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/rich-chocolate-birthday-cake-protein-cookie-butter-56-6-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 56.6,
+      "fat_g": 1.4,
+      "carbs_g": 4.9,
+      "protein_g": 6.1
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/rich-chocolate-birthday-cake-protein-cookie-butter-56-6-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

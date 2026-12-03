@@ -1,51 +1,54 @@
 {
- "slug": "everything-bagel-rice-cakes",
- "name": "Everything Bagel Rice Cakes",
- "paprika_uid": "74771BF7-41D8-4AB2-998A-C988A3A3493D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "3 Plain Quaker Rice Cakes",
-   "original": "3 Plain Quaker Rice Cakes"
-  },
-  {
-   "line": "3 Laughing Cow Swiss Cheese Wedges",
-   "original": "3 Laughing Cow Swiss Cheese Wedges"
-  },
-  {
-   "line": "Everything Bagel Seasoning",
-   "original": "Everything Bagel Seasoning"
-  },
-  {
-   "line": "Pro Tip: I added a whole egg on top of each to take them to the next level! Also love to pair with a side of sauteed veggies to make it a full balanced meal!",
-   "original": "Pro Tip: I added a whole egg on top of each to take them to the next level! Also love to pair with a side of sauteed veggies to make it a full balanced meal!"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread"
+  "slug": "everything-bagel-rice-cakes",
+  "name": "Everything Bagel Rice Cakes",
+  "paprika_uid": "74771BF7-41D8-4AB2-998A-C988A3A3493D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "3 Plain Quaker Rice Cakes",
+      "original": "3 Plain Quaker Rice Cakes"
+    },
+    {
+      "line": "3 Laughing Cow Swiss Cheese Wedges",
+      "original": "3 Laughing Cow Swiss Cheese Wedges"
+    },
+    {
+      "line": "Everything Bagel Seasoning",
+      "original": "Everything Bagel Seasoning"
+    },
+    {
+      "line": "Pro Tip: I added a whole egg on top of each to take them to the next level! Also love to pair with a side of sauteed veggies to make it a full balanced meal!",
+      "original": "Pro Tip: I added a whole egg on top of each to take them to the next level! Also love to pair with a side of sauteed veggies to make it a full balanced meal!"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 66.0,
-   "fat_g": 2.0,
-   "carbs_g": 8.0,
-   "protein_g": 4.0
+  "method_outline": {
+    "steps": [
+      "spread"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/everything-bagel-rice-cakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 66.0,
+      "fat_g": 2.0,
+      "carbs_g": 8.0,
+      "protein_g": 4.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/everything-bagel-rice-cakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

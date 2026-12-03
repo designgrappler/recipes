@@ -1,52 +1,55 @@
 {
- "slug": "protein-pb-whips",
- "name": "Protein PB Whips",
- "paprika_uid": "B0454E52-3BCF-4700-A3B1-7449658C35DF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10 whips",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 10 whips"
+  "slug": "protein-pb-whips",
+  "name": "Protein PB Whips",
+  "paprika_uid": "B0454E52-3BCF-4700-A3B1-7449658C35DF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10 whips",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 10 whips"
+    },
+    {
+      "line": "1 Container Fat Free Cool Whip",
+      "original": "1 Container Fat Free Cool Whip"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
+    },
+    {
+      "line": "24g Powdered PB",
+      "original": "24g Powdered PB"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "1 Container Fat Free Cool Whip",
-   "original": "1 Container Fat Free Cool Whip"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 52.0,
+      "fat_g": 0.5,
+      "carbs_g": 9.0,
+      "protein_g": 2.0
+    },
+    "note": null
   },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-pb-whips/",
+    "exact_page": true
   },
-  {
-   "line": "24g Powdered PB",
-   "original": "24g Powdered PB"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 52.0,
-   "fat_g": 0.5,
-   "carbs_g": 9.0,
-   "protein_g": 2.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-pb-whips/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

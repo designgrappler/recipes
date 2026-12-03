@@ -1,122 +1,125 @@
 {
- "slug": "pb-j-protein-donuts",
- "name": "PB&J Protein Donuts",
- "paprika_uid": "08A51E2A-1096-4758-93AF-19F0A0B083C1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Donut (makes 6)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "18g Powdered PB",
-   "original": "18g Powdered PB"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "100g Greek Yogurt",
-   "original": "100g Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  },
-  {
-   "heading": "Protein Frosting for all 6 Donuts"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "12g Powdered PB",
-   "original": "12g Powdered PB"
-  },
-  {
-   "line": "45g Plain NonFat Greek Yogurt",
-   "original": "45g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
-   "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
-  },
-  {
-   "line": "5g Powdered Sugar",
-   "original": "5g Powdered Sugar"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Cold Water to consistency of frosting",
-   "original": "Cold Water to consistency of frosting"
-  },
-  {
-   "heading": "Rest of toppings"
-  },
-  {
-   "line": "15g Crushed Peanuts",
-   "original": "15g Crushed Peanuts"
-  },
-  {
-   "line": "60g Low Carb Strawberry Jelly Recipe",
-   "original": "60g Low Carb Strawberry Jelly Recipe"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "spray",
-   "bake",
-   "cool"
+  "slug": "pb-j-protein-donuts",
+  "name": "PB&J Protein Donuts",
+  "paprika_uid": "08A51E2A-1096-4758-93AF-19F0A0B083C1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Donut (makes 6)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "18g Powdered PB",
+      "original": "18g Powdered PB"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "100g Greek Yogurt",
+      "original": "100g Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    },
+    {
+      "heading": "Protein Frosting for all 6 Donuts"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "12g Powdered PB",
+      "original": "12g Powdered PB"
+    },
+    {
+      "line": "45g Plain NonFat Greek Yogurt",
+      "original": "45g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
+      "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
+    },
+    {
+      "line": "5g Powdered Sugar",
+      "original": "5g Powdered Sugar"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Cold Water to consistency of frosting",
+      "original": "Cold Water to consistency of frosting"
+    },
+    {
+      "heading": "Rest of toppings"
+    },
+    {
+      "line": "15g Crushed Peanuts",
+      "original": "15g Crushed Peanuts"
+    },
+    {
+      "line": "60g Low Carb Strawberry Jelly Recipe",
+      "original": "60g Low Carb Strawberry Jelly Recipe"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 57.82,
-   "fat_g": 0.5,
-   "carbs_g": 5.0,
-   "protein_g": 8.33
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "spray",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pbj-protein-donuts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 57.82,
+      "fat_g": 0.5,
+      "carbs_g": 5.0,
+      "protein_g": 8.33
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pbj-protein-donuts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

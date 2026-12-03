@@ -1,94 +1,97 @@
 {
- "slug": "87-cal-banana-chocolate-chip-protein-muffins",
- "name": "87 Cal Banana Chocolate Chip Protein Muffins",
- "paprika_uid": "2BC53EE0-C942-42C4-AD90-B96AFAE3A9C7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 15.0,
- "servings_label": "15 Protein Muffins",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 15)"
-  },
-  {
-   "line": "400g Banana",
-   "original": "400g Banana"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Almond Milk",
-   "original": "100g Unsweetened Almond Milk"
-  },
-  {
-   "line": "90g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "90g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "45g PB Party Protein Cookie Butter Powder",
-   "original": "45g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "45g Coconut Flour",
-   "original": "45g Coconut Flour"
-  },
-  {
-   "line": "10g Zero Cal Sweetener",
-   "original": "10g Zero Cal Sweetener"
-  },
-  {
-   "line": "10g Baking Powder (make sure it’s not expired!)",
-   "original": "10g Baking Powder (make sure it’s not expired!)"
-  },
-  {
-   "line": "Big Pinch of Sea Salt",
-   "original": "Big Pinch of Sea Salt"
-  },
-  {
-   "line": "Ground Cinnamon (don’t be shy!)",
-   "original": "Ground Cinnamon (don’t be shy!)"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  },
-  {
-   "line": "*If you don’t have a high quality whey/casein blend protein powder, these will not come out as well. That’s why I use Flex Brands because it’s the best protein for recipes.",
-   "original": "*If you don’t have a high quality whey/casein blend protein powder, these will not come out as well. That’s why I use Flex Brands because it’s the best protein for recipes."
-  },
-  {
-   "line": "*If you don’t have cookie butter, you can sub with powdered pb. Might need to use a bit more just because it won’t be as absorbent. You are looking for the same consistency you see in the video.",
-   "original": "*If you don’t have cookie butter, you can sub with powdered pb. Might need to use a bit more just because it won’t be as absorbent. You are looking for the same consistency you see in the video."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cool"
+  "slug": "87-cal-banana-chocolate-chip-protein-muffins",
+  "name": "87 Cal Banana Chocolate Chip Protein Muffins",
+  "paprika_uid": "2BC53EE0-C942-42C4-AD90-B96AFAE3A9C7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 15.0,
+  "servings_label": "15 Protein Muffins",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 15)"
+    },
+    {
+      "line": "400g Banana",
+      "original": "400g Banana"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Almond Milk",
+      "original": "100g Unsweetened Almond Milk"
+    },
+    {
+      "line": "90g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "90g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "45g PB Party Protein Cookie Butter Powder",
+      "original": "45g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "45g Coconut Flour",
+      "original": "45g Coconut Flour"
+    },
+    {
+      "line": "10g Zero Cal Sweetener",
+      "original": "10g Zero Cal Sweetener"
+    },
+    {
+      "line": "10g Baking Powder (make sure it’s not expired!)",
+      "original": "10g Baking Powder (make sure it’s not expired!)"
+    },
+    {
+      "line": "Big Pinch of Sea Salt",
+      "original": "Big Pinch of Sea Salt"
+    },
+    {
+      "line": "Ground Cinnamon (don’t be shy!)",
+      "original": "Ground Cinnamon (don’t be shy!)"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    },
+    {
+      "line": "*If you don’t have a high quality whey/casein blend protein powder, these will not come out as well. That’s why I use Flex Brands because it’s the best protein for recipes.",
+      "original": "*If you don’t have a high quality whey/casein blend protein powder, these will not come out as well. That’s why I use Flex Brands because it’s the best protein for recipes."
+    },
+    {
+      "line": "*If you don’t have cookie butter, you can sub with powdered pb. Might need to use a bit more just because it won’t be as absorbent. You are looking for the same consistency you see in the video.",
+      "original": "*If you don’t have cookie butter, you can sub with powdered pb. Might need to use a bit more just because it won’t be as absorbent. You are looking for the same consistency you see in the video."
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "16-18",
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 87.0,
-   "fat_g": 1.5,
-   "carbs_g": 10.0,
-   "protein_g": 8.5
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "16-18",
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/87-cal-banana-chocolate-chip-protein-muffins/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 87.0,
+      "fat_g": 1.5,
+      "carbs_g": 10.0,
+      "protein_g": 8.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/87-cal-banana-chocolate-chip-protein-muffins/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

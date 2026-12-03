@@ -1,53 +1,56 @@
 {
- "slug": "pepperoni-pizza-hot-pockets",
- "name": "Pepperoni Pizza Hot Pockets",
- "paprika_uid": "95598F20-9854-4FFC-9816-E30EA3B5FB57",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "10 Slices Bread of your choice (I used Butterbread)",
-   "original": "10 Slices Bread of your choice (I used Butterbread)"
-  },
-  {
-   "line": "105g Light Shredded Mozzarella",
-   "original": "105g Light Shredded Mozzarella"
-  },
-  {
-   "line": "50 Turkey Pepperonis",
-   "original": "50 Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "slice",
-   "brush",
-   "cut"
+  "slug": "pepperoni-pizza-hot-pockets",
+  "name": "Pepperoni Pizza Hot Pockets",
+  "paprika_uid": "95598F20-9854-4FFC-9816-E30EA3B5FB57",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "10 Slices Bread of your choice (I used Butterbread)",
+      "original": "10 Slices Bread of your choice (I used Butterbread)"
+    },
+    {
+      "line": "105g Light Shredded Mozzarella",
+      "original": "105g Light Shredded Mozzarella"
+    },
+    {
+      "line": "50 Turkey Pepperonis",
+      "original": "50 Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 207.0,
-   "fat_g": 7.0,
-   "carbs_g": 18.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "slice",
+      "brush",
+      "cut"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-hot-pocket/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 207.0,
+      "fat_g": 7.0,
+      "carbs_g": 18.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-hot-pocket/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

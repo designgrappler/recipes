@@ -1,76 +1,79 @@
 {
- "slug": "reeses-protein-pop-tart-oatmeal",
- "name": "Reese’s Protein Pop Tart Oatmeal",
- "paprika_uid": "DF0A49DB-456A-49D4-9F82-ACE4C735911D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "40g Oats",
-   "original": "40g Oats"
-  },
-  {
-   "line": "200ml Water",
-   "original": "200ml Water"
-  },
-  {
-   "line": "20gFlex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20gFlex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "20g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "heading": "Ingredients for Icing/Filling"
-  },
-  {
-   "line": "8g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "8g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "8g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Powdered PB",
-   "original": "8g Powdered PB"
-  },
-  {
-   "line": "Unsweetened Almond Milk to Consistency",
-   "original": "Unsweetened Almond Milk to Consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "sear"
+  "slug": "reeses-protein-pop-tart-oatmeal",
+  "name": "Reese’s Protein Pop Tart Oatmeal",
+  "paprika_uid": "DF0A49DB-456A-49D4-9F82-ACE4C735911D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "40g Oats",
+      "original": "40g Oats"
+    },
+    {
+      "line": "200ml Water",
+      "original": "200ml Water"
+    },
+    {
+      "line": "20gFlex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20gFlex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "20g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "heading": "Ingredients for Icing/Filling"
+    },
+    {
+      "line": "8g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "8g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "8g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Powdered PB",
+      "original": "8g Powdered PB"
+    },
+    {
+      "line": "Unsweetened Almond Milk to Consistency",
+      "original": "Unsweetened Almond Milk to Consistency"
+    }
   ],
-  "oven_temp_f": "300",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 401.0,
-   "fat_g": 6.0,
-   "carbs_g": 40.0,
-   "protein_g": 46.0
+  "method_outline": {
+    "steps": [
+      "sear"
+    ],
+    "oven_temp_f": "300",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/reeses-protein-pop-tart-oatmeal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 401.0,
+      "fat_g": 6.0,
+      "carbs_g": 40.0,
+      "protein_g": 46.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/reeses-protein-pop-tart-oatmeal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

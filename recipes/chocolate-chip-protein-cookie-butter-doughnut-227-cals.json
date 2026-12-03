@@ -1,72 +1,75 @@
 {
- "slug": "chocolate-chip-protein-cookie-butter-doughnut-227-cals",
- "name": "Chocolate Chip Protein Cookie Butter Doughnut (227 Cals)",
- "paprika_uid": "2154C027-F555-4BBC-BA25-42E171C17B8F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "50g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
-   "original": "50g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
-  },
-  {
-   "line": "25g PEScience PB Cookie Select Protein",
-   "original": "25g PEScience PB Cookie Select Protein"
-  },
-  {
-   "line": "30g Powdered PB",
-   "original": "30g Powdered PB"
-  },
-  {
-   "line": "15g Coconut Flour",
-   "original": "15g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "115g Plain Non-Fat Greek Yogurt",
-   "original": "115g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "cool",
-   "chill",
-   "roll"
+  "slug": "chocolate-chip-protein-cookie-butter-doughnut-227-cals",
+  "name": "Chocolate Chip Protein Cookie Butter Doughnut (227 Cals)",
+  "paprika_uid": "2154C027-F555-4BBC-BA25-42E171C17B8F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "50g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
+      "original": "50g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
+    },
+    {
+      "line": "25g PEScience PB Cookie Select Protein",
+      "original": "25g PEScience PB Cookie Select Protein"
+    },
+    {
+      "line": "30g Powdered PB",
+      "original": "30g Powdered PB"
+    },
+    {
+      "line": "15g Coconut Flour",
+      "original": "15g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "115g Plain Non-Fat Greek Yogurt",
+      "original": "115g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "15",
-   "15-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 227.5,
-   "fat_g": 5.25,
-   "carbs_g": 17.0,
-   "protein_g": 28.0
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "cool",
+      "chill",
+      "roll"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "15",
+      "15-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-protein-cookie-butter-doughnut-227-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 227.5,
+      "fat_g": 5.25,
+      "carbs_g": 17.0,
+      "protein_g": 28.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-protein-cookie-butter-doughnut-227-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

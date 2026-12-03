@@ -1,101 +1,104 @@
 {
- "slug": "funfetti-protein-dessert-pretzel",
- "name": "Funfetti Protein Dessert Pretzel",
- "paprika_uid": "6E7F517D-C14F-466D-B94B-681436126775",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "gredients for (makes 4 Pretzels)"
-  },
-  {
-   "line": "60g All Purpose Flour (can use gluten free)",
-   "original": "60g All Purpose Flour (can use gluten free)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "140g Plain Nonfat Greek Yogurt",
-   "original": "140g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "20g Sprinkles",
-   "original": "20g Sprinkles"
-  },
-  {
-   "heading": "Ingredients for Protein Dipping Icing"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix (Optional. See pro tips below)",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix (Optional. See pro tips below)"
-  },
-  {
-   "line": "3-4g Zero Cal Sweeteners of your Choice",
-   "original": "3-4g Zero Cal Sweeteners of your Choice"
-  },
-  {
-   "line": "60g Plain Nonfat Greek Yogurt",
-   "original": "60g Plain Nonfat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "pat",
-   "mash",
-   "roll",
-   "shape",
-   "fold",
-   "coat",
-   "cover",
-   "cool"
+  "slug": "funfetti-protein-dessert-pretzel",
+  "name": "Funfetti Protein Dessert Pretzel",
+  "paprika_uid": "6E7F517D-C14F-466D-B94B-681436126775",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "gredients for (makes 4 Pretzels)"
+    },
+    {
+      "line": "60g All Purpose Flour (can use gluten free)",
+      "original": "60g All Purpose Flour (can use gluten free)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "140g Plain Nonfat Greek Yogurt",
+      "original": "140g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "20g Sprinkles",
+      "original": "20g Sprinkles"
+    },
+    {
+      "heading": "Ingredients for Protein Dipping Icing"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix (Optional. See pro tips below)",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix (Optional. See pro tips below)"
+    },
+    {
+      "line": "3-4g Zero Cal Sweeteners of your Choice",
+      "original": "3-4g Zero Cal Sweeteners of your Choice"
+    },
+    {
+      "line": "60g Plain Nonfat Greek Yogurt",
+      "original": "60g Plain Nonfat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "5-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 141.0,
-   "fat_g": 1.0,
-   "carbs_g": 21.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "pat",
+      "mash",
+      "roll",
+      "shape",
+      "fold",
+      "coat",
+      "cover",
+      "cool"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "5-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-protein-dessert-pretzel/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 141.0,
+      "fat_g": 1.0,
+      "carbs_g": 21.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-protein-dessert-pretzel/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

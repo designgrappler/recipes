@@ -1,98 +1,101 @@
 {
- "slug": "protein-cosmic-brownie-dessert-pizza",
- "name": "Protein Cosmic Brownie Dessert Pizza",
- "paprika_uid": "84CDF711-9764-488B-B085-A7FFD3E5905D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for the Pizza Crust"
-  },
-  {
-   "line": "60g All Purpose Flour",
-   "original": "60g All Purpose Flour"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "24g Black Cocoa Powder",
-   "original": "24g Black Cocoa Powder"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your Choice",
-   "original": "8g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "200g Plain NonFat Greek Yogurt",
-   "original": "200g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "8g Powdered Sugar",
-   "original": "8g Powdered Sugar"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your Choice",
-   "original": "3g Zero Cal Sweetener of your Choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "bake",
-   "line",
-   "spray",
-   "spread",
-   "cool"
+  "slug": "protein-cosmic-brownie-dessert-pizza",
+  "name": "Protein Cosmic Brownie Dessert Pizza",
+  "paprika_uid": "84CDF711-9764-488B-B085-A7FFD3E5905D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for the Pizza Crust"
+    },
+    {
+      "line": "60g All Purpose Flour",
+      "original": "60g All Purpose Flour"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "24g Black Cocoa Powder",
+      "original": "24g Black Cocoa Powder"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your Choice",
+      "original": "8g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "200g Plain NonFat Greek Yogurt",
+      "original": "200g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "8g Powdered Sugar",
+      "original": "8g Powdered Sugar"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your Choice",
+      "original": "3g Zero Cal Sweetener of your Choice"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 756.0,
-   "fat_g": 8.0,
-   "carbs_g": 91.0,
-   "protein_g": 80.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "bake",
+      "line",
+      "spray",
+      "spread",
+      "cool"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10",
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-cosmic-brownie-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 756.0,
+      "fat_g": 8.0,
+      "carbs_g": 91.0,
+      "protein_g": 80.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-cosmic-brownie-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

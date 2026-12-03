@@ -1,150 +1,153 @@
 {
- "slug": "frosted-cinnamon-roll-protein-cupcakes-recipe",
- "name": "Frosted Cinnamon Roll Protein Cupcakes Recipe",
- "paprika_uid": "B828CAC6-7AB9-47F8-8E7F-21C7CCE46516",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cupcakes (Recipe makes 16)"
-  },
-  {
-   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "16g Powdered PB",
-   "original": "16g Powdered PB"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Ground Cinnamon",
-   "original": "6g Ground Cinnamon"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "275g Plain NonFat Greek Yogurt",
-   "original": "275g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "275g Egg Whites",
-   "original": "275g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Apple Sauce",
-   "original": "100g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "–",
-   "original": "–"
-  },
-  {
-   "heading": "Ingredients for Cinnamon Roll Protein Frosting"
-  },
-  {
-   "line": "180g Plain NonFat Greek Yogurt",
-   "original": "180g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Powdered PB",
-   "original": "8g Powdered PB"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your Choice",
-   "original": "2g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "–",
-   "original": "–"
-  },
-  {
-   "heading": "Protein Icing"
-  },
-  {
-   "line": "20gFlex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20gFlex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "30g Plain NonFat Greek Yogurt",
-   "original": "30g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "1-2g Zero Cal Sweetener of your choice (optional)",
-   "original": "1-2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "line": "–",
-   "original": "–"
-  },
-  {
-   "heading": "Rest of Toppings"
-  },
-  {
-   "line": "15g Crushed Cinnamon Toast Crunch",
-   "original": "15g Crushed Cinnamon Toast Crunch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "spray",
-   "bake",
-   "top",
-   "mix"
+  "slug": "frosted-cinnamon-roll-protein-cupcakes-recipe",
+  "name": "Frosted Cinnamon Roll Protein Cupcakes Recipe",
+  "paprika_uid": "B828CAC6-7AB9-47F8-8E7F-21C7CCE46516",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cupcakes (Recipe makes 16)"
+    },
+    {
+      "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "16g Powdered PB",
+      "original": "16g Powdered PB"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Ground Cinnamon",
+      "original": "6g Ground Cinnamon"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "275g Plain NonFat Greek Yogurt",
+      "original": "275g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "275g Egg Whites",
+      "original": "275g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Apple Sauce",
+      "original": "100g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "–",
+      "original": "–"
+    },
+    {
+      "heading": "Ingredients for Cinnamon Roll Protein Frosting"
+    },
+    {
+      "line": "180g Plain NonFat Greek Yogurt",
+      "original": "180g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Powdered PB",
+      "original": "8g Powdered PB"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your Choice",
+      "original": "2g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "–",
+      "original": "–"
+    },
+    {
+      "heading": "Protein Icing"
+    },
+    {
+      "line": "20gFlex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20gFlex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "30g Plain NonFat Greek Yogurt",
+      "original": "30g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "1-2g Zero Cal Sweetener of your choice (optional)",
+      "original": "1-2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "line": "–",
+      "original": "–"
+    },
+    {
+      "heading": "Rest of Toppings"
+    },
+    {
+      "line": "15g Crushed Cinnamon Toast Crunch",
+      "original": "15g Crushed Cinnamon Toast Crunch"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "12-18"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 85.0,
-   "fat_g": 1.0,
-   "carbs_g": 8.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "spray",
+      "bake",
+      "top",
+      "mix"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "12-18"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-cupcakes-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 85.0,
+      "fat_g": 1.0,
+      "carbs_g": 8.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-cupcakes-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

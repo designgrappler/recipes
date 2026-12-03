@@ -1,105 +1,108 @@
 {
- "slug": "protein-cinnamon-roll-recipe",
- "name": "Protein Cinnamon Roll Recipe",
- "paprika_uid": "E6F5B15D-3128-4FEB-B2DF-0A8089652668",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Cinnamon Rolls"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "23g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "23g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "5g Ground Cinnamon",
-   "original": "5g Ground Cinnamon"
-  },
-  {
-   "line": "150g Plain Nonfat Greek Yogurt",
-   "original": "150g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Protein Icing for 6 Cinnamon Rolls"
-  },
-  {
-   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "60g Plain Nonfat Greek Yogurt",
-   "original": "60g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30-40ml Cold Water",
-   "original": "30-40ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "brown",
-   "cover",
-   "line",
-   "cool",
-   "mix",
-   "line",
-   "slice"
+  "slug": "protein-cinnamon-roll-recipe",
+  "name": "Protein Cinnamon Roll Recipe",
+  "paprika_uid": "E6F5B15D-3128-4FEB-B2DF-0A8089652668",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Cinnamon Rolls"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "23g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "23g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "5g Ground Cinnamon",
+      "original": "5g Ground Cinnamon"
+    },
+    {
+      "line": "150g Plain Nonfat Greek Yogurt",
+      "original": "150g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Protein Icing for 6 Cinnamon Rolls"
+    },
+    {
+      "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "60g Plain Nonfat Greek Yogurt",
+      "original": "60g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30-40ml Cold Water",
+      "original": "30-40ml Cold Water"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 97.0,
-   "fat_g": 1.0,
-   "carbs_g": 10.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "brown",
+      "cover",
+      "line",
+      "cool",
+      "mix",
+      "line",
+      "slice"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-cinnamon-roll-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 97.0,
+      "fat_g": 1.0,
+      "carbs_g": 10.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-cinnamon-roll-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

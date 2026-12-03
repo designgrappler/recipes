@@ -1,61 +1,64 @@
 {
- "slug": "protein-waffle-taco-73-cals",
- "name": "Protein Waffle Taco (73 Cals)",
- "paprika_uid": "77138F0B-9CB8-4418-AEFF-3535BC6BD1EA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "8g PEScience Gourmet Vanilla Select Protein",
-   "original": "8g PEScience Gourmet Vanilla Select Protein"
-  },
-  {
-   "line": "8g Bisquick Heart Healthy Pancake Mix (You can use any standard pancake mix)",
-   "original": "8g Bisquick Heart Healthy Pancake Mix (You can use any standard pancake mix)"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "30g Egg Whites",
-   "original": "30g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cool",
-   "shape",
-   "bake",
-   "cool"
+  "slug": "protein-waffle-taco-73-cals",
+  "name": "Protein Waffle Taco (73 Cals)",
+  "paprika_uid": "77138F0B-9CB8-4418-AEFF-3535BC6BD1EA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "8g PEScience Gourmet Vanilla Select Protein",
+      "original": "8g PEScience Gourmet Vanilla Select Protein"
+    },
+    {
+      "line": "8g Bisquick Heart Healthy Pancake Mix (You can use any standard pancake mix)",
+      "original": "8g Bisquick Heart Healthy Pancake Mix (You can use any standard pancake mix)"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "30g Egg Whites",
+      "original": "30g Egg Whites"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "2-3",
-   "1-2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 73.0,
-   "fat_g": 1.0,
-   "carbs_g": 6.0,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cool",
+      "shape",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "2-3",
+      "1-2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-waffle-taco-73-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 73.0,
+      "fat_g": 1.0,
+      "carbs_g": 6.0,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-waffle-taco-73-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

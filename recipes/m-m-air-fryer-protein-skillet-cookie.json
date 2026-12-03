@@ -1,91 +1,94 @@
 {
- "slug": "m-m-air-fryer-protein-skillet-cookie",
- "name": "M&M Air Fryer Protein Skillet Cookie",
- "paprika_uid": "A2EACA0B-9DD5-41A0-896F-B0E10165152D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Skillet"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "20g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "10g Almond Flour",
-   "original": "10g Almond Flour"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Baking Soda",
-   "original": "3g Baking Soda"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Eggs",
-   "original": "1 Large Eggs"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "line": "10 M&M Chips (optional)",
-   "original": "10 M&M Chips (optional)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "spray",
-   "spread",
-   "cool"
+  "slug": "m-m-air-fryer-protein-skillet-cookie",
+  "name": "M&M Air Fryer Protein Skillet Cookie",
+  "paprika_uid": "A2EACA0B-9DD5-41A0-896F-B0E10165152D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Skillet"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "20g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "10g Almond Flour",
+      "original": "10g Almond Flour"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Baking Soda",
+      "original": "3g Baking Soda"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Eggs",
+      "original": "1 Large Eggs"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "line": "10 M&M Chips (optional)",
+      "original": "10 M&M Chips (optional)"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 522.0,
-   "fat_g": 18.0,
-   "carbs_g": 39.0,
-   "protein_g": 51.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "spray",
+      "spread",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/mm-air-fryer-protein-skillet-cookie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 522.0,
+      "fat_g": 18.0,
+      "carbs_g": 39.0,
+      "protein_g": 51.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/mm-air-fryer-protein-skillet-cookie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

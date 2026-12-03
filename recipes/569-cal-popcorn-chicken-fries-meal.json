@@ -1,135 +1,138 @@
 {
- "slug": "569-cal-popcorn-chicken-fries-meal",
- "name": "569 Cal Popcorn Chicken & Fries Meal",
- "paprika_uid": "8FB84B3B-81CC-484F-8B77-5F0E3F70A491",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "KFC Secret Seasoning Blend"
-  },
-  {
-   "line": "8g Salt",
-   "original": "8g Salt"
-  },
-  {
-   "line": "5g Black Pepper",
-   "original": "5g Black Pepper"
-  },
-  {
-   "line": "5g Paprika",
-   "original": "5g Paprika"
-  },
-  {
-   "line": "5g Garlic Powder",
-   "original": "5g Garlic Powder"
-  },
-  {
-   "line": "3g Oregano",
-   "original": "3g Oregano"
-  },
-  {
-   "line": "3g Basil",
-   "original": "3g Basil"
-  },
-  {
-   "line": "3g Thyme",
-   "original": "3g Thyme"
-  },
-  {
-   "line": "3g Celery Salt",
-   "original": "3g Celery Salt"
-  },
-  {
-   "line": "3g White Pepper",
-   "original": "3g White Pepper"
-  },
-  {
-   "line": "3g Mustard Powder",
-   "original": "3g Mustard Powder"
-  },
-  {
-   "line": "3g Ginger Powder",
-   "original": "3g Ginger Powder"
-  },
-  {
-   "heading": "Rest of Ingredients for popcorn chicken (makes 3 batches)"
-  },
-  {
-   "line": "680 g Chicken Tenderloins (24 oz)",
-   "original": "24oz Chicken Tenderloins"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "heading": "Ingredients for Fries"
-  },
-  {
-   "line": "300g Russet Potatoes",
-   "original": "300g Russet Potatoes"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Avocado Oil Spray (added 2g fat to the macros for these sprays)",
-   "original": "Avocado Oil Spray (added 2g fat to the macros for these sprays)"
-  },
-  {
-   "line": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. Since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick.",
-   "original": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. Since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "air fry",
-   "cut",
-   "mix",
-   "coat",
-   "toss",
-   "air fry",
-   "spray"
+  "slug": "569-cal-popcorn-chicken-fries-meal",
+  "name": "569 Cal Popcorn Chicken & Fries Meal",
+  "paprika_uid": "8FB84B3B-81CC-484F-8B77-5F0E3F70A491",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "KFC Secret Seasoning Blend"
+    },
+    {
+      "line": "8g Salt",
+      "original": "8g Salt"
+    },
+    {
+      "line": "5g Black Pepper",
+      "original": "5g Black Pepper"
+    },
+    {
+      "line": "5g Paprika",
+      "original": "5g Paprika"
+    },
+    {
+      "line": "5g Garlic Powder",
+      "original": "5g Garlic Powder"
+    },
+    {
+      "line": "3g Oregano",
+      "original": "3g Oregano"
+    },
+    {
+      "line": "3g Basil",
+      "original": "3g Basil"
+    },
+    {
+      "line": "3g Thyme",
+      "original": "3g Thyme"
+    },
+    {
+      "line": "3g Celery Salt",
+      "original": "3g Celery Salt"
+    },
+    {
+      "line": "3g White Pepper",
+      "original": "3g White Pepper"
+    },
+    {
+      "line": "3g Mustard Powder",
+      "original": "3g Mustard Powder"
+    },
+    {
+      "line": "3g Ginger Powder",
+      "original": "3g Ginger Powder"
+    },
+    {
+      "heading": "Rest of Ingredients for popcorn chicken (makes 3 batches)"
+    },
+    {
+      "line": "680 g Chicken Tenderloins (24 oz)",
+      "original": "24oz Chicken Tenderloins"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "heading": "Ingredients for Fries"
+    },
+    {
+      "line": "300g Russet Potatoes",
+      "original": "300g Russet Potatoes"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Avocado Oil Spray (added 2g fat to the macros for these sprays)",
+      "original": "Avocado Oil Spray (added 2g fat to the macros for these sprays)"
+    },
+    {
+      "line": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. Since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick.",
+      "original": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. Since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick."
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "25",
-   "5-7",
-   "9-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 569.0,
-   "fat_g": 5.0,
-   "carbs_g": 69.0,
-   "protein_g": 62.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "air fry",
+      "cut",
+      "mix",
+      "coat",
+      "toss",
+      "air fry",
+      "spray"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "25",
+      "5-7",
+      "9-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/569-cal-popcorn-chicken-fries-meal-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 569.0,
+      "fat_g": 5.0,
+      "carbs_g": 69.0,
+      "protein_g": 62.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/569-cal-popcorn-chicken-fries-meal-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,87 +1,90 @@
 {
- "slug": "oreo-uncrustable-protein-pop-tarts",
- "name": "OREO Uncrustable Protein Pop Tarts",
- "paprika_uid": "B615A211-08A2-4296-8CF7-B71270037FFB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 4)"
-  },
-  {
-   "line": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)",
-   "original": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "50g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "50g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "4g White Chocolate Sugar Free/Fat Free Pudding Mix",
-   "original": "4g White Chocolate Sugar Free/Fat Free Pudding Mix"
-  },
-  {
-   "line": "60g Plain Non Fat Greek Yogurt",
-   "original": "60g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "4 OREO Thins (for toppings)",
-   "original": "4 OREO Thins (for toppings)"
-  },
-  {
-   "line": "*If you want to use Cookies & Cream Protein Cookie Butter Powder for the filling, you’ll go with 20g vanilla protein powder, 15g cookies & cream protein cookie butter powder, 5g black cocoa and 5g zero cal sweetener",
-   "original": "*If you want to use Cookies & Cream Protein Cookie Butter Powder for the filling, you’ll go with 20g vanilla protein powder, 15g cookies & cream protein cookie butter powder, 5g black cocoa and 5g zero cal sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fill",
-   "slice",
-   "brush",
-   "fill",
-   "slice",
-   "air fry",
-   "top",
-   "cook"
+  "slug": "oreo-uncrustable-protein-pop-tarts",
+  "name": "OREO Uncrustable Protein Pop Tarts",
+  "paprika_uid": "B615A211-08A2-4296-8CF7-B71270037FFB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 4)"
+    },
+    {
+      "line": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)",
+      "original": "8 Slices Low Calorie Bread of Choice (I used Sara Lee 45 Cal Bread)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "50g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "50g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "4g White Chocolate Sugar Free/Fat Free Pudding Mix",
+      "original": "4g White Chocolate Sugar Free/Fat Free Pudding Mix"
+    },
+    {
+      "line": "60g Plain Non Fat Greek Yogurt",
+      "original": "60g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "4 OREO Thins (for toppings)",
+      "original": "4 OREO Thins (for toppings)"
+    },
+    {
+      "line": "*If you want to use Cookies & Cream Protein Cookie Butter Powder for the filling, you’ll go with 20g vanilla protein powder, 15g cookies & cream protein cookie butter powder, 5g black cocoa and 5g zero cal sweetener",
+      "original": "*If you want to use Cookies & Cream Protein Cookie Butter Powder for the filling, you’ll go with 20g vanilla protein powder, 15g cookies & cream protein cookie butter powder, 5g black cocoa and 5g zero cal sweetener"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 170.0,
-   "fat_g": 2.0,
-   "carbs_g": 21.0,
-   "protein_g": 17.0
+  "method_outline": {
+    "steps": [
+      "fill",
+      "slice",
+      "brush",
+      "fill",
+      "slice",
+      "air fry",
+      "top",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-uncrustable-protein-pop-tarts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 170.0,
+      "fat_g": 2.0,
+      "carbs_g": 21.0,
+      "protein_g": 17.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-uncrustable-protein-pop-tarts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

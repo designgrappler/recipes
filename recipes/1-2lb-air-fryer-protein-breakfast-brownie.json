@@ -1,83 +1,86 @@
 {
- "slug": "1-2lb-air-fryer-protein-breakfast-brownie",
- "name": "1/2lb Air Fryer Protein Breakfast Brownie",
- "paprika_uid": "74989432-AC2D-4732-8920-E37A86705360",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Brownies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Brownies"
-  },
-  {
-   "line": "80g Oats",
-   "original": "80g Oats"
-  },
-  {
-   "line": "140g Banana",
-   "original": "140g Banana"
-  },
-  {
-   "line": "40g Vegan Chocolate Protein Powder",
-   "original": "40g Vegan Chocolate Protein Powder"
-  },
-  {
-   "line": "20g Brownie Batter Protein Cookie Butter Powder",
-   "original": "20g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "20g Black Cocoa Powder",
-   "original": "20g Black Cocoa Powder"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "200ml Unsweetened Vanilla Almond Milk",
-   "original": "200ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "6g Zero Sweetener",
-   "original": "6g Zero Sweetener"
-  },
-  {
-   "line": "5g Baking Soda",
-   "original": "5g Baking Soda"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "preheat",
-   "brown"
+  "slug": "1-2lb-air-fryer-protein-breakfast-brownie",
+  "name": "1/2lb Air Fryer Protein Breakfast Brownie",
+  "paprika_uid": "74989432-AC2D-4732-8920-E37A86705360",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Brownies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Brownies"
+    },
+    {
+      "line": "80g Oats",
+      "original": "80g Oats"
+    },
+    {
+      "line": "140g Banana",
+      "original": "140g Banana"
+    },
+    {
+      "line": "40g Vegan Chocolate Protein Powder",
+      "original": "40g Vegan Chocolate Protein Powder"
+    },
+    {
+      "line": "20g Brownie Batter Protein Cookie Butter Powder",
+      "original": "20g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "20g Black Cocoa Powder",
+      "original": "20g Black Cocoa Powder"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "200ml Unsweetened Vanilla Almond Milk",
+      "original": "200ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "6g Zero Sweetener",
+      "original": "6g Zero Sweetener"
+    },
+    {
+      "line": "5g Baking Soda",
+      "original": "5g Baking Soda"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    }
   ],
-  "oven_temp_f": "275",
-  "times_min": [
-   "20",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 415.0,
-   "fat_g": 7.0,
-   "carbs_g": 51.0,
-   "protein_g": 37.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "preheat",
+      "brown"
+    ],
+    "oven_temp_f": "275",
+    "times_min": [
+      "20",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/1-2lb-air-fryer-protein-breakfast-brownie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 415.0,
+      "fat_g": 7.0,
+      "carbs_g": 51.0,
+      "protein_g": 37.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/1-2lb-air-fryer-protein-breakfast-brownie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

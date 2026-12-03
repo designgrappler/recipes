@@ -1,102 +1,105 @@
 {
- "slug": "butter-chicken-burritos",
- "name": "Butter Chicken Burritos",
- "paprika_uid": "310AB812-A9C7-43AD-85EB-27CF8C1DAB9D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10 burritos",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "60oz Chicken Breast (1700g)",
-   "original": "60oz Chicken Breast (1700g)"
-  },
-  {
-   "line": "2 Tbsps Garam Masala (15g)",
-   "original": "2 Tbsps Garam Masala (15g)"
-  },
-  {
-   "line": "2 Tbsps Turmeric (15g)",
-   "original": "2 Tbsps Turmeric (15g)"
-  },
-  {
-   "line": "2 Tbsps Paprika (15g)",
-   "original": "2 Tbsps Paprika (15g)"
-  },
-  {
-   "line": "4 Tbsps Salt (60g)",
-   "original": "4 Tbsps Salt (60g)"
-  },
-  {
-   "line": "2 Tbsps Minced Garlic (30g)",
-   "original": "2 Tbsps Minced Garlic (30g)"
-  },
-  {
-   "line": "2 Tbsps Minced Ginger (30g)",
-   "original": "2 Tbsps Minced Ginger (30g)"
-  },
-  {
-   "line": "1.5 Cups Greek Yogurt (0% Fat) (340g)",
-   "original": "1.5 Cups Greek Yogurt (0% Fat) (340g)"
-  },
-  {
-   "line": "2 Tbsps Light Butter (30g)",
-   "original": "2 Tbsps Light Butter (30g)"
-  },
-  {
-   "line": "0.5 Cup Diced White Onion (100g)",
-   "original": "0.5 Cup Diced White Onion (100g)"
-  },
-  {
-   "line": "1 Cup Diced Canned Tomatoes (240g)",
-   "original": "1 Cup Diced Canned Tomatoes (240g)"
-  },
-  {
-   "line": "1.5oz Cashews (Or Cashew Butter) (42g)",
-   "original": "1.5oz Cashews (Or Cashew Butter) (42g)"
-  },
-  {
-   "line": "1.5 Cups Dry White Rice (270g)",
-   "original": "1.5 Cups Dry White Rice (270g)"
-  },
-  {
-   "line": "3 Cups Water (720g)",
-   "original": "3 Cups Water (720g)"
-  },
-  {
-   "line": "0.5 Cup Diced Cilantro (40g)",
-   "original": "0.5 Cup Diced Cilantro (40g)"
-  },
-  {
-   "line": "10 Low Calorie Tortillas",
-   "original": "10 Low Calorie Tortillas"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "combine",
-   "simmer"
+  "slug": "butter-chicken-burritos",
+  "name": "Butter Chicken Burritos",
+  "paprika_uid": "310AB812-A9C7-43AD-85EB-27CF8C1DAB9D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10 burritos",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "60oz Chicken Breast (1700g)",
+      "original": "60oz Chicken Breast (1700g)"
+    },
+    {
+      "line": "2 Tbsps Garam Masala (15g)",
+      "original": "2 Tbsps Garam Masala (15g)"
+    },
+    {
+      "line": "2 Tbsps Turmeric (15g)",
+      "original": "2 Tbsps Turmeric (15g)"
+    },
+    {
+      "line": "2 Tbsps Paprika (15g)",
+      "original": "2 Tbsps Paprika (15g)"
+    },
+    {
+      "line": "4 Tbsps Salt (60g)",
+      "original": "4 Tbsps Salt (60g)"
+    },
+    {
+      "line": "2 Tbsps Minced Garlic (30g)",
+      "original": "2 Tbsps Minced Garlic (30g)"
+    },
+    {
+      "line": "2 Tbsps Minced Ginger (30g)",
+      "original": "2 Tbsps Minced Ginger (30g)"
+    },
+    {
+      "line": "1.5 Cups Greek Yogurt (0% Fat) (340g)",
+      "original": "1.5 Cups Greek Yogurt (0% Fat) (340g)"
+    },
+    {
+      "line": "2 Tbsps Light Butter (30g)",
+      "original": "2 Tbsps Light Butter (30g)"
+    },
+    {
+      "line": "0.5 Cup Diced White Onion (100g)",
+      "original": "0.5 Cup Diced White Onion (100g)"
+    },
+    {
+      "line": "1 Cup Diced Canned Tomatoes (240g)",
+      "original": "1 Cup Diced Canned Tomatoes (240g)"
+    },
+    {
+      "line": "1.5oz Cashews (Or Cashew Butter) (42g)",
+      "original": "1.5oz Cashews (Or Cashew Butter) (42g)"
+    },
+    {
+      "line": "1.5 Cups Dry White Rice (270g)",
+      "original": "1.5 Cups Dry White Rice (270g)"
+    },
+    {
+      "line": "3 Cups Water (720g)",
+      "original": "3 Cups Water (720g)"
+    },
+    {
+      "line": "0.5 Cup Diced Cilantro (40g)",
+      "original": "0.5 Cup Diced Cilantro (40g)"
+    },
+    {
+      "line": "10 Low Calorie Tortillas",
+      "original": "10 Low Calorie Tortillas"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 450.0,
-   "fat_g": 9.0,
-   "carbs_g": 51.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "combine",
+      "simmer"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Instagram",
-  "url": "https://www.instagram.com/p/DCfFL_MPrsK/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 450.0,
+      "fat_g": 9.0,
+      "carbs_g": 51.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/p/DCfFL_MPrsK/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

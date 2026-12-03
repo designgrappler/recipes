@@ -1,59 +1,62 @@
 {
- "slug": "quad-cheeseburger-crunch-wrap",
- "name": "Quad Cheeseburger Crunch Wrap",
- "paprika_uid": "B881DE77-0F7E-4768-9F7A-81C9E93E05F4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 La Banderita Low Carb Tortilla",
-   "original": "1 La Banderita Low Carb Tortilla"
-  },
-  {
-   "line": "113 g 96/4 Lean Ground Beef (4 oz)",
-   "original": "4oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "1 Slice Fat Free Sharp Cheddar Cheese",
-   "original": "1 Slice Fat Free Sharp Cheddar Cheese"
-  },
-  {
-   "line": "12g Shredded Fat Free Sharp Cheddar Cheese",
-   "original": "12g Shredded Fat Free Sharp Cheddar Cheese"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "pat",
-   "cook",
-   "wrap",
-   "fold",
-   "top",
-   "spray",
-   "cook",
-   "slice"
+  "slug": "quad-cheeseburger-crunch-wrap",
+  "name": "Quad Cheeseburger Crunch Wrap",
+  "paprika_uid": "B881DE77-0F7E-4768-9F7A-81C9E93E05F4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 La Banderita Low Carb Tortilla",
+      "original": "1 La Banderita Low Carb Tortilla"
+    },
+    {
+      "line": "113 g 96/4 Lean Ground Beef (4 oz)",
+      "original": "4oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "1 Slice Fat Free Sharp Cheddar Cheese",
+      "original": "1 Slice Fat Free Sharp Cheddar Cheese"
+    },
+    {
+      "line": "12g Shredded Fat Free Sharp Cheddar Cheese",
+      "original": "12g Shredded Fat Free Sharp Cheddar Cheese"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 295.0,
-   "fat_g": 11.0,
-   "carbs_g": 13.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "pat",
+      "cook",
+      "wrap",
+      "fold",
+      "top",
+      "spray",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/quad-cheeseburger-crunch-wrap-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 295.0,
+      "fat_g": 11.0,
+      "carbs_g": 13.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/quad-cheeseburger-crunch-wrap-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

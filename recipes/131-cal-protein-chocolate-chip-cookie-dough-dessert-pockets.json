@@ -1,86 +1,89 @@
 {
- "slug": "131-cal-protein-chocolate-chip-cookie-dough-dessert-pockets",
- "name": "131 Cal Protein Chocolate Chip Cookie Dough Dessert Pockets",
- "paprika_uid": "2CF081BB-A86C-4F03-B420-869072A3C28F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 10 pockets)"
-  },
-  {
-   "line": "5 Low Carb Tortillas (I used La Banderita one’s)",
-   "original": "5 Low Carb Tortillas (I used La Banderita one’s)"
-  },
-  {
-   "line": "90g Vanilla Whey/Casein Protein Powder",
-   "original": "90g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "45g PB Party Protein Cookie Butter Powder",
-   "original": "45g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "22g Powdered PB",
-   "original": "22g Powdered PB"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "Big Pinch of Sea Salt",
-   "original": "Big Pinch of Sea Salt"
-  },
-  {
-   "line": "45g Mini Chocolate Chips",
-   "original": "45g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Protein Icing Ingredients"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Protein Powder",
-   "original": "30g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
-   "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "cut",
-   "spray",
-   "cook"
+  "slug": "131-cal-protein-chocolate-chip-cookie-dough-dessert-pockets",
+  "name": "131 Cal Protein Chocolate Chip Cookie Dough Dessert Pockets",
+  "paprika_uid": "2CF081BB-A86C-4F03-B420-869072A3C28F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 10 pockets)"
+    },
+    {
+      "line": "5 Low Carb Tortillas (I used La Banderita one’s)",
+      "original": "5 Low Carb Tortillas (I used La Banderita one’s)"
+    },
+    {
+      "line": "90g Vanilla Whey/Casein Protein Powder",
+      "original": "90g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "45g PB Party Protein Cookie Butter Powder",
+      "original": "45g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "22g Powdered PB",
+      "original": "22g Powdered PB"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "Big Pinch of Sea Salt",
+      "original": "Big Pinch of Sea Salt"
+    },
+    {
+      "line": "45g Mini Chocolate Chips",
+      "original": "45g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Protein Icing Ingredients"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Protein Powder",
+      "original": "30g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
+      "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 131.0,
-   "fat_g": 3.0,
-   "carbs_g": 14.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "cool",
+      "cut",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/131-cal-protein-chocolate-chip-cookie-dough-dessert-pockets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 131.0,
+      "fat_g": 3.0,
+      "carbs_g": 14.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/131-cal-protein-chocolate-chip-cookie-dough-dessert-pockets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

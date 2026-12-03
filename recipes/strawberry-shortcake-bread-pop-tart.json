@@ -1,79 +1,82 @@
 {
- "slug": "strawberry-shortcake-bread-pop-tart",
- "name": "Strawberry Shortcake Bread Pop Tart",
- "paprika_uid": "DFEEED92-5C5D-418B-8F79-26AE78B28B4A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 3 Pop Tarts"
-  },
-  {
-   "line": "6 Slices Bread (I used Sara Lee 45 Cal Bread)",
-   "original": "6 Slices Bread (I used Sara Lee 45 Cal Bread)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "4g Fat Free/Sugar White Chocolate Pudding Mix (Optional and didn’t use it in this recipe)",
-   "original": "4g Fat Free/Sugar White Chocolate Pudding Mix (Optional and didn’t use it in this recipe)"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)",
-   "original": "4g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Egg Whites",
-   "original": "30g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cut",
-   "slice",
-   "bread",
-   "cut",
-   "brush",
-   "bake",
-   "mix",
-   "cool"
+  "slug": "strawberry-shortcake-bread-pop-tart",
+  "name": "Strawberry Shortcake Bread Pop Tart",
+  "paprika_uid": "DFEEED92-5C5D-418B-8F79-26AE78B28B4A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 3 Pop Tarts"
+    },
+    {
+      "line": "6 Slices Bread (I used Sara Lee 45 Cal Bread)",
+      "original": "6 Slices Bread (I used Sara Lee 45 Cal Bread)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "4g Fat Free/Sugar White Chocolate Pudding Mix (Optional and didn’t use it in this recipe)",
+      "original": "4g Fat Free/Sugar White Chocolate Pudding Mix (Optional and didn’t use it in this recipe)"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)",
+      "original": "4g Zero Cal Sweetener of your choice (If you use the liquid stevia like I use, add 2 droppers full)"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Egg Whites",
+      "original": "30g Egg Whites"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5",
-   "10-15",
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 149.0,
-   "fat_g": 1.0,
-   "carbs_g": 20.0,
-   "protein_g": 15.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cut",
+      "slice",
+      "bread",
+      "cut",
+      "brush",
+      "bake",
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5",
+      "10-15",
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/strawberry-shortcake-bread-pop-tart/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 149.0,
+      "fat_g": 1.0,
+      "carbs_g": 20.0,
+      "protein_g": 15.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/strawberry-shortcake-bread-pop-tart/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

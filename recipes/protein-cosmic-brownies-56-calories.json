@@ -1,104 +1,107 @@
 {
- "slug": "protein-cosmic-brownies-56-calories",
- "name": "Protein Cosmic Brownies ( 56 calories )",
- "paprika_uid": "3E015918-A477-4821-B0C5-61748CD9AA5F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 Cosmic Brownies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for: 6 Cosmic Brownies",
-   "original": "Ingredients for: 6 Cosmic Brownies"
-  },
-  {
-   "line": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Black Cocoa Powder Can also sub with Hershey’s Special Dark Cocoa Powder (At most stores for $3-4)",
-   "original": "15g Black Cocoa Powder Can also sub with Hershey’s Special Dark Cocoa Powder (At most stores for $3-4)"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "3g Stevia",
-   "original": "3g Stevia"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "100g Fresh Zucchini",
-   "original": "100g Fresh Zucchini"
-  },
-  {
-   "line": "45ml Unsweetened Vanilla Almond Milk",
-   "original": "45ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "Ingredients for: Protein Frosting",
-   "original": "Ingredients for: Protein Frosting"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "Additional Toppings: 15g Wilton Rainbow Chip Crunch",
-   "original": "Additional Toppings: 15g Wilton Rainbow Chip Crunch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "chop",
-   "blend",
-   "mix",
-   "brown",
-   "cool"
+  "slug": "protein-cosmic-brownies-56-calories",
+  "name": "Protein Cosmic Brownies ( 56 calories )",
+  "paprika_uid": "3E015918-A477-4821-B0C5-61748CD9AA5F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 Cosmic Brownies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for: 6 Cosmic Brownies",
+      "original": "Ingredients for: 6 Cosmic Brownies"
+    },
+    {
+      "line": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "31g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Black Cocoa Powder Can also sub with Hershey’s Special Dark Cocoa Powder (At most stores for $3-4)",
+      "original": "15g Black Cocoa Powder Can also sub with Hershey’s Special Dark Cocoa Powder (At most stores for $3-4)"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "3g Stevia",
+      "original": "3g Stevia"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "100g Fresh Zucchini",
+      "original": "100g Fresh Zucchini"
+    },
+    {
+      "line": "45ml Unsweetened Vanilla Almond Milk",
+      "original": "45ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "Ingredients for: Protein Frosting",
+      "original": "Ingredients for: Protein Frosting"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "Additional Toppings: 15g Wilton Rainbow Chip Crunch",
+      "original": "Additional Toppings: 15g Wilton Rainbow Chip Crunch"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "8-10",
-   "8-10",
-   "20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 55.0,
-   "fat_g": 2.0,
-   "carbs_g": 4.0,
-   "protein_g": 3.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "chop",
+      "blend",
+      "mix",
+      "brown",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "8-10",
+      "8-10",
+      "20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-cosmic-brownies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 55.0,
+      "fat_g": 2.0,
+      "carbs_g": 4.0,
+      "protein_g": 3.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-cosmic-brownies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

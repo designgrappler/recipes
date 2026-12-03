@@ -1,67 +1,70 @@
 {
- "slug": "protein-nutella",
- "name": "Protein Nutella",
- "paprika_uid": "895B9228-9A24-45DC-A26C-29EA555191B8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 20.0,
- "servings_label": "20 servings",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Homemade Creamy Hazelnut Butter"
-  },
-  {
-   "line": "284 g Natural Hazelnuts (10 oz)",
-   "original": "10oz Natural Hazelnuts"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  },
-  {
-   "heading": "Ingredients for Protein Nutella"
-  },
-  {
-   "line": "400ml Unsweetened Almond Milk",
-   "original": "400ml Unsweetened Almond Milk"
-  },
-  {
-   "line": "60g Flex Brand Vegan Chocolate Protein Powder",
-   "original": "60g Flex Brand Vegan Chocolate Protein Powder"
-  },
-  {
-   "line": "60g Brownie Batter Protein Cookie Butter Powder",
-   "original": "60g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Homemade Creamy Hazelnut Butter",
-   "original": "120g Homemade Creamy Hazelnut Butter"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "cook",
-   "cool"
+  "slug": "protein-nutella",
+  "name": "Protein Nutella",
+  "paprika_uid": "895B9228-9A24-45DC-A26C-29EA555191B8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 20.0,
+  "servings_label": "20 servings",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Homemade Creamy Hazelnut Butter"
+    },
+    {
+      "line": "284 g Natural Hazelnuts (10 oz)",
+      "original": "10oz Natural Hazelnuts"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    },
+    {
+      "heading": "Ingredients for Protein Nutella"
+    },
+    {
+      "line": "400ml Unsweetened Almond Milk",
+      "original": "400ml Unsweetened Almond Milk"
+    },
+    {
+      "line": "60g Flex Brand Vegan Chocolate Protein Powder",
+      "original": "60g Flex Brand Vegan Chocolate Protein Powder"
+    },
+    {
+      "line": "60g Brownie Batter Protein Cookie Butter Powder",
+      "original": "60g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Homemade Creamy Hazelnut Butter",
+      "original": "120g Homemade Creamy Hazelnut Butter"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 65.0,
-   "fat_g": 4.5,
-   "carbs_g": 1.75,
-   "protein_g": 4.5
+  "method_outline": {
+    "steps": [
+      "blend",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-nutella/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 65.0,
+      "fat_g": 4.5,
+      "carbs_g": 1.75,
+      "protein_g": 4.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-nutella/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

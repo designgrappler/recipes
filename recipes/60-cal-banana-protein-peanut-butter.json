@@ -1,60 +1,63 @@
 {
- "slug": "60-cal-banana-protein-peanut-butter",
- "name": "60 Cal Banana Protein Peanut Butter",
- "paprika_uid": "23A34F13-8930-4F9D-ADA0-B12E7DC260FB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 23,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 23 Servings"
-  },
-  {
-   "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "60g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "60g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Creamy Peanut Butter",
-   "original": "120g Creamy Peanut Butter"
-  },
-  {
-   "line": "150g Banana",
-   "original": "150g Banana"
-  },
-  {
-   "line": "350ml Unsweetened Almond Milk",
-   "original": "350ml Unsweetened Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "brown",
-   "mix",
-   "cook"
+  "slug": "60-cal-banana-protein-peanut-butter",
+  "name": "60 Cal Banana Protein Peanut Butter",
+  "paprika_uid": "23A34F13-8930-4F9D-ADA0-B12E7DC260FB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 23,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 23 Servings"
+    },
+    {
+      "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "60g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "60g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Creamy Peanut Butter",
+      "original": "120g Creamy Peanut Butter"
+    },
+    {
+      "line": "150g Banana",
+      "original": "150g Banana"
+    },
+    {
+      "line": "350ml Unsweetened Almond Milk",
+      "original": "350ml Unsweetened Almond Milk"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 59.0,
-   "fat_g": 3.0,
-   "carbs_g": 3.25,
-   "protein_g": 4.75
+  "method_outline": {
+    "steps": [
+      "brown",
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/60-cal-banana-protein-peanut-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 59.0,
+      "fat_g": 3.0,
+      "carbs_g": 3.25,
+      "protein_g": 4.75
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/60-cal-banana-protein-peanut-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

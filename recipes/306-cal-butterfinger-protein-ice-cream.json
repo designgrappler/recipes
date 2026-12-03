@@ -1,88 +1,91 @@
 {
- "slug": "306-cal-butterfinger-protein-ice-cream",
- "name": "306 Cal Butterfinger Protein Ice Cream",
- "paprika_uid": "E75AE2C2-0C89-425B-9B72-6EE1662A1673",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Serving",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1 Pint)"
-  },
-  {
-   "line": "225g Fairlife Fat Free Milk",
-   "original": "225g Fairlife Fat Free Milk"
-  },
-  {
-   "line": "225g Unsweetened Vanilla Almond Milk",
-   "original": "225g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "1g English Toffee Extract",
-   "original": "1g English Toffee Extract"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter Powder",
-   "original": "15g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "*English Toffee extract isn’t a MUST but it’s necessary if you want to have that authentic butterfinger flavor for the base ice cream.",
-   "original": "*English Toffee extract isn’t a MUST but it’s necessary if you want to have that authentic butterfinger flavor for the base ice cream."
-  },
-  {
-   "heading": "Mix-ins"
-  },
-  {
-   "line": "½ Butterfinger",
-   "original": "½ Butterfinger"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze"
+  "slug": "306-cal-butterfinger-protein-ice-cream",
+  "name": "306 Cal Butterfinger Protein Ice Cream",
+  "paprika_uid": "E75AE2C2-0C89-425B-9B72-6EE1662A1673",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Serving",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1 Pint)"
+    },
+    {
+      "line": "225g Fairlife Fat Free Milk",
+      "original": "225g Fairlife Fat Free Milk"
+    },
+    {
+      "line": "225g Unsweetened Vanilla Almond Milk",
+      "original": "225g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "1g English Toffee Extract",
+      "original": "1g English Toffee Extract"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter Powder",
+      "original": "15g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "*English Toffee extract isn’t a MUST but it’s necessary if you want to have that authentic butterfinger flavor for the base ice cream.",
+      "original": "*English Toffee extract isn’t a MUST but it’s necessary if you want to have that authentic butterfinger flavor for the base ice cream."
+    },
+    {
+      "heading": "Mix-ins"
+    },
+    {
+      "line": "½ Butterfinger",
+      "original": "½ Butterfinger"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 306.0,
-   "fat_g": 6.0,
-   "carbs_g": 23.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/306-cal-butterfinger-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 306.0,
+      "fat_g": 6.0,
+      "carbs_g": 23.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/306-cal-butterfinger-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

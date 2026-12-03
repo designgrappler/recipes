@@ -1,54 +1,57 @@
 {
- "slug": "pepperoni-pizza-toast-132-cals",
- "name": "Pepperoni Pizza Toast (132 Cals)",
- "paprika_uid": "6490D757-B1C9-4DA8-BAED-855DA4DEEB2E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Slice Bread of your Choice (I used Sara Lee Butter Bread with 12g Carbs per serving)",
-   "original": "1 Slice Bread of your Choice (I used Sara Lee Butter Bread with 12g Carbs per serving)"
-  },
-  {
-   "line": "40g Pasta Sauce",
-   "original": "40g Pasta Sauce"
-  },
-  {
-   "line": "21g Light Shredded Mozzarella",
-   "original": "21g Light Shredded Mozzarella"
-  },
-  {
-   "line": "5g Turkey Pepperonis",
-   "original": "5g Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "broil",
-   "toast"
+  "slug": "pepperoni-pizza-toast-132-cals",
+  "name": "Pepperoni Pizza Toast (132 Cals)",
+  "paprika_uid": "6490D757-B1C9-4DA8-BAED-855DA4DEEB2E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Slice Bread of your Choice (I used Sara Lee Butter Bread with 12g Carbs per serving)",
+      "original": "1 Slice Bread of your Choice (I used Sara Lee Butter Bread with 12g Carbs per serving)"
+    },
+    {
+      "line": "40g Pasta Sauce",
+      "original": "40g Pasta Sauce"
+    },
+    {
+      "line": "21g Light Shredded Mozzarella",
+      "original": "21g Light Shredded Mozzarella"
+    },
+    {
+      "line": "5g Turkey Pepperonis",
+      "original": "5g Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 132.0,
-   "fat_g": 4.0,
-   "carbs_g": 14.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "broil",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-toast-132-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 132.0,
+      "fat_g": 4.0,
+      "carbs_g": 14.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-toast-132-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

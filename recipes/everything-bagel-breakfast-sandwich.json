@@ -1,96 +1,99 @@
 {
- "slug": "everything-bagel-breakfast-sandwich",
- "name": "Everything Bagel Breakfast Sandwich",
- "paprika_uid": "394B0816-2B9A-475B-873B-0617644AAC1F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Bagels (makes 6 bagels)"
-  },
-  {
-   "line": "60g All Purpose Flour",
-   "original": "60g All Purpose Flour"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
-   "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
-  },
-  {
-   "line": "135g Plain NonFat Greek Yogurt",
-   "original": "135g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "line": "Everything But The Bagel Seasoning",
-   "original": "Everything But The Bagel Seasoning"
-  },
-  {
-   "heading": "Ingredients for rest of the Sandwich"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "14g (½ oz) Fresh Avocado",
-   "original": "14g (½ oz) Fresh Avocado"
-  },
-  {
-   "line": "5g Sriracha",
-   "original": "5g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "spray",
-   "cool",
-   "cook",
-   "cover",
-   "cook",
-   "pat",
-   "slice"
+  "slug": "everything-bagel-breakfast-sandwich",
+  "name": "Everything Bagel Breakfast Sandwich",
+  "paprika_uid": "394B0816-2B9A-475B-873B-0617644AAC1F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Bagels (makes 6 bagels)"
+    },
+    {
+      "line": "60g All Purpose Flour",
+      "original": "60g All Purpose Flour"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "Dash of Oregano, Sea Salt, Basil and Garlic Powder",
+      "original": "Dash of Oregano, Sea Salt, Basil and Garlic Powder"
+    },
+    {
+      "line": "135g Plain NonFat Greek Yogurt",
+      "original": "135g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "line": "Everything But The Bagel Seasoning",
+      "original": "Everything But The Bagel Seasoning"
+    },
+    {
+      "heading": "Ingredients for rest of the Sandwich"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "14g (½ oz) Fresh Avocado",
+      "original": "14g (½ oz) Fresh Avocado"
+    },
+    {
+      "line": "5g Sriracha",
+      "original": "5g Sriracha"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 60.0,
-   "fat_g": 0.0,
-   "carbs_g": 10.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "spray",
+      "cool",
+      "cook",
+      "cover",
+      "cook",
+      "pat",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/everything-bagel-breakfast-sandwich/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 60.0,
+      "fat_g": 0.0,
+      "carbs_g": 10.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/everything-bagel-breakfast-sandwich/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

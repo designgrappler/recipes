@@ -1,57 +1,60 @@
 {
- "slug": "48-cal-fruity-pebble-protein-ice-cream-bars",
- "name": "48 Cal Fruity Pebble Protein Ice Cream Bars",
- "paprika_uid": "95C8DF6F-112F-4B78-BEDA-2FC056174BFB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "75g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "75g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "5 Plain Rice Cakes",
-   "original": "5 Plain Rice Cakes"
-  },
-  {
-   "line": "36g Fruity Pebbles Cereal",
-   "original": "36g Fruity Pebbles Cereal"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "slice",
-   "prep",
-   "freeze"
+  "slug": "48-cal-fruity-pebble-protein-ice-cream-bars",
+  "name": "48 Cal Fruity Pebble Protein Ice Cream Bars",
+  "paprika_uid": "95C8DF6F-112F-4B78-BEDA-2FC056174BFB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "75g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "75g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "5 Plain Rice Cakes",
+      "original": "5 Plain Rice Cakes"
+    },
+    {
+      "line": "36g Fruity Pebbles Cereal",
+      "original": "36g Fruity Pebbles Cereal"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 48.0,
-   "fat_g": 0.5,
-   "carbs_g": 6.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "slice",
+      "prep",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/48-cal-fruity-pebble-protein-ice-cream-bars/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 48.0,
+      "fat_g": 0.5,
+      "carbs_g": 6.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/48-cal-fruity-pebble-protein-ice-cream-bars/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

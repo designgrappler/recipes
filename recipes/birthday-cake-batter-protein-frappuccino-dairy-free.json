@@ -1,57 +1,60 @@
 {
- "slug": "birthday-cake-batter-protein-frappuccino-dairy-free",
- "name": "Birthday Cake Batter Protein Frappuccino (Dairy Free!)",
- "paprika_uid": "4F6205DC-67BD-42CA-BDAD-BAC70B2DC915",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "16oz (2/3rds of the recipe)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "20g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  "slug": "birthday-cake-batter-protein-frappuccino-dairy-free",
+  "name": "Birthday Cake Batter Protein Frappuccino (Dairy Free!)",
+  "paprika_uid": "4F6205DC-67BD-42CA-BDAD-BAC70B2DC915",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "16oz (2/3rds of the recipe)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "20g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Birthday Cake Batter Protein Cookie Butter Powder (Vegan)",
+      "original": "15g Birthday Cake Batter Protein Cookie Butter Powder (Vegan)"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "200ml Cup Unsweetened Vanilla Almond Milk",
+      "original": "200ml Cup Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "½ (120ml) Cup Coffee of your choice (make sure it’s cold!)",
+      "original": "½ (120ml) Cup Coffee of your choice (make sure it’s cold!)"
+    },
+    {
+      "line": "200g Ice",
+      "original": "200g Ice"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "15g Birthday Cake Batter Protein Cookie Butter Powder (Vegan)",
-   "original": "15g Birthday Cake Batter Protein Cookie Butter Powder (Vegan)"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 119.0,
+      "fat_g": 3.0,
+      "carbs_g": 5.0,
+      "protein_g": 18.0
+    },
+    "note": null
   },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/birthday-cake-batter-protein-frappuccino-dairy-free/",
+    "exact_page": true
   },
-  {
-   "line": "200ml Cup Unsweetened Vanilla Almond Milk",
-   "original": "200ml Cup Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "½ (120ml) Cup Coffee of your choice (make sure it’s cold!)",
-   "original": "½ (120ml) Cup Coffee of your choice (make sure it’s cold!)"
-  },
-  {
-   "line": "200g Ice",
-   "original": "200g Ice"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 119.0,
-   "fat_g": 3.0,
-   "carbs_g": 5.0,
-   "protein_g": 18.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/birthday-cake-batter-protein-frappuccino-dairy-free/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

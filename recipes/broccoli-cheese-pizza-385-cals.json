@@ -1,87 +1,90 @@
 {
- "slug": "broccoli-cheese-pizza-385-cals",
- "name": "Broccoli & Cheese Pizza (385 Cals)",
- "paprika_uid": "3321FFE0-0D6D-4D40-98D0-4367C6B300E5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pizza Dough"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder",
-   "original": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder"
-  },
-  {
-   "line": "100g Plain Non-Fat Greek Yogurt",
-   "original": "100g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "70g Egg Whites (can sub 1 whole large egg for the egg whites)",
-   "original": "70g Egg Whites (can sub 1 whole large egg for the egg whites)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "60g Pizza Sauce",
-   "original": "60g Pizza Sauce"
-  },
-  {
-   "line": "100g Frozen Broccoli",
-   "original": "100g Frozen Broccoli"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "bake",
-   "cook",
-   "slice"
+  "slug": "broccoli-cheese-pizza-385-cals",
+  "name": "Broccoli & Cheese Pizza (385 Cals)",
+  "paprika_uid": "3321FFE0-0D6D-4D40-98D0-4367C6B300E5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pizza Dough"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder",
+      "original": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder"
+    },
+    {
+      "line": "100g Plain Non-Fat Greek Yogurt",
+      "original": "100g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "70g Egg Whites (can sub 1 whole large egg for the egg whites)",
+      "original": "70g Egg Whites (can sub 1 whole large egg for the egg whites)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "60g Pizza Sauce",
+      "original": "60g Pizza Sauce"
+    },
+    {
+      "line": "100g Frozen Broccoli",
+      "original": "100g Frozen Broccoli"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 385.0,
-   "fat_g": 5.0,
-   "carbs_g": 53.0,
-   "protein_g": 32.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "bake",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/broccoli-cheese-pizza-385-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 385.0,
+      "fat_g": 5.0,
+      "carbs_g": 53.0,
+      "protein_g": 32.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/broccoli-cheese-pizza-385-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

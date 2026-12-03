@@ -1,89 +1,92 @@
 {
- "slug": "protein-peanut-butter-overload-cookies",
- "name": "Protein Peanut Butter Overload Cookies",
- "paprika_uid": "F85DC7B1-5890-431F-B256-03FB4501D245",
- "category": "Flexible Dieting Lifestyle",
- "servings": 13,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 13 Cookies"
-  },
-  {
-   "line": "60g Whey/Casein Blend Peanut Butter Protein Powder",
-   "original": "60g Whey/Casein Blend Peanut Butter Protein Powder"
-  },
-  {
-   "line": "40g PB Party Protein Cookie Butter Powder",
-   "original": "40g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Soda",
-   "original": "6g Baking Soda"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "60g Sugar Free Maple Syrup",
-   "original": "60g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "30g Creamy Natural Peanut Butter",
-   "original": "30g Creamy Natural Peanut Butter"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "cook",
-   "cool",
-   "microwave"
+  "slug": "protein-peanut-butter-overload-cookies",
+  "name": "Protein Peanut Butter Overload Cookies",
+  "paprika_uid": "F85DC7B1-5890-431F-B256-03FB4501D245",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 13,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 13 Cookies"
+    },
+    {
+      "line": "60g Whey/Casein Blend Peanut Butter Protein Powder",
+      "original": "60g Whey/Casein Blend Peanut Butter Protein Powder"
+    },
+    {
+      "line": "40g PB Party Protein Cookie Butter Powder",
+      "original": "40g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Soda",
+      "original": "6g Baking Soda"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "60g Sugar Free Maple Syrup",
+      "original": "60g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "30g Creamy Natural Peanut Butter",
+      "original": "30g Creamy Natural Peanut Butter"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 79.0,
-   "fat_g": 3.0,
-   "carbs_g": 5.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "cook",
+      "cool",
+      "microwave"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-peanut-butter-overload-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 79.0,
+      "fat_g": 3.0,
+      "carbs_g": 5.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-peanut-butter-overload-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

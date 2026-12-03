@@ -1,94 +1,97 @@
 {
- "slug": "32-cal-spicy-chicken-nuggets",
- "name": "32 Cal Spicy Chicken Nuggets",
- "paprika_uid": "B1E61558-35C4-4CCB-AF91-6E5384C14910",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18.0,
- "servings_label": "18",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3 Spicy McChickens)"
-  },
-  {
-   "line": "454 g Lean Ground Chicken Breast (16 oz)",
-   "original": "16oz Lean Ground Chicken Breast"
-  },
-  {
-   "line": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)",
-   "original": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)"
-  },
-  {
-   "line": "1 tsp Sea Salt",
-   "original": "1 tsp Sea Salt"
-  },
-  {
-   "line": "1 tsp Black Pepper",
-   "original": "1 tsp Black Pepper"
-  },
-  {
-   "line": "1 tsp Garlic Powder",
-   "original": "1 tsp Garlic Powder"
-  },
-  {
-   "line": "1 tsp Onion Powder",
-   "original": "1 tsp Onion Powder"
-  },
-  {
-   "line": "1 tsp Chili Powder",
-   "original": "1 tsp Chili Powder"
-  },
-  {
-   "line": "1 tsp Paprika",
-   "original": "1 tsp Paprika"
-  },
-  {
-   "line": "½ tsp Cayenne",
-   "original": "½ tsp Cayenne"
-  },
-  {
-   "line": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal)",
-   "original": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal)"
-  },
-  {
-   "line": "½ tsp Paprika",
-   "original": "½ tsp Paprika"
-  },
-  {
-   "line": "½ tsp Chili Powder",
-   "original": "½ tsp Chili Powder"
-  },
-  {
-   "line": "¼ tsp Cayenne",
-   "original": "¼ tsp Cayenne"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "coat",
-   "air fry"
+  "slug": "32-cal-spicy-chicken-nuggets",
+  "name": "32 Cal Spicy Chicken Nuggets",
+  "paprika_uid": "B1E61558-35C4-4CCB-AF91-6E5384C14910",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18.0,
+  "servings_label": "18",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3 Spicy McChickens)"
+    },
+    {
+      "line": "454 g Lean Ground Chicken Breast (16 oz)",
+      "original": "16oz Lean Ground Chicken Breast"
+    },
+    {
+      "line": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)",
+      "original": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)"
+    },
+    {
+      "line": "1 tsp Sea Salt",
+      "original": "1 tsp Sea Salt"
+    },
+    {
+      "line": "1 tsp Black Pepper",
+      "original": "1 tsp Black Pepper"
+    },
+    {
+      "line": "1 tsp Garlic Powder",
+      "original": "1 tsp Garlic Powder"
+    },
+    {
+      "line": "1 tsp Onion Powder",
+      "original": "1 tsp Onion Powder"
+    },
+    {
+      "line": "1 tsp Chili Powder",
+      "original": "1 tsp Chili Powder"
+    },
+    {
+      "line": "1 tsp Paprika",
+      "original": "1 tsp Paprika"
+    },
+    {
+      "line": "½ tsp Cayenne",
+      "original": "½ tsp Cayenne"
+    },
+    {
+      "line": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal)",
+      "original": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal)"
+    },
+    {
+      "line": "½ tsp Paprika",
+      "original": "½ tsp Paprika"
+    },
+    {
+      "line": "½ tsp Chili Powder",
+      "original": "½ tsp Chili Powder"
+    },
+    {
+      "line": "¼ tsp Cayenne",
+      "original": "¼ tsp Cayenne"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 32.0,
-   "fat_g": 0.25,
-   "carbs_g": 1.5,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "coat",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/32-cal-spicy-chicken-nuggets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 32.0,
+      "fat_g": 0.25,
+      "carbs_g": 1.5,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/32-cal-spicy-chicken-nuggets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

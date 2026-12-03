@@ -1,103 +1,106 @@
 {
- "slug": "oven-roasted-turkey-avocado-panini",
- "name": "Oven Roasted Turkey Avocado Panini",
- "paprika_uid": "A2DCFBBA-88F4-4307-AF70-33182D46CE59",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Slices of Bread of your choice (mine was Sourdough and was 40g Carbs for 2 Slices)",
-   "original": "2 Slices of Bread of your choice (mine was Sourdough and was 40g Carbs for 2 Slices)"
-  },
-  {
-   "line": "170 g Oven Roasted Deli Turkey Breast (I use Boars Head) (6 oz)",
-   "original": "6oz Oven Roasted Deli Turkey Breast (I use Boars Head)"
-  },
-  {
-   "line": "42g 2% Colby Jack Cheese (Highly recommend using sliced instead of shredded for this recipe even though I used shredded in the video)",
-   "original": "42g 2% Colby Jack Cheese (Highly recommend using sliced instead of shredded for this recipe even though I used shredded in the video)"
-  },
-  {
-   "line": "42g Avocado",
-   "original": "42g Avocado"
-  },
-  {
-   "line": "20g Roasted Red Peppers",
-   "original": "20g Roasted Red Peppers"
-  },
-  {
-   "line": "1 tablespoon smoked paprika",
-   "original": "1 tablespoon smoked paprika"
-  },
-  {
-   "line": "1 1/2 teaspoons garlic powder",
-   "original": "1 1/2 teaspoons garlic powder"
-  },
-  {
-   "line": "1 1/2 teaspoons onion powder",
-   "original": "1 1/2 teaspoons onion powder"
-  },
-  {
-   "line": "1 teaspoon cayenne pepper",
-   "original": "1 teaspoon cayenne pepper"
-  },
-  {
-   "line": "1 teaspoon dried thyme",
-   "original": "1 teaspoon dried thyme"
-  },
-  {
-   "line": "Kosher salt and freshly ground black pepper",
-   "original": "Kosher salt and freshly ground black pepper"
-  },
-  {
-   "line": "1 14 -pound turkey, giblets removed, washed and dried",
-   "original": "1 14 -pound turkey, giblets removed, washed and dried"
-  },
-  {
-   "line": "Extra-virgin olive oil, for drizzling",
-   "original": "Extra-virgin olive oil, for drizzling"
-  },
-  {
-   "line": "Fresh thyme, for garnish",
-   "original": "Fresh thyme, for garnish"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mash",
-   "top",
-   "roast",
-   "slice",
-   "shred",
-   "melt",
-   "toast",
-   "mix",
-   "top",
-   "cover"
+  "slug": "oven-roasted-turkey-avocado-panini",
+  "name": "Oven Roasted Turkey Avocado Panini",
+  "paprika_uid": "A2DCFBBA-88F4-4307-AF70-33182D46CE59",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Slices of Bread of your choice (mine was Sourdough and was 40g Carbs for 2 Slices)",
+      "original": "2 Slices of Bread of your choice (mine was Sourdough and was 40g Carbs for 2 Slices)"
+    },
+    {
+      "line": "170 g Oven Roasted Deli Turkey Breast (I use Boars Head) (6 oz)",
+      "original": "6oz Oven Roasted Deli Turkey Breast (I use Boars Head)"
+    },
+    {
+      "line": "42g 2% Colby Jack Cheese (Highly recommend using sliced instead of shredded for this recipe even though I used shredded in the video)",
+      "original": "42g 2% Colby Jack Cheese (Highly recommend using sliced instead of shredded for this recipe even though I used shredded in the video)"
+    },
+    {
+      "line": "42g Avocado",
+      "original": "42g Avocado"
+    },
+    {
+      "line": "20g Roasted Red Peppers",
+      "original": "20g Roasted Red Peppers"
+    },
+    {
+      "line": "1 tablespoon smoked paprika",
+      "original": "1 tablespoon smoked paprika"
+    },
+    {
+      "line": "1 1/2 teaspoons garlic powder",
+      "original": "1 1/2 teaspoons garlic powder"
+    },
+    {
+      "line": "1 1/2 teaspoons onion powder",
+      "original": "1 1/2 teaspoons onion powder"
+    },
+    {
+      "line": "1 teaspoon cayenne pepper",
+      "original": "1 teaspoon cayenne pepper"
+    },
+    {
+      "line": "1 teaspoon dried thyme",
+      "original": "1 teaspoon dried thyme"
+    },
+    {
+      "line": "Kosher salt and freshly ground black pepper",
+      "original": "Kosher salt and freshly ground black pepper"
+    },
+    {
+      "line": "1 14 -pound turkey, giblets removed, washed and dried",
+      "original": "1 14 -pound turkey, giblets removed, washed and dried"
+    },
+    {
+      "line": "Extra-virgin olive oil, for drizzling",
+      "original": "Extra-virgin olive oil, for drizzling"
+    },
+    {
+      "line": "Fresh thyme, for garnish",
+      "original": "Fresh thyme, for garnish"
+    }
   ],
-  "oven_temp_f": "325",
-  "times_min": [
-   "3-4",
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 547.0,
-   "fat_g": 19.0,
-   "carbs_g": 47.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "mash",
+      "top",
+      "roast",
+      "slice",
+      "shred",
+      "melt",
+      "toast",
+      "mix",
+      "top",
+      "cover"
+    ],
+    "oven_temp_f": "325",
+    "times_min": [
+      "3-4",
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oven-roasted-turkey-avocado-panini/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 547.0,
+      "fat_g": 19.0,
+      "carbs_g": 47.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oven-roasted-turkey-avocado-panini/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

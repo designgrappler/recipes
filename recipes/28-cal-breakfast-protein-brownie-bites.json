@@ -1,88 +1,91 @@
 {
- "slug": "28-cal-breakfast-protein-brownie-bites",
- "name": "28 Cal Breakfast Protein Brownie Bites",
- "paprika_uid": "1E21A000-A49A-406D-9224-B086BB613406",
- "category": "Flexible Dieting Lifestyle",
- "servings": 30.0,
- "servings_label": "30 Brownie Bites",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 30)"
-  },
-  {
-   "line": "80g Oats",
-   "original": "80g Oats"
-  },
-  {
-   "line": "40g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "40g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Brownie Batter Protein Cookie Butter Powder",
-   "original": "20g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "20g Unsweetened Baking Cocoa",
-   "original": "20g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "5g Baking Soda",
-   "original": "5g Baking Soda"
-  },
-  {
-   "line": "Big Pinch of Sea Salt",
-   "original": "Big Pinch of Sea Salt"
-  },
-  {
-   "line": "140g Canned Pumpkin",
-   "original": "140g Canned Pumpkin"
-  },
-  {
-   "line": "200g Fat Free Fairlife Milk",
-   "original": "200g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "mix",
-   "cool",
-   "blend"
+  "slug": "28-cal-breakfast-protein-brownie-bites",
+  "name": "28 Cal Breakfast Protein Brownie Bites",
+  "paprika_uid": "1E21A000-A49A-406D-9224-B086BB613406",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 30.0,
+  "servings_label": "30 Brownie Bites",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 30)"
+    },
+    {
+      "line": "80g Oats",
+      "original": "80g Oats"
+    },
+    {
+      "line": "40g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "40g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Brownie Batter Protein Cookie Butter Powder",
+      "original": "20g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "20g Unsweetened Baking Cocoa",
+      "original": "20g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "5g Baking Soda",
+      "original": "5g Baking Soda"
+    },
+    {
+      "line": "Big Pinch of Sea Salt",
+      "original": "Big Pinch of Sea Salt"
+    },
+    {
+      "line": "140g Canned Pumpkin",
+      "original": "140g Canned Pumpkin"
+    },
+    {
+      "line": "200g Fat Free Fairlife Milk",
+      "original": "200g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "13-15",
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 28.0,
-   "fat_g": 0.5,
-   "carbs_g": 3.5,
-   "protein_g": 2.5
+  "method_outline": {
+    "steps": [
+      "blend",
+      "mix",
+      "cool",
+      "blend"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "13-15",
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/28-cal-breakfast-protein-brownie-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 28.0,
+      "fat_g": 0.5,
+      "carbs_g": 3.5,
+      "protein_g": 2.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/28-cal-breakfast-protein-brownie-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

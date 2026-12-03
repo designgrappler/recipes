@@ -1,65 +1,68 @@
 {
- "slug": "tuna-salad-bagel-sandwich",
- "name": "Tuna Salad Bagel Sandwich",
- "paprika_uid": "16B23103-93C4-4EC4-BB9A-64886FDC5D28",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "0.66 cup Chunk Light Tuna in Water",
-   "original": "0.66 cup Chunk Light Tuna in Water"
+  "slug": "tuna-salad-bagel-sandwich",
+  "name": "Tuna Salad Bagel Sandwich",
+  "paprika_uid": "16B23103-93C4-4EC4-BB9A-64886FDC5D28",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "0.66 cup Chunk Light Tuna in Water",
+      "original": "0.66 cup Chunk Light Tuna in Water"
+    },
+    {
+      "line": "1 g (1 Tbsp ~ 1/2 oz) Mayonnaise, Organic",
+      "original": "1 g (1 Tbsp ~ 1/2 oz) Mayonnaise, Organic"
+    },
+    {
+      "line": "1 slice Pepper Jack Farmstyle Slices",
+      "original": "1 slice Pepper Jack Farmstyle Slices"
+    },
+    {
+      "line": "1 tsp Dijon Mustard with White Wine",
+      "original": "1 tsp Dijon Mustard with White Wine"
+    },
+    {
+      "line": "1 bagel Everything Bagels",
+      "original": "1 bagel Everything Bagels"
+    },
+    {
+      "line": "0.25 cup Green peas",
+      "original": "0.25 cup Green peas"
+    },
+    {
+      "line": "1 carrot Carrot",
+      "original": "1 carrot Carrot"
+    },
+    {
+      "line": "1 stalk Celery",
+      "original": "1 stalk Celery"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "1 g (1 Tbsp ~ 1/2 oz) Mayonnaise, Organic",
-   "original": "1 g (1 Tbsp ~ 1/2 oz) Mayonnaise, Organic"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 701.0,
+      "fat_g": 12.0,
+      "carbs_g": 85.0,
+      "protein_g": 57.0
+    },
+    "note": null
   },
-  {
-   "line": "1 slice Pepper Jack Farmstyle Slices",
-   "original": "1 slice Pepper Jack Farmstyle Slices"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Tuna%20Salad%20Bagel%20Sandwich",
+    "exact_page": false
   },
-  {
-   "line": "1 tsp Dijon Mustard with White Wine",
-   "original": "1 tsp Dijon Mustard with White Wine"
-  },
-  {
-   "line": "1 bagel Everything Bagels",
-   "original": "1 bagel Everything Bagels"
-  },
-  {
-   "line": "0.25 cup Green peas",
-   "original": "0.25 cup Green peas"
-  },
-  {
-   "line": "1 carrot Carrot",
-   "original": "1 carrot Carrot"
-  },
-  {
-   "line": "1 stalk Celery",
-   "original": "1 stalk Celery"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 701.0,
-   "fat_g": 12.0,
-   "carbs_g": 85.0,
-   "protein_g": 57.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Tuna%20Salad%20Bagel%20Sandwich",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

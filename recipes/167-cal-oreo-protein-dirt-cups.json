@@ -1,70 +1,73 @@
 {
- "slug": "167-cal-oreo-protein-dirt-cups",
- "name": "167 Cal OREO Protein Dirt Cups",
- "paprika_uid": "52EC2170-72B9-4286-9192-E8B7A071774D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3)"
-  },
-  {
-   "line": "45g Chocolate Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)",
-   "original": "45g Chocolate Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "12g Chocolate Sugar Free/Fat Free Pudding Mix",
-   "original": "12g Chocolate Sugar Free/Fat Free Pudding Mix"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "Big Pinch of Sea Salt",
-   "original": "Big Pinch of Sea Salt"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "6 OREO Thins",
-   "original": "6 OREO Thins"
-  },
-  {
-   "line": "*For the macros, I estimated that taking out the cream of all the OREOs brought it down to 5 OREO Thins of 6.",
-   "original": "*For the macros, I estimated that taking out the cream of all the OREOs brought it down to 5 OREO Thins of 6."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "layer"
+  "slug": "167-cal-oreo-protein-dirt-cups",
+  "name": "167 Cal OREO Protein Dirt Cups",
+  "paprika_uid": "52EC2170-72B9-4286-9192-E8B7A071774D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3)"
+    },
+    {
+      "line": "45g Chocolate Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)",
+      "original": "45g Chocolate Whey/Casein Blend Protein Powder (I used my brand aka @Flex_Brands aka the best protein for recipes in the game. “FDL” saves you 15%.)"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "12g Chocolate Sugar Free/Fat Free Pudding Mix",
+      "original": "12g Chocolate Sugar Free/Fat Free Pudding Mix"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "Big Pinch of Sea Salt",
+      "original": "Big Pinch of Sea Salt"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "6 OREO Thins",
+      "original": "6 OREO Thins"
+    },
+    {
+      "line": "*For the macros, I estimated that taking out the cream of all the OREOs brought it down to 5 OREO Thins of 6.",
+      "original": "*For the macros, I estimated that taking out the cream of all the OREOs brought it down to 5 OREO Thins of 6."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 167.0,
-   "fat_g": 3.5,
-   "carbs_g": 16.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "layer"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/167-cal-oreo-protein-dirt-cups/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 167.0,
+      "fat_g": 3.5,
+      "carbs_g": 16.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/167-cal-oreo-protein-dirt-cups/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

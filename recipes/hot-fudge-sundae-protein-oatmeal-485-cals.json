@@ -1,125 +1,128 @@
 {
- "slug": "hot-fudge-sundae-protein-oatmeal-485-cals",
- "name": "Hot Fudge Sundae Protein Oatmeal (485 Cals)",
- "paprika_uid": "0EC9E55B-03E7-4A53-A023-82452664311F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "390ml of Water",
-   "original": "390ml of Water"
-  },
-  {
-   "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
-   "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1g Vanilla Extract (optional)",
-   "original": "1g Vanilla Extract (optional)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Ingredient for Protein Icing Swirl on top"
-  },
-  {
-   "line": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
-   "original": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
-  },
-  {
-   "line": "5g Black Cocoa Powder",
-   "original": "5g Black Cocoa Powder"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "20g Plain Non Fat Greek Yogurt",
-   "original": "20g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "10ml Cold Water",
-   "original": "10ml Cold Water"
-  },
-  {
-   "line": "Optional Extra Toppings (not accounted for in macros above)",
-   "original": "Optional Extra Toppings (not accounted for in macros above)"
-  },
-  {
-   "line": "6g Sprinkles",
-   "original": "6g Sprinkles"
-  },
-  {
-   "line": "10g Fat Free Whipped Cream",
-   "original": "10g Fat Free Whipped Cream"
-  },
-  {
-   "line": "1 Cherry",
-   "original": "1 Cherry"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "mix",
-   "microwave",
-   "stir",
-   "freeze",
-   "cool",
-   "mix",
-   "cut"
+  "slug": "hot-fudge-sundae-protein-oatmeal-485-cals",
+  "name": "Hot Fudge Sundae Protein Oatmeal (485 Cals)",
+  "paprika_uid": "0EC9E55B-03E7-4A53-A023-82452664311F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "390ml of Water",
+      "original": "390ml of Water"
+    },
+    {
+      "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
+      "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1g Vanilla Extract (optional)",
+      "original": "1g Vanilla Extract (optional)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Ingredient for Protein Icing Swirl on top"
+    },
+    {
+      "line": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
+      "original": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
+    },
+    {
+      "line": "5g Black Cocoa Powder",
+      "original": "5g Black Cocoa Powder"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "20g Plain Non Fat Greek Yogurt",
+      "original": "20g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "10ml Cold Water",
+      "original": "10ml Cold Water"
+    },
+    {
+      "line": "Optional Extra Toppings (not accounted for in macros above)",
+      "original": "Optional Extra Toppings (not accounted for in macros above)"
+    },
+    {
+      "line": "6g Sprinkles",
+      "original": "6g Sprinkles"
+    },
+    {
+      "line": "10g Fat Free Whipped Cream",
+      "original": "10g Fat Free Whipped Cream"
+    },
+    {
+      "line": "1 Cherry",
+      "original": "1 Cherry"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 485.0,
-   "fat_g": 9.0,
-   "carbs_g": 66.0,
-   "protein_g": 35.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "mix",
+      "microwave",
+      "stir",
+      "freeze",
+      "cool",
+      "mix",
+      "cut"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/hot-fudge-sundae-protein-oatmeal-485-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 485.0,
+      "fat_g": 9.0,
+      "carbs_g": 66.0,
+      "protein_g": 35.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/hot-fudge-sundae-protein-oatmeal-485-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

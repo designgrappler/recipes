@@ -1,145 +1,148 @@
 {
- "slug": "white-fudge-fruity-pebbles-cookie-butter-bites",
- "name": "White Fudge Fruity Pebbles Cookie Butter Bites",
- "paprika_uid": "967C0607-E013-4218-871D-7583FD8B0ADE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cake"
-  },
-  {
-   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "7g Fruity Pebbles",
-   "original": "7g Fruity Pebbles"
-  },
-  {
-   "line": "62g Plain Nonfat Greek Yogurt (optional and can sub water)",
-   "original": "62g Plain Nonfat Greek Yogurt (optional and can sub water)"
-  },
-  {
-   "line": "20g White Chocolate",
-   "original": "20g White Chocolate"
-  },
-  {
-   "heading": "Gravy Base"
-  },
-  {
-   "line": "Good tasting extra virgin olive oil",
-   "original": "Good tasting extra virgin olive oil"
-  },
-  {
-   "line": "The giblets, gizzard, heart, neck and wing tips of the turkey, or chicken pieces like backs, necks, thighs",
-   "original": "The giblets, gizzard, heart, neck and wing tips of the turkey, or chicken pieces like backs, necks, thighs"
-  },
-  {
-   "line": "1 small carrot, coarsely chopped",
-   "original": "1 small carrot, coarsely chopped"
-  },
-  {
-   "line": "1/2 of a medium to large onion, coarsely chopped",
-   "original": "1/2 of a medium to large onion, coarsely chopped"
-  },
-  {
-   "line": "1 small stalk of celery with leaves, coarsely chopped",
-   "original": "1 small stalk of celery with leaves, coarsely chopped"
-  },
-  {
-   "line": "2 cloves of unpeeled garlic, crushed",
-   "original": "2 cloves of unpeeled garlic, crushed"
-  },
-  {
-   "line": "3 cloves garlic, whole",
-   "original": "3 cloves garlic, whole"
-  },
-  {
-   "line": "1 1/2 cups of dry white wine",
-   "original": "1 1/2 cups of dry white wine"
-  },
-  {
-   "line": "1 generous tablespoon of tomato paste",
-   "original": "1 generous tablespoon of tomato paste"
-  },
-  {
-   "line": "1/2 teaspoon of Asian fish sauce",
-   "original": "1/2 teaspoon of Asian fish sauce"
-  },
-  {
-   "line": "1 generous teaspoon dried basil",
-   "original": "1 generous teaspoon dried basil"
-  },
-  {
-   "line": "2 cups of chicken broth",
-   "original": "2 cups of chicken broth"
-  },
-  {
-   "line": "4 1/2 cups of water",
-   "original": "4 1/2 cups of water"
-  },
-  {
-   "heading": "Gravy"
-  },
-  {
-   "line": "Pan juices from your turkey",
-   "original": "Pan juices from your turkey"
-  },
-  {
-   "line": "1/3 cup of Tawny Port",
-   "original": "1/3 cup of Tawny Port"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "top",
-   "cool",
-   "microwave",
-   "saute",
-   "brown",
-   "pour",
-   "cover",
-   "cook"
+  "slug": "white-fudge-fruity-pebbles-cookie-butter-bites",
+  "name": "White Fudge Fruity Pebbles Cookie Butter Bites",
+  "paprika_uid": "967C0607-E013-4218-871D-7583FD8B0ADE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cake"
+    },
+    {
+      "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "7g Fruity Pebbles",
+      "original": "7g Fruity Pebbles"
+    },
+    {
+      "line": "62g Plain Nonfat Greek Yogurt (optional and can sub water)",
+      "original": "62g Plain Nonfat Greek Yogurt (optional and can sub water)"
+    },
+    {
+      "line": "20g White Chocolate",
+      "original": "20g White Chocolate"
+    },
+    {
+      "heading": "Gravy Base"
+    },
+    {
+      "line": "Good tasting extra virgin olive oil",
+      "original": "Good tasting extra virgin olive oil"
+    },
+    {
+      "line": "The giblets, gizzard, heart, neck and wing tips of the turkey, or chicken pieces like backs, necks, thighs",
+      "original": "The giblets, gizzard, heart, neck and wing tips of the turkey, or chicken pieces like backs, necks, thighs"
+    },
+    {
+      "line": "1 small carrot, coarsely chopped",
+      "original": "1 small carrot, coarsely chopped"
+    },
+    {
+      "line": "1/2 of a medium to large onion, coarsely chopped",
+      "original": "1/2 of a medium to large onion, coarsely chopped"
+    },
+    {
+      "line": "1 small stalk of celery with leaves, coarsely chopped",
+      "original": "1 small stalk of celery with leaves, coarsely chopped"
+    },
+    {
+      "line": "2 cloves of unpeeled garlic, crushed",
+      "original": "2 cloves of unpeeled garlic, crushed"
+    },
+    {
+      "line": "3 cloves garlic, whole",
+      "original": "3 cloves garlic, whole"
+    },
+    {
+      "line": "1 1/2 cups of dry white wine",
+      "original": "1 1/2 cups of dry white wine"
+    },
+    {
+      "line": "1 generous tablespoon of tomato paste",
+      "original": "1 generous tablespoon of tomato paste"
+    },
+    {
+      "line": "1/2 teaspoon of Asian fish sauce",
+      "original": "1/2 teaspoon of Asian fish sauce"
+    },
+    {
+      "line": "1 generous teaspoon dried basil",
+      "original": "1 generous teaspoon dried basil"
+    },
+    {
+      "line": "2 cups of chicken broth",
+      "original": "2 cups of chicken broth"
+    },
+    {
+      "line": "4 1/2 cups of water",
+      "original": "4 1/2 cups of water"
+    },
+    {
+      "heading": "Gravy"
+    },
+    {
+      "line": "Pan juices from your turkey",
+      "original": "Pan juices from your turkey"
+    },
+    {
+      "line": "1/3 cup of Tawny Port",
+      "original": "1/3 cup of Tawny Port"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10-12",
-   "20",
-   "15-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 130.0,
-   "fat_g": 4.0,
-   "carbs_g": 13.5,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "top",
+      "cool",
+      "microwave",
+      "saute",
+      "brown",
+      "pour",
+      "cover",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10-12",
+      "20",
+      "15-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-funfetti-cake-bites-124-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 130.0,
+      "fat_g": 4.0,
+      "carbs_g": 13.5,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-funfetti-cake-bites-124-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

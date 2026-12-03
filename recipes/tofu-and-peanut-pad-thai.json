@@ -1,104 +1,110 @@
 {
- "slug": "tofu-and-peanut-pad-thai",
- "name": "Tofu and Peanut Pad Thai",
- "paprika_uid": "156D7204-C995-43F7-84E1-B67FE44659BE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "150g Extra firm tofu, pressed and cubed",
-   "original": "150g Extra firm tofu, pressed and cubed"
-  },
-  {
-   "line": "OR",
-   "original": "OR"
-  },
-  {
-   "line": "120 - 125g cooked",
-   "original": "120 - 125g cooked"
-  },
-  {
-   "line": "88g Dry flat rice noodles",
-   "original": "88g Dry flat rice noodles"
-  },
-  {
-   "line": "1 lg Whole egg",
-   "original": "1 lg Whole egg"
-  },
-  {
-   "line": "1/4 cup Liquid egg whites",
-   "original": "1/4 cup Liquid egg whites"
-  },
-  {
-   "line": "15g Unsalted roasted peanuts, crushed",
-   "original": "15g Unsalted roasted peanuts, crushed"
-  },
-  {
-   "line": "1.5 cups Fresh bean sprouts and green onions",
-   "original": "1.5 cups Fresh bean sprouts and green onions"
-  },
-  {
-   "line": "1.5 tsp Sesame oil",
-   "original": "1.5 tsp Sesame oil"
-  },
-  {
-   "line": "1.5 tbsp Tamarind paste",
-   "original": "1.5 tbsp Tamarind paste"
-  },
-  {
-   "line": "1.5 tbsp Low-sodium soy sauce",
-   "original": "1.5 tbsp Low-sodium soy sauce"
-  },
-  {
-   "line": "1.5 tsp Maple syrup",
-   "original": "1.5 tsp Maple syrup"
-  },
-  {
-   "line": "1 tbsp Fresh lime juice",
-   "original": "1 tbsp Fresh lime juice"
-  },
-  {
-   "line": "1 tsp Grated fresh ginger",
-   "original": "1 tsp Grated fresh ginger"
-  },
-  {
-   "line": "1 clove Garlic, minced",
-   "original": "1 clove Garlic, minced"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "drain",
-   "whisk",
-   "heat",
-   "pour",
-   "toss",
-   "garnish"
+  "slug": "tofu-and-peanut-pad-thai",
+  "name": "Tofu and Peanut Pad Thai",
+  "paprika_uid": "156D7204-C995-43F7-84E1-B67FE44659BE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "150g Extra firm tofu, pressed and cubed",
+      "original": "150g Extra firm tofu, pressed and cubed"
+    },
+    {
+      "line": "OR",
+      "original": "OR"
+    },
+    {
+      "line": "120 - 125g cooked",
+      "original": "120 - 125g cooked"
+    },
+    {
+      "line": "88g Dry flat rice noodles",
+      "original": "88g Dry flat rice noodles"
+    },
+    {
+      "line": "1 lg Whole egg",
+      "original": "1 lg Whole egg"
+    },
+    {
+      "line": "1/4 cup Liquid egg whites",
+      "original": "1/4 cup Liquid egg whites"
+    },
+    {
+      "line": "15g Unsalted roasted peanuts, crushed",
+      "original": "15g Unsalted roasted peanuts, crushed"
+    },
+    {
+      "line": "1.5 cups Fresh bean sprouts and green onions",
+      "original": "1.5 cups Fresh bean sprouts and green onions"
+    },
+    {
+      "line": "1.5 tsp Sesame oil",
+      "original": "1.5 tsp Sesame oil"
+    },
+    {
+      "line": "1.5 tbsp Tamarind paste",
+      "original": "1.5 tbsp Tamarind paste"
+    },
+    {
+      "line": "1.5 tbsp Low-sodium soy sauce",
+      "original": "1.5 tbsp Low-sodium soy sauce"
+    },
+    {
+      "line": "1.5 tsp Maple syrup",
+      "original": "1.5 tsp Maple syrup"
+    },
+    {
+      "line": "1 tbsp Fresh lime juice",
+      "original": "1 tbsp Fresh lime juice"
+    },
+    {
+      "line": "1 tsp Grated fresh ginger",
+      "original": "1 tsp Grated fresh ginger"
+    },
+    {
+      "line": "1 clove Garlic, minced",
+      "original": "1 clove Garlic, minced"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "30",
-   "1",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 769.0,
-   "fat_g": 27.2,
-   "carbs_g": 96.6,
-   "protein_g": 38.5
+  "method_outline": {
+    "steps": [
+      "drain",
+      "whisk",
+      "heat",
+      "pour",
+      "toss",
+      "garnish"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "30",
+      "1",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/7/dinner",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 769.0,
+      "fat_g": 27.2,
+      "carbs_g": 96.6,
+      "protein_g": 38.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/7/dinner",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Dinner",
+    "Thai"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

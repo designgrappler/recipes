@@ -1,56 +1,59 @@
 {
- "slug": "193-cal-orange-creamsicle-protein-soft-serve",
- "name": "193 Cal Orange Creamsicle Protein Soft Serve",
- "paprika_uid": "ED4B9BE6-E71A-46BB-9046-0FEE73A27FBD",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Batch",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients"
+  "slug": "193-cal-orange-creamsicle-protein-soft-serve",
+  "name": "193 Cal Orange Creamsicle Protein Soft Serve",
+  "paprika_uid": "ED4B9BE6-E71A-46BB-9046-0FEE73A27FBD",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Batch",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients"
+    },
+    {
+      "line": "200g Frozen Oranges",
+      "original": "200g Frozen Oranges"
+    },
+    {
+      "line": "100g Frozen Pineapple",
+      "original": "100g Frozen Pineapple"
+    },
+    {
+      "line": "150ml Zero Cal Orange Soda of your choice",
+      "original": "150ml Zero Cal Orange Soda of your choice"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes is the game! “FDL” saves you 15%)",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes is the game! “FDL” saves you 15%)"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "200g Frozen Oranges",
-   "original": "200g Frozen Oranges"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 193.0,
+      "fat_g": 3.5,
+      "carbs_g": 22.0,
+      "protein_g": 23.0
+    },
+    "note": null
   },
-  {
-   "line": "100g Frozen Pineapple",
-   "original": "100g Frozen Pineapple"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/193-cal-orange-creamsicle-protein-soft-serve/",
+    "exact_page": true
   },
-  {
-   "line": "150ml Zero Cal Orange Soda of your choice",
-   "original": "150ml Zero Cal Orange Soda of your choice"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes is the game! “FDL” saves you 15%)",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes is the game! “FDL” saves you 15%)"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 193.0,
-   "fat_g": 3.5,
-   "carbs_g": 22.0,
-   "protein_g": 23.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/193-cal-orange-creamsicle-protein-soft-serve/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

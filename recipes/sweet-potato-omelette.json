@@ -1,73 +1,76 @@
 {
- "slug": "sweet-potato-omelette",
- "name": "Sweet Potato Omelette",
- "paprika_uid": "61B052D5-463B-4787-BC3F-79B6A9949BD1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 dash black pepper (Spices, pepper, black)",
-   "original": "1 dash black pepper (Spices, pepper, black)"
+  "slug": "sweet-potato-omelette",
+  "name": "Sweet Potato Omelette",
+  "paprika_uid": "61B052D5-463B-4787-BC3F-79B6A9949BD1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 dash black pepper (Spices, pepper, black)",
+      "original": "1 dash black pepper (Spices, pepper, black)"
+    },
+    {
+      "line": "14 g Yellow onion (0.5 oz)",
+      "original": "0.5 ounce Yellow onion"
+    },
+    {
+      "line": "0.33 tbsp Taco Sauce, Spicy",
+      "original": "0.33 tbsp Taco Sauce, Spicy"
+    },
+    {
+      "line": "1 slice Medium Cheddar Cheese Slices",
+      "original": "1 slice Medium Cheddar Cheese Slices"
+    },
+    {
+      "line": "1 egg Egg",
+      "original": "1 egg Egg"
+    },
+    {
+      "line": "0.5 wt. oz Red Bell Pepper",
+      "original": "0.5 wt. oz Red Bell Pepper"
+    },
+    {
+      "line": "43 g Sweet Potato (1.5 oz)",
+      "original": "1.5 oz Sweet Potato"
+    },
+    {
+      "line": "0.5 teaspoon Avocado oil",
+      "original": "0.5 teaspoon Avocado oil"
+    },
+    {
+      "line": "1 dash Salt",
+      "original": "1 dash Salt"
+    },
+    {
+      "line": "43 g Avocado (1.5 oz)",
+      "original": "1.5 oz Avocado"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "14 g Yellow onion (0.5 oz)",
-   "original": "0.5 ounce Yellow onion"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 298.0,
+      "fat_g": 21.0,
+      "carbs_g": 16.0,
+      "protein_g": 13.0
+    },
+    "note": null
   },
-  {
-   "line": "0.33 tbsp Taco Sauce, Spicy",
-   "original": "0.33 tbsp Taco Sauce, Spicy"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Sweet%20Potato%20Omelette",
+    "exact_page": false
   },
-  {
-   "line": "1 slice Medium Cheddar Cheese Slices",
-   "original": "1 slice Medium Cheddar Cheese Slices"
-  },
-  {
-   "line": "1 egg Egg",
-   "original": "1 egg Egg"
-  },
-  {
-   "line": "0.5 wt. oz Red Bell Pepper",
-   "original": "0.5 wt. oz Red Bell Pepper"
-  },
-  {
-   "line": "43 g Sweet Potato (1.5 oz)",
-   "original": "1.5 oz Sweet Potato"
-  },
-  {
-   "line": "0.5 teaspoon Avocado oil",
-   "original": "0.5 teaspoon Avocado oil"
-  },
-  {
-   "line": "1 dash Salt",
-   "original": "1 dash Salt"
-  },
-  {
-   "line": "43 g Avocado (1.5 oz)",
-   "original": "1.5 oz Avocado"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 298.0,
-   "fat_g": 21.0,
-   "carbs_g": 16.0,
-   "protein_g": 13.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Sweet%20Potato%20Omelette",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,65 +1,68 @@
 {
- "slug": "chocolate-peanut-butter-swirl-protein-oatmeal",
- "name": "Chocolate Peanut Butter Swirl Protein Oatmeal",
- "paprika_uid": "D81E2CD7-0488-4850-AFCA-04024E00ED8A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "80g Oats",
-   "original": "80g Oats"
-  },
-  {
-   "line": "450ml Water",
-   "original": "450ml Water"
-  },
-  {
-   "line": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Black Cocoa Powder",
-   "original": "8g Black Cocoa Powder"
-  },
-  {
-   "line": "3-4g Zero Cal Sweetener of your choice",
-   "original": "3-4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3 Tbsp (48g) Protein Peanut Butter on top",
-   "original": "3 Tbsp (48g) Protein Peanut Butter on top"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry"
+  "slug": "chocolate-peanut-butter-swirl-protein-oatmeal",
+  "name": "Chocolate Peanut Butter Swirl Protein Oatmeal",
+  "paprika_uid": "D81E2CD7-0488-4850-AFCA-04024E00ED8A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "80g Oats",
+      "original": "80g Oats"
+    },
+    {
+      "line": "450ml Water",
+      "original": "450ml Water"
+    },
+    {
+      "line": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Black Cocoa Powder",
+      "original": "8g Black Cocoa Powder"
+    },
+    {
+      "line": "3-4g Zero Cal Sweetener of your choice",
+      "original": "3-4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3 Tbsp (48g) Protein Peanut Butter on top",
+      "original": "3 Tbsp (48g) Protein Peanut Butter on top"
+    }
   ],
-  "oven_temp_f": "300",
-  "times_min": [
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 427.0,
-   "fat_g": 8.0,
-   "carbs_g": 63.0,
-   "protein_g": 28.0
+  "method_outline": {
+    "steps": [
+      "air fry"
+    ],
+    "oven_temp_f": "300",
+    "times_min": [
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-peanut-butter-swirl-protein-oatmeal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 427.0,
+      "fat_g": 8.0,
+      "carbs_g": 63.0,
+      "protein_g": 28.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-peanut-butter-swirl-protein-oatmeal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

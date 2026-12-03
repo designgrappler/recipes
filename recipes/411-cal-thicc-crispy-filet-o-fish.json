@@ -1,144 +1,147 @@
 {
- "slug": "411-cal-thicc-crispy-filet-o-fish",
- "name": "411 Cal THICC Crispy Filet O Fish",
- "paprika_uid": "3C9484A8-6A49-4597-A780-05F306CDCC8B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Low Cal Tarter Sauce"
-  },
-  {
-   "line": "50g Plain Non Fat Greek Yogurt",
-   "original": "50g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "25g Light Mayonnaise",
-   "original": "25g Light Mayonnaise"
-  },
-  {
-   "line": "30g Dill Relish",
-   "original": "30g Dill Relish"
-  },
-  {
-   "line": "5g Fresh Chopped Parsley",
-   "original": "5g Fresh Chopped Parsley"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  },
-  {
-   "line": "5g Yellow Mustard",
-   "original": "5g Yellow Mustard"
-  },
-  {
-   "line": "1 tsp Dill",
-   "original": "1 tsp Dill"
-  },
-  {
-   "line": "½ tsp Onion Powder",
-   "original": "½ tsp Onion Powder"
-  },
-  {
-   "line": "½ tsp Red Pepper Flakes",
-   "original": "½ tsp Red Pepper Flakes"
-  },
-  {
-   "line": "½ tsp Black Pepper",
-   "original": "½ tsp Black Pepper"
-  },
-  {
-   "line": "Juice from ½ Lemon",
-   "original": "Juice from ½ Lemon"
-  },
-  {
-   "heading": "Filet O Fish Patty Ingredients"
-  },
-  {
-   "line": "2 5.5oz White Fish Filets (I used Halibut)",
-   "original": "2 5.5oz White Fish Filets (I used Halibut)"
-  },
-  {
-   "line": "30g AP Flour",
-   "original": "30g AP Flour"
-  },
-  {
-   "line": "10g Corn Starch",
-   "original": "10g Corn Starch"
-  },
-  {
-   "line": "50g Panko",
-   "original": "50g Panko"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "½ tsp Chili Powder",
-   "original": "½ tsp Chili Powder"
-  },
-  {
-   "line": "½ tsp Black Pepper",
-   "original": "½ tsp Black Pepper"
-  },
-  {
-   "line": "½ tsp Sea Salt",
-   "original": "½ tsp Sea Salt"
-  },
-  {
-   "line": "*Add those three seasonings in that amount to each coating station.",
-   "original": "*Add those three seasonings in that amount to each coating station."
-  },
-  {
-   "line": "Rest of Ingredients",
-   "original": "Rest of Ingredients"
-  },
-  {
-   "line": "3 Brioche Buns (150 Cals each)",
-   "original": "3 Brioche Buns (150 Cals each)"
-  },
-  {
-   "line": "3 Slices Reduced Fat American Cheese",
-   "original": "3 Slices Reduced Fat American Cheese"
-  },
-  {
-   "line": "Lettuce",
-   "original": "Lettuce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "coat",
-   "season",
-   "coat",
-   "air fry",
-   "toast"
+  "slug": "411-cal-thicc-crispy-filet-o-fish",
+  "name": "411 Cal THICC Crispy Filet O Fish",
+  "paprika_uid": "3C9484A8-6A49-4597-A780-05F306CDCC8B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Low Cal Tarter Sauce"
+    },
+    {
+      "line": "50g Plain Non Fat Greek Yogurt",
+      "original": "50g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "25g Light Mayonnaise",
+      "original": "25g Light Mayonnaise"
+    },
+    {
+      "line": "30g Dill Relish",
+      "original": "30g Dill Relish"
+    },
+    {
+      "line": "5g Fresh Chopped Parsley",
+      "original": "5g Fresh Chopped Parsley"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    },
+    {
+      "line": "5g Yellow Mustard",
+      "original": "5g Yellow Mustard"
+    },
+    {
+      "line": "1 tsp Dill",
+      "original": "1 tsp Dill"
+    },
+    {
+      "line": "½ tsp Onion Powder",
+      "original": "½ tsp Onion Powder"
+    },
+    {
+      "line": "½ tsp Red Pepper Flakes",
+      "original": "½ tsp Red Pepper Flakes"
+    },
+    {
+      "line": "½ tsp Black Pepper",
+      "original": "½ tsp Black Pepper"
+    },
+    {
+      "line": "Juice from ½ Lemon",
+      "original": "Juice from ½ Lemon"
+    },
+    {
+      "heading": "Filet O Fish Patty Ingredients"
+    },
+    {
+      "line": "2 5.5oz White Fish Filets (I used Halibut)",
+      "original": "2 5.5oz White Fish Filets (I used Halibut)"
+    },
+    {
+      "line": "30g AP Flour",
+      "original": "30g AP Flour"
+    },
+    {
+      "line": "10g Corn Starch",
+      "original": "10g Corn Starch"
+    },
+    {
+      "line": "50g Panko",
+      "original": "50g Panko"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "½ tsp Chili Powder",
+      "original": "½ tsp Chili Powder"
+    },
+    {
+      "line": "½ tsp Black Pepper",
+      "original": "½ tsp Black Pepper"
+    },
+    {
+      "line": "½ tsp Sea Salt",
+      "original": "½ tsp Sea Salt"
+    },
+    {
+      "line": "*Add those three seasonings in that amount to each coating station.",
+      "original": "*Add those three seasonings in that amount to each coating station."
+    },
+    {
+      "line": "Rest of Ingredients",
+      "original": "Rest of Ingredients"
+    },
+    {
+      "line": "3 Brioche Buns (150 Cals each)",
+      "original": "3 Brioche Buns (150 Cals each)"
+    },
+    {
+      "line": "3 Slices Reduced Fat American Cheese",
+      "original": "3 Slices Reduced Fat American Cheese"
+    },
+    {
+      "line": "Lettuce",
+      "original": "Lettuce"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9-11"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 411.0,
-   "fat_g": 7.0,
-   "carbs_g": 38.0,
-   "protein_g": 49.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "coat",
+      "season",
+      "coat",
+      "air fry",
+      "toast"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9-11"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/411-cal-thicc-crispy-filet-o-fish/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 411.0,
+      "fat_g": 7.0,
+      "carbs_g": 38.0,
+      "protein_g": 49.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/411-cal-thicc-crispy-filet-o-fish/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

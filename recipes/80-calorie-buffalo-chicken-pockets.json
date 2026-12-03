@@ -1,71 +1,74 @@
 {
- "slug": "80-calorie-buffalo-chicken-pockets",
- "name": "80 Calorie Buffalo Chicken Pockets",
- "paprika_uid": "19D3EB59-BD85-4FCC-B3EC-EAD602CEDC62",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Josephs Lavash Bread",
-   "original": "1 Josephs Lavash Bread"
-  },
-  {
-   "line": "113 g Chicken Breast (4 oz)",
-   "original": "4oz Chicken Breast"
-  },
-  {
-   "line": "28g Part Skim Mozzarella Cheese",
-   "original": "28g Part Skim Mozzarella Cheese"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "line": "20g Green Onion",
-   "original": "20g Green Onion"
-  },
-  {
-   "line": "3g Parsley",
-   "original": "3g Parsley"
-  },
-  {
-   "line": "2g Cilantro",
-   "original": "2g Cilantro"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "cook",
-   "mix",
-   "bread",
-   "fold",
-   "air fry"
+  "slug": "80-calorie-buffalo-chicken-pockets",
+  "name": "80 Calorie Buffalo Chicken Pockets",
+  "paprika_uid": "19D3EB59-BD85-4FCC-B3EC-EAD602CEDC62",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Josephs Lavash Bread",
+      "original": "1 Josephs Lavash Bread"
+    },
+    {
+      "line": "113 g Chicken Breast (4 oz)",
+      "original": "4oz Chicken Breast"
+    },
+    {
+      "line": "28g Part Skim Mozzarella Cheese",
+      "original": "28g Part Skim Mozzarella Cheese"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "line": "20g Green Onion",
+      "original": "20g Green Onion"
+    },
+    {
+      "line": "3g Parsley",
+      "original": "3g Parsley"
+    },
+    {
+      "line": "2g Cilantro",
+      "original": "2g Cilantro"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "12-15",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 80.0,
-   "fat_g": 2.0,
-   "carbs_g": 4.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "season",
+      "cook",
+      "mix",
+      "bread",
+      "fold",
+      "air fry"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "12-15",
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/80-calorie-buffalo-chicken-pockets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 80.0,
+      "fat_g": 2.0,
+      "carbs_g": 4.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/80-calorie-buffalo-chicken-pockets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

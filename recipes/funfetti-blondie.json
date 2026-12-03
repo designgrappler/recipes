@@ -1,79 +1,82 @@
 {
- "slug": "funfetti-blondie",
- "name": "Funfetti Blondie",
- "paprika_uid": "3DBFCC62-442E-46E9-99E3-EBE417B636AF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Blondies"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "15g Sprinkles",
-   "original": "15g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "cool",
-   "bake"
+  "slug": "funfetti-blondie",
+  "name": "Funfetti Blondie",
+  "paprika_uid": "3DBFCC62-442E-46E9-99E3-EBE417B636AF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Blondies"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "15g Sprinkles",
+      "original": "15g Sprinkles"
+    }
   ],
-  "oven_temp_f": "275",
-  "times_min": [
-   "6",
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 110.0,
-   "fat_g": 2.0,
-   "carbs_g": 10.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "cool",
+      "bake"
+    ],
+    "oven_temp_f": "275",
+    "times_min": [
+      "6",
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-blondie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 110.0,
+      "fat_g": 2.0,
+      "carbs_g": 10.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-blondie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

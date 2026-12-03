@@ -1,60 +1,63 @@
 {
- "slug": "apple-pie-protein-peanut-butter",
- "name": "Apple Pie Protein Peanut Butter",
- "paprika_uid": "A5BD5A32-6CCB-490B-B3C8-D283E8770703",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "60g Apple Pie Protein Cookie Butter Powder",
-   "original": "60g Apple Pie Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Creamy Peanut Butter",
-   "original": "120g Creamy Peanut Butter"
-  },
-  {
-   "line": "400g Unsweetened Apple Sauce",
-   "original": "400g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "200ml Unsweetened Almond Milk",
-   "original": "200ml Unsweetened Almond Milk"
-  },
-  {
-   "line": "1 Medium Size Red Apple",
-   "original": "1 Medium Size Red Apple"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "chop"
+  "slug": "apple-pie-protein-peanut-butter",
+  "name": "Apple Pie Protein Peanut Butter",
+  "paprika_uid": "A5BD5A32-6CCB-490B-B3C8-D283E8770703",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "60g Apple Pie Protein Cookie Butter Powder",
+      "original": "60g Apple Pie Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Creamy Peanut Butter",
+      "original": "120g Creamy Peanut Butter"
+    },
+    {
+      "line": "400g Unsweetened Apple Sauce",
+      "original": "400g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "200ml Unsweetened Almond Milk",
+      "original": "200ml Unsweetened Almond Milk"
+    },
+    {
+      "line": "1 Medium Size Red Apple",
+      "original": "1 Medium Size Red Apple"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 50.0,
-   "fat_g": 2.5,
-   "carbs_g": 3.0,
-   "protein_g": 3.5
+  "method_outline": {
+    "steps": [
+      "blend",
+      "chop"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/apple-pie-protein-peanut-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 50.0,
+      "fat_g": 2.5,
+      "carbs_g": 3.0,
+      "protein_g": 3.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/apple-pie-protein-peanut-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

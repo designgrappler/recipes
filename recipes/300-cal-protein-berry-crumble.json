@@ -1,64 +1,67 @@
 {
- "slug": "300-cal-protein-berry-crumble",
- "name": "300 Cal Protein Berry Crumble",
- "paprika_uid": "AB40F353-B05C-4ECD-BA97-850A4C6161B5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "One Whole Crumble",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for One Whole Crumble"
-  },
-  {
-   "line": "200g Frozen Berries",
-   "original": "200g Frozen Berries"
-  },
-  {
-   "line": "30g Vegan Protein Powder",
-   "original": "30g Vegan Protein Powder"
-  },
-  {
-   "line": "20g Old Fashioned Oats",
-   "original": "20g Old Fashioned Oats"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "Dash of Salt",
-   "original": "Dash of Salt"
-  },
-  {
-   "line": "42g Unsweetened Vanilla Almond Milk",
-   "original": "42g Unsweetened Vanilla Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry"
+  "slug": "300-cal-protein-berry-crumble",
+  "name": "300 Cal Protein Berry Crumble",
+  "paprika_uid": "AB40F353-B05C-4ECD-BA97-850A4C6161B5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "One Whole Crumble",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for One Whole Crumble"
+    },
+    {
+      "line": "200g Frozen Berries",
+      "original": "200g Frozen Berries"
+    },
+    {
+      "line": "30g Vegan Protein Powder",
+      "original": "30g Vegan Protein Powder"
+    },
+    {
+      "line": "20g Old Fashioned Oats",
+      "original": "20g Old Fashioned Oats"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "Dash of Salt",
+      "original": "Dash of Salt"
+    },
+    {
+      "line": "42g Unsweetened Vanilla Almond Milk",
+      "original": "42g Unsweetened Vanilla Almond Milk"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 305.0,
-   "fat_g": 5.0,
-   "carbs_g": 36.0,
-   "protein_g": 29.0
+  "method_outline": {
+    "steps": [
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/300-cal-protein-berry-crumble/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 305.0,
+      "fat_g": 5.0,
+      "carbs_g": 36.0,
+      "protein_g": 29.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/300-cal-protein-berry-crumble/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

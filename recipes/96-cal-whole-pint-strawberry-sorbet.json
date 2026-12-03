@@ -1,55 +1,58 @@
 {
- "slug": "96-cal-whole-pint-strawberry-sorbet",
- "name": "96 Cal WHOLE Pint Strawberry Sorbet",
- "paprika_uid": "BAEF5C22-2F66-490F-895E-889C0D11B039",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "300g Fresh Strawberries",
-   "original": "300g Fresh Strawberries"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "130g Water",
-   "original": "130g Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "mix"
+  "slug": "96-cal-whole-pint-strawberry-sorbet",
+  "name": "96 Cal WHOLE Pint Strawberry Sorbet",
+  "paprika_uid": "BAEF5C22-2F66-490F-895E-889C0D11B039",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "300g Fresh Strawberries",
+      "original": "300g Fresh Strawberries"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "130g Water",
+      "original": "130g Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 96.0,
-   "fat_g": 0.0,
-   "carbs_g": 24.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/96-cal-whole-pint-strawberry-sorbet/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 96.0,
+      "fat_g": 0.0,
+      "carbs_g": 24.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/96-cal-whole-pint-strawberry-sorbet/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

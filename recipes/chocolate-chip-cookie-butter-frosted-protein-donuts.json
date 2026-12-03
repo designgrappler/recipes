@@ -1,109 +1,112 @@
 {
- "slug": "chocolate-chip-cookie-butter-frosted-protein-donuts",
- "name": "Chocolate Chip Cookie Butter Frosted Protein Donuts",
- "paprika_uid": "D7C7DB43-297C-40FF-B524-C04310F87F19",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Donuts"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "15g Coconut Flour",
-   "original": "15g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "45g Plain Non-Fat Greek Yogurt",
-   "original": "45g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "45g Unsweetened Apple Sauce",
-   "original": "45g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "10g Mini Chocolate Chips",
-   "original": "10g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Protein Cookie Butter Frosting for all 6 Donuts"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "12g Powdered PB",
-   "original": "12g Powdered PB"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Cold Water to the consistency of frosting",
-   "original": "Cold Water to the consistency of frosting"
-  },
-  {
-   "heading": "Additional Toppings"
-  },
-  {
-   "line": "14g Mini Chocolate Chips",
-   "original": "14g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "spray",
-   "cool"
+  "slug": "chocolate-chip-cookie-butter-frosted-protein-donuts",
+  "name": "Chocolate Chip Cookie Butter Frosted Protein Donuts",
+  "paprika_uid": "D7C7DB43-297C-40FF-B524-C04310F87F19",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Donuts"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "15g Coconut Flour",
+      "original": "15g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "45g Plain Non-Fat Greek Yogurt",
+      "original": "45g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "45g Unsweetened Apple Sauce",
+      "original": "45g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "10g Mini Chocolate Chips",
+      "original": "10g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Protein Cookie Butter Frosting for all 6 Donuts"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "12g Powdered PB",
+      "original": "12g Powdered PB"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Cold Water to the consistency of frosting",
+      "original": "Cold Water to the consistency of frosting"
+    },
+    {
+      "heading": "Additional Toppings"
+    },
+    {
+      "line": "14g Mini Chocolate Chips",
+      "original": "14g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 80.0,
-   "fat_g": 1.3,
-   "carbs_g": 10.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "spray",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-frosted-protein-donuts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 80.0,
+      "fat_g": 1.3,
+      "carbs_g": 10.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-frosted-protein-donuts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

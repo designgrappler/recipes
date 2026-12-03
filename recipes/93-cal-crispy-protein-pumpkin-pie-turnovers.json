@@ -1,110 +1,113 @@
 {
- "slug": "93-cal-crispy-protein-pumpkin-pie-turnovers",
- "name": "93 Cal Crispy Protein Pumpkin Pie Turnovers:",
- "paprika_uid": "F9709C90-7BF1-43C7-BFAE-0FCF6669C63B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 5.0,
- "servings_label": "5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 5)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Pumpkin Spice Cake Protein Cookie Butter Powder",
-   "original": "15g Pumpkin Spice Cake Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "2-3g Ground Cinnamon",
-   "original": "2-3g Ground Cinnamon"
-  },
-  {
-   "line": "Dash of Pumpkin Spice",
-   "original": "Dash of Pumpkin Spice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "220g Canned Pumpkin (I prefer Libby’s brand)",
-   "original": "220g Canned Pumpkin (I prefer Libby’s brand)"
-  },
-  {
-   "line": "2.5 Low Carb Tortillas",
-   "original": "2.5 Low Carb Tortillas"
-  },
-  {
-   "line": "*You can sub pumpkin spice protein cookie butter with powdered PB or more protein powder BUT it won’t have as amazing of a pumpkin taste or be as thick. But will still be really good!",
-   "original": "*You can sub pumpkin spice protein cookie butter with powdered PB or more protein powder BUT it won’t have as amazing of a pumpkin taste or be as thick. But will still be really good!"
-  },
-  {
-   "heading": "Protein Icing Ingredients"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Protein Powder",
-   "original": "30g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
-   "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
-  },
-  {
-   "heading": "Edible Glue ingredients"
-  },
-  {
-   "line": "10g AP Flour",
-   "original": "10g AP Flour"
-  },
-  {
-   "line": "Water to consistency",
-   "original": "Water to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "cut",
-   "spray",
-   "air fry",
-   "mix"
+  "slug": "93-cal-crispy-protein-pumpkin-pie-turnovers",
+  "name": "93 Cal Crispy Protein Pumpkin Pie Turnovers:",
+  "paprika_uid": "F9709C90-7BF1-43C7-BFAE-0FCF6669C63B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 5.0,
+  "servings_label": "5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 5)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Pumpkin Spice Cake Protein Cookie Butter Powder",
+      "original": "15g Pumpkin Spice Cake Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "2-3g Ground Cinnamon",
+      "original": "2-3g Ground Cinnamon"
+    },
+    {
+      "line": "Dash of Pumpkin Spice",
+      "original": "Dash of Pumpkin Spice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "220g Canned Pumpkin (I prefer Libby’s brand)",
+      "original": "220g Canned Pumpkin (I prefer Libby’s brand)"
+    },
+    {
+      "line": "2.5 Low Carb Tortillas",
+      "original": "2.5 Low Carb Tortillas"
+    },
+    {
+      "line": "*You can sub pumpkin spice protein cookie butter with powdered PB or more protein powder BUT it won’t have as amazing of a pumpkin taste or be as thick. But will still be really good!",
+      "original": "*You can sub pumpkin spice protein cookie butter with powdered PB or more protein powder BUT it won’t have as amazing of a pumpkin taste or be as thick. But will still be really good!"
+    },
+    {
+      "heading": "Protein Icing Ingredients"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Protein Powder",
+      "original": "30g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "4g Cheesecake Sugar Free/Fat Free Pudding Mix",
+      "original": "4g Cheesecake Sugar Free/Fat Free Pudding Mix"
+    },
+    {
+      "heading": "Edible Glue ingredients"
+    },
+    {
+      "line": "10g AP Flour",
+      "original": "10g AP Flour"
+    },
+    {
+      "line": "Water to consistency",
+      "original": "Water to consistency"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 93.0,
-   "fat_g": 1.5,
-   "carbs_g": 13.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "cool",
+      "cut",
+      "spray",
+      "air fry",
+      "mix"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/93-cal-crispy-protein-pumpkin-pie-turnovers/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 93.0,
+      "fat_g": 1.5,
+      "carbs_g": 13.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/93-cal-crispy-protein-pumpkin-pie-turnovers/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

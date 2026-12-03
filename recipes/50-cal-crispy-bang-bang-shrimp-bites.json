@@ -1,101 +1,104 @@
 {
- "slug": "50-cal-crispy-bang-bang-shrimp-bites",
- "name": "50 Cal Crispy Bang Bang Shrimp Bites",
- "paprika_uid": "E9DE771C-EFC7-41F0-8C10-E692D8ADC6BC",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18.0,
- "servings_label": "18",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 18)"
-  },
-  {
-   "line": "454 g Shrimp weighed raw (deveined, peeled, tails off) (16 oz)",
-   "original": "16oz Shrimp weighed raw (deveined, peeled, tails off)"
-  },
-  {
-   "line": "112g Jasmine Rice weighed raw",
-   "original": "112g Jasmine Rice weighed raw"
-  },
-  {
-   "line": "30g Green Onion",
-   "original": "30g Green Onion"
-  },
-  {
-   "line": "Sesame Seeds",
-   "original": "Sesame Seeds"
-  },
-  {
-   "line": "Black Sesame Seeds",
-   "original": "Black Sesame Seeds"
-  },
-  {
-   "line": "Blackened Seasoning for Shrimp",
-   "original": "Blackened Seasoning for Shrimp"
-  },
-  {
-   "line": "Rice Vinegar and Sea Salt for Jasmine Rice",
-   "original": "Rice Vinegar and Sea Salt for Jasmine Rice"
-  },
-  {
-   "heading": "Bang Bang Sauce"
-  },
-  {
-   "line": "113g Plain Non Fat Greek Yogurt",
-   "original": "113g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "28g Honey",
-   "original": "28g Honey"
-  },
-  {
-   "line": "15g Sriracha",
-   "original": "15g Sriracha"
-  },
-  {
-   "line": "15g Reduced Sodium Soy Sauce",
-   "original": "15g Reduced Sodium Soy Sauce"
-  },
-  {
-   "line": "6g Sesame Oil",
-   "original": "6g Sesame Oil"
-  },
-  {
-   "line": "6g Rice Vinegar",
-   "original": "6g Rice Vinegar"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "season",
-   "cool",
-   "mix",
-   "spray",
-   "air fry"
+  "slug": "50-cal-crispy-bang-bang-shrimp-bites",
+  "name": "50 Cal Crispy Bang Bang Shrimp Bites",
+  "paprika_uid": "E9DE771C-EFC7-41F0-8C10-E692D8ADC6BC",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18.0,
+  "servings_label": "18",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 18)"
+    },
+    {
+      "line": "454 g Shrimp weighed raw (deveined, peeled, tails off) (16 oz)",
+      "original": "16oz Shrimp weighed raw (deveined, peeled, tails off)"
+    },
+    {
+      "line": "112g Jasmine Rice weighed raw",
+      "original": "112g Jasmine Rice weighed raw"
+    },
+    {
+      "line": "30g Green Onion",
+      "original": "30g Green Onion"
+    },
+    {
+      "line": "Sesame Seeds",
+      "original": "Sesame Seeds"
+    },
+    {
+      "line": "Black Sesame Seeds",
+      "original": "Black Sesame Seeds"
+    },
+    {
+      "line": "Blackened Seasoning for Shrimp",
+      "original": "Blackened Seasoning for Shrimp"
+    },
+    {
+      "line": "Rice Vinegar and Sea Salt for Jasmine Rice",
+      "original": "Rice Vinegar and Sea Salt for Jasmine Rice"
+    },
+    {
+      "heading": "Bang Bang Sauce"
+    },
+    {
+      "line": "113g Plain Non Fat Greek Yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "28g Honey",
+      "original": "28g Honey"
+    },
+    {
+      "line": "15g Sriracha",
+      "original": "15g Sriracha"
+    },
+    {
+      "line": "15g Reduced Sodium Soy Sauce",
+      "original": "15g Reduced Sodium Soy Sauce"
+    },
+    {
+      "line": "6g Sesame Oil",
+      "original": "6g Sesame Oil"
+    },
+    {
+      "line": "6g Rice Vinegar",
+      "original": "6g Rice Vinegar"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5-10",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 50.0,
-   "fat_g": 0.5,
-   "carbs_g": 6.5,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "season",
+      "cool",
+      "mix",
+      "spray",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5-10",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/50-cal-crispy-bang-bang-shrimp-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 50.0,
+      "fat_g": 0.5,
+      "carbs_g": 6.5,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/50-cal-crispy-bang-bang-shrimp-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,97 +1,100 @@
 {
- "slug": "frosted-cinnamon-roll-protein-cookie-butter-53-cals",
- "name": "Frosted Cinnamon Roll Protein Cookie Butter! ( 53 Cals )",
- "paprika_uid": "56775E0F-A771-47C0-8693-A251DC4C7999",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.5,
- "servings_label": "8.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cookie Butter Base"
-  },
-  {
-   "line": "25g PEScience Gourmet Vanilla Select Protein(“FDL” saves you 15%)",
-   "original": "25g PEScience Gourmet Vanilla Select Protein(“FDL” saves you 15%)"
-  },
-  {
-   "line": "25g PEScience Snickerdoodle Select Protein (“FDL” saves you 15%)",
-   "original": "25g PEScience Snickerdoodle Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "14g Powdered PB",
-   "original": "14g Powdered PB"
-  },
-  {
-   "line": "14g Coconut Flour",
-   "original": "14g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "120ml Cold Water",
-   "original": "120ml Cold Water"
-  },
-  {
-   "line": "20g Cinnamon Toast Crunch Cereal",
-   "original": "20g Cinnamon Toast Crunch Cereal"
-  },
-  {
-   "heading": "Ingredient for Frosting Swirls"
-  },
-  {
-   "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "20g Plain Nonfat Greek Yogurt",
-   "original": "20g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "10ml Cold Water",
-   "original": "10ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "toast",
-   "combine",
-   "fill",
-   "cook"
+  "slug": "frosted-cinnamon-roll-protein-cookie-butter-53-cals",
+  "name": "Frosted Cinnamon Roll Protein Cookie Butter! ( 53 Cals )",
+  "paprika_uid": "56775E0F-A771-47C0-8693-A251DC4C7999",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.5,
+  "servings_label": "8.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cookie Butter Base"
+    },
+    {
+      "line": "25g PEScience Gourmet Vanilla Select Protein(“FDL” saves you 15%)",
+      "original": "25g PEScience Gourmet Vanilla Select Protein(“FDL” saves you 15%)"
+    },
+    {
+      "line": "25g PEScience Snickerdoodle Select Protein (“FDL” saves you 15%)",
+      "original": "25g PEScience Snickerdoodle Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "14g Powdered PB",
+      "original": "14g Powdered PB"
+    },
+    {
+      "line": "14g Coconut Flour",
+      "original": "14g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "120ml Cold Water",
+      "original": "120ml Cold Water"
+    },
+    {
+      "line": "20g Cinnamon Toast Crunch Cereal",
+      "original": "20g Cinnamon Toast Crunch Cereal"
+    },
+    {
+      "heading": "Ingredient for Frosting Swirls"
+    },
+    {
+      "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "20g Plain Nonfat Greek Yogurt",
+      "original": "20g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "10ml Cold Water",
+      "original": "10ml Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 53.0,
-   "fat_g": 1.0,
-   "carbs_g": 4.5,
-   "protein_g": 6.5
+  "method_outline": {
+    "steps": [
+      "mix",
+      "toast",
+      "combine",
+      "fill",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-cookie-butter-53-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 53.0,
+      "fat_g": 1.0,
+      "carbs_g": 4.5,
+      "protein_g": 6.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-cookie-butter-53-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,96 +1,99 @@
 {
- "slug": "red-velvet-protein-cake",
- "name": "Red Velvet Protein Cake",
- "paprika_uid": "953F9091-C766-4CC2-8AAD-19880519C396",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 8in Cakes"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "25g Brownie Batter Protein Cookie Butter Powder",
-   "original": "25g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "275g Plain Nonfat Greek Yogurt",
-   "original": "275g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "275g Egg Whites",
-   "original": "275g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Apple Sauce",
-   "original": "100g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "Red Food Coloring until you have that Red Velvet Color",
-   "original": "Red Food Coloring until you have that Red Velvet Color"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "128g Protein Cheesecake Frosting",
-   "original": "128g Protein Cheesecake Frosting"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "spray",
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "red-velvet-protein-cake",
+  "name": "Red Velvet Protein Cake",
+  "paprika_uid": "953F9091-C766-4CC2-8AAD-19880519C396",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 8in Cakes"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "25g Brownie Batter Protein Cookie Butter Powder",
+      "original": "25g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "275g Plain Nonfat Greek Yogurt",
+      "original": "275g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "275g Egg Whites",
+      "original": "275g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Apple Sauce",
+      "original": "100g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "Red Food Coloring until you have that Red Velvet Color",
+      "original": "Red Food Coloring until you have that Red Velvet Color"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "128g Protein Cheesecake Frosting",
+      "original": "128g Protein Cheesecake Frosting"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "20",
-   "18-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 93.0,
-   "fat_g": 1.0,
-   "carbs_g": 9.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "spray",
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "20",
+      "18-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/red-velvet-protein-cake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 93.0,
+      "fat_g": 1.0,
+      "carbs_g": 9.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/red-velvet-protein-cake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

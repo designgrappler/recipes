@@ -1,51 +1,54 @@
 {
- "slug": "chocolate-protein-peanut-butter",
- "name": "Chocolate Protein Peanut Butter",
- "paprika_uid": "72E612B8-FAEF-482C-90CC-F051CD16133D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 20.0,
- "servings_label": "Makes 20 servings",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "60g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "60g Brownie Batter Protein Cookie Butter Powder",
-   "original": "60g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Creamy Peanut Butter",
-   "original": "120g Creamy Peanut Butter"
-  },
-  {
-   "line": "400ml Unsweetened Almond Milk",
-   "original": "400ml Unsweetened Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend"
+  "slug": "chocolate-protein-peanut-butter",
+  "name": "Chocolate Protein Peanut Butter",
+  "paprika_uid": "72E612B8-FAEF-482C-90CC-F051CD16133D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 20.0,
+  "servings_label": "Makes 20 servings",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "60g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "60g Brownie Batter Protein Cookie Butter Powder",
+      "original": "60g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Creamy Peanut Butter",
+      "original": "120g Creamy Peanut Butter"
+    },
+    {
+      "line": "400ml Unsweetened Almond Milk",
+      "original": "400ml Unsweetened Almond Milk"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 60.0,
-   "fat_g": 3.5,
-   "carbs_g": 2.0,
-   "protein_g": 5.5
+  "method_outline": {
+    "steps": [
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-protein-peanut-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 60.0,
+      "fat_g": 3.5,
+      "carbs_g": 2.0,
+      "protein_g": 5.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-protein-peanut-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

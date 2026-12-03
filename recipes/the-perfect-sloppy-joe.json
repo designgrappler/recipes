@@ -1,76 +1,79 @@
 {
- "slug": "the-perfect-sloppy-joe",
- "name": "The Perfect Sloppy Joe",
- "paprika_uid": "F7AC950C-9073-4C03-B883-A8D9E707862A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3 sandwiches)"
-  },
-  {
-   "line": "6 Slices of Bread (I used Sara Lee Butterbread with 12g Carbs per slice)",
-   "original": "6 Slices of Bread (I used Sara Lee Butterbread with 12g Carbs per slice)"
-  },
-  {
-   "line": "255 g 96/4 Lean Ground Beef (9 oz)",
-   "original": "9oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "160g No Sugar Added Ketchup",
-   "original": "160g No Sugar Added Ketchup"
-  },
-  {
-   "line": "15g Worcestershire Sauce",
-   "original": "15g Worcestershire Sauce"
-  },
-  {
-   "line": "6 Slices Fat Free American Cheese",
-   "original": "6 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "30g Diced White Onion",
-   "original": "30g Diced White Onion"
-  },
-  {
-   "line": "6g Garlic Powder",
-   "original": "6g Garlic Powder"
-  },
-  {
-   "line": "4g Sea Salt",
-   "original": "4g Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "season",
-   "dice",
-   "cook",
-   "mix",
-   "slice",
-   "bake"
+  "slug": "the-perfect-sloppy-joe",
+  "name": "The Perfect Sloppy Joe",
+  "paprika_uid": "F7AC950C-9073-4C03-B883-A8D9E707862A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3 sandwiches)"
+    },
+    {
+      "line": "6 Slices of Bread (I used Sara Lee Butterbread with 12g Carbs per slice)",
+      "original": "6 Slices of Bread (I used Sara Lee Butterbread with 12g Carbs per slice)"
+    },
+    {
+      "line": "255 g 96/4 Lean Ground Beef (9 oz)",
+      "original": "9oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "160g No Sugar Added Ketchup",
+      "original": "160g No Sugar Added Ketchup"
+    },
+    {
+      "line": "15g Worcestershire Sauce",
+      "original": "15g Worcestershire Sauce"
+    },
+    {
+      "line": "6 Slices Fat Free American Cheese",
+      "original": "6 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "30g Diced White Onion",
+      "original": "30g Diced White Onion"
+    },
+    {
+      "line": "6g Garlic Powder",
+      "original": "6g Garlic Powder"
+    },
+    {
+      "line": "4g Sea Salt",
+      "original": "4g Sea Salt"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 309.0,
-   "fat_g": 5.0,
-   "carbs_g": 36.0,
-   "protein_g": 30.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "season",
+      "dice",
+      "cook",
+      "mix",
+      "slice",
+      "bake"
+    ],
+    "oven_temp_f": "450",
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/the-perfect-sloppy-joe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 309.0,
+      "fat_g": 5.0,
+      "carbs_g": 36.0,
+      "protein_g": 30.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/the-perfect-sloppy-joe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

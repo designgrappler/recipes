@@ -1,70 +1,73 @@
 {
- "slug": "cinnamon-toast-crunch-protein-frosty",
- "name": "Cinnamon Toast Crunch Protein Frosty",
- "paprika_uid": "9CF76F52-8D44-422D-84AC-9A5767445B81",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Frosty",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Whole Frosty"
+  "slug": "cinnamon-toast-crunch-protein-frosty",
+  "name": "Cinnamon Toast Crunch Protein Frosty",
+  "paprika_uid": "9CF76F52-8D44-422D-84AC-9A5767445B81",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Frosty",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Whole Frosty"
+    },
+    {
+      "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+      "original": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+    },
+    {
+      "line": "12g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "12g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "1-2g Xanthan Gum",
+      "original": "1-2g Xanthan Gum"
+    },
+    {
+      "line": "200g Unsweetened Vanilla Almond Milk",
+      "original": "200g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "300g Crushed Ice",
+      "original": "300g Crushed Ice"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4"
+    ]
   },
-  {
-   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 278.0,
+      "fat_g": 6.0,
+      "carbs_g": 21.0,
+      "protein_g": 35.0
+    },
+    "note": null
   },
-  {
-   "line": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder",
-   "original": "20g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cinnamon-toast-crunch-protein-frosty/",
+    "exact_page": true
   },
-  {
-   "line": "12g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "12g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "1-2g Xanthan Gum",
-   "original": "1-2g Xanthan Gum"
-  },
-  {
-   "line": "200g Unsweetened Vanilla Almond Milk",
-   "original": "200g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "300g Crushed Ice",
-   "original": "300g Crushed Ice"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 278.0,
-   "fat_g": 6.0,
-   "carbs_g": 21.0,
-   "protein_g": 35.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cinnamon-toast-crunch-protein-frosty/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,64 +1,67 @@
 {
- "slug": "bacon-egg-white-cheese-breakfast-sandwiches",
- "name": "Bacon, Egg White & Cheese Breakfast Sandwiches",
- "paprika_uid": "3C09518B-603F-4447-B47C-153FD0644DC0",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 English Muffin",
-   "original": "1 English Muffin"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "1 Slice Center Cut Bacon",
-   "original": "1 Slice Center Cut Bacon"
-  },
-  {
-   "line": "14g 2% Shredded Mexican Cheese",
-   "original": "14g 2% Shredded Mexican Cheese"
-  },
-  {
-   "line": "28g Avocado",
-   "original": "28g Avocado"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "line",
-   "spray",
-   "slice",
-   "pat",
-   "slice",
-   "cut"
+  "slug": "bacon-egg-white-cheese-breakfast-sandwiches",
+  "name": "Bacon, Egg White & Cheese Breakfast Sandwiches",
+  "paprika_uid": "3C09518B-603F-4447-B47C-153FD0644DC0",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 English Muffin",
+      "original": "1 English Muffin"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "1 Slice Center Cut Bacon",
+      "original": "1 Slice Center Cut Bacon"
+    },
+    {
+      "line": "14g 2% Shredded Mexican Cheese",
+      "original": "14g 2% Shredded Mexican Cheese"
+    },
+    {
+      "line": "28g Avocado",
+      "original": "28g Avocado"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "15",
-   "8",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 293.0,
-   "fat_g": 9.0,
-   "carbs_g": 29.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "line",
+      "spray",
+      "slice",
+      "pat",
+      "slice",
+      "cut"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "15",
+      "8",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/bacon-egg-white-cheese-breakfast-sandwiches/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 293.0,
+      "fat_g": 9.0,
+      "carbs_g": 29.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/bacon-egg-white-cheese-breakfast-sandwiches/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

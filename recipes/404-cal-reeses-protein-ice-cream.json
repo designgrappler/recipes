@@ -1,83 +1,86 @@
 {
- "slug": "404-cal-reeses-protein-ice-cream",
- "name": "404 Cal Reese’s Protein Ice Cream",
- "paprika_uid": "BAFDE247-89E5-4852-9E77-465C0DF676B1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "225g Fat Free Fairlife Milk",
-   "original": "225g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "225g Unsweetened Vanilla Almond Milk",
-   "original": "225g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter Powder",
-   "original": "15g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "heading": "Mix-Ins"
-  },
-  {
-   "line": "1 Reese’s Snack Size PB Cup",
-   "original": "1 Reese’s Snack Size PB Cup"
-  },
-  {
-   "line": "10g Kashi Go Lean PB Cereal",
-   "original": "10g Kashi Go Lean PB Cereal"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze",
-   "mix"
+  "slug": "404-cal-reeses-protein-ice-cream",
+  "name": "404 Cal Reese’s Protein Ice Cream",
+  "paprika_uid": "BAFDE247-89E5-4852-9E77-465C0DF676B1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "225g Fat Free Fairlife Milk",
+      "original": "225g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "225g Unsweetened Vanilla Almond Milk",
+      "original": "225g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter Powder",
+      "original": "15g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Butterscotch Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Butterscotch Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "heading": "Mix-Ins"
+    },
+    {
+      "line": "1 Reese’s Snack Size PB Cup",
+      "original": "1 Reese’s Snack Size PB Cup"
+    },
+    {
+      "line": "10g Kashi Go Lean PB Cereal",
+      "original": "10g Kashi Go Lean PB Cereal"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 412,
-   "fat_g": 11.6,
-   "carbs_g": 44.6,
-   "protein_g": 37.4
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/404-cal-reeses-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 412,
+      "fat_g": 11.6,
+      "carbs_g": 44.6,
+      "protein_g": 37.4
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/404-cal-reeses-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

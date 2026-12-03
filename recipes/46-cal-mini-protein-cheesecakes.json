@@ -1,68 +1,71 @@
 {
- "slug": "46-cal-mini-protein-cheesecakes",
- "name": "46 Cal Mini Protein Cheesecakes",
- "paprika_uid": "C6386991-9D58-44F3-A5C2-6FDC1C2E0059",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Cheesecakes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 8)"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "150g 2% Cottage Cheese",
-   "original": "150g 2% Cottage Cheese"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "46-cal-mini-protein-cheesecakes",
+  "name": "46 Cal Mini Protein Cheesecakes",
+  "paprika_uid": "C6386991-9D58-44F3-A5C2-6FDC1C2E0059",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Cheesecakes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 8)"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "150g 2% Cottage Cheese",
+      "original": "150g 2% Cottage Cheese"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "15-17",
-   "10",
-   "30-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 46.0,
-   "fat_g": 0.5,
-   "carbs_g": 2.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "15-17",
+      "10",
+      "30-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/46-cal-mini-protein-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 46.0,
+      "fat_g": 0.5,
+      "carbs_g": 2.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/46-cal-mini-protein-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

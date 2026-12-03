@@ -1,132 +1,135 @@
 {
- "slug": "chocolate-birthday-cake-cookie-butter-bites",
- "name": "Chocolate Birthday Cake Cookie Butter Bites",
- "paprika_uid": "B89DBDA8-8A10-41D6-A564-6B4034CA0121",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "62g Plain NonFat Greek Yogurt (Optional. Can substitute with water)",
-   "original": "62g Plain NonFat Greek Yogurt (Optional. Can substitute with water)"
-  },
-  {
-   "line": "6g Sprinkles",
-   "original": "6g Sprinkles"
-  },
-  {
-   "line": "20g Semi Sweet Chocolate",
-   "original": "20g Semi Sweet Chocolate"
-  },
-  {
-   "heading": "FOR THE CHOCOLATE PIE CRUST"
-  },
-  {
-   "line": "1 cup all-purpose flour",
-   "original": "1 cup all-purpose flour"
-  },
-  {
-   "line": "1/4 cup unsweetened cocoa powder (I used 2 tablespoons regular + 2 tablespoons dark cocoa)",
-   "original": "1/4 cup unsweetened cocoa powder (I used 2 tablespoons regular + 2 tablespoons dark cocoa)"
-  },
-  {
-   "line": "2 tablespoons granulated sugar",
-   "original": "2 tablespoons granulated sugar"
-  },
-  {
-   "line": "1/2 teaspoon kosher salt",
-   "original": "1/2 teaspoon kosher salt"
-  },
-  {
-   "line": "2 tablespoons olive oil",
-   "original": "2 tablespoons olive oil"
-  },
-  {
-   "line": "1/4 cup unsalted butter, (half a stick), cold, cut into 1/4-inch slices",
-   "original": "1/4 cup unsalted butter, (half a stick), cold, cut into 1/4-inch slices"
-  },
-  {
-   "line": "3 to 5 tablespoons ice water",
-   "original": "3 to 5 tablespoons ice water"
-  },
-  {
-   "heading": "FOR THE CHERRY PIE FILLING"
-  },
-  {
-   "line": "2 1/2 cups pitted cherries, fresh or frozen, divided",
-   "original": "2 1/2 cups pitted cherries, fresh or frozen, divided"
-  },
-  {
-   "line": "1/4 cup water",
-   "original": "1/4 cup water"
-  },
-  {
-   "line": "2 tablespoons granulated sugar",
-   "original": "2 tablespoons granulated sugar"
-  },
-  {
-   "line": "1 tablespoon cornstarch",
-   "original": "1 tablespoon cornstarch"
-  },
-  {
-   "line": "2 teaspoons lemon juice",
-   "original": "2 teaspoons lemon juice"
-  },
-  {
-   "line": "1 teaspoon almond extract",
-   "original": "1 teaspoon almond extract"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "combine",
-   "microwave",
-   "dip",
-   "freeze",
-   "mix",
-   "stir",
-   "pat",
-   "fold",
-   "roll"
+  "slug": "chocolate-birthday-cake-cookie-butter-bites",
+  "name": "Chocolate Birthday Cake Cookie Butter Bites",
+  "paprika_uid": "B89DBDA8-8A10-41D6-A564-6B4034CA0121",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "62g Plain NonFat Greek Yogurt (Optional. Can substitute with water)",
+      "original": "62g Plain NonFat Greek Yogurt (Optional. Can substitute with water)"
+    },
+    {
+      "line": "6g Sprinkles",
+      "original": "6g Sprinkles"
+    },
+    {
+      "line": "20g Semi Sweet Chocolate",
+      "original": "20g Semi Sweet Chocolate"
+    },
+    {
+      "heading": "FOR THE CHOCOLATE PIE CRUST"
+    },
+    {
+      "line": "1 cup all-purpose flour",
+      "original": "1 cup all-purpose flour"
+    },
+    {
+      "line": "1/4 cup unsweetened cocoa powder (I used 2 tablespoons regular + 2 tablespoons dark cocoa)",
+      "original": "1/4 cup unsweetened cocoa powder (I used 2 tablespoons regular + 2 tablespoons dark cocoa)"
+    },
+    {
+      "line": "2 tablespoons granulated sugar",
+      "original": "2 tablespoons granulated sugar"
+    },
+    {
+      "line": "1/2 teaspoon kosher salt",
+      "original": "1/2 teaspoon kosher salt"
+    },
+    {
+      "line": "2 tablespoons olive oil",
+      "original": "2 tablespoons olive oil"
+    },
+    {
+      "line": "1/4 cup unsalted butter, (half a stick), cold, cut into 1/4-inch slices",
+      "original": "1/4 cup unsalted butter, (half a stick), cold, cut into 1/4-inch slices"
+    },
+    {
+      "line": "3 to 5 tablespoons ice water",
+      "original": "3 to 5 tablespoons ice water"
+    },
+    {
+      "heading": "FOR THE CHERRY PIE FILLING"
+    },
+    {
+      "line": "2 1/2 cups pitted cherries, fresh or frozen, divided",
+      "original": "2 1/2 cups pitted cherries, fresh or frozen, divided"
+    },
+    {
+      "line": "1/4 cup water",
+      "original": "1/4 cup water"
+    },
+    {
+      "line": "2 tablespoons granulated sugar",
+      "original": "2 tablespoons granulated sugar"
+    },
+    {
+      "line": "1 tablespoon cornstarch",
+      "original": "1 tablespoon cornstarch"
+    },
+    {
+      "line": "2 teaspoons lemon juice",
+      "original": "2 teaspoons lemon juice"
+    },
+    {
+      "line": "1 teaspoon almond extract",
+      "original": "1 teaspoon almond extract"
+    }
   ],
-  "oven_temp_f": "425",
-  "times_min": [
-   "35-45"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 128.0,
-   "fat_g": 4.0,
-   "carbs_g": 13.0,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "combine",
+      "microwave",
+      "dip",
+      "freeze",
+      "mix",
+      "stir",
+      "pat",
+      "fold",
+      "roll"
+    ],
+    "oven_temp_f": "425",
+    "times_min": [
+      "35-45"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-birthday-cake-cookie-butter-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 128.0,
+      "fat_g": 4.0,
+      "carbs_g": 13.0,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-birthday-cake-cookie-butter-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

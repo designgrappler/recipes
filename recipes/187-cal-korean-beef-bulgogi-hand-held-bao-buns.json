@@ -1,107 +1,110 @@
 {
- "slug": "187-cal-korean-beef-bulgogi-hand-held-bao-buns",
- "name": "187 Cal Korean Beef Bulgogi Hand Held Bao Buns",
- "paprika_uid": "C1E41CCD-87AF-4F57-B594-3856B514DDD9",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Korean Beef Bulgogi"
-  },
-  {
-   "line": "680 g Flank Steak (1.5 lbs)",
-   "original": "1.5lbs Flank Steak"
-  },
-  {
-   "line": "42g Reduced Sodium Soy Sauce",
-   "original": "42g Reduced Sodium Soy Sauce"
-  },
-  {
-   "line": "14g Brown Sugar",
-   "original": "14g Brown Sugar"
-  },
-  {
-   "line": "14g Honey",
-   "original": "14g Honey"
-  },
-  {
-   "line": "30g Rice Vinegar (Or Mirin if you have it on hand)",
-   "original": "30g Rice Vinegar (Or Mirin if you have it on hand)"
-  },
-  {
-   "line": "6 Cloves Minced Garlic",
-   "original": "6 Cloves Minced Garlic"
-  },
-  {
-   "line": "1 Green Onion",
-   "original": "1 Green Onion"
-  },
-  {
-   "line": "½ Kiwi (Mashed with a fork)",
-   "original": "½ Kiwi (Mashed with a fork)"
-  },
-  {
-   "line": "3g Black Pepper",
-   "original": "3g Black Pepper"
-  },
-  {
-   "line": "5g Sesame Seeds",
-   "original": "5g Sesame Seeds"
-  },
-  {
-   "heading": "Rest of Toppings"
-  },
-  {
-   "line": "Red Onion",
-   "original": "Red Onion"
-  },
-  {
-   "line": "Cucumber",
-   "original": "Cucumber"
-  },
-  {
-   "line": "Cilantro",
-   "original": "Cilantro"
-  },
-  {
-   "line": "Sesame Seeds",
-   "original": "Sesame Seeds"
-  },
-  {
-   "line": "Black Sesame Seeds",
-   "original": "Black Sesame Seeds"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "freeze",
-   "combine",
-   "cook"
+  "slug": "187-cal-korean-beef-bulgogi-hand-held-bao-buns",
+  "name": "187 Cal Korean Beef Bulgogi Hand Held Bao Buns",
+  "paprika_uid": "C1E41CCD-87AF-4F57-B594-3856B514DDD9",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Korean Beef Bulgogi"
+    },
+    {
+      "line": "680 g Flank Steak (1.5 lbs)",
+      "original": "1.5lbs Flank Steak"
+    },
+    {
+      "line": "42g Reduced Sodium Soy Sauce",
+      "original": "42g Reduced Sodium Soy Sauce"
+    },
+    {
+      "line": "14g Brown Sugar",
+      "original": "14g Brown Sugar"
+    },
+    {
+      "line": "14g Honey",
+      "original": "14g Honey"
+    },
+    {
+      "line": "30g Rice Vinegar (Or Mirin if you have it on hand)",
+      "original": "30g Rice Vinegar (Or Mirin if you have it on hand)"
+    },
+    {
+      "line": "6 Cloves Minced Garlic",
+      "original": "6 Cloves Minced Garlic"
+    },
+    {
+      "line": "1 Green Onion",
+      "original": "1 Green Onion"
+    },
+    {
+      "line": "½ Kiwi (Mashed with a fork)",
+      "original": "½ Kiwi (Mashed with a fork)"
+    },
+    {
+      "line": "3g Black Pepper",
+      "original": "3g Black Pepper"
+    },
+    {
+      "line": "5g Sesame Seeds",
+      "original": "5g Sesame Seeds"
+    },
+    {
+      "heading": "Rest of Toppings"
+    },
+    {
+      "line": "Red Onion",
+      "original": "Red Onion"
+    },
+    {
+      "line": "Cucumber",
+      "original": "Cucumber"
+    },
+    {
+      "line": "Cilantro",
+      "original": "Cilantro"
+    },
+    {
+      "line": "Sesame Seeds",
+      "original": "Sesame Seeds"
+    },
+    {
+      "line": "Black Sesame Seeds",
+      "original": "Black Sesame Seeds"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10-15",
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 187.0,
-   "fat_g": 7.0,
-   "carbs_g": 17.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "freeze",
+      "combine",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10-15",
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/187-cal-korean-beef-bulgogi-hand-held-bao-buns/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 187.0,
+      "fat_g": 7.0,
+      "carbs_g": 17.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/187-cal-korean-beef-bulgogi-hand-held-bao-buns/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

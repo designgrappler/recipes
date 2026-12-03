@@ -1,58 +1,61 @@
 {
- "slug": "242-cal-fruity-pebble-protein-dessert-pizza",
- "name": "242 Cal Fruity Pebble Protein Dessert Pizza",
- "paprika_uid": "29E0CD9B-4085-4AA0-98C0-DFDDA207AF92",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Pizza",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1 Pizza)"
-  },
-  {
-   "line": "1 Josephs Pita",
-   "original": "1 Josephs Pita"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "15g Crushed Fruity Pebbles",
-   "original": "15g Crushed Fruity Pebbles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cool"
+  "slug": "242-cal-fruity-pebble-protein-dessert-pizza",
+  "name": "242 Cal Fruity Pebble Protein Dessert Pizza",
+  "paprika_uid": "29E0CD9B-4085-4AA0-98C0-DFDDA207AF92",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Pizza",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1 Pizza)"
+    },
+    {
+      "line": "1 Josephs Pita",
+      "original": "1 Josephs Pita"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "15g Crushed Fruity Pebbles",
+      "original": "15g Crushed Fruity Pebbles"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "3",
-   "10"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 241,
-   "fat_g": 3.2,
-   "carbs_g": 32.4,
-   "protein_g": 25.2
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "3",
+      "10"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/242-cal-fruity-pebble-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 241,
+      "fat_g": 3.2,
+      "carbs_g": 32.4,
+      "protein_g": 25.2
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/242-cal-fruity-pebble-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

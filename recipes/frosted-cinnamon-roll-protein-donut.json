@@ -1,133 +1,136 @@
 {
- "slug": "frosted-cinnamon-roll-protein-donut",
- "name": "Frosted Cinnamon Roll Protein Donut",
- "paprika_uid": "54AF49CB-6A80-4CB5-B178-D886E40C06A7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 Doughnuts",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 6 Doughnuts)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "16g Frosted Cinnamon Roll",
-   "original": "16g Frosted Cinnamon Roll"
-  },
-  {
-   "line": "10g All Purpose Flour",
-   "original": "10g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "4g Ground Cinnamon",
-   "original": "4g Ground Cinnamon"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "heading": "Cinnamon Roll Protein Frosting"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "16g Frosted Cinnamon Roll",
-   "original": "16g Frosted Cinnamon Roll"
-  },
-  {
-   "line": "2g Ground Cinnamon",
-   "original": "2g Ground Cinnamon"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "heading": "Protein Icing"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "7g Powdered Sugar",
-   "original": "7g Powdered Sugar"
-  },
-  {
-   "line": "15g Plain NonFat Greek Yogurt",
-   "original": "15g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "1-2g Zero Cal Sweetener of your choice (optional)",
-   "original": "1-2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "15 Crushed Cinnamon Toast Crunch Cereal",
-   "original": "15 Crushed Cinnamon Toast Crunch Cereal"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "spray",
-   "cool"
+  "slug": "frosted-cinnamon-roll-protein-donut",
+  "name": "Frosted Cinnamon Roll Protein Donut",
+  "paprika_uid": "54AF49CB-6A80-4CB5-B178-D886E40C06A7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 Doughnuts",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 6 Doughnuts)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "16g Frosted Cinnamon Roll",
+      "original": "16g Frosted Cinnamon Roll"
+    },
+    {
+      "line": "10g All Purpose Flour",
+      "original": "10g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "4g Ground Cinnamon",
+      "original": "4g Ground Cinnamon"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "heading": "Cinnamon Roll Protein Frosting"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "16g Frosted Cinnamon Roll",
+      "original": "16g Frosted Cinnamon Roll"
+    },
+    {
+      "line": "2g Ground Cinnamon",
+      "original": "2g Ground Cinnamon"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "heading": "Protein Icing"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "7g Powdered Sugar",
+      "original": "7g Powdered Sugar"
+    },
+    {
+      "line": "15g Plain NonFat Greek Yogurt",
+      "original": "15g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "1-2g Zero Cal Sweetener of your choice (optional)",
+      "original": "1-2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "15 Crushed Cinnamon Toast Crunch Cereal",
+      "original": "15 Crushed Cinnamon Toast Crunch Cereal"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 65.0,
-   "fat_g": 1.0,
-   "carbs_g": 5.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "spray",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-donut/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 65.0,
+      "fat_g": 1.0,
+      "carbs_g": 5.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-donut/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

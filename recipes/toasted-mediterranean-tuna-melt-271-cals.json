@@ -1,79 +1,82 @@
 {
- "slug": "toasted-mediterranean-tuna-melt-271-cals",
- "name": "Toasted Mediterranean Tuna Melt (271 Cals)",
- "paprika_uid": "95A1711A-B483-4618-9670-C904CE52C682",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3 Sandwiches",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3 sandwiches)"
-  },
-  {
-   "line": "2 Cans Chunk Light Tuna in water",
-   "original": "2 Cans Chunk Light Tuna in water"
-  },
-  {
-   "line": "6 Slices Pumpernickel Rye Bread",
-   "original": "6 Slices Pumpernickel Rye Bread"
-  },
-  {
-   "line": "90g Plain Non Fat Greek Yogurt",
-   "original": "90g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "3 Laughing Cow Swiss Cheese Wedges",
-   "original": "3 Laughing Cow Swiss Cheese Wedges"
-  },
-  {
-   "line": "60g Trader Joe’s Reduced Guilt Guac",
-   "original": "60g Trader Joe’s Reduced Guilt Guac"
-  },
-  {
-   "line": "6g Garlic Powder",
-   "original": "6g Garlic Powder"
-  },
-  {
-   "line": "2g Sea Salt",
-   "original": "2g Sea Salt"
-  },
-  {
-   "line": "Baby Arugula",
-   "original": "Baby Arugula"
-  },
-  {
-   "line": "Sliced Tomato",
-   "original": "Sliced Tomato"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "drain",
-   "mix",
-   "slice"
+  "slug": "toasted-mediterranean-tuna-melt-271-cals",
+  "name": "Toasted Mediterranean Tuna Melt (271 Cals)",
+  "paprika_uid": "95A1711A-B483-4618-9670-C904CE52C682",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3 Sandwiches",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3 sandwiches)"
+    },
+    {
+      "line": "2 Cans Chunk Light Tuna in water",
+      "original": "2 Cans Chunk Light Tuna in water"
+    },
+    {
+      "line": "6 Slices Pumpernickel Rye Bread",
+      "original": "6 Slices Pumpernickel Rye Bread"
+    },
+    {
+      "line": "90g Plain Non Fat Greek Yogurt",
+      "original": "90g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "3 Laughing Cow Swiss Cheese Wedges",
+      "original": "3 Laughing Cow Swiss Cheese Wedges"
+    },
+    {
+      "line": "60g Trader Joe’s Reduced Guilt Guac",
+      "original": "60g Trader Joe’s Reduced Guilt Guac"
+    },
+    {
+      "line": "6g Garlic Powder",
+      "original": "6g Garlic Powder"
+    },
+    {
+      "line": "2g Sea Salt",
+      "original": "2g Sea Salt"
+    },
+    {
+      "line": "Baby Arugula",
+      "original": "Baby Arugula"
+    },
+    {
+      "line": "Sliced Tomato",
+      "original": "Sliced Tomato"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 271.0,
-   "fat_g": 4.0,
-   "carbs_g": 34.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "drain",
+      "mix",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/toasted-mediterranean-tuna-melt-271-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 271.0,
+      "fat_g": 4.0,
+      "carbs_g": 34.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/toasted-mediterranean-tuna-melt-271-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

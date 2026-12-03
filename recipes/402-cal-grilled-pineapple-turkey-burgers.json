@@ -1,91 +1,94 @@
 {
- "slug": "402-cal-grilled-pineapple-turkey-burgers",
- "name": "402 Cal Grilled Pineapple Turkey Burgers",
- "paprika_uid": "7829E0B9-F1BF-4D72-ADA8-C830433B222C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3 Burgers",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients (makes 3 Burgers)"
-  },
-  {
-   "line": "454 g 93/7 Lean Ground Turkey (16 oz)",
-   "original": "16oz 93/7 Lean Ground Turkey"
-  },
-  {
-   "line": "Sea Salt, Black Pepper, Garlic Powder",
-   "original": "Sea Salt, Black Pepper, Garlic Powder"
-  },
-  {
-   "line": "3 Fresh Pineapple Slices with core taken out",
-   "original": "3 Fresh Pineapple Slices with core taken out"
-  },
-  {
-   "line": "3 Brioche Buns",
-   "original": "3 Brioche Buns"
-  },
-  {
-   "line": "Green Leaf Lettuce",
-   "original": "Green Leaf Lettuce"
-  },
-  {
-   "line": "15g Red Onion Strips",
-   "original": "15g Red Onion Strips"
-  },
-  {
-   "heading": "✳️ Spicy Honey Ketchup"
-  },
-  {
-   "line": "60g Sugar Free Ketchup",
-   "original": "60g Sugar Free Ketchup"
-  },
-  {
-   "line": "30g Honey",
-   "original": "30g Honey"
-  },
-  {
-   "line": "20g Diced Jalapenos",
-   "original": "20g Diced Jalapenos"
-  },
-  {
-   "line": "1 Clove Minced Garlic",
-   "original": "1 Clove Minced Garlic"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "pat",
-   "preheat",
-   "cook",
-   "grill",
-   "toast",
-   "slice"
+  "slug": "402-cal-grilled-pineapple-turkey-burgers",
+  "name": "402 Cal Grilled Pineapple Turkey Burgers",
+  "paprika_uid": "7829E0B9-F1BF-4D72-ADA8-C830433B222C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3 Burgers",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients (makes 3 Burgers)"
+    },
+    {
+      "line": "454 g 93/7 Lean Ground Turkey (16 oz)",
+      "original": "16oz 93/7 Lean Ground Turkey"
+    },
+    {
+      "line": "Sea Salt, Black Pepper, Garlic Powder",
+      "original": "Sea Salt, Black Pepper, Garlic Powder"
+    },
+    {
+      "line": "3 Fresh Pineapple Slices with core taken out",
+      "original": "3 Fresh Pineapple Slices with core taken out"
+    },
+    {
+      "line": "3 Brioche Buns",
+      "original": "3 Brioche Buns"
+    },
+    {
+      "line": "Green Leaf Lettuce",
+      "original": "Green Leaf Lettuce"
+    },
+    {
+      "line": "15g Red Onion Strips",
+      "original": "15g Red Onion Strips"
+    },
+    {
+      "heading": "✳️ Spicy Honey Ketchup"
+    },
+    {
+      "line": "60g Sugar Free Ketchup",
+      "original": "60g Sugar Free Ketchup"
+    },
+    {
+      "line": "30g Honey",
+      "original": "30g Honey"
+    },
+    {
+      "line": "20g Diced Jalapenos",
+      "original": "20g Diced Jalapenos"
+    },
+    {
+      "line": "1 Clove Minced Garlic",
+      "original": "1 Clove Minced Garlic"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    }
   ],
-  "oven_temp_f": "165",
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 402.0,
-   "fat_g": 14.0,
-   "carbs_g": 35.0,
-   "protein_g": 34.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "pat",
+      "preheat",
+      "cook",
+      "grill",
+      "toast",
+      "slice"
+    ],
+    "oven_temp_f": "165",
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/402-cal-grilled-pineapple-turkey-burgers/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 402.0,
+      "fat_g": 14.0,
+      "carbs_g": 35.0,
+      "protein_g": 34.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/402-cal-grilled-pineapple-turkey-burgers/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

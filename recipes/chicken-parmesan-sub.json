@@ -1,91 +1,94 @@
 {
- "slug": "chicken-parmesan-sub",
- "name": "Chicken Parmesan Sub",
- "paprika_uid": "AEC26716-FEC6-42C6-9C90-0461E75F8A9C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "One Sub",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Subs"
-  },
-  {
-   "line": "2 Deli Hoagie Rolls",
-   "original": "2 Deli Hoagie Rolls"
-  },
-  {
-   "line": "284 g Chicken Breast (10 oz)",
-   "original": "10oz Chicken Breast"
-  },
-  {
-   "line": "100g Flour (only used 50g of it. Just have more in the bowl to make it easier to coat chicken)",
-   "original": "100g Flour (only used 50g of it. Just have more in the bowl to make it easier to coat chicken)"
-  },
-  {
-   "line": "100g Panko (only used 80g of it)",
-   "original": "100g Panko (only used 80g of it)"
-  },
-  {
-   "line": "Italian Seasoning",
-   "original": "Italian Seasoning"
-  },
-  {
-   "line": "Large Egg (half was leftover)",
-   "original": "Large Egg (half was leftover)"
-  },
-  {
-   "line": "100g Egg Whites (half was left over)",
-   "original": "100g Egg Whites (half was left over)"
-  },
-  {
-   "line": "40g Marinara",
-   "original": "40g Marinara"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  },
-  {
-   "line": "Fresh Chopped Basil & Spinach",
-   "original": "Fresh Chopped Basil & Spinach"
-  },
-  {
-   "line": "* This recipe makes 2 subs but you’ll see that I make 4 chicken breasts. I only used 1 chicken breast for the actual subs.",
-   "original": "* This recipe makes 2 subs but you’ll see that I make 4 chicken breasts. I only used 1 chicken breast for the actual subs."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "coat",
-   "season",
-   "whisk",
-   "coat",
-   "spray",
-   "slice",
-   "cut"
+  "slug": "chicken-parmesan-sub",
+  "name": "Chicken Parmesan Sub",
+  "paprika_uid": "AEC26716-FEC6-42C6-9C90-0461E75F8A9C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "One Sub",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Subs"
+    },
+    {
+      "line": "2 Deli Hoagie Rolls",
+      "original": "2 Deli Hoagie Rolls"
+    },
+    {
+      "line": "284 g Chicken Breast (10 oz)",
+      "original": "10oz Chicken Breast"
+    },
+    {
+      "line": "100g Flour (only used 50g of it. Just have more in the bowl to make it easier to coat chicken)",
+      "original": "100g Flour (only used 50g of it. Just have more in the bowl to make it easier to coat chicken)"
+    },
+    {
+      "line": "100g Panko (only used 80g of it)",
+      "original": "100g Panko (only used 80g of it)"
+    },
+    {
+      "line": "Italian Seasoning",
+      "original": "Italian Seasoning"
+    },
+    {
+      "line": "Large Egg (half was leftover)",
+      "original": "Large Egg (half was leftover)"
+    },
+    {
+      "line": "100g Egg Whites (half was left over)",
+      "original": "100g Egg Whites (half was left over)"
+    },
+    {
+      "line": "40g Marinara",
+      "original": "40g Marinara"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    },
+    {
+      "line": "Fresh Chopped Basil & Spinach",
+      "original": "Fresh Chopped Basil & Spinach"
+    },
+    {
+      "line": "* This recipe makes 2 subs but you’ll see that I make 4 chicken breasts. I only used 1 chicken breast for the actual subs.",
+      "original": "* This recipe makes 2 subs but you’ll see that I make 4 chicken breasts. I only used 1 chicken breast for the actual subs."
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "10",
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 415.0,
-   "fat_g": 7.0,
-   "carbs_g": 41.0,
-   "protein_g": 47.0
+  "method_outline": {
+    "steps": [
+      "coat",
+      "season",
+      "whisk",
+      "coat",
+      "spray",
+      "slice",
+      "cut"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "10",
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chicken-parmesan-sub/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 415.0,
+      "fat_g": 7.0,
+      "carbs_g": 41.0,
+      "protein_g": 47.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chicken-parmesan-sub/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

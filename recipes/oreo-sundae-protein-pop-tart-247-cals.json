@@ -1,144 +1,147 @@
 {
- "slug": "oreo-sundae-protein-pop-tart-247-cals",
- "name": "Oreo Sundae Protein Pop Tart (247 Cals)",
- "paprika_uid": "C13FE85E-CE14-44E7-8C56-0C140301801E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Pop Tart Base"
-  },
-  {
-   "line": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)",
-   "original": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)"
-  },
-  {
-   "line": "4g Coconut Flour",
-   "original": "4g Coconut Flour"
-  },
-  {
-   "line": "4g Ultra Fine Almond Flour",
-   "original": "4g Ultra Fine Almond Flour"
-  },
-  {
-   "line": "4g All Purpose Flour",
-   "original": "4g All Purpose Flour"
-  },
-  {
-   "line": "4g Black Cocoa Powder",
-   "original": "4g Black Cocoa Powder"
-  },
-  {
-   "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
-   "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
-  },
-  {
-   "line": "11g Plain Nonfat Greek Yogurt",
-   "original": "11g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "heading": "Ingredient for Oreo Cookie Filling"
-  },
-  {
-   "line": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "3g Black Cocoa Powder",
-   "original": "3g Black Cocoa Powder"
-  },
-  {
-   "line": "1g Coconut Flour",
-   "original": "1g Coconut Flour"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "10g Plain Non Fat Greek Yogurt",
-   "original": "10g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "5ml Cold Water",
-   "original": "5ml Cold Water"
-  },
-  {
-   "heading": "Ingredients for Vanilla Ice Cream Filling and Icing on top"
-  },
-  {
-   "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "5g Powdered PB",
-   "original": "5g Powdered PB"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "20g Plain Non Fat Greek Yogurt",
-   "original": "20g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "10ml Cold Water",
-   "original": "10ml Cold Water"
-  },
-  {
-   "heading": "Extra Toppings"
-  },
-  {
-   "line": "3g Sprinkles on top",
-   "original": "3g Sprinkles on top"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "roll",
-   "cool",
-   "mix",
-   "chill",
-   "fill",
-   "top",
-   "roll",
-   "cut"
+  "slug": "oreo-sundae-protein-pop-tart-247-cals",
+  "name": "Oreo Sundae Protein Pop Tart (247 Cals)",
+  "paprika_uid": "C13FE85E-CE14-44E7-8C56-0C140301801E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Pop Tart Base"
+    },
+    {
+      "line": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)",
+      "original": "6g PEScience Flavor of your Choice (“FDL” saves you 15%)"
+    },
+    {
+      "line": "4g Coconut Flour",
+      "original": "4g Coconut Flour"
+    },
+    {
+      "line": "4g Ultra Fine Almond Flour",
+      "original": "4g Ultra Fine Almond Flour"
+    },
+    {
+      "line": "4g All Purpose Flour",
+      "original": "4g All Purpose Flour"
+    },
+    {
+      "line": "4g Black Cocoa Powder",
+      "original": "4g Black Cocoa Powder"
+    },
+    {
+      "line": "5.5g Light Butter (This butter has around 5g fat per 14g)",
+      "original": "5.5g Light Butter (This butter has around 5g fat per 14g)"
+    },
+    {
+      "line": "11g Plain Nonfat Greek Yogurt",
+      "original": "11g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "heading": "Ingredient for Oreo Cookie Filling"
+    },
+    {
+      "line": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "5g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "3g Black Cocoa Powder",
+      "original": "3g Black Cocoa Powder"
+    },
+    {
+      "line": "1g Coconut Flour",
+      "original": "1g Coconut Flour"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "10g Plain Non Fat Greek Yogurt",
+      "original": "10g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "5ml Cold Water",
+      "original": "5ml Cold Water"
+    },
+    {
+      "heading": "Ingredients for Vanilla Ice Cream Filling and Icing on top"
+    },
+    {
+      "line": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "10g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "5g Powdered PB",
+      "original": "5g Powdered PB"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "20g Plain Non Fat Greek Yogurt",
+      "original": "20g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "10ml Cold Water",
+      "original": "10ml Cold Water"
+    },
+    {
+      "heading": "Extra Toppings"
+    },
+    {
+      "line": "3g Sprinkles on top",
+      "original": "3g Sprinkles on top"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10-15",
-   "8-10",
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 247.0,
-   "fat_g": 7.0,
-   "carbs_g": 19.0,
-   "protein_g": 27.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "roll",
+      "cool",
+      "mix",
+      "chill",
+      "fill",
+      "top",
+      "roll",
+      "cut"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10-15",
+      "8-10",
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-sundae-protein-pop-tart-247-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 247.0,
+      "fat_g": 7.0,
+      "carbs_g": 19.0,
+      "protein_g": 27.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-sundae-protein-pop-tart-247-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

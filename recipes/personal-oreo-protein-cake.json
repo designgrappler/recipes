@@ -1,103 +1,106 @@
 {
- "slug": "personal-oreo-protein-cake",
- "name": "Personal OREO Protein Cake",
- "paprika_uid": "8B8817AC-3703-4522-8EA4-E44F348FFF9F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "Makes 2 Cakes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Cakes"
-  },
-  {
-   "line": "25g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "25g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "25g Self Rising Purpose Flour",
-   "original": "25g Self Rising Purpose Flour"
-  },
-  {
-   "line": "12g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "12g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "135g Plain Non Fat Greek Yogurt",
-   "original": "135g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "135g Egg Whites",
-   "original": "135g Egg Whites"
-  },
-  {
-   "line": "50g Unsweetened Apple Sauce",
-   "original": "50g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "113g Plain Non Fat Greek Yogurt",
-   "original": "113g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  },
-  {
-   "line": "1 OREO Thin",
-   "original": "1 OREO Thin"
-  },
-  {
-   "heading": "Ingredients for Rest of Toppings"
-  },
-  {
-   "line": "2 OREO Thins",
-   "original": "2 OREO Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "grease",
-   "cool",
-   "bake",
-   "cool"
+  "slug": "personal-oreo-protein-cake",
+  "name": "Personal OREO Protein Cake",
+  "paprika_uid": "8B8817AC-3703-4522-8EA4-E44F348FFF9F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "Makes 2 Cakes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Cakes"
+    },
+    {
+      "line": "25g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "25g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "25g Self Rising Purpose Flour",
+      "original": "25g Self Rising Purpose Flour"
+    },
+    {
+      "line": "12g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "12g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "135g Plain Non Fat Greek Yogurt",
+      "original": "135g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "135g Egg Whites",
+      "original": "135g Egg Whites"
+    },
+    {
+      "line": "50g Unsweetened Apple Sauce",
+      "original": "50g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "113g Plain Non Fat Greek Yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    },
+    {
+      "line": "1 OREO Thin",
+      "original": "1 OREO Thin"
+    },
+    {
+      "heading": "Ingredients for Rest of Toppings"
+    },
+    {
+      "line": "2 OREO Thins",
+      "original": "2 OREO Thins"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "25-30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 201.0,
-   "fat_g": 1.5,
-   "carbs_g": 19.0,
-   "protein_g": 28.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "grease",
+      "cool",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "25-30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-oreo-protein-cake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 201.0,
+      "fat_g": 1.5,
+      "carbs_g": 19.0,
+      "protein_g": 28.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-oreo-protein-cake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

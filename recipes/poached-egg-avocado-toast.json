@@ -1,77 +1,80 @@
 {
- "slug": "poached-egg-avocado-toast",
- "name": "Poached Egg, Avocado Toast",
- "paprika_uid": "FB568F06-B0DB-44B8-AC71-6383E05733DE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "0.5 whole Avocado",
-   "original": "0.5 whole Avocado"
+  "slug": "poached-egg-avocado-toast",
+  "name": "Poached Egg, Avocado Toast",
+  "paprika_uid": "FB568F06-B0DB-44B8-AC71-6383E05733DE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "0.5 whole Avocado",
+      "original": "0.5 whole Avocado"
+    },
+    {
+      "line": "1 regular slice Sourdough toast",
+      "original": "1 regular slice Sourdough toast"
+    },
+    {
+      "line": "1 tsp Basalmic vinegar",
+      "original": "1 tsp Basalmic vinegar"
+    },
+    {
+      "line": "1 tsp green dragon hot sauce",
+      "original": "1 tsp green dragon hot sauce"
+    },
+    {
+      "line": "1 egg Poached eggs",
+      "original": "1 egg Poached eggs"
+    },
+    {
+      "line": "1-1/2 pounds russet potatoes peeled",
+      "original": "1-1/2 pounds russet potatoes peeled"
+    },
+    {
+      "line": "1/4 cup finely chopped shallots",
+      "original": "1/4 cup finely chopped shallots"
+    },
+    {
+      "line": "2 large eggs, lightly beaten",
+      "original": "2 large eggs, lightly beaten"
+    },
+    {
+      "line": "2 tablespoons flour (or more) or matzo meal (during Passover)",
+      "original": "2 tablespoons flour (or more) or matzo meal (during Passover)"
+    },
+    {
+      "line": "1 1/2 teaspoons salt and freshly ground black pepper",
+      "original": "1 1/2 teaspoons salt and freshly ground black pepper"
+    },
+    {
+      "line": "Vegetable oil for frying",
+      "original": "Vegetable oil for frying"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "1 regular slice Sourdough toast",
-   "original": "1 regular slice Sourdough toast"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 292.0,
+      "fat_g": 16.0,
+      "carbs_g": 27.0,
+      "protein_g": 11.0
+    },
+    "note": null
   },
-  {
-   "line": "1 tsp Basalmic vinegar",
-   "original": "1 tsp Basalmic vinegar"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Poached%20Egg%2C%20Avocado%20Toast",
+    "exact_page": false
   },
-  {
-   "line": "1 tsp green dragon hot sauce",
-   "original": "1 tsp green dragon hot sauce"
-  },
-  {
-   "line": "1 egg Poached eggs",
-   "original": "1 egg Poached eggs"
-  },
-  {
-   "line": "1-1/2 pounds russet potatoes peeled",
-   "original": "1-1/2 pounds russet potatoes peeled"
-  },
-  {
-   "line": "1/4 cup finely chopped shallots",
-   "original": "1/4 cup finely chopped shallots"
-  },
-  {
-   "line": "2 large eggs, lightly beaten",
-   "original": "2 large eggs, lightly beaten"
-  },
-  {
-   "line": "2 tablespoons flour (or more) or matzo meal (during Passover)",
-   "original": "2 tablespoons flour (or more) or matzo meal (during Passover)"
-  },
-  {
-   "line": "1 1/2 teaspoons salt and freshly ground black pepper",
-   "original": "1 1/2 teaspoons salt and freshly ground black pepper"
-  },
-  {
-   "line": "Vegetable oil for frying",
-   "original": "Vegetable oil for frying"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 292.0,
-   "fat_g": 16.0,
-   "carbs_g": 27.0,
-   "protein_g": 11.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Poached%20Egg%2C%20Avocado%20Toast",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

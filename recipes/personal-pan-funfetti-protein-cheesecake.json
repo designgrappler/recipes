@@ -1,95 +1,98 @@
 {
- "slug": "personal-pan-funfetti-protein-cheesecake",
- "name": "Personal Pan Funfetti Protein Cheesecake",
- "paprika_uid": "1811C7DA-FEEB-466D-83FA-397D22326BEC",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Crusts"
-  },
-  {
-   "line": "130g Crushed Graham Crackers",
-   "original": "130g Crushed Graham Crackers"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "28g Light Butter (5g fat per 14g)",
-   "original": "28g Light Butter (5g fat per 14g)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "heading": "Ingredients for 4 Protein Cheesecakes"
-  },
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
-  },
-  {
-   "line": "2 Whole Eggs (can sub 100g Egg Whites)",
-   "original": "2 Whole Eggs (can sub 100g Egg Whites)"
-  },
-  {
-   "line": "227g Plain Nonfat Greek Yogurt",
-   "original": "227g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "30g Sprinkles",
-   "original": "30g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "freeze",
-   "spray",
-   "bake",
-   "cool",
-   "cut",
-   "layer"
+  "slug": "personal-pan-funfetti-protein-cheesecake",
+  "name": "Personal Pan Funfetti Protein Cheesecake",
+  "paprika_uid": "1811C7DA-FEEB-466D-83FA-397D22326BEC",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Crusts"
+    },
+    {
+      "line": "130g Crushed Graham Crackers",
+      "original": "130g Crushed Graham Crackers"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "28g Light Butter (5g fat per 14g)",
+      "original": "28g Light Butter (5g fat per 14g)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "heading": "Ingredients for 4 Protein Cheesecakes"
+    },
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "2 Whole Eggs (can sub 100g Egg Whites)",
+      "original": "2 Whole Eggs (can sub 100g Egg Whites)"
+    },
+    {
+      "line": "227g Plain Nonfat Greek Yogurt",
+      "original": "227g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "30g Sprinkles",
+      "original": "30g Sprinkles"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10",
-   "10",
-   "25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 127.0,
-   "fat_g": 3.0,
-   "carbs_g": 12.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "freeze",
+      "spray",
+      "bake",
+      "cool",
+      "cut",
+      "layer"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10",
+      "10",
+      "25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-pan-funfetti-protein-cheesecake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 127.0,
+      "fat_g": 3.0,
+      "carbs_g": 12.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-pan-funfetti-protein-cheesecake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

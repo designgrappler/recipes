@@ -1,81 +1,84 @@
 {
- "slug": "new-protein-sugar-cookies",
- "name": "New Protein Sugar Cookies",
- "paprika_uid": "02A07600-827F-4CBD-8ED3-13E740F65074",
- "category": "Flexible Dieting Lifestyle",
- "servings": 13.0,
- "servings_label": "13 Cookies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Soda",
-   "original": "6g Baking Soda"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "60g Sugar Free Maple Syrup",
-   "original": "60g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "30g Sprinkles",
-   "original": "30g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "cook",
-   "cool"
+  "slug": "new-protein-sugar-cookies",
+  "name": "New Protein Sugar Cookies",
+  "paprika_uid": "02A07600-827F-4CBD-8ED3-13E740F65074",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 13.0,
+  "servings_label": "13 Cookies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "100g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Soda",
+      "original": "6g Baking Soda"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "60g Sugar Free Maple Syrup",
+      "original": "60g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "30g Sprinkles",
+      "original": "30g Sprinkles"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 80.0,
-   "fat_g": 2.5,
-   "carbs_g": 6.0,
-   "protein_g": 8.5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/new-protein-sugar-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 80.0,
+      "fat_g": 2.5,
+      "carbs_g": 6.0,
+      "protein_g": 8.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/new-protein-sugar-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

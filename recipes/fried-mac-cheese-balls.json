@@ -1,91 +1,94 @@
 {
- "slug": "fried-mac-cheese-balls",
- "name": "Fried Mac & Cheese Balls",
- "paprika_uid": "A5C8C42A-D7B7-4A2C-B097-7F80EFB4F287",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18.0,
- "servings_label": "Makes 18",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "The Whole Batch of Mac & Cheese Recipe",
-   "original": "The Whole Batch of Mac & Cheese Recipe"
-  },
-  {
-   "line": "56g Macaroni",
-   "original": "56g Macaroni"
-  },
-  {
-   "line": "100g Water",
-   "original": "100g Water"
-  },
-  {
-   "line": "60g Almond Milk or Skim Milk",
-   "original": "60g Almond Milk or Skim Milk"
-  },
-  {
-   "line": "42g Light Shredded Cheese",
-   "original": "42g Light Shredded Cheese"
-  },
-  {
-   "line": "10g All Purpose Flour",
-   "original": "10g All Purpose Flour"
-  },
-  {
-   "line": "15g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)",
-   "original": "15g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "75g All-Purpose Flour",
-   "original": "75g All-Purpose Flour"
-  },
-  {
-   "line": "100g Panko Bread Crumbs",
-   "original": "100g Panko Bread Crumbs"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "30g Egg Whites",
-   "original": "30g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "coat",
-   "line",
-   "dip",
-   "air fry",
-   "spray"
+  "slug": "fried-mac-cheese-balls",
+  "name": "Fried Mac & Cheese Balls",
+  "paprika_uid": "A5C8C42A-D7B7-4A2C-B097-7F80EFB4F287",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18.0,
+  "servings_label": "Makes 18",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "The Whole Batch of Mac & Cheese Recipe",
+      "original": "The Whole Batch of Mac & Cheese Recipe"
+    },
+    {
+      "line": "56g Macaroni",
+      "original": "56g Macaroni"
+    },
+    {
+      "line": "100g Water",
+      "original": "100g Water"
+    },
+    {
+      "line": "60g Almond Milk or Skim Milk",
+      "original": "60g Almond Milk or Skim Milk"
+    },
+    {
+      "line": "42g Light Shredded Cheese",
+      "original": "42g Light Shredded Cheese"
+    },
+    {
+      "line": "10g All Purpose Flour",
+      "original": "10g All Purpose Flour"
+    },
+    {
+      "line": "15g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)",
+      "original": "15g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "75g All-Purpose Flour",
+      "original": "75g All-Purpose Flour"
+    },
+    {
+      "line": "100g Panko Bread Crumbs",
+      "original": "100g Panko Bread Crumbs"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "30g Egg Whites",
+      "original": "30g Egg Whites"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "8",
-   "4"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 62,
-   "fat_g": 1,
-   "carbs_g": 10.3,
-   "protein_g": 2.9
+  "method_outline": {
+    "steps": [
+      "cool",
+      "coat",
+      "line",
+      "dip",
+      "air fry",
+      "spray"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "8",
+      "4"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/fried-mac-cheese-balls-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 62,
+      "fat_g": 1,
+      "carbs_g": 10.3,
+      "protein_g": 2.9
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/fried-mac-cheese-balls-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

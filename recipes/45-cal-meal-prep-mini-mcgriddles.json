@@ -1,90 +1,93 @@
 {
- "slug": "45-cal-meal-prep-mini-mcgriddles",
- "name": "45 Cal Meal Prep Mini McGriddles",
- "paprika_uid": "CFFE93AE-4FAA-44C6-97D3-9CADC6DC9A0B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 36.0,
- "servings_label": "36",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "100g Pancake Mix",
-   "original": "100g Pancake Mix"
-  },
-  {
-   "line": "65g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "65g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Coconut Flour",
-   "original": "20g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "125g Egg Whites",
-   "original": "125g Egg Whites"
-  },
-  {
-   "line": "60g Sugar Free Pancake Syrup",
-   "original": "60g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "240g Fat Free Fairlife Milk",
-   "original": "240g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
-   "original": "8oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "227 g 99/1 Lean Ground Turkey (8 oz)",
-   "original": "8oz 99/1 Lean Ground Turkey"
-  },
-  {
-   "line": "4 Large Eggs",
-   "original": "4 Large Eggs"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "season",
-   "heat",
-   "season",
-   "combine",
-   "mix"
+  "slug": "45-cal-meal-prep-mini-mcgriddles",
+  "name": "45 Cal Meal Prep Mini McGriddles",
+  "paprika_uid": "CFFE93AE-4FAA-44C6-97D3-9CADC6DC9A0B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 36.0,
+  "servings_label": "36",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "100g Pancake Mix",
+      "original": "100g Pancake Mix"
+    },
+    {
+      "line": "65g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "65g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Coconut Flour",
+      "original": "20g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "125g Egg Whites",
+      "original": "125g Egg Whites"
+    },
+    {
+      "line": "60g Sugar Free Pancake Syrup",
+      "original": "60g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "240g Fat Free Fairlife Milk",
+      "original": "240g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+      "original": "8oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "227 g 99/1 Lean Ground Turkey (8 oz)",
+      "original": "8oz 99/1 Lean Ground Turkey"
+    },
+    {
+      "line": "4 Large Eggs",
+      "original": "4 Large Eggs"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    }
   ],
-  "oven_temp_f": "375",
-  "times_min": [
-   "13"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 45.0,
-   "fat_g": 1.0,
-   "carbs_g": 3.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "season",
+      "heat",
+      "season",
+      "combine",
+      "mix"
+    ],
+    "oven_temp_f": "375",
+    "times_min": [
+      "13"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/45-cal-meal-prep-mini-mcgriddles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 45.0,
+      "fat_g": 1.0,
+      "carbs_g": 3.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/45-cal-meal-prep-mini-mcgriddles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

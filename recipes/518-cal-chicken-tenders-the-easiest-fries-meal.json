@@ -1,87 +1,90 @@
 {
- "slug": "518-cal-chicken-tenders-the-easiest-fries-meal",
- "name": "518 Cal Chicken Tenders & The Easiest Fries Meal",
- "paprika_uid": "0DA5B543-2D4E-44C9-95AD-670251A13CB2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "heading": "Fries"
-  },
-  {
-   "line": "3 Small Russet Potatoes (600g total)",
-   "original": "3 Small Russet Potatoes (600g total)"
-  },
-  {
-   "line": "6g Neutral Cooking Oil (Avocado Oil recommended)",
-   "original": "6g Neutral Cooking Oil (Avocado Oil recommended)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "*I used half the fries in the meal.",
-   "original": "*I used half the fries in the meal."
-  },
-  {
-   "line": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. So since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick.",
-   "original": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. So since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick."
-  },
-  {
-   "heading": "Chicken Tenders"
-  },
-  {
-   "line": "312 g Chicken Tenders (11 oz)",
-   "original": "11oz Chicken Tenders"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "Low Sodium Chicken Broth",
-   "original": "Low Sodium Chicken Broth"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "air fry",
-   "coat",
-   "toss",
-   "cook"
+  "slug": "518-cal-chicken-tenders-the-easiest-fries-meal",
+  "name": "518 Cal Chicken Tenders & The Easiest Fries Meal",
+  "paprika_uid": "0DA5B543-2D4E-44C9-95AD-670251A13CB2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "heading": "Fries"
+    },
+    {
+      "line": "3 Small Russet Potatoes (600g total)",
+      "original": "3 Small Russet Potatoes (600g total)"
+    },
+    {
+      "line": "6g Neutral Cooking Oil (Avocado Oil recommended)",
+      "original": "6g Neutral Cooking Oil (Avocado Oil recommended)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "*I used half the fries in the meal.",
+      "original": "*I used half the fries in the meal."
+    },
+    {
+      "line": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. So since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick.",
+      "original": "Why I went with the fries raw is because we are limited with how much oil we can use if we want them to stay low calorie. So since potatoes after cooking are super absorbent (soak up 25% of their weight in oil), it’s advantageous to add it after while also helping the seasoning to stick."
+    },
+    {
+      "heading": "Chicken Tenders"
+    },
+    {
+      "line": "312 g Chicken Tenders (11 oz)",
+      "original": "11oz Chicken Tenders"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "Low Sodium Chicken Broth",
+      "original": "Low Sodium Chicken Broth"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "20-23",
-   "5-7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 518.0,
-   "fat_g": 3.0,
-   "carbs_g": 54.0,
-   "protein_g": 70.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "air fry",
+      "coat",
+      "toss",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "20-23",
+      "5-7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/518-cal-chicken-tenders-the-easiest-fries-meal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 518.0,
+      "fat_g": 3.0,
+      "carbs_g": 54.0,
+      "protein_g": 70.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/518-cal-chicken-tenders-the-easiest-fries-meal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

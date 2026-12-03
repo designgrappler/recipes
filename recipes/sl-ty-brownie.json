@@ -1,228 +1,231 @@
 {
- "slug": "sl-ty-brownie",
- "name": "Sl**ty Brownie",
- "paprika_uid": "5BB0A2FC-87A2-4955-8050-BF4E2FE9A451",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Brownie Layer (Makes 4 )"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Brownie Batter Protein Cookie Butter Powder",
-   "original": "10g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1g Baking Powder",
-   "original": "1g Baking Powder"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "8g Chocolate Chips",
-   "original": "8g Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Cookie Layer (Makes 4)"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "10g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1g Baking Powder",
-   "original": "1g Baking Powder"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  },
-  {
-   "line": "4 to 5 heads of garlic (yes, that's right, \"heads\")",
-   "original": "4 to 5 heads of garlic (yes, that's right, \"heads\")"
-  },
-  {
-   "line": "1/2 medium onion",
-   "original": "1/2 medium onion"
-  },
-  {
-   "line": "A generous 1/2 teaspoon each whole allspice and black peppercorns, ground very fine, or 3/4 teaspoon of each spice, pre-ground",
-   "original": "A generous 1/2 teaspoon each whole allspice and black peppercorns, ground very fine, or 3/4 teaspoon of each spice, pre-ground"
-  },
-  {
-   "line": "1/2 teaspoon salt",
-   "original": "1/2 teaspoon salt"
-  },
-  {
-   "line": "2 teaspoons fresh thyme leaves",
-   "original": "2 teaspoons fresh thyme leaves"
-  },
-  {
-   "line": "1/3 cup tight-packed fresh basil leaves",
-   "original": "1/3 cup tight-packed fresh basil leaves"
-  },
-  {
-   "line": "1 generous teaspoon dried basil",
-   "original": "1 generous teaspoon dried basil"
-  },
-  {
-   "line": "A generous pinch hot red pepper flakes",
-   "original": "A generous pinch hot red pepper flakes"
-  },
-  {
-   "line": "1 tablespoon tomato paste",
-   "original": "1 tablespoon tomato paste"
-  },
-  {
-   "line": "1 tablespoon honey",
-   "original": "1 tablespoon honey"
-  },
-  {
-   "line": "8 large garlic cloves (from the garlic above)",
-   "original": "8 large garlic cloves (from the garlic above)"
-  },
-  {
-   "line": "Juice of 1/2 a lemon, or more to taste",
-   "original": "Juice of 1/2 a lemon, or more to taste"
-  },
-  {
-   "line": "1/3 cup good tasting extra virgin olive oil",
-   "original": "1/3 cup good tasting extra virgin olive oil"
-  },
-  {
-   "line": "2 thick slices of bacon",
-   "original": "2 thick slices of bacon"
-  },
-  {
-   "line": "12 to 20 pound turkey (see Cook to Cook), giblets, neck and wing tips saved for the gravy",
-   "original": "12 to 20 pound turkey (see Cook to Cook), giblets, neck and wing tips saved for the gravy"
-  },
-  {
-   "line": "One recipe White Wine Pan Gravy",
-   "original": "One recipe White Wine Pan Gravy"
-  },
-  {
-   "heading": "Roasting"
-  },
-  {
-   "line": "Coarse salt",
-   "original": "Coarse salt"
-  },
-  {
-   "line": "About 1 bottle dry white wine (sauvignon blanc or pinot grigio)",
-   "original": "About 1 bottle dry white wine (sauvignon blanc or pinot grigio)"
-  },
-  {
-   "line": "3 stalks celery with leaves",
-   "original": "3 stalks celery with leaves"
-  },
-  {
-   "line": "2 medium onions, cut into 1/2-inch thick rounds",
-   "original": "2 medium onions, cut into 1/2-inch thick rounds"
-  },
-  {
-   "line": "2 large carrots, cut in half lengthwise",
-   "original": "2 large carrots, cut in half lengthwise"
-  },
-  {
-   "heading": "Garnish"
-  },
-  {
-   "line": "5-6 springs of pine or",
-   "original": "5-6 springs of pine or"
-  },
-  {
-   "line": "2 large bunches of Italian parsley or",
-   "original": "2 large bunches of Italian parsley or"
-  },
-  {
-   "line": "2 bundles of fresh thyme",
-   "original": "2 bundles of fresh thyme"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "layer",
-   "cook",
-   "brown",
-   "spray",
-   "cool",
-   "bake",
-   "prep",
-   "boil",
-   "cover",
-   "rest"
+  "slug": "sl-ty-brownie",
+  "name": "Sl**ty Brownie",
+  "paprika_uid": "5BB0A2FC-87A2-4955-8050-BF4E2FE9A451",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Brownie Layer (Makes 4 )"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Brownie Batter Protein Cookie Butter Powder",
+      "original": "10g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1g Baking Powder",
+      "original": "1g Baking Powder"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "8g Chocolate Chips",
+      "original": "8g Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Cookie Layer (Makes 4)"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "10g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1g Baking Powder",
+      "original": "1g Baking Powder"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    },
+    {
+      "line": "4 to 5 heads of garlic (yes, that's right, \"heads\")",
+      "original": "4 to 5 heads of garlic (yes, that's right, \"heads\")"
+    },
+    {
+      "line": "1/2 medium onion",
+      "original": "1/2 medium onion"
+    },
+    {
+      "line": "A generous 1/2 teaspoon each whole allspice and black peppercorns, ground very fine, or 3/4 teaspoon of each spice, pre-ground",
+      "original": "A generous 1/2 teaspoon each whole allspice and black peppercorns, ground very fine, or 3/4 teaspoon of each spice, pre-ground"
+    },
+    {
+      "line": "1/2 teaspoon salt",
+      "original": "1/2 teaspoon salt"
+    },
+    {
+      "line": "2 teaspoons fresh thyme leaves",
+      "original": "2 teaspoons fresh thyme leaves"
+    },
+    {
+      "line": "1/3 cup tight-packed fresh basil leaves",
+      "original": "1/3 cup tight-packed fresh basil leaves"
+    },
+    {
+      "line": "1 generous teaspoon dried basil",
+      "original": "1 generous teaspoon dried basil"
+    },
+    {
+      "line": "A generous pinch hot red pepper flakes",
+      "original": "A generous pinch hot red pepper flakes"
+    },
+    {
+      "line": "1 tablespoon tomato paste",
+      "original": "1 tablespoon tomato paste"
+    },
+    {
+      "line": "1 tablespoon honey",
+      "original": "1 tablespoon honey"
+    },
+    {
+      "line": "8 large garlic cloves (from the garlic above)",
+      "original": "8 large garlic cloves (from the garlic above)"
+    },
+    {
+      "line": "Juice of 1/2 a lemon, or more to taste",
+      "original": "Juice of 1/2 a lemon, or more to taste"
+    },
+    {
+      "line": "1/3 cup good tasting extra virgin olive oil",
+      "original": "1/3 cup good tasting extra virgin olive oil"
+    },
+    {
+      "line": "2 thick slices of bacon",
+      "original": "2 thick slices of bacon"
+    },
+    {
+      "line": "12 to 20 pound turkey (see Cook to Cook), giblets, neck and wing tips saved for the gravy",
+      "original": "12 to 20 pound turkey (see Cook to Cook), giblets, neck and wing tips saved for the gravy"
+    },
+    {
+      "line": "One recipe White Wine Pan Gravy",
+      "original": "One recipe White Wine Pan Gravy"
+    },
+    {
+      "heading": "Roasting"
+    },
+    {
+      "line": "Coarse salt",
+      "original": "Coarse salt"
+    },
+    {
+      "line": "About 1 bottle dry white wine (sauvignon blanc or pinot grigio)",
+      "original": "About 1 bottle dry white wine (sauvignon blanc or pinot grigio)"
+    },
+    {
+      "line": "3 stalks celery with leaves",
+      "original": "3 stalks celery with leaves"
+    },
+    {
+      "line": "2 medium onions, cut into 1/2-inch thick rounds",
+      "original": "2 medium onions, cut into 1/2-inch thick rounds"
+    },
+    {
+      "line": "2 large carrots, cut in half lengthwise",
+      "original": "2 large carrots, cut in half lengthwise"
+    },
+    {
+      "heading": "Garnish"
+    },
+    {
+      "line": "5-6 springs of pine or",
+      "original": "5-6 springs of pine or"
+    },
+    {
+      "line": "2 large bunches of Italian parsley or",
+      "original": "2 large bunches of Italian parsley or"
+    },
+    {
+      "line": "2 bundles of fresh thyme",
+      "original": "2 bundles of fresh thyme"
+    }
   ],
-  "oven_temp_f": "275",
-  "times_min": [
-   "6",
-   "8-10",
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 143.0,
-   "fat_g": 4.0,
-   "carbs_g": 13.0,
-   "protein_g": 15.0
+  "method_outline": {
+    "steps": [
+      "layer",
+      "cook",
+      "brown",
+      "spray",
+      "cool",
+      "bake",
+      "prep",
+      "boil",
+      "cover",
+      "rest"
+    ],
+    "oven_temp_f": "275",
+    "times_min": [
+      "6",
+      "8-10",
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/slty-brownie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 143.0,
+      "fat_g": 4.0,
+      "carbs_g": 13.0,
+      "protein_g": 15.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/slty-brownie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

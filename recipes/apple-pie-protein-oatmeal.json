@@ -1,97 +1,100 @@
 {
- "slug": "apple-pie-protein-oatmeal",
- "name": "Apple Pie Protein Oatmeal",
- "paprika_uid": "3AF61F91-C7B2-4F53-B0A8-4E703A325927",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Bowl w/out Toppings",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Bowl of Oatmeal w/out Toppings"
-  },
-  {
-   "line": "60g Oats (I used Quick Oats)",
-   "original": "60g Oats (I used Quick Oats)"
-  },
-  {
-   "line": "50g Fresh Chopped Apple",
-   "original": "50g Fresh Chopped Apple"
-  },
-  {
-   "line": "325ml Water",
-   "original": "325ml Water"
-  },
-  {
-   "line": "30g Vanilla Vegan Protein Powder",
-   "original": "30g Vanilla Vegan Protein Powder"
-  },
-  {
-   "line": "15g Apple Pie Protein Cookie Butter Powder",
-   "original": "15g Apple Pie Protein Cookie Butter Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "Dash of Cinnamon",
-   "original": "Dash of Cinnamon"
-  },
-  {
-   "line": "Dash of Nutmeg",
-   "original": "Dash of Nutmeg"
-  },
-  {
-   "line": "Dash of Salt (Not in video)",
-   "original": "Dash of Salt (Not in video)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "10g Kashi Go Lean Cinnamon",
-   "original": "10g Kashi Go Lean Cinnamon"
-  },
-  {
-   "line": "5g Cacao Nibs",
-   "original": "5g Cacao Nibs"
-  },
-  {
-   "line": "10g Melted PB",
-   "original": "10g Melted PB"
-  },
-  {
-   "line": "Sea Salt Flakes",
-   "original": "Sea Salt Flakes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "preheat",
-   "mix"
+  "slug": "apple-pie-protein-oatmeal",
+  "name": "Apple Pie Protein Oatmeal",
+  "paprika_uid": "3AF61F91-C7B2-4F53-B0A8-4E703A325927",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Bowl w/out Toppings",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Bowl of Oatmeal w/out Toppings"
+    },
+    {
+      "line": "60g Oats (I used Quick Oats)",
+      "original": "60g Oats (I used Quick Oats)"
+    },
+    {
+      "line": "50g Fresh Chopped Apple",
+      "original": "50g Fresh Chopped Apple"
+    },
+    {
+      "line": "325ml Water",
+      "original": "325ml Water"
+    },
+    {
+      "line": "30g Vanilla Vegan Protein Powder",
+      "original": "30g Vanilla Vegan Protein Powder"
+    },
+    {
+      "line": "15g Apple Pie Protein Cookie Butter Powder",
+      "original": "15g Apple Pie Protein Cookie Butter Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "Dash of Cinnamon",
+      "original": "Dash of Cinnamon"
+    },
+    {
+      "line": "Dash of Nutmeg",
+      "original": "Dash of Nutmeg"
+    },
+    {
+      "line": "Dash of Salt (Not in video)",
+      "original": "Dash of Salt (Not in video)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "10g Kashi Go Lean Cinnamon",
+      "original": "10g Kashi Go Lean Cinnamon"
+    },
+    {
+      "line": "5g Cacao Nibs",
+      "original": "5g Cacao Nibs"
+    },
+    {
+      "line": "10g Melted PB",
+      "original": "10g Melted PB"
+    },
+    {
+      "line": "Sea Salt Flakes",
+      "original": "Sea Salt Flakes"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 431.0,
-   "fat_g": 7.0,
-   "carbs_g": 53.0,
-   "protein_g": 39.0
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "preheat",
+      "mix"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/apple-pie-protein-oatmeal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 431.0,
+      "fat_g": 7.0,
+      "carbs_g": 53.0,
+      "protein_g": 39.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/apple-pie-protein-oatmeal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

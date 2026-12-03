@@ -1,121 +1,124 @@
 {
- "slug": "392-cal-meal-prep-egg-roll-in-a-bowl-ramen",
- "name": "392 Cal Meal Prep Egg Roll in a Bowl Ramen",
- "paprika_uid": "0B2C6E8F-16F3-4B00-BF42-8816F833A321",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 4 Servings)"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (1 lb)",
-   "original": "1 lb 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "200g Sweet Onion",
-   "original": "200g Sweet Onion"
-  },
-  {
-   "line": "150g Carrots",
-   "original": "150g Carrots"
-  },
-  {
-   "line": "3g Minced Ginger",
-   "original": "3g Minced Ginger"
-  },
-  {
-   "line": "3 Cloves Minced Garlic",
-   "original": "3 Cloves Minced Garlic"
-  },
-  {
-   "line": "60ml Chicken Broth",
-   "original": "60ml Chicken Broth"
-  },
-  {
-   "line": "500g Shredded Cabbage",
-   "original": "500g Shredded Cabbage"
-  },
-  {
-   "line": "28g Soy Sauce (I used Reduced Sodium)",
-   "original": "28g Soy Sauce (I used Reduced Sodium)"
-  },
-  {
-   "line": "7g Rice Vinegar",
-   "original": "7g Rice Vinegar"
-  },
-  {
-   "line": "Salt",
-   "original": "Salt"
-  },
-  {
-   "line": "Pepper",
-   "original": "Pepper"
-  },
-  {
-   "line": "4g Toasted Sesame Oil",
-   "original": "4g Toasted Sesame Oil"
-  },
-  {
-   "line": "Green Onions",
-   "original": "Green Onions"
-  },
-  {
-   "line": "2 Blocks Ramen",
-   "original": "2 Blocks Ramen"
-  },
-  {
-   "heading": "Bang Bang Sauce"
-  },
-  {
-   "line": "113g Plain Non Fat Greek Yogurt",
-   "original": "113g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "28g Honey",
-   "original": "28g Honey"
-  },
-  {
-   "line": "15g Sriracha",
-   "original": "15g Sriracha"
-  },
-  {
-   "line": "4g Rice Vinegar",
-   "original": "4g Rice Vinegar"
-  },
-  {
-   "line": "*only used maybe a 1/4th of the bang bang sauce.",
-   "original": "*only used maybe a 1/4th of the bang bang sauce."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "mix"
+  "slug": "392-cal-meal-prep-egg-roll-in-a-bowl-ramen",
+  "name": "392 Cal Meal Prep Egg Roll in a Bowl Ramen",
+  "paprika_uid": "0B2C6E8F-16F3-4B00-BF42-8816F833A321",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 4 Servings)"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (1 lb)",
+      "original": "1 lb 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "200g Sweet Onion",
+      "original": "200g Sweet Onion"
+    },
+    {
+      "line": "150g Carrots",
+      "original": "150g Carrots"
+    },
+    {
+      "line": "3g Minced Ginger",
+      "original": "3g Minced Ginger"
+    },
+    {
+      "line": "3 Cloves Minced Garlic",
+      "original": "3 Cloves Minced Garlic"
+    },
+    {
+      "line": "60ml Chicken Broth",
+      "original": "60ml Chicken Broth"
+    },
+    {
+      "line": "500g Shredded Cabbage",
+      "original": "500g Shredded Cabbage"
+    },
+    {
+      "line": "28g Soy Sauce (I used Reduced Sodium)",
+      "original": "28g Soy Sauce (I used Reduced Sodium)"
+    },
+    {
+      "line": "7g Rice Vinegar",
+      "original": "7g Rice Vinegar"
+    },
+    {
+      "line": "Salt",
+      "original": "Salt"
+    },
+    {
+      "line": "Pepper",
+      "original": "Pepper"
+    },
+    {
+      "line": "4g Toasted Sesame Oil",
+      "original": "4g Toasted Sesame Oil"
+    },
+    {
+      "line": "Green Onions",
+      "original": "Green Onions"
+    },
+    {
+      "line": "2 Blocks Ramen",
+      "original": "2 Blocks Ramen"
+    },
+    {
+      "heading": "Bang Bang Sauce"
+    },
+    {
+      "line": "113g Plain Non Fat Greek Yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "28g Honey",
+      "original": "28g Honey"
+    },
+    {
+      "line": "15g Sriracha",
+      "original": "15g Sriracha"
+    },
+    {
+      "line": "4g Rice Vinegar",
+      "original": "4g Rice Vinegar"
+    },
+    {
+      "line": "*only used maybe a 1/4th of the bang bang sauce.",
+      "original": "*only used maybe a 1/4th of the bang bang sauce."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2-3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 392.0,
-   "fat_g": 12.0,
-   "carbs_g": 40.0,
-   "protein_g": 31.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2-3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/392-cal-meal-prep-egg-roll-in-a-bowl-ramen/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 392.0,
+      "fat_g": 12.0,
+      "carbs_g": 40.0,
+      "protein_g": 31.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/392-cal-meal-prep-egg-roll-in-a-bowl-ramen/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,64 +1,67 @@
 {
- "slug": "air-fryer-low-carb-pizza",
- "name": "Air Fryer Low Carb Pizza",
- "paprika_uid": "E1768B63-DDC5-445D-836B-3976F27FF4C1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "240g Egg Whites",
-   "original": "240g Egg Whites"
-  },
-  {
-   "line": "28g Coconut Flour",
-   "original": "28g Coconut Flour"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "21 Seasoning Salute (from Trader Joe’s)",
-   "original": "21 Seasoning Salute (from Trader Joe’s)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "shape",
-   "spray",
-   "cook",
-   "rest",
-   "air fry"
+  "slug": "air-fryer-low-carb-pizza",
+  "name": "Air Fryer Low Carb Pizza",
+  "paprika_uid": "E1768B63-DDC5-445D-836B-3976F27FF4C1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "240g Egg Whites",
+      "original": "240g Egg Whites"
+    },
+    {
+      "line": "28g Coconut Flour",
+      "original": "28g Coconut Flour"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "21 Seasoning Salute (from Trader Joe’s)",
+      "original": "21 Seasoning Salute (from Trader Joe’s)"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5",
-   "5",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 228.0,
-   "fat_g": 8.0,
-   "carbs_g": 12.0,
-   "protein_g": 22.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "shape",
+      "spray",
+      "cook",
+      "rest",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5",
+      "5",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/air-fryer-low-carb-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 228.0,
+      "fat_g": 8.0,
+      "carbs_g": 12.0,
+      "protein_g": 22.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/air-fryer-low-carb-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

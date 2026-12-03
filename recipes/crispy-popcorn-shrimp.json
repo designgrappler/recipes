@@ -1,75 +1,78 @@
 {
- "slug": "crispy-popcorn-shrimp",
- "name": "Crispy Popcorn Shrimp",
- "paprika_uid": "C215D65B-56DC-494C-907E-152A289B2DD0",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)",
-   "original": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Power",
-   "original": "Garlic Power"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "Large Egg",
-   "original": "Large Egg"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "150g Panko",
-   "original": "150g Panko"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "coat",
-   "season",
-   "whisk",
-   "coat",
-   "spray",
-   "cook",
-   "spray"
+  "slug": "crispy-popcorn-shrimp",
+  "name": "Crispy Popcorn Shrimp",
+  "paprika_uid": "C215D65B-56DC-494C-907E-152A289B2DD0",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)",
+      "original": "100g Flour (only actually use 50g of it. Just have more in bowl to make it easier to coat sticks with)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Power",
+      "original": "Garlic Power"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "Large Egg",
+      "original": "Large Egg"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "150g Panko",
+      "original": "150g Panko"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "9"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 138.0,
-   "fat_g": 0.5,
-   "carbs_g": 17.0,
-   "protein_g": 16.5
+  "method_outline": {
+    "steps": [
+      "coat",
+      "season",
+      "whisk",
+      "coat",
+      "spray",
+      "cook",
+      "spray"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "9"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crispy-popcorn-shrimp/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 138.0,
+      "fat_g": 0.5,
+      "carbs_g": 17.0,
+      "protein_g": 16.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crispy-popcorn-shrimp/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

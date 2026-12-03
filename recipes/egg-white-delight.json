@@ -1,60 +1,63 @@
 {
- "slug": "egg-white-delight",
- "name": "Egg White Delight",
- "paprika_uid": "454BB4AC-3CAE-4E73-91B2-889C122B0FF4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (Recipe makes 4)"
-  },
-  {
-   "line": "4 English Muffins on your choice (I used Original)",
-   "original": "4 English Muffins on your choice (I used Original)"
-  },
-  {
-   "line": "300g Egg Whites",
-   "original": "300g Egg Whites"
-  },
-  {
-   "line": "8 Slices Canadian Bacon",
-   "original": "8 Slices Canadian Bacon"
-  },
-  {
-   "line": "4 Slices Fat Free American Cheese",
-   "original": "4 Slices Fat Free American Cheese"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "whisk",
-   "cook",
-   "fry",
-   "toast"
+  "slug": "egg-white-delight",
+  "name": "Egg White Delight",
+  "paprika_uid": "454BB4AC-3CAE-4E73-91B2-889C122B0FF4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Recipe makes 4)"
+    },
+    {
+      "line": "4 English Muffins on your choice (I used Original)",
+      "original": "4 English Muffins on your choice (I used Original)"
+    },
+    {
+      "line": "300g Egg Whites",
+      "original": "300g Egg Whites"
+    },
+    {
+      "line": "8 Slices Canadian Bacon",
+      "original": "8 Slices Canadian Bacon"
+    },
+    {
+      "line": "4 Slices Fat Free American Cheese",
+      "original": "4 Slices Fat Free American Cheese"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 194.0,
-   "fat_g": 2.0,
-   "carbs_g": 28.0,
-   "protein_g": 16.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "whisk",
+      "cook",
+      "fry",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/egg-white-delight/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 194.0,
+      "fat_g": 2.0,
+      "carbs_g": 28.0,
+      "protein_g": 16.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/egg-white-delight/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

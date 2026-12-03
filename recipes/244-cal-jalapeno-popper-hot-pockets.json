@@ -1,101 +1,104 @@
 {
- "slug": "244-cal-jalapeno-popper-hot-pockets",
- "name": "244 Cal Jalapeño Popper Hot Pockets",
- "paprika_uid": "F4341CFD-4F93-4D8B-8217-E398387D4262",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Jalapeño Popper Filling"
-  },
-  {
-   "line": "454 g Chicken Tenders (1 lb)",
-   "original": "1lb Chicken Tenders"
-  },
-  {
-   "line": "½ Packet Ranch Dip Mix",
-   "original": "½ Packet Ranch Dip Mix"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "3 Light Laughing Cow Cheese Wedges",
-   "original": "3 Light Laughing Cow Cheese Wedges"
-  },
-  {
-   "line": "2 Jalapeños",
-   "original": "2 Jalapeños"
-  },
-  {
-   "line": "42g 2% Colby Jack Cheese",
-   "original": "42g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "75g Black Beans",
-   "original": "75g Black Beans"
-  },
-  {
-   "line": "50g Sweet Corn",
-   "original": "50g Sweet Corn"
-  },
-  {
-   "line": "50g Pico (optional. Had some homemade leftovers so threw them in there)",
-   "original": "50g Pico (optional. Had some homemade leftovers so threw them in there)"
-  },
-  {
-   "heading": "Rest of ingredients for hot pockets"
-  },
-  {
-   "line": "8 Slices Low Calorie Bread (I used Natures Own Butterbread)",
-   "original": "8 Slices Low Calorie Bread (I used Natures Own Butterbread)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "air fry",
-   "dice",
-   "dip",
-   "slice",
-   "dip",
-   "slice",
-   "brush",
-   "slice"
+  "slug": "244-cal-jalapeno-popper-hot-pockets",
+  "name": "244 Cal Jalapeño Popper Hot Pockets",
+  "paprika_uid": "F4341CFD-4F93-4D8B-8217-E398387D4262",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Jalapeño Popper Filling"
+    },
+    {
+      "line": "454 g Chicken Tenders (1 lb)",
+      "original": "1lb Chicken Tenders"
+    },
+    {
+      "line": "½ Packet Ranch Dip Mix",
+      "original": "½ Packet Ranch Dip Mix"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "3 Light Laughing Cow Cheese Wedges",
+      "original": "3 Light Laughing Cow Cheese Wedges"
+    },
+    {
+      "line": "2 Jalapeños",
+      "original": "2 Jalapeños"
+    },
+    {
+      "line": "42g 2% Colby Jack Cheese",
+      "original": "42g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "75g Black Beans",
+      "original": "75g Black Beans"
+    },
+    {
+      "line": "50g Sweet Corn",
+      "original": "50g Sweet Corn"
+    },
+    {
+      "line": "50g Pico (optional. Had some homemade leftovers so threw them in there)",
+      "original": "50g Pico (optional. Had some homemade leftovers so threw them in there)"
+    },
+    {
+      "heading": "Rest of ingredients for hot pockets"
+    },
+    {
+      "line": "8 Slices Low Calorie Bread (I used Natures Own Butterbread)",
+      "original": "8 Slices Low Calorie Bread (I used Natures Own Butterbread)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9",
-   "10",
-   "5-7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 244.0,
-   "fat_g": 4.0,
-   "carbs_g": 26.0,
-   "protein_g": 26.0
+  "method_outline": {
+    "steps": [
+      "season",
+      "air fry",
+      "dice",
+      "dip",
+      "slice",
+      "dip",
+      "slice",
+      "brush",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9",
+      "10",
+      "5-7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/244-cal-jalapeno-popper-hot-pockets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 244.0,
+      "fat_g": 4.0,
+      "carbs_g": 26.0,
+      "protein_g": 26.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/244-cal-jalapeno-popper-hot-pockets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

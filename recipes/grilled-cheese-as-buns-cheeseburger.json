@@ -1,68 +1,71 @@
 {
- "slug": "grilled-cheese-as-buns-cheeseburger",
- "name": "Grilled Cheese as Buns Cheeseburger",
- "paprika_uid": "5A79D3CF-9059-487E-A11B-2F5F5C8D307A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
-   "original": "5oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "4 slices of bread (Recommended: Sarah Lee Bread 45 Calorie Bread)",
-   "original": "4 slices of bread (Recommended: Sarah Lee Bread 45 Calorie Bread)"
-  },
-  {
-   "line": "Slice of fat free American cheese",
-   "original": "Slice of fat free American cheese"
-  },
-  {
-   "line": "100g of frozen broccoli",
-   "original": "100g of frozen broccoli"
-  },
-  {
-   "line": "100g of Frozen Brussels Sprouts",
-   "original": "100g of Frozen Brussels Sprouts"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "preheat",
-   "cook",
-   "grill",
-   "spray",
-   "grill",
-   "air fry",
-   "spray",
-   "grill"
+  "slug": "grilled-cheese-as-buns-cheeseburger",
+  "name": "Grilled Cheese as Buns Cheeseburger",
+  "paprika_uid": "5A79D3CF-9059-487E-A11B-2F5F5C8D307A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+      "original": "5oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "4 slices of bread (Recommended: Sarah Lee Bread 45 Calorie Bread)",
+      "original": "4 slices of bread (Recommended: Sarah Lee Bread 45 Calorie Bread)"
+    },
+    {
+      "line": "Slice of fat free American cheese",
+      "original": "Slice of fat free American cheese"
+    },
+    {
+      "line": "100g of frozen broccoli",
+      "original": "100g of frozen broccoli"
+    },
+    {
+      "line": "100g of Frozen Brussels Sprouts",
+      "original": "100g of Frozen Brussels Sprouts"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "30",
-   "12",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 416.0,
-   "fat_g": 8.0,
-   "carbs_g": 34.0,
-   "protein_g": 52.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "preheat",
+      "cook",
+      "grill",
+      "spray",
+      "grill",
+      "air fry",
+      "spray",
+      "grill"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "30",
+      "12",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/grilled-cheese-as-buns-cheeseburger/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 416.0,
+      "fat_g": 8.0,
+      "carbs_g": 34.0,
+      "protein_g": 52.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/grilled-cheese-as-buns-cheeseburger/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

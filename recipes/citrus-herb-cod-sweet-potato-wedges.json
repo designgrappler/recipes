@@ -112,5 +112,13 @@
     "A pinch of salt and pepper split as 0.3 g salt and 0.1 g pepper."
   ],
   "unconverted": [],
-  "image": "https://designgrappler.github.io/recipes/citrus-herb-cod-sweet-potato-wedges/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/citrus-herb-cod-sweet-potato-wedges/photo.jpg",
+  "categories": [
+    "Dinner",
+    "Fish",
+    "Lunch",
+    "Seafood"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

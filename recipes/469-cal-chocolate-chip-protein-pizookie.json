@@ -1,112 +1,115 @@
 {
- "slug": "469-cal-chocolate-chip-protein-pizookie",
- "name": "469 Cal Chocolate Chip Protein Pizookie",
- "paprika_uid": "AA6469AE-2049-45AB-9A65-B5756ABFD034",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Pizookie",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand @Flex_Brands and “FDL” saves you 15%)",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand @Flex_Brands and “FDL” saves you 15%)"
-  },
-  {
-   "line": "20g PB Party Protein Cookie Butter Powder",
-   "original": "20g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Powdered PB",
-   "original": "10g Powdered PB"
-  },
-  {
-   "line": "10g All Purpose Flour",
-   "original": "10g All Purpose Flour"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Baking Soda",
-   "original": "3g Baking Soda"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "50g Plain Non Fat Greek Yogurt",
-   "original": "50g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Pancake Syrup",
-   "original": "30g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for OREO Protein Ice Cream"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "100g Fat Free Cool Whip",
-   "original": "100g Fat Free Cool Whip"
-  },
-  {
-   "line": "2 Oreo Thins",
-   "original": "2 Oreo Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "mix",
-   "fold",
-   "spread",
-   "dip",
-   "air fry"
+  "slug": "469-cal-chocolate-chip-protein-pizookie",
+  "name": "469 Cal Chocolate Chip Protein Pizookie",
+  "paprika_uid": "AA6469AE-2049-45AB-9A65-B5756ABFD034",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Pizookie",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand @Flex_Brands and “FDL” saves you 15%)",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand @Flex_Brands and “FDL” saves you 15%)"
+    },
+    {
+      "line": "20g PB Party Protein Cookie Butter Powder",
+      "original": "20g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Powdered PB",
+      "original": "10g Powdered PB"
+    },
+    {
+      "line": "10g All Purpose Flour",
+      "original": "10g All Purpose Flour"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Baking Soda",
+      "original": "3g Baking Soda"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "50g Plain Non Fat Greek Yogurt",
+      "original": "50g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Pancake Syrup",
+      "original": "30g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for OREO Protein Ice Cream"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "100g Fat Free Cool Whip",
+      "original": "100g Fat Free Cool Whip"
+    },
+    {
+      "line": "2 Oreo Thins",
+      "original": "2 Oreo Thins"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 469.0,
-   "fat_g": 13.0,
-   "carbs_g": 37.0,
-   "protein_g": 51.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "mix",
+      "fold",
+      "spread",
+      "dip",
+      "air fry"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/469-cal-chocolate-chip-protein-pizookie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 469.0,
+      "fat_g": 13.0,
+      "carbs_g": 37.0,
+      "protein_g": 51.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/469-cal-chocolate-chip-protein-pizookie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

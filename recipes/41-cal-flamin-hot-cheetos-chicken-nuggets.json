@@ -1,71 +1,74 @@
 {
- "slug": "41-cal-flamin-hot-cheetos-chicken-nuggets",
- "name": "41 Cal Flamin Hot Cheetos Chicken Nuggets",
- "paprika_uid": "CBF0FF17-C3E5-4200-8B97-714D27A3A05A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 19.0,
- "servings_label": "19",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 19)"
-  },
-  {
-   "line": "454 g Lean Ground Chicken Breast (16 oz)",
-   "original": "16oz Lean Ground Chicken Breast"
-  },
-  {
-   "line": "20g Yellow Mustard",
-   "original": "20g Yellow Mustard"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "60g Flamin Hot Cheetos",
-   "original": "60g Flamin Hot Cheetos"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "dip",
-   "coat",
-   "toss",
-   "top"
+  "slug": "41-cal-flamin-hot-cheetos-chicken-nuggets",
+  "name": "41 Cal Flamin Hot Cheetos Chicken Nuggets",
+  "paprika_uid": "CBF0FF17-C3E5-4200-8B97-714D27A3A05A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 19.0,
+  "servings_label": "19",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 19)"
+    },
+    {
+      "line": "454 g Lean Ground Chicken Breast (16 oz)",
+      "original": "16oz Lean Ground Chicken Breast"
+    },
+    {
+      "line": "20g Yellow Mustard",
+      "original": "20g Yellow Mustard"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "60g Flamin Hot Cheetos",
+      "original": "60g Flamin Hot Cheetos"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 41.0,
-   "fat_g": 1.5,
-   "carbs_g": 1.5,
-   "protein_g": 5.5
+  "method_outline": {
+    "steps": [
+      "dip",
+      "coat",
+      "toss",
+      "top"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/41-cal-flamin-hot-cheetos-chicken-nuggets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 41.0,
+      "fat_g": 1.5,
+      "carbs_g": 1.5,
+      "protein_g": 5.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/41-cal-flamin-hot-cheetos-chicken-nuggets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

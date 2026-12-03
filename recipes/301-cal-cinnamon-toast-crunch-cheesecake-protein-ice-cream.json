@@ -1,83 +1,86 @@
 {
- "slug": "301-cal-cinnamon-toast-crunch-cheesecake-protein-ice-cream",
- "name": "301 Cal Cinnamon Toast Crunch Cheesecake Protein Ice Cream",
- "paprika_uid": "BEC497F6-C58F-44A3-B0F6-48E20A380D47",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cinnamon Toast Crunch Ice Cream Base"
-  },
-  {
-   "line": "240g Fat Free Fairlife Milk",
-   "original": "240g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "240g Unsweetened Vanilla Almond Milk",
-   "original": "240g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter Powder",
-   "original": "15g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Ground Cinnamon",
-   "original": "Ground Cinnamon"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "heading": "Mix-Ins"
-  },
-  {
-   "line": "28g ⅓ the Fat Frozen Cream Cheese",
-   "original": "28g ⅓ the Fat Frozen Cream Cheese"
-  },
-  {
-   "line": "10g Cinnamon Toast Crunch",
-   "original": "10g Cinnamon Toast Crunch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze",
-   "chop"
+  "slug": "301-cal-cinnamon-toast-crunch-cheesecake-protein-ice-cream",
+  "name": "301 Cal Cinnamon Toast Crunch Cheesecake Protein Ice Cream",
+  "paprika_uid": "BEC497F6-C58F-44A3-B0F6-48E20A380D47",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cinnamon Toast Crunch Ice Cream Base"
+    },
+    {
+      "line": "240g Fat Free Fairlife Milk",
+      "original": "240g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "240g Unsweetened Vanilla Almond Milk",
+      "original": "240g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter Powder",
+      "original": "15g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Ground Cinnamon",
+      "original": "Ground Cinnamon"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "heading": "Mix-Ins"
+    },
+    {
+      "line": "28g ⅓ the Fat Frozen Cream Cheese",
+      "original": "28g ⅓ the Fat Frozen Cream Cheese"
+    },
+    {
+      "line": "10g Cinnamon Toast Crunch",
+      "original": "10g Cinnamon Toast Crunch"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 301.0,
-   "fat_g": 5.0,
-   "carbs_g": 20.0,
-   "protein_g": 44.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze",
+      "chop"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/301-cal-cinnamon-toast-crunch-cheesecake-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 301.0,
+      "fat_g": 5.0,
+      "carbs_g": 20.0,
+      "protein_g": 44.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/301-cal-cinnamon-toast-crunch-cheesecake-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

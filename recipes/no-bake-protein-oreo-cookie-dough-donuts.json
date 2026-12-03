@@ -1,65 +1,68 @@
 {
- "slug": "no-bake-protein-oreo-cookie-dough-donuts",
- "name": "No Bake Protein OREO Cookie Dough Donuts",
- "paprika_uid": "2374597A-94DA-4FF3-82E4-EC5987F95440",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3 Donuts",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 3 Donuts"
-  },
-  {
-   "line": "45g Flex Brands Chocolate Whey Protein (“FDL” saves you 15%)",
-   "original": "45g Flex Brands Chocolate Whey Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "45g Brownie Batter Protein Cookie Butter Powder",
-   "original": "45g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "25g Black Cocoa Powder",
-   "original": "25g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "115g Plain NonFat Greek Yogurt",
-   "original": "115g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "2.5 Oreos",
-   "original": "2.5 Oreos"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "roll",
-   "shape"
+  "slug": "no-bake-protein-oreo-cookie-dough-donuts",
+  "name": "No Bake Protein OREO Cookie Dough Donuts",
+  "paprika_uid": "2374597A-94DA-4FF3-82E4-EC5987F95440",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3 Donuts",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 3 Donuts"
+    },
+    {
+      "line": "45g Flex Brands Chocolate Whey Protein (“FDL” saves you 15%)",
+      "original": "45g Flex Brands Chocolate Whey Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "45g Brownie Batter Protein Cookie Butter Powder",
+      "original": "45g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "25g Black Cocoa Powder",
+      "original": "25g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "115g Plain NonFat Greek Yogurt",
+      "original": "115g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "2.5 Oreos",
+      "original": "2.5 Oreos"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 205.0,
-   "fat_g": 4.0,
-   "carbs_g": 17.0,
-   "protein_g": 25.0
+  "method_outline": {
+    "steps": [
+      "roll",
+      "shape"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-protein-oreo-cookie-dough-donuts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 205.0,
+      "fat_g": 4.0,
+      "carbs_g": 17.0,
+      "protein_g": 25.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-protein-oreo-cookie-dough-donuts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

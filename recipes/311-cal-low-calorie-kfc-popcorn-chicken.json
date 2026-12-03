@@ -1,105 +1,108 @@
 {
- "slug": "311-cal-low-calorie-kfc-popcorn-chicken",
- "name": "311 Cal Low Calorie KFC Popcorn Chicken",
- "paprika_uid": "6A797662-9854-4422-A05A-DEE2AA10D43E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3 servings",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "KFC Secret Seasoning Blend"
-  },
-  {
-   "line": "8g Salt",
-   "original": "8g Salt"
-  },
-  {
-   "line": "5g Black Pepper",
-   "original": "5g Black Pepper"
-  },
-  {
-   "line": "5g Oregano",
-   "original": "5g Oregano"
-  },
-  {
-   "line": "5g Paprika",
-   "original": "5g Paprika"
-  },
-  {
-   "line": "5g Garlic Powder",
-   "original": "5g Garlic Powder"
-  },
-  {
-   "line": "3g Basil",
-   "original": "3g Basil"
-  },
-  {
-   "line": "3g Thyme",
-   "original": "3g Thyme"
-  },
-  {
-   "line": "3g Celery Salt",
-   "original": "3g Celery Salt"
-  },
-  {
-   "line": "3g White Pepper",
-   "original": "3g White Pepper"
-  },
-  {
-   "line": "3g Mustard Powder",
-   "original": "3g Mustard Powder"
-  },
-  {
-   "line": "3g Ginger Powder",
-   "original": "3g Ginger Powder"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "680 g Chicken Tenderloins (24 oz)",
-   "original": "24oz Chicken Tenderloins"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "56g All Purpose Flour",
-   "original": "56g All Purpose Flour"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "mix",
-   "spray"
+  "slug": "311-cal-low-calorie-kfc-popcorn-chicken",
+  "name": "311 Cal Low Calorie KFC Popcorn Chicken",
+  "paprika_uid": "6A797662-9854-4422-A05A-DEE2AA10D43E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3 servings",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "KFC Secret Seasoning Blend"
+    },
+    {
+      "line": "8g Salt",
+      "original": "8g Salt"
+    },
+    {
+      "line": "5g Black Pepper",
+      "original": "5g Black Pepper"
+    },
+    {
+      "line": "5g Oregano",
+      "original": "5g Oregano"
+    },
+    {
+      "line": "5g Paprika",
+      "original": "5g Paprika"
+    },
+    {
+      "line": "5g Garlic Powder",
+      "original": "5g Garlic Powder"
+    },
+    {
+      "line": "3g Basil",
+      "original": "3g Basil"
+    },
+    {
+      "line": "3g Thyme",
+      "original": "3g Thyme"
+    },
+    {
+      "line": "3g Celery Salt",
+      "original": "3g Celery Salt"
+    },
+    {
+      "line": "3g White Pepper",
+      "original": "3g White Pepper"
+    },
+    {
+      "line": "3g Mustard Powder",
+      "original": "3g Mustard Powder"
+    },
+    {
+      "line": "3g Ginger Powder",
+      "original": "3g Ginger Powder"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "680 g Chicken Tenderloins (24 oz)",
+      "original": "24oz Chicken Tenderloins"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "56g All Purpose Flour",
+      "original": "56g All Purpose Flour"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 311.0,
-   "fat_g": 3.0,
-   "carbs_g": 15.0,
-   "protein_g": 56.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "mix",
+      "spray"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/311-cal-low-calorie-kfc-popcorn-chicken/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 311.0,
+      "fat_g": 3.0,
+      "carbs_g": 15.0,
+      "protein_g": 56.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/311-cal-low-calorie-kfc-popcorn-chicken/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,66 +1,69 @@
 {
- "slug": "422-cal-cosmic-brownie-blended-overnight-oats-protein-cookie-dough",
- "name": "422 Cal Cosmic Brownie Blended Overnight Oats Protein Cookie Dough",
- "paprika_uid": "F67564DA-2A55-4B92-9313-F058B6C08C85",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "40g Oats",
-   "original": "40g Oats"
-  },
-  {
-   "line": "*30g Chocolate Vegan Protein Powder",
-   "original": "*30g Chocolate Vegan Protein Powder"
-  },
-  {
-   "line": "12g Brownie Batter Protein Cookie Butter Powder",
-   "original": "12g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Special Dark Unsweetened Baking Cocoa",
-   "original": "10g Special Dark Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Baby Pinch of Sea Salt",
-   "original": "Baby Pinch of Sea Salt"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "mix",
-   "blend",
-   "cook"
+  "slug": "422-cal-cosmic-brownie-blended-overnight-oats-protein-cookie-dough",
+  "name": "422 Cal Cosmic Brownie Blended Overnight Oats Protein Cookie Dough",
+  "paprika_uid": "F67564DA-2A55-4B92-9313-F058B6C08C85",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "40g Oats",
+      "original": "40g Oats"
+    },
+    {
+      "line": "*30g Chocolate Vegan Protein Powder",
+      "original": "*30g Chocolate Vegan Protein Powder"
+    },
+    {
+      "line": "12g Brownie Batter Protein Cookie Butter Powder",
+      "original": "12g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Special Dark Unsweetened Baking Cocoa",
+      "original": "10g Special Dark Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Baby Pinch of Sea Salt",
+      "original": "Baby Pinch of Sea Salt"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 422.0,
-   "fat_g": 10.0,
-   "carbs_g": 48.0,
-   "protein_g": 35.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "mix",
+      "blend",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/422-cal-cosmic-brownie-blended-overnight-oats-protein-cookie-dough/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 422.0,
+      "fat_g": 10.0,
+      "carbs_g": 48.0,
+      "protein_g": 35.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/422-cal-cosmic-brownie-blended-overnight-oats-protein-cookie-dough/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

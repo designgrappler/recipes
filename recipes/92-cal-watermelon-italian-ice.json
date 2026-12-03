@@ -1,62 +1,65 @@
 {
- "slug": "92-cal-watermelon-italian-ice",
- "name": "92 Cal Watermelon Italian Ice",
- "paprika_uid": "53E3B126-A476-4B3E-B6A0-3354BF52CE8D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1 pint)"
-  },
-  {
-   "line": "300g Watermelon",
-   "original": "300g Watermelon"
-  },
-  {
-   "line": "115g Water",
-   "original": "115g Water"
-  },
-  {
-   "line": "Juice from ½ Small Lime (15g of juice)",
-   "original": "Juice from ½ Small Lime (15g of juice)"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "*Highly recommended prepping like 6-7 of these so you can eat them every single day like I do! Just multiply the ingredients by how many pints you want to make.",
-   "original": "*Highly recommended prepping like 6-7 of these so you can eat them every single day like I do! Just multiply the ingredients by how many pints you want to make."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cover"
+  "slug": "92-cal-watermelon-italian-ice",
+  "name": "92 Cal Watermelon Italian Ice",
+  "paprika_uid": "53E3B126-A476-4B3E-B6A0-3354BF52CE8D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1 pint)"
+    },
+    {
+      "line": "300g Watermelon",
+      "original": "300g Watermelon"
+    },
+    {
+      "line": "115g Water",
+      "original": "115g Water"
+    },
+    {
+      "line": "Juice from ½ Small Lime (15g of juice)",
+      "original": "Juice from ½ Small Lime (15g of juice)"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "*Highly recommended prepping like 6-7 of these so you can eat them every single day like I do! Just multiply the ingredients by how many pints you want to make.",
+      "original": "*Highly recommended prepping like 6-7 of these so you can eat them every single day like I do! Just multiply the ingredients by how many pints you want to make."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 92.0,
-   "fat_g": 0.0,
-   "carbs_g": 22.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "cover"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/92-cal-watermelon-italian-ice/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 92.0,
+      "fat_g": 0.0,
+      "carbs_g": 22.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/92-cal-watermelon-italian-ice/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

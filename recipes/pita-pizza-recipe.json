@@ -1,61 +1,64 @@
 {
- "slug": "pita-pizza-recipe",
- "name": "Pita Pizza Recipe",
- "paprika_uid": "BBB0E825-71DC-4668-864D-B99FFB0BF2EB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Pita of your Choice (I used @josephspitabread",
-   "original": "1 Pita of your Choice (I used @josephspitabread"
-  },
-  {
-   "line": "40g Pizza Sauce of your choice",
-   "original": "40g Pizza Sauce of your choice"
-  },
-  {
-   "line": "21g Light Cheese of your Choice (mine had 5g Fat per serving)",
-   "original": "21g Light Cheese of your Choice (mine had 5g Fat per serving)"
-  },
-  {
-   "line": "10g Egg Whites for Egg White Wash",
-   "original": "10g Egg Whites for Egg White Wash"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "spray",
-   "brush"
+  "slug": "pita-pizza-recipe",
+  "name": "Pita Pizza Recipe",
+  "paprika_uid": "BBB0E825-71DC-4668-864D-B99FFB0BF2EB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Pita of your Choice (I used @josephspitabread",
+      "original": "1 Pita of your Choice (I used @josephspitabread"
+    },
+    {
+      "line": "40g Pizza Sauce of your choice",
+      "original": "40g Pizza Sauce of your choice"
+    },
+    {
+      "line": "21g Light Cheese of your Choice (mine had 5g Fat per serving)",
+      "original": "21g Light Cheese of your Choice (mine had 5g Fat per serving)"
+    },
+    {
+      "line": "10g Egg Whites for Egg White Wash",
+      "original": "10g Egg Whites for Egg White Wash"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "6-8",
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 149.0,
-   "fat_g": 5.0,
-   "carbs_g": 13.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "spray",
+      "brush"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "6-8",
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pita-pizza-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 149.0,
+      "fat_g": 5.0,
+      "carbs_g": 13.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pita-pizza-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

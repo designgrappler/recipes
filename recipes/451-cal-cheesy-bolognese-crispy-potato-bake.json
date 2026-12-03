@@ -1,123 +1,126 @@
 {
- "slug": "451-cal-cheesy-bolognese-crispy-potato-bake",
- "name": "451 Cal Cheesy Bolognese Crispy Potato Bake",
- "paprika_uid": "88C8DE77-5CC6-4C4A-A98C-6C16B2AEAD29",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Potatoes"
-  },
-  {
-   "line": "800g Potatoes Cubed",
-   "original": "800g Potatoes Cubed"
-  },
-  {
-   "line": "8g Parmesan Cheese",
-   "original": "8g Parmesan Cheese"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Basil",
-   "original": "Basil"
-  },
-  {
-   "line": "Oregano",
-   "original": "Oregano"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "heading": "Ingredients for Bolognese"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
-   "original": "16oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "5 Slices Center Cut Bacon",
-   "original": "5 Slices Center Cut Bacon"
-  },
-  {
-   "line": "150g Diced Onion",
-   "original": "150g Diced Onion"
-  },
-  {
-   "line": "150g Diced Carrots",
-   "original": "150g Diced Carrots"
-  },
-  {
-   "line": "75g Diced Green Peppers",
-   "original": "75g Diced Green Peppers"
-  },
-  {
-   "line": "75g Diced Red Peppers",
-   "original": "75g Diced Red Peppers"
-  },
-  {
-   "line": "2 Cloves Minced Garlic",
-   "original": "2 Cloves Minced Garlic"
-  },
-  {
-   "line": "25g Tomato Paste",
-   "original": "25g Tomato Paste"
-  },
-  {
-   "line": "Big Pinch Italian Seasoning",
-   "original": "Big Pinch Italian Seasoning"
-  },
-  {
-   "line": "Reduced Sodium Chicken Broth",
-   "original": "Reduced Sodium Chicken Broth"
-  },
-  {
-   "line": "200g Low Fat Marinara",
-   "original": "200g Low Fat Marinara"
-  },
-  {
-   "line": "84g Part Skim Mozzarella",
-   "original": "84g Part Skim Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "spray",
-   "air fry"
+  "slug": "451-cal-cheesy-bolognese-crispy-potato-bake",
+  "name": "451 Cal Cheesy Bolognese Crispy Potato Bake",
+  "paprika_uid": "88C8DE77-5CC6-4C4A-A98C-6C16B2AEAD29",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Potatoes"
+    },
+    {
+      "line": "800g Potatoes Cubed",
+      "original": "800g Potatoes Cubed"
+    },
+    {
+      "line": "8g Parmesan Cheese",
+      "original": "8g Parmesan Cheese"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Basil",
+      "original": "Basil"
+    },
+    {
+      "line": "Oregano",
+      "original": "Oregano"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "heading": "Ingredients for Bolognese"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+      "original": "16oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "5 Slices Center Cut Bacon",
+      "original": "5 Slices Center Cut Bacon"
+    },
+    {
+      "line": "150g Diced Onion",
+      "original": "150g Diced Onion"
+    },
+    {
+      "line": "150g Diced Carrots",
+      "original": "150g Diced Carrots"
+    },
+    {
+      "line": "75g Diced Green Peppers",
+      "original": "75g Diced Green Peppers"
+    },
+    {
+      "line": "75g Diced Red Peppers",
+      "original": "75g Diced Red Peppers"
+    },
+    {
+      "line": "2 Cloves Minced Garlic",
+      "original": "2 Cloves Minced Garlic"
+    },
+    {
+      "line": "25g Tomato Paste",
+      "original": "25g Tomato Paste"
+    },
+    {
+      "line": "Big Pinch Italian Seasoning",
+      "original": "Big Pinch Italian Seasoning"
+    },
+    {
+      "line": "Reduced Sodium Chicken Broth",
+      "original": "Reduced Sodium Chicken Broth"
+    },
+    {
+      "line": "200g Low Fat Marinara",
+      "original": "200g Low Fat Marinara"
+    },
+    {
+      "line": "84g Part Skim Mozzarella",
+      "original": "84g Part Skim Mozzarella"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "20-30",
-   "15-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 451.0,
-   "fat_g": 11.5,
-   "carbs_g": 47.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "spray",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "20-30",
+      "15-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/451-cal-cheesy-bolognese-crispy-potato-bake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 451.0,
+      "fat_g": 11.5,
+      "carbs_g": 47.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/451-cal-cheesy-bolognese-crispy-potato-bake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

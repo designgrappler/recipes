@@ -1,54 +1,57 @@
 {
- "slug": "personal-pan-tortilla-pizzas",
- "name": "Personal Pan Tortilla Pizzas",
- "paprika_uid": "5406B621-C579-4EC2-9DAD-5433B924F5E6",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "6 Fajita Style Tortillas",
-   "original": "6 Fajita Style Tortillas"
-  },
-  {
-   "line": "240g Pizza Sauce",
-   "original": "240g Pizza Sauce"
-  },
-  {
-   "line": "56g Light Shredded Mozzarella",
-   "original": "56g Light Shredded Mozzarella"
-  },
-  {
-   "line": "15 Turkey Pepperonis for 3 of pizzas",
-   "original": "15 Turkey Pepperonis for 3 of pizzas"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat"
+  "slug": "personal-pan-tortilla-pizzas",
+  "name": "Personal Pan Tortilla Pizzas",
+  "paprika_uid": "5406B621-C579-4EC2-9DAD-5433B924F5E6",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "6 Fajita Style Tortillas",
+      "original": "6 Fajita Style Tortillas"
+    },
+    {
+      "line": "240g Pizza Sauce",
+      "original": "240g Pizza Sauce"
+    },
+    {
+      "line": "56g Light Shredded Mozzarella",
+      "original": "56g Light Shredded Mozzarella"
+    },
+    {
+      "line": "15 Turkey Pepperonis for 3 of pizzas",
+      "original": "15 Turkey Pepperonis for 3 of pizzas"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "4",
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 145.0,
-   "fat_g": 5.0,
-   "carbs_g": 18.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "preheat"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "4",
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-pan-tortilla-pizzas/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 145.0,
+      "fat_g": 5.0,
+      "carbs_g": 18.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-pan-tortilla-pizzas/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

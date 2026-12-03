@@ -1,93 +1,99 @@
 {
- "slug": "ginger-beef-and-broccoli-stir-fry-over-brown-rice-noodles",
- "name": "Ginger-Beef and Broccoli Stir-Fry Over Brown Rice Noodles",
- "paprika_uid": "A9EADDB4-01E0-4FCD-99E8-DEB638A23FEA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Lean beef flank steak, thinly sliced 100g",
-   "original": "Lean beef flank steak, thinly sliced 100g"
-  },
-  {
-   "line": "Broccoli florets",
-   "original": "Broccoli florets"
-  },
-  {
-   "line": "1.5 cups",
-   "original": "1.5 cups"
-  },
-  {
-   "line": "Dry brown rice noodles",
-   "original": "Dry brown rice noodles"
-  },
-  {
-   "line": "70g",
-   "original": "70g"
-  },
-  {
-   "line": "Freshly grated ginger 1 teaspoon",
-   "original": "Freshly grated ginger 1 teaspoon"
-  },
-  {
-   "line": "Garlic, minced",
-   "original": "Garlic, minced"
-  },
-  {
-   "line": "1 clove",
-   "original": "1 clove"
-  },
-  {
-   "line": "Low-sodium soy sauce 1 tablespoon",
-   "original": "Low-sodium soy sauce 1 tablespoon"
-  },
-  {
-   "line": "Sesame oil",
-   "original": "Sesame oil"
-  },
-  {
-   "line": "1 teaspoon",
-   "original": "1 teaspoon"
-  },
-  {
-   "line": "Water",
-   "original": "Water"
-  },
-  {
-   "line": "2 tablespoons",
-   "original": "2 tablespoons"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "heat",
-   "stir"
+  "slug": "ginger-beef-and-broccoli-stir-fry-over-brown-rice-noodles",
+  "name": "Ginger-Beef and Broccoli Stir-Fry Over Brown Rice Noodles",
+  "paprika_uid": "A9EADDB4-01E0-4FCD-99E8-DEB638A23FEA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Lean beef flank steak, thinly sliced 100g",
+      "original": "Lean beef flank steak, thinly sliced 100g"
+    },
+    {
+      "line": "Broccoli florets",
+      "original": "Broccoli florets"
+    },
+    {
+      "line": "1.5 cups",
+      "original": "1.5 cups"
+    },
+    {
+      "line": "Dry brown rice noodles",
+      "original": "Dry brown rice noodles"
+    },
+    {
+      "line": "70g",
+      "original": "70g"
+    },
+    {
+      "line": "Freshly grated ginger 1 teaspoon",
+      "original": "Freshly grated ginger 1 teaspoon"
+    },
+    {
+      "line": "Garlic, minced",
+      "original": "Garlic, minced"
+    },
+    {
+      "line": "1 clove",
+      "original": "1 clove"
+    },
+    {
+      "line": "Low-sodium soy sauce 1 tablespoon",
+      "original": "Low-sodium soy sauce 1 tablespoon"
+    },
+    {
+      "line": "Sesame oil",
+      "original": "Sesame oil"
+    },
+    {
+      "line": "1 teaspoon",
+      "original": "1 teaspoon"
+    },
+    {
+      "line": "Water",
+      "original": "Water"
+    },
+    {
+      "line": "2 tablespoons",
+      "original": "2 tablespoons"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "4",
-   "3",
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 480.0,
-   "fat_g": 11.0,
-   "carbs_g": 63.0,
-   "protein_g": 32.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "heat",
+      "stir"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "4",
+      "3",
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/3/lunch",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 480.0,
+      "fat_g": 11.0,
+      "carbs_g": 63.0,
+      "protein_g": 32.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/3/lunch",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Asian",
+    "Lunch"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

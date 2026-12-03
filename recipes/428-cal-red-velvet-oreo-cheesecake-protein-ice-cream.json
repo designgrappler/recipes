@@ -1,88 +1,91 @@
 {
- "slug": "428-cal-red-velvet-oreo-cheesecake-protein-ice-cream",
- "name": "428 Cal Red Velvet OREO Cheesecake Protein Ice Cream",
- "paprika_uid": "CF6C3061-CD0B-4747-A368-A94C508FFB3F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Serving",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1 Pint)"
-  },
-  {
-   "line": "225g Fairlife Fat Free Milk",
-   "original": "225g Fairlife Fat Free Milk"
-  },
-  {
-   "line": "225g Unsweetened Vanilla Almond Milk",
-   "original": "225g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "8g Red Velvet Emulsion (a MUST)",
-   "original": "8g Red Velvet Emulsion (a MUST)"
-  },
-  {
-   "line": "See Video for Frozen Cheesecake Chunks",
-   "original": "See Video for Frozen Cheesecake Chunks"
-  },
-  {
-   "heading": "Mix-ins"
-  },
-  {
-   "line": "2 OREO Thins",
-   "original": "2 OREO Thins"
-  },
-  {
-   "line": "28g Frozen Cheesecake Chunks",
-   "original": "28g Frozen Cheesecake Chunks"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze"
+  "slug": "428-cal-red-velvet-oreo-cheesecake-protein-ice-cream",
+  "name": "428 Cal Red Velvet OREO Cheesecake Protein Ice Cream",
+  "paprika_uid": "CF6C3061-CD0B-4747-A368-A94C508FFB3F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Serving",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1 Pint)"
+    },
+    {
+      "line": "225g Fairlife Fat Free Milk",
+      "original": "225g Fairlife Fat Free Milk"
+    },
+    {
+      "line": "225g Unsweetened Vanilla Almond Milk",
+      "original": "225g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "8g Red Velvet Emulsion (a MUST)",
+      "original": "8g Red Velvet Emulsion (a MUST)"
+    },
+    {
+      "line": "See Video for Frozen Cheesecake Chunks",
+      "original": "See Video for Frozen Cheesecake Chunks"
+    },
+    {
+      "heading": "Mix-ins"
+    },
+    {
+      "line": "2 OREO Thins",
+      "original": "2 OREO Thins"
+    },
+    {
+      "line": "28g Frozen Cheesecake Chunks",
+      "original": "28g Frozen Cheesecake Chunks"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 428.0,
-   "fat_g": 12.0,
-   "carbs_g": 33.0,
-   "protein_g": 47.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/428-cal-red-velvet-oreo-cheesecake-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 428.0,
+      "fat_g": 12.0,
+      "carbs_g": 33.0,
+      "protein_g": 47.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/428-cal-red-velvet-oreo-cheesecake-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

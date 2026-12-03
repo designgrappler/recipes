@@ -1,100 +1,103 @@
 {
- "slug": "meal-prep-bang-bang-salmon-bites-bowl",
- "name": "Meal Prep Bang Bang Salmon Bites Bowl",
- "paprika_uid": "3B1D5097-1E20-434D-AF0B-ACFD4BF521C3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Bang Bang Salmon"
-  },
-  {
-   "line": "510 g Salmon (18 oz)",
-   "original": "18oz Salmon"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "Half Batch Bang Bang Sauce",
-   "original": "Half Batch Bang Bang Sauce"
-  },
-  {
-   "heading": "Bang Bang Sauce"
-  },
-  {
-   "line": "113g Plain Non Fat Greek Yogurt",
-   "original": "113g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "28g Honey",
-   "original": "28g Honey"
-  },
-  {
-   "line": "15g Sriracha",
-   "original": "15g Sriracha"
-  },
-  {
-   "line": "4g Rice Vinegar",
-   "original": "4g Rice Vinegar"
-  },
-  {
-   "heading": "Rest of Bowl"
-  },
-  {
-   "line": "¾ Cup Jasmine Rice",
-   "original": "¾ Cup Jasmine Rice"
-  },
-  {
-   "line": "15g Shredded Carrots",
-   "original": "15g Shredded Carrots"
-  },
-  {
-   "line": "40g Baby Cucumber",
-   "original": "40g Baby Cucumber"
-  },
-  {
-   "line": "30g Edamame",
-   "original": "30g Edamame"
-  },
-  {
-   "line": "10g Sriracha",
-   "original": "10g Sriracha"
-  },
-  {
-   "line": "Chives",
-   "original": "Chives"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "air fry",
-   "cook"
+  "slug": "meal-prep-bang-bang-salmon-bites-bowl",
+  "name": "Meal Prep Bang Bang Salmon Bites Bowl",
+  "paprika_uid": "3B1D5097-1E20-434D-AF0B-ACFD4BF521C3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Bang Bang Salmon"
+    },
+    {
+      "line": "510 g Salmon (18 oz)",
+      "original": "18oz Salmon"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "Half Batch Bang Bang Sauce",
+      "original": "Half Batch Bang Bang Sauce"
+    },
+    {
+      "heading": "Bang Bang Sauce"
+    },
+    {
+      "line": "113g Plain Non Fat Greek Yogurt",
+      "original": "113g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "28g Honey",
+      "original": "28g Honey"
+    },
+    {
+      "line": "15g Sriracha",
+      "original": "15g Sriracha"
+    },
+    {
+      "line": "4g Rice Vinegar",
+      "original": "4g Rice Vinegar"
+    },
+    {
+      "heading": "Rest of Bowl"
+    },
+    {
+      "line": "¾ Cup Jasmine Rice",
+      "original": "¾ Cup Jasmine Rice"
+    },
+    {
+      "line": "15g Shredded Carrots",
+      "original": "15g Shredded Carrots"
+    },
+    {
+      "line": "40g Baby Cucumber",
+      "original": "40g Baby Cucumber"
+    },
+    {
+      "line": "30g Edamame",
+      "original": "30g Edamame"
+    },
+    {
+      "line": "10g Sriracha",
+      "original": "10g Sriracha"
+    },
+    {
+      "line": "Chives",
+      "original": "Chives"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 681.0,
-   "fat_g": 25.0,
-   "carbs_g": 67.0,
-   "protein_g": 47.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "air fry",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/meal-prep-bang-bang-salmon-bites-bowl/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 681.0,
+      "fat_g": 25.0,
+      "carbs_g": 67.0,
+      "protein_g": 47.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/meal-prep-bang-bang-salmon-bites-bowl/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

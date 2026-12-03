@@ -1,92 +1,95 @@
 {
- "slug": "36-cal-crispy-salmon-nuggets",
- "name": "36 Cal Crispy Salmon Nuggets",
- "paprika_uid": "F271C23F-7016-4A5F-AE9B-F7A86FB02217",
- "category": "Flexible Dieting Lifestyle",
- "servings": 25.0,
- "servings_label": "25 Nuggets",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 25 nuggets"
-  },
-  {
-   "line": "454 g Fresh Sockeye Salmon (16 oz)",
-   "original": "16oz Fresh Sockeye Salmon"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "25g Egg Whites",
-   "original": "25g Egg Whites"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "50g Panko",
-   "original": "50g Panko"
-  },
-  {
-   "line": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)",
-   "original": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Chili Powder",
-   "original": "Chili Powder"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "season",
-   "cover",
-   "air fry"
+  "slug": "36-cal-crispy-salmon-nuggets",
+  "name": "36 Cal Crispy Salmon Nuggets",
+  "paprika_uid": "F271C23F-7016-4A5F-AE9B-F7A86FB02217",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 25.0,
+  "servings_label": "25 Nuggets",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 25 nuggets"
+    },
+    {
+      "line": "454 g Fresh Sockeye Salmon (16 oz)",
+      "original": "16oz Fresh Sockeye Salmon"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "25g Egg Whites",
+      "original": "25g Egg Whites"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "50g Panko",
+      "original": "50g Panko"
+    },
+    {
+      "line": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)",
+      "original": "Seasonings to add to Flour and Panko Stations (don’t be shy with these!)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Chili Powder",
+      "original": "Chili Powder"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "10",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 36.0,
-   "fat_g": 1.0,
-   "carbs_g": 2.5,
-   "protein_g": 4.25
+  "method_outline": {
+    "steps": [
+      "slice",
+      "season",
+      "cover",
+      "air fry"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "10",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/36-cal-crispy-salmon-nuggets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 36.0,
+      "fat_g": 1.0,
+      "carbs_g": 2.5,
+      "protein_g": 4.25
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/36-cal-crispy-salmon-nuggets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

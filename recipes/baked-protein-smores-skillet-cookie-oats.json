@@ -1,119 +1,122 @@
 {
- "slug": "baked-protein-smores-skillet-cookie-oats",
- "name": "Baked Protein S’mores Skillet Cookie Oats",
- "paprika_uid": "8BE01182-DC64-4E75-8A81-3278D681AFB0",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cookie Skillet"
-  },
-  {
-   "line": "60g Quick Oats",
-   "original": "60g Quick Oats"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Soda",
-   "original": "6g Baking Soda"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "50g Unsweetened Apple Sauce",
-   "original": "50g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "50g Plain Non Fat Greek Yogurt",
-   "original": "50g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "50g Water",
-   "original": "50g Water"
-  },
-  {
-   "line": "20g Mini Marshmallows",
-   "original": "20g Mini Marshmallows"
-  },
-  {
-   "line": "10g Crushed Graham Crackers",
-   "original": "10g Crushed Graham Crackers"
-  },
-  {
-   "heading": "Ingredients for Icing on Top"
-  },
-  {
-   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Black Cocoa Powder",
-   "original": "5g Black Cocoa Powder"
-  },
-  {
-   "line": "2g Sugar Free/Fat Free Cheesecake Pudding Mix (optional. Just add less water)",
-   "original": "2g Sugar Free/Fat Free Cheesecake Pudding Mix (optional. Just add less water)"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder.",
-   "original": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder."
-  },
-  {
-   "line": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan.",
-   "original": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "bake",
-   "cook"
+  "slug": "baked-protein-smores-skillet-cookie-oats",
+  "name": "Baked Protein S’mores Skillet Cookie Oats",
+  "paprika_uid": "8BE01182-DC64-4E75-8A81-3278D681AFB0",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cookie Skillet"
+    },
+    {
+      "line": "60g Quick Oats",
+      "original": "60g Quick Oats"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Soda",
+      "original": "6g Baking Soda"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "50g Unsweetened Apple Sauce",
+      "original": "50g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "50g Plain Non Fat Greek Yogurt",
+      "original": "50g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "50g Water",
+      "original": "50g Water"
+    },
+    {
+      "line": "20g Mini Marshmallows",
+      "original": "20g Mini Marshmallows"
+    },
+    {
+      "line": "10g Crushed Graham Crackers",
+      "original": "10g Crushed Graham Crackers"
+    },
+    {
+      "heading": "Ingredients for Icing on Top"
+    },
+    {
+      "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Black Cocoa Powder",
+      "original": "5g Black Cocoa Powder"
+    },
+    {
+      "line": "2g Sugar Free/Fat Free Cheesecake Pudding Mix (optional. Just add less water)",
+      "original": "2g Sugar Free/Fat Free Cheesecake Pudding Mix (optional. Just add less water)"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder.",
+      "original": "If want to make this high protein/lower carb, you can sub out the all purpose flour and add in 15g of protein powder."
+    },
+    {
+      "line": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan.",
+      "original": "If you want to make this half this recipe, same process, just cut baking process down to about 10 minutes and use a smaller pan."
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5-10",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 543.0,
-   "fat_g": 7.0,
-   "carbs_g": 86.0,
-   "protein_g": 34.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "bake",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5-10",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/baked-protein-smores-skillet-cookie-oats/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 543.0,
+      "fat_g": 7.0,
+      "carbs_g": 86.0,
+      "protein_g": 34.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/baked-protein-smores-skillet-cookie-oats/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

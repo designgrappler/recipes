@@ -1,136 +1,139 @@
 {
- "slug": "leaningtowerofricecakes-recipe",
- "name": "#LeaningTowerOfRiceCakes Recipe",
- "paprika_uid": "31E44FC5-57B6-471A-8233-C99236E07D9A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "6 Rice Cakes of your choice",
-   "original": "6 Rice Cakes of your choice"
-  },
-  {
-   "line": "1.5 Cup (339g) Plain Non Fat Greek Yogurt",
-   "original": "1.5 Cup (339g) Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "8g Sugar Free Fat Free Pudding Mix",
-   "original": "8g Sugar Free Fat Free Pudding Mix"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "heading": "Optional ingredients can include"
-  },
-  {
-   "line": "More Sugar Free/Fat Free Pudding Mix for a drizzle down the side",
-   "original": "More Sugar Free/Fat Free Pudding Mix for a drizzle down the side"
-  },
-  {
-   "line": "PB2 made into a drizzle",
-   "original": "PB2 made into a drizzle"
-  },
-  {
-   "line": "Sugar Free Pancakes syrup",
-   "original": "Sugar Free Pancakes syrup"
-  },
-  {
-   "line": "Protein Icing",
-   "original": "Protein Icing"
-  },
-  {
-   "line": "Topping like my oreos above",
-   "original": "Topping like my oreos above"
-  },
-  {
-   "line": "Sprinkles for the #aethetics 🙂",
-   "original": "Sprinkles for the #aethetics 🙂"
-  },
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "3 Plain and 3 Chocolate Crunch Rice Cakes",
-   "original": "3 Plain and 3 Chocolate Crunch Rice Cakes"
-  },
-  {
-   "line": "1.5 Cup Plain Non Fat Greek",
-   "original": "1.5 Cup Plain Non Fat Greek"
-  },
-  {
-   "line": "12g Fat Free/Sugar Free Cheesecake Pudding Mix",
-   "original": "12g Fat Free/Sugar Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "12g PB2",
-   "original": "12g PB2"
-  },
-  {
-   "line": "3/8 (15g) cup Reeses Peanut Butter Puffs Cereal",
-   "original": "3/8 (15g) cup Reeses Peanut Butter Puffs Cereal"
-  },
-  {
-   "line": "1 Reese’s Cup",
-   "original": "1 Reese’s Cup"
-  },
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "3 Plain and 3 Chocolate Crunch Rice Cakes",
-   "original": "3 Plain and 3 Chocolate Crunch Rice Cakes"
-  },
-  {
-   "line": "1.5 Cup (339g) Non Fat Plain Greek Yogurt",
-   "original": "1.5 Cup (339g) Non Fat Plain Greek Yogurt"
-  },
-  {
-   "line": "12g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "12g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "3/8 Cup Ice Cream Pebbles Cereal",
-   "original": "3/8 Cup Ice Cream Pebbles Cereal"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "mix",
-   "chop",
-   "drizzle",
-   "mix",
-   "drizzle"
+  "slug": "leaningtowerofricecakes-recipe",
+  "name": "#LeaningTowerOfRiceCakes Recipe",
+  "paprika_uid": "31E44FC5-57B6-471A-8233-C99236E07D9A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "6 Rice Cakes of your choice",
+      "original": "6 Rice Cakes of your choice"
+    },
+    {
+      "line": "1.5 Cup (339g) Plain Non Fat Greek Yogurt",
+      "original": "1.5 Cup (339g) Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "8g Sugar Free Fat Free Pudding Mix",
+      "original": "8g Sugar Free Fat Free Pudding Mix"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "heading": "Optional ingredients can include"
+    },
+    {
+      "line": "More Sugar Free/Fat Free Pudding Mix for a drizzle down the side",
+      "original": "More Sugar Free/Fat Free Pudding Mix for a drizzle down the side"
+    },
+    {
+      "line": "PB2 made into a drizzle",
+      "original": "PB2 made into a drizzle"
+    },
+    {
+      "line": "Sugar Free Pancakes syrup",
+      "original": "Sugar Free Pancakes syrup"
+    },
+    {
+      "line": "Protein Icing",
+      "original": "Protein Icing"
+    },
+    {
+      "line": "Topping like my oreos above",
+      "original": "Topping like my oreos above"
+    },
+    {
+      "line": "Sprinkles for the #aethetics 🙂",
+      "original": "Sprinkles for the #aethetics 🙂"
+    },
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "3 Plain and 3 Chocolate Crunch Rice Cakes",
+      "original": "3 Plain and 3 Chocolate Crunch Rice Cakes"
+    },
+    {
+      "line": "1.5 Cup Plain Non Fat Greek",
+      "original": "1.5 Cup Plain Non Fat Greek"
+    },
+    {
+      "line": "12g Fat Free/Sugar Free Cheesecake Pudding Mix",
+      "original": "12g Fat Free/Sugar Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "12g PB2",
+      "original": "12g PB2"
+    },
+    {
+      "line": "3/8 (15g) cup Reeses Peanut Butter Puffs Cereal",
+      "original": "3/8 (15g) cup Reeses Peanut Butter Puffs Cereal"
+    },
+    {
+      "line": "1 Reese’s Cup",
+      "original": "1 Reese’s Cup"
+    },
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "3 Plain and 3 Chocolate Crunch Rice Cakes",
+      "original": "3 Plain and 3 Chocolate Crunch Rice Cakes"
+    },
+    {
+      "line": "1.5 Cup (339g) Non Fat Plain Greek Yogurt",
+      "original": "1.5 Cup (339g) Non Fat Plain Greek Yogurt"
+    },
+    {
+      "line": "12g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "12g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "3/8 Cup Ice Cream Pebbles Cereal",
+      "original": "3/8 Cup Ice Cream Pebbles Cereal"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 689.0,
-   "fat_g": 9.0,
-   "carbs_g": 106.0,
-   "protein_g": 52.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "mix",
+      "chop",
+      "drizzle",
+      "mix",
+      "drizzle"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/leaningtowerofricecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 689.0,
+      "fat_g": 9.0,
+      "carbs_g": 106.0,
+      "protein_g": 52.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/leaningtowerofricecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

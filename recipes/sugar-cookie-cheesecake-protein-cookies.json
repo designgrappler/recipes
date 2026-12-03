@@ -1,94 +1,97 @@
 {
- "slug": "sugar-cookie-cheesecake-protein-cookies",
- "name": "Sugar Cookie Cheesecake Protein Cookies",
- "paprika_uid": "BEB2E429-1675-4582-A870-67A5B420DDE2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "One Cookie",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 18 Cookies"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "40g Birthday Cake Batter (Whey Version) Protein Cookie Butter Powder",
-   "original": "40g Birthday Cake Batter (Whey Version) Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Soda",
-   "original": "4g Baking Soda"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "100g Fat Free Cream Cheese (Room Temp)",
-   "original": "100g Fat Free Cream Cheese (Room Temp)"
-  },
-  {
-   "line": "60g Plain Non Fat Greek Yogurt",
-   "original": "60g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "45g Sprinkles",
-   "original": "45g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "cook",
-   "bake",
-   "dip",
-   "cool"
+  "slug": "sugar-cookie-cheesecake-protein-cookies",
+  "name": "Sugar Cookie Cheesecake Protein Cookies",
+  "paprika_uid": "BEB2E429-1675-4582-A870-67A5B420DDE2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "One Cookie",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 18 Cookies"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "40g Birthday Cake Batter (Whey Version) Protein Cookie Butter Powder",
+      "original": "40g Birthday Cake Batter (Whey Version) Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Soda",
+      "original": "4g Baking Soda"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "100g Fat Free Cream Cheese (Room Temp)",
+      "original": "100g Fat Free Cream Cheese (Room Temp)"
+    },
+    {
+      "line": "60g Plain Non Fat Greek Yogurt",
+      "original": "60g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "45g Sprinkles",
+      "original": "45g Sprinkles"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "4",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 66.0,
-   "fat_g": 2.0,
-   "carbs_g": 6.0,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "cook",
+      "bake",
+      "dip",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "4",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/sugar-cookie-cheesecake-protein-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 66.0,
+      "fat_g": 2.0,
+      "carbs_g": 6.0,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/sugar-cookie-cheesecake-protein-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,88 +1,91 @@
 {
- "slug": "classic-chocolate-chip-protein-cookies",
- "name": "Classic Chocolate Chip Protein Cookies",
- "paprika_uid": "DB9A02A7-7800-4E09-AA7B-33742A2EEBC1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 13.0,
- "servings_label": "13 cookies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 13 Cookies"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "40g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "40g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Soda",
-   "original": "6g Baking Soda"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "60g Sugar Free Maple Syrup",
-   "original": "60g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "line",
-   "cook",
-   "cool"
+  "slug": "classic-chocolate-chip-protein-cookies",
+  "name": "Classic Chocolate Chip Protein Cookies",
+  "paprika_uid": "DB9A02A7-7800-4E09-AA7B-33742A2EEBC1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 13.0,
+  "servings_label": "13 cookies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 13 Cookies"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "40g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "40g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Soda",
+      "original": "6g Baking Soda"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "60g Sugar Free Maple Syrup",
+      "original": "60g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 74.0,
-   "fat_g": 2.0,
-   "carbs_g": 6.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "line",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/classic-chocolate-chip-protein-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 74.0,
+      "fat_g": 2.0,
+      "carbs_g": 6.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/classic-chocolate-chip-protein-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

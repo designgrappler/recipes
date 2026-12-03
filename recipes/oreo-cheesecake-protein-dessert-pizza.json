@@ -1,62 +1,65 @@
 {
- "slug": "oreo-cheesecake-protein-dessert-pizza",
- "name": "OREO Cheesecake Protein Dessert Pizza",
- "paprika_uid": "7BB0ED8C-5636-49B3-B972-D9F4616460D1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "1 WHOLE Dessert Pizza",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Pizza"
-  },
-  {
-   "line": "1 Josephs Pita",
-   "original": "1 Josephs Pita"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "2 Crushed OREO Thins",
-   "original": "2 Crushed OREO Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cool"
+  "slug": "oreo-cheesecake-protein-dessert-pizza",
+  "name": "OREO Cheesecake Protein Dessert Pizza",
+  "paprika_uid": "7BB0ED8C-5636-49B3-B972-D9F4616460D1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "1 WHOLE Dessert Pizza",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Pizza"
+    },
+    {
+      "line": "1 Josephs Pita",
+      "original": "1 Josephs Pita"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "2 Crushed OREO Thins",
+      "original": "2 Crushed OREO Thins"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "3",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 248.0,
-   "fat_g": 4.0,
-   "carbs_g": 29.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "3",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 248.0,
+      "fat_g": 4.0,
+      "carbs_g": 29.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

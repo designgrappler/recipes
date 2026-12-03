@@ -1,132 +1,135 @@
 {
- "slug": "398-cal-chipotle-ranch-chicken-salad-wraps",
- "name": "398 Cal Chipotle Ranch Chicken Salad Wraps",
- "paprika_uid": "86ED771C-4C0F-4077-8E87-DAA9C61364BB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Salad"
-  },
-  {
-   "line": "400g Romaine",
-   "original": "400g Romaine"
-  },
-  {
-   "line": "200g Lettuce",
-   "original": "200g Lettuce"
-  },
-  {
-   "line": "1 Can (400g) Kidney Beans",
-   "original": "1 Can (400g) Kidney Beans"
-  },
-  {
-   "line": "1 Can (400g) Black Beans",
-   "original": "1 Can (400g) Black Beans"
-  },
-  {
-   "line": "1 Bag Frozen Corn (12oz)",
-   "original": "1 Bag Frozen Corn (12oz)"
-  },
-  {
-   "line": "150g Red Bell Pepper",
-   "original": "150g Red Bell Pepper"
-  },
-  {
-   "line": "150g Orange Bell Pepper",
-   "original": "150g Orange Bell Pepper"
-  },
-  {
-   "line": "150g Red Onion",
-   "original": "150g Red Onion"
-  },
-  {
-   "line": "10g Chopped Cilantro",
-   "original": "10g Chopped Cilantro"
-  },
-  {
-   "line": "1 tsp Chili Powder",
-   "original": "1 tsp Chili Powder"
-  },
-  {
-   "line": "½ tsp Kosher Salt",
-   "original": "½ tsp Kosher Salt"
-  },
-  {
-   "line": "½ tsp Garlic Powder",
-   "original": "½ tsp Garlic Powder"
-  },
-  {
-   "line": "680 g Chicken Breast (1.5 lb)",
-   "original": "1.5 lb Chicken Breast"
-  },
-  {
-   "line": "10g Cotija or Parmesan Cheese",
-   "original": "10g Cotija or Parmesan Cheese"
-  },
-  {
-   "heading": "Low Cal Chipotle Ranch Dressing"
-  },
-  {
-   "line": "120g Low Cal Ranch (I used Bolthouse Farms)",
-   "original": "120g Low Cal Ranch (I used Bolthouse Farms)"
-  },
-  {
-   "line": "120g Plain Non Fat Greek Yogurt",
-   "original": "120g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "6 Chipotle Peppers in Adobo",
-   "original": "6 Chipotle Peppers in Adobo"
-  },
-  {
-   "line": "30g Water",
-   "original": "30g Water"
-  },
-  {
-   "line": "Wrap I used: Joseph’s Lavash",
-   "original": "Wrap I used: Joseph’s Lavash"
-  },
-  {
-   "line": "*And if you want this for meal prep, just keep the dressing on the side and then toss when you want to have it.",
-   "original": "*And if you want this for meal prep, just keep the dressing on the side and then toss when you want to have it."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "season",
-   "cool",
-   "cook",
-   "season",
-   "mix",
-   "wrap",
-   "slice"
+  "slug": "398-cal-chipotle-ranch-chicken-salad-wraps",
+  "name": "398 Cal Chipotle Ranch Chicken Salad Wraps",
+  "paprika_uid": "86ED771C-4C0F-4077-8E87-DAA9C61364BB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Salad"
+    },
+    {
+      "line": "400g Romaine",
+      "original": "400g Romaine"
+    },
+    {
+      "line": "200g Lettuce",
+      "original": "200g Lettuce"
+    },
+    {
+      "line": "1 Can (400g) Kidney Beans",
+      "original": "1 Can (400g) Kidney Beans"
+    },
+    {
+      "line": "1 Can (400g) Black Beans",
+      "original": "1 Can (400g) Black Beans"
+    },
+    {
+      "line": "1 Bag Frozen Corn (12oz)",
+      "original": "1 Bag Frozen Corn (12oz)"
+    },
+    {
+      "line": "150g Red Bell Pepper",
+      "original": "150g Red Bell Pepper"
+    },
+    {
+      "line": "150g Orange Bell Pepper",
+      "original": "150g Orange Bell Pepper"
+    },
+    {
+      "line": "150g Red Onion",
+      "original": "150g Red Onion"
+    },
+    {
+      "line": "10g Chopped Cilantro",
+      "original": "10g Chopped Cilantro"
+    },
+    {
+      "line": "1 tsp Chili Powder",
+      "original": "1 tsp Chili Powder"
+    },
+    {
+      "line": "½ tsp Kosher Salt",
+      "original": "½ tsp Kosher Salt"
+    },
+    {
+      "line": "½ tsp Garlic Powder",
+      "original": "½ tsp Garlic Powder"
+    },
+    {
+      "line": "680 g Chicken Breast (1.5 lb)",
+      "original": "1.5 lb Chicken Breast"
+    },
+    {
+      "line": "10g Cotija or Parmesan Cheese",
+      "original": "10g Cotija or Parmesan Cheese"
+    },
+    {
+      "heading": "Low Cal Chipotle Ranch Dressing"
+    },
+    {
+      "line": "120g Low Cal Ranch (I used Bolthouse Farms)",
+      "original": "120g Low Cal Ranch (I used Bolthouse Farms)"
+    },
+    {
+      "line": "120g Plain Non Fat Greek Yogurt",
+      "original": "120g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "6 Chipotle Peppers in Adobo",
+      "original": "6 Chipotle Peppers in Adobo"
+    },
+    {
+      "line": "30g Water",
+      "original": "30g Water"
+    },
+    {
+      "line": "Wrap I used: Joseph’s Lavash",
+      "original": "Wrap I used: Joseph’s Lavash"
+    },
+    {
+      "line": "*And if you want this for meal prep, just keep the dressing on the side and then toss when you want to have it.",
+      "original": "*And if you want this for meal prep, just keep the dressing on the side and then toss when you want to have it."
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 398.0,
-   "fat_g": 7.0,
-   "carbs_g": 46.0,
-   "protein_g": 41.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "season",
+      "cool",
+      "cook",
+      "season",
+      "mix",
+      "wrap",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/398-cal-chipotle-ranch-chicken-salad-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 398.0,
+      "fat_g": 7.0,
+      "carbs_g": 46.0,
+      "protein_g": 41.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/398-cal-chipotle-ranch-chicken-salad-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

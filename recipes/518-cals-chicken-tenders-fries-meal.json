@@ -1,85 +1,88 @@
 {
- "slug": "518-cals-chicken-tenders-fries-meal",
- "name": "518 Cals Chicken Tenders & Fries Meal",
- "paprika_uid": "E9A56091-D1D9-461A-9E0C-9B690A8A15CE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Fries"
-  },
-  {
-   "line": "300g Russet Potatoes",
-   "original": "300g Russet Potatoes"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Non Stick Olive Oil Spray (added 2g fat to the macros for these sprays)",
-   "original": "Non Stick Olive Oil Spray (added 2g fat to the macros for these sprays)"
-  },
-  {
-   "line": "Pro tip for fries is in step 3!",
-   "original": "Pro tip for fries is in step 3!"
-  },
-  {
-   "heading": "Ingredients for Chicken Tenders"
-  },
-  {
-   "line": "312 g Chicken Tenders (11 oz)",
-   "original": "11oz Chicken Tenders"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "Low Sodium Chicken Broth",
-   "original": "Low Sodium Chicken Broth"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "spray",
-   "season",
-   "toss",
-   "cool",
-   "cook",
-   "season",
-   "cook",
-   "assemble"
+  "slug": "518-cals-chicken-tenders-fries-meal",
+  "name": "518 Cals Chicken Tenders & Fries Meal",
+  "paprika_uid": "E9A56091-D1D9-461A-9E0C-9B690A8A15CE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Fries"
+    },
+    {
+      "line": "300g Russet Potatoes",
+      "original": "300g Russet Potatoes"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Non Stick Olive Oil Spray (added 2g fat to the macros for these sprays)",
+      "original": "Non Stick Olive Oil Spray (added 2g fat to the macros for these sprays)"
+    },
+    {
+      "line": "Pro tip for fries is in step 3!",
+      "original": "Pro tip for fries is in step 3!"
+    },
+    {
+      "heading": "Ingredients for Chicken Tenders"
+    },
+    {
+      "line": "312 g Chicken Tenders (11 oz)",
+      "original": "11oz Chicken Tenders"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "Low Sodium Chicken Broth",
+      "original": "Low Sodium Chicken Broth"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "23",
-   "5-7",
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 518.0,
-   "fat_g": 3.0,
-   "carbs_g": 54.0,
-   "protein_g": 71.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "spray",
+      "season",
+      "toss",
+      "cool",
+      "cook",
+      "season",
+      "cook",
+      "assemble"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "23",
+      "5-7",
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/518-cals-chicken-tenders-fries-meal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 518.0,
+      "fat_g": 3.0,
+      "carbs_g": 54.0,
+      "protein_g": 71.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/518-cals-chicken-tenders-fries-meal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

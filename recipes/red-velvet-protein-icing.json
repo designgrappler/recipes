@@ -1,69 +1,72 @@
 {
- "slug": "red-velvet-protein-icing",
- "name": "Red Velvet Protein Icing",
- "paprika_uid": "3150BA6D-3A63-43D3-9D30-F7E0F6937545",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 servings",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for 8 2Tbs Servings",
-   "original": "Ingredients for 8 2Tbs Servings"
+  "slug": "red-velvet-protein-icing",
+  "name": "Red Velvet Protein Icing",
+  "paprika_uid": "3150BA6D-3A63-43D3-9D30-F7E0F6937545",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 servings",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for 8 2Tbs Servings",
+      "original": "Ingredients for 8 2Tbs Servings"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Powdered Sugar",
+      "original": "8g Powdered Sugar"
+    },
+    {
+      "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "100g Cold Water",
+      "original": "100g Cold Water"
+    },
+    {
+      "line": "Red Food Coloring to color",
+      "original": "Red Food Coloring to color"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 34,
+      "fat_g": 0.4,
+      "carbs_g": 2.8,
+      "protein_g": 5.1
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
   },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/red-velvet-protein-icing/",
+    "exact_page": true
   },
-  {
-   "line": "8g Powdered Sugar",
-   "original": "8g Powdered Sugar"
-  },
-  {
-   "line": "6g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "6g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "100g Cold Water",
-   "original": "100g Cold Water"
-  },
-  {
-   "line": "Red Food Coloring to color",
-   "original": "Red Food Coloring to color"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 34,
-   "fat_g": 0.4,
-   "carbs_g": 2.8,
-   "protein_g": 5.1
-  },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/red-velvet-protein-icing/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

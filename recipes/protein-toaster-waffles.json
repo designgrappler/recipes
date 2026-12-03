@@ -1,74 +1,77 @@
 {
- "slug": "protein-toaster-waffles",
- "name": "Protein Toaster Waffles",
- "paprika_uid": "2282653B-BCB4-4C5A-8440-34AB5C5A9040",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "120g Pancake Mix of your choice",
-   "original": "120g Pancake Mix of your choice"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "30g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "24g Coconut Flour",
-   "original": "24g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "Unsweetened Vanilla Almond Milk to the consistency of batter",
-   "original": "Unsweetened Vanilla Almond Milk to the consistency of batter"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray",
-   "cook",
-   "top",
-   "freeze",
-   "air fry"
+  "slug": "protein-toaster-waffles",
+  "name": "Protein Toaster Waffles",
+  "paprika_uid": "2282653B-BCB4-4C5A-8440-34AB5C5A9040",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "120g Pancake Mix of your choice",
+      "original": "120g Pancake Mix of your choice"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "30g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "24g Coconut Flour",
+      "original": "24g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "Unsweetened Vanilla Almond Milk to the consistency of batter",
+      "original": "Unsweetened Vanilla Almond Milk to the consistency of batter"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 75.0,
-   "fat_g": 1.5,
-   "carbs_g": 9.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray",
+      "cook",
+      "top",
+      "freeze",
+      "air fry"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-toaster-waffles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 75.0,
+      "fat_g": 1.5,
+      "carbs_g": 9.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-toaster-waffles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

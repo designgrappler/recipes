@@ -1,71 +1,74 @@
 {
- "slug": "watermelon-pico-salad",
- "name": "Watermelon Pico Salad",
- "paprika_uid": "D5236B80-158A-48AA-AB11-BE3601566530",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Salad"
-  },
-  {
-   "line": "300g Watermelon",
-   "original": "300g Watermelon"
-  },
-  {
-   "line": "75g Sweet Onion (washed after dicing)",
-   "original": "75g Sweet Onion (washed after dicing)"
-  },
-  {
-   "line": "30g Diced Jalapenos",
-   "original": "30g Diced Jalapenos"
-  },
-  {
-   "line": "2 Baby Cucumbers (about 100g)",
-   "original": "2 Baby Cucumbers (about 100g)"
-  },
-  {
-   "line": "1 Medium Avocado (about 5oz)",
-   "original": "1 Medium Avocado (about 5oz)"
-  },
-  {
-   "line": "Juice from 2 Limes",
-   "original": "Juice from 2 Limes"
-  },
-  {
-   "line": "15g Cilantro",
-   "original": "15g Cilantro"
-  },
-  {
-   "line": "Pinch of Kosher Salt",
-   "original": "Pinch of Kosher Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "dice"
+  "slug": "watermelon-pico-salad",
+  "name": "Watermelon Pico Salad",
+  "paprika_uid": "D5236B80-158A-48AA-AB11-BE3601566530",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Salad"
+    },
+    {
+      "line": "300g Watermelon",
+      "original": "300g Watermelon"
+    },
+    {
+      "line": "75g Sweet Onion (washed after dicing)",
+      "original": "75g Sweet Onion (washed after dicing)"
+    },
+    {
+      "line": "30g Diced Jalapenos",
+      "original": "30g Diced Jalapenos"
+    },
+    {
+      "line": "2 Baby Cucumbers (about 100g)",
+      "original": "2 Baby Cucumbers (about 100g)"
+    },
+    {
+      "line": "1 Medium Avocado (about 5oz)",
+      "original": "1 Medium Avocado (about 5oz)"
+    },
+    {
+      "line": "Juice from 2 Limes",
+      "original": "Juice from 2 Limes"
+    },
+    {
+      "line": "15g Cilantro",
+      "original": "15g Cilantro"
+    },
+    {
+      "line": "Pinch of Kosher Salt",
+      "original": "Pinch of Kosher Salt"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 101.0,
-   "fat_g": 5.0,
-   "carbs_g": 12.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "dice"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/watermelon-pico-salad/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 101.0,
+      "fat_g": 5.0,
+      "carbs_g": 12.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/watermelon-pico-salad/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

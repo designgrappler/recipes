@@ -1,70 +1,73 @@
 {
- "slug": "protein-mac-cheese",
- "name": "Protein Mac & Cheese",
- "paprika_uid": "EEC8F118-E280-40BB-BBC9-7994D5FA5E16",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "224g Macaroni of your choice",
-   "original": "224g Macaroni of your choice"
-  },
-  {
-   "line": "400g Water",
-   "original": "400g Water"
-  },
-  {
-   "line": "240ml Unsweetened Almond Milk or Skim Milk",
-   "original": "240ml Unsweetened Almond Milk or Skim Milk"
-  },
-  {
-   "line": "112g 2% Mexican Cheese",
-   "original": "112g 2% Mexican Cheese"
-  },
-  {
-   "line": "68g Part Skim Mozzarella",
-   "original": "68g Part Skim Mozzarella"
-  },
-  {
-   "line": "40g All Purpose Flour",
-   "original": "40g All Purpose Flour"
-  },
-  {
-   "line": "10g Nutritional Yeast",
-   "original": "10g Nutritional Yeast"
-  },
-  {
-   "line": "40g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)",
-   "original": "40g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "mix"
+  "slug": "protein-mac-cheese",
+  "name": "Protein Mac & Cheese",
+  "paprika_uid": "EEC8F118-E280-40BB-BBC9-7994D5FA5E16",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "224g Macaroni of your choice",
+      "original": "224g Macaroni of your choice"
+    },
+    {
+      "line": "400g Water",
+      "original": "400g Water"
+    },
+    {
+      "line": "240ml Unsweetened Almond Milk or Skim Milk",
+      "original": "240ml Unsweetened Almond Milk or Skim Milk"
+    },
+    {
+      "line": "112g 2% Mexican Cheese",
+      "original": "112g 2% Mexican Cheese"
+    },
+    {
+      "line": "68g Part Skim Mozzarella",
+      "original": "68g Part Skim Mozzarella"
+    },
+    {
+      "line": "40g All Purpose Flour",
+      "original": "40g All Purpose Flour"
+    },
+    {
+      "line": "10g Nutritional Yeast",
+      "original": "10g Nutritional Yeast"
+    },
+    {
+      "line": "40g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)",
+      "original": "40g Yellow Mustard (if you don’t like mustard, you can scale this down or omit it)"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 360.0,
-   "fat_g": 9.5,
-   "carbs_g": 42.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pot-protein-mac-cheese/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 360.0,
+      "fat_g": 9.5,
+      "carbs_g": 42.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pot-protein-mac-cheese/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

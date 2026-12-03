@@ -1,89 +1,92 @@
 {
- "slug": "oreo-stuffed-french-toast-sticks",
- "name": "Oreo Stuffed French Toast Sticks",
- "paprika_uid": "CD8C6BDB-58E0-4FA1-9514-B3ADF1AC4544",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 French Toast Sticks"
-  },
-  {
-   "line": "6 Slices of Bread of Choice (use Sara Lee 45 Calorie Bread)",
-   "original": "6 Slices of Bread of Choice (use Sara Lee 45 Calorie Bread)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Powdered Sugar (you can use a low cal version to lower the macros)",
-   "original": "5g Powdered Sugar (you can use a low cal version to lower the macros)"
-  },
-  {
-   "line": "8g White Chocolate Sugar Free/Fat Free Pudding Mix",
-   "original": "8g White Chocolate Sugar Free/Fat Free Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "80g Plain NonFat Greek Yogurt",
-   "original": "80g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "8g Ground Cinnamon",
-   "original": "8g Ground Cinnamon"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "freeze",
-   "slice",
-   "fill",
-   "roll",
-   "freeze",
-   "preheat",
-   "cook"
+  "slug": "oreo-stuffed-french-toast-sticks",
+  "name": "Oreo Stuffed French Toast Sticks",
+  "paprika_uid": "CD8C6BDB-58E0-4FA1-9514-B3ADF1AC4544",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 French Toast Sticks"
+    },
+    {
+      "line": "6 Slices of Bread of Choice (use Sara Lee 45 Calorie Bread)",
+      "original": "6 Slices of Bread of Choice (use Sara Lee 45 Calorie Bread)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Powdered Sugar (you can use a low cal version to lower the macros)",
+      "original": "5g Powdered Sugar (you can use a low cal version to lower the macros)"
+    },
+    {
+      "line": "8g White Chocolate Sugar Free/Fat Free Pudding Mix",
+      "original": "8g White Chocolate Sugar Free/Fat Free Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "80g Plain NonFat Greek Yogurt",
+      "original": "80g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "8g Ground Cinnamon",
+      "original": "8g Ground Cinnamon"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10",
-   "10",
-   "20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 97.0,
-   "fat_g": 1.0,
-   "carbs_g": 12.0,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "freeze",
+      "slice",
+      "fill",
+      "roll",
+      "freeze",
+      "preheat",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10",
+      "10",
+      "20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-stuffed-french-toast-sticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 97.0,
+      "fat_g": 1.0,
+      "carbs_g": 12.0,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-stuffed-french-toast-sticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

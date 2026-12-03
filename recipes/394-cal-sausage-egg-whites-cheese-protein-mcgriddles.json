@@ -1,94 +1,97 @@
 {
- "slug": "394-cal-sausage-egg-whites-cheese-protein-mcgriddles",
- "name": "394 Cal Sausage, Egg Whites & Cheese Protein McGriddles",
- "paprika_uid": "CD3D44AB-04BF-45CE-9384-A0DEA3A1732A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "✳️ Ingredients for McGriddle Cakes (makes 4)",
-   "original": "✳️ Ingredients for McGriddle Cakes (makes 4)"
-  },
-  {
-   "line": "40g All Purpose Flour",
-   "original": "40g All Purpose Flour"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  },
-  {
-   "line": "100g Unsweetened Vanilla Almond Milk",
-   "original": "100g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "20g Sugar Free Pancake Syrup",
-   "original": "20g Sugar Free Pancake Syrup"
-  },
-  {
-   "heading": "✳️ Rest of Ingredients for McGriddles"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "170 g Turkey Sausage (6 oz)",
-   "original": "6oz Turkey Sausage"
-  },
-  {
-   "line": "2 Slice 2% American Cheese",
-   "original": "2 Slice 2% American Cheese"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "spray",
-   "cook",
-   "brush"
+  "slug": "394-cal-sausage-egg-whites-cheese-protein-mcgriddles",
+  "name": "394 Cal Sausage, Egg Whites & Cheese Protein McGriddles",
+  "paprika_uid": "CD3D44AB-04BF-45CE-9384-A0DEA3A1732A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "✳️ Ingredients for McGriddle Cakes (makes 4)",
+      "original": "✳️ Ingredients for McGriddle Cakes (makes 4)"
+    },
+    {
+      "line": "40g All Purpose Flour",
+      "original": "40g All Purpose Flour"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    },
+    {
+      "line": "100g Unsweetened Vanilla Almond Milk",
+      "original": "100g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "20g Sugar Free Pancake Syrup",
+      "original": "20g Sugar Free Pancake Syrup"
+    },
+    {
+      "heading": "✳️ Rest of Ingredients for McGriddles"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "170 g Turkey Sausage (6 oz)",
+      "original": "6oz Turkey Sausage"
+    },
+    {
+      "line": "2 Slice 2% American Cheese",
+      "original": "2 Slice 2% American Cheese"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 394.0,
-   "fat_g": 14.0,
-   "carbs_g": 23.0,
-   "protein_g": 44.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "spray",
+      "cook",
+      "brush"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/394-cal-sausage-egg-whites-cheese-protein-mcgriddles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 394.0,
+      "fat_g": 14.0,
+      "carbs_g": 23.0,
+      "protein_g": 44.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/394-cal-sausage-egg-whites-cheese-protein-mcgriddles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

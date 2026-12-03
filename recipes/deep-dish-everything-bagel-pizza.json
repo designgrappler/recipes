@@ -1,81 +1,84 @@
 {
- "slug": "deep-dish-everything-bagel-pizza",
- "name": "Deep Dish Everything Bagel Pizza",
- "paprika_uid": "52C90C8A-24F4-470F-A988-C8D13D243650",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "135g All Purpose Flour",
-   "original": "135g All Purpose Flour"
-  },
-  {
-   "line": "24g Coconut Flour",
-   "original": "24g Coconut Flour"
-  },
-  {
-   "line": "10g Baking Powder",
-   "original": "10g Baking Powder"
-  },
-  {
-   "line": "Garlic Powder & Everything But The Bagel Seasoning",
-   "original": "Garlic Powder & Everything But The Bagel Seasoning"
-  },
-  {
-   "line": "300g Plain NonFat Greek Yogurt",
-   "original": "300g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "120g Pizza Sauce of your choice",
-   "original": "120g Pizza Sauce of your choice"
-  },
-  {
-   "line": "56g Light Shredded Mozzarella",
-   "original": "56g Light Shredded Mozzarella"
-  },
-  {
-   "line": "14 Slices Turkey Pepperonis",
-   "original": "14 Slices Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "spray",
-   "spread",
-   "cook"
+  "slug": "deep-dish-everything-bagel-pizza",
+  "name": "Deep Dish Everything Bagel Pizza",
+  "paprika_uid": "52C90C8A-24F4-470F-A988-C8D13D243650",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "135g All Purpose Flour",
+      "original": "135g All Purpose Flour"
+    },
+    {
+      "line": "24g Coconut Flour",
+      "original": "24g Coconut Flour"
+    },
+    {
+      "line": "10g Baking Powder",
+      "original": "10g Baking Powder"
+    },
+    {
+      "line": "Garlic Powder & Everything But The Bagel Seasoning",
+      "original": "Garlic Powder & Everything But The Bagel Seasoning"
+    },
+    {
+      "line": "300g Plain NonFat Greek Yogurt",
+      "original": "300g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "120g Pizza Sauce of your choice",
+      "original": "120g Pizza Sauce of your choice"
+    },
+    {
+      "line": "56g Light Shredded Mozzarella",
+      "original": "56g Light Shredded Mozzarella"
+    },
+    {
+      "line": "14 Slices Turkey Pepperonis",
+      "original": "14 Slices Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "15",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 130.0,
-   "fat_g": 2.0,
-   "carbs_g": 17.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "spray",
+      "spread",
+      "cook"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "15",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/deep-dish-everything-bagel-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 130.0,
+      "fat_g": 2.0,
+      "carbs_g": 17.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/deep-dish-everything-bagel-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

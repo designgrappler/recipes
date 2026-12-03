@@ -1,68 +1,71 @@
 {
- "slug": "thin-crust-pizza-cone-dippers",
- "name": "Thin Crust Pizza Cone Dippers",
- "paprika_uid": "9DAE361F-D5C0-4347-90DB-A8D47D23AE2C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Cone Dippers",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 8 Cone Dippers"
-  },
-  {
-   "line": "2 Large Burrito Tortillas (mine had 34g Carbs)",
-   "original": "2 Large Burrito Tortillas (mine had 34g Carbs)"
-  },
-  {
-   "line": "64g Turkey Pepperonis",
-   "original": "64g Turkey Pepperonis"
-  },
-  {
-   "line": "56g Part Skim Mozzarella",
-   "original": "56g Part Skim Mozzarella"
-  },
-  {
-   "line": "Small Handful Fresh Basil",
-   "original": "Small Handful Fresh Basil"
-  },
-  {
-   "line": "20g Egg Whites",
-   "original": "20g Egg Whites"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "brush",
-   "roll",
-   "dip",
-   "air fry"
+  "slug": "thin-crust-pizza-cone-dippers",
+  "name": "Thin Crust Pizza Cone Dippers",
+  "paprika_uid": "9DAE361F-D5C0-4347-90DB-A8D47D23AE2C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Cone Dippers",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 8 Cone Dippers"
+    },
+    {
+      "line": "2 Large Burrito Tortillas (mine had 34g Carbs)",
+      "original": "2 Large Burrito Tortillas (mine had 34g Carbs)"
+    },
+    {
+      "line": "64g Turkey Pepperonis",
+      "original": "64g Turkey Pepperonis"
+    },
+    {
+      "line": "56g Part Skim Mozzarella",
+      "original": "56g Part Skim Mozzarella"
+    },
+    {
+      "line": "Small Handful Fresh Basil",
+      "original": "Small Handful Fresh Basil"
+    },
+    {
+      "line": "20g Egg Whites",
+      "original": "20g Egg Whites"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 102.0,
-   "fat_g": 3.0,
-   "carbs_g": 8.5,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "brush",
+      "roll",
+      "dip",
+      "air fry"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/thin-crust-pizza-cone-dippers/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 102.0,
+      "fat_g": 3.0,
+      "carbs_g": 8.5,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/thin-crust-pizza-cone-dippers/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

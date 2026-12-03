@@ -1,85 +1,88 @@
 {
- "slug": "329-cal-xl-triple-chocolate-protein-breakfast-cookies",
- "name": "329 Cal XL Triple Chocolate Protein Breakfast Cookies",
- "paprika_uid": "5EE7AE4A-AB51-4C6D-BA1F-F6620C7A1DE1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (make 3 XL Cookies)"
-  },
-  {
-   "line": "140g Banana",
-   "original": "140g Banana"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "80g Oats",
-   "original": "80g Oats"
-  },
-  {
-   "line": "40g Chocolate Vanilla Protein Powder",
-   "original": "40g Chocolate Vanilla Protein Powder"
-  },
-  {
-   "line": "20g Brownie Batter Protein Cookie Butter Powder",
-   "original": "20g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "20g Unsweetened Baking Cocoa",
-   "original": "20g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "4g Baking Soda",
-   "original": "4g Baking Soda"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  },
-  {
-   "line": "45g Mini Chocolate Chips",
-   "original": "45g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "cook",
-   "cool",
-   "blend",
-   "cook",
-   "blend"
+  "slug": "329-cal-xl-triple-chocolate-protein-breakfast-cookies",
+  "name": "329 Cal XL Triple Chocolate Protein Breakfast Cookies",
+  "paprika_uid": "5EE7AE4A-AB51-4C6D-BA1F-F6620C7A1DE1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (make 3 XL Cookies)"
+    },
+    {
+      "line": "140g Banana",
+      "original": "140g Banana"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "80g Oats",
+      "original": "80g Oats"
+    },
+    {
+      "line": "40g Chocolate Vanilla Protein Powder",
+      "original": "40g Chocolate Vanilla Protein Powder"
+    },
+    {
+      "line": "20g Brownie Batter Protein Cookie Butter Powder",
+      "original": "20g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "20g Unsweetened Baking Cocoa",
+      "original": "20g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "4g Baking Soda",
+      "original": "4g Baking Soda"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    },
+    {
+      "line": "45g Mini Chocolate Chips",
+      "original": "45g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "5-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 329.0,
-   "fat_g": 7.5,
-   "carbs_g": 44.0,
-   "protein_g": 21.5
+  "method_outline": {
+    "steps": [
+      "mix",
+      "cook",
+      "cool",
+      "blend",
+      "cook",
+      "blend"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "5-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/329-cal-xl-triple-chocolate-protein-breakfast-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 329.0,
+      "fat_g": 7.5,
+      "carbs_g": 44.0,
+      "protein_g": 21.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/329-cal-xl-triple-chocolate-protein-breakfast-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

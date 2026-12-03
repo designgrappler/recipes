@@ -1,106 +1,109 @@
 {
- "slug": "chocolate-chip-cookie-butter-dough-protein-pop-tart",
- "name": "Chocolate Chip Cookie Butter Dough Protein Pop Tart",
- "paprika_uid": "5A6D95E8-CE2C-4197-9A3E-439F4B4C07EB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pop Tarts (Enough for 4 Protein Pop Tarts)"
-  },
-  {
-   "line": "70g All Purpose Flour",
-   "original": "70g All Purpose Flour"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "24g Powdered PB",
-   "original": "24g Powdered PB"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "140 Plain Nonfat Greek Yogurt",
-   "original": "140 Plain Nonfat Greek Yogurt"
-  },
-  {
-   "heading": "Ingredients for Cookie Dough Filling and Frosting on top"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g Powdered PB",
-   "original": "30g Powdered PB"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  },
-  {
-   "line": "180g Plain Non Fat Green Yogurt",
-   "original": "180g Plain Non Fat Green Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "freeze",
-   "cool",
-   "cook",
-   "cool",
-   "roll",
-   "pat",
-   "roll",
-   "brush",
-   "cut",
-   "top"
+  "slug": "chocolate-chip-cookie-butter-dough-protein-pop-tart",
+  "name": "Chocolate Chip Cookie Butter Dough Protein Pop Tart",
+  "paprika_uid": "5A6D95E8-CE2C-4197-9A3E-439F4B4C07EB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pop Tarts (Enough for 4 Protein Pop Tarts)"
+    },
+    {
+      "line": "70g All Purpose Flour",
+      "original": "70g All Purpose Flour"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "24g Powdered PB",
+      "original": "24g Powdered PB"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "140 Plain Nonfat Greek Yogurt",
+      "original": "140 Plain Nonfat Greek Yogurt"
+    },
+    {
+      "heading": "Ingredients for Cookie Dough Filling and Frosting on top"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g Powdered PB",
+      "original": "30g Powdered PB"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    },
+    {
+      "line": "180g Plain Non Fat Green Yogurt",
+      "original": "180g Plain Non Fat Green Yogurt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15-20",
-   "7",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 343.0,
-   "fat_g": 7.0,
-   "carbs_g": 31.0,
-   "protein_g": 39.0
+  "method_outline": {
+    "steps": [
+      "freeze",
+      "cool",
+      "cook",
+      "cool",
+      "roll",
+      "pat",
+      "roll",
+      "brush",
+      "cut",
+      "top"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15-20",
+      "7",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-dough-protein-pop-tart/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 343.0,
+      "fat_g": 7.0,
+      "carbs_g": 31.0,
+      "protein_g": 39.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-butter-dough-protein-pop-tart/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,220 +1,223 @@
 {
- "slug": "kfc-style-chicken-tenders-w-kfc-sauce",
- "name": "KFC Style Chicken Tenders w/KFC Sauce",
- "paprika_uid": "549BB1E2-DA44-4DA8-9536-40E83EED2684",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "16 chicken tenders (serving size: 1 chicken tender)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "KFC Secret Seasoning Blend"
-  },
-  {
-   "line": "1 1/2 tsp Salt",
-   "original": "1 1/2 tsp Salt"
-  },
-  {
-   "line": "2 tsp White Pepper",
-   "original": "2 tsp White Pepper"
-  },
-  {
-   "line": "3/4 tsp Black Pepper",
-   "original": "3/4 tsp Black Pepper"
-  },
-  {
-   "line": "1 tsp Garlic Powder",
-   "original": "1 tsp Garlic Powder"
-  },
-  {
-   "line": "1 tsp Paprika",
-   "original": "1 tsp Paprika"
-  },
-  {
-   "line": "2 tsp Oregano",
-   "original": "2 tsp Oregano"
-  },
-  {
-   "line": "3 tsp Basil",
-   "original": "3 tsp Basil"
-  },
-  {
-   "line": "2 tsp Thyme",
-   "original": "2 tsp Thyme"
-  },
-  {
-   "line": "1/2 tsp Celery Salt",
-   "original": "1/2 tsp Celery Salt"
-  },
-  {
-   "line": "1/2 tsp Mustard Powder",
-   "original": "1/2 tsp Mustard Powder"
-  },
-  {
-   "line": "1/2 tsp Ginger Powder",
-   "original": "1/2 tsp Ginger Powder"
-  },
-  {
-   "heading": "Chicken Tenders"
-  },
-  {
-   "line": "680 g Chicken Tenderloins (24 oz)",
-   "original": "24oz Chicken Tenderloins"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "30g Franks Red Hot Buffalo Sauce",
-   "original": "30g Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "line": "35g All Purpose Flour",
-   "original": "35g All Purpose Flour"
-  },
-  {
-   "line": "8g Corn Starch",
-   "original": "8g Corn Starch"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "Avocado Oil Spray",
-   "original": "Avocado Oil Spray"
-  },
-  {
-   "heading": "KFC Sauce"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "113g 2% Cottage Cheese",
-   "original": "113g 2% Cottage Cheese"
-  },
-  {
-   "line": "45g Sugar Free Ketchup",
-   "original": "45g Sugar Free Ketchup"
-  },
-  {
-   "line": "15g Yellow Mustard",
-   "original": "15g Yellow Mustard"
-  },
-  {
-   "line": "15g Light Mayo",
-   "original": "15g Light Mayo"
-  },
-  {
-   "line": "10g Pickle Juice",
-   "original": "10g Pickle Juice"
-  },
-  {
-   "line": "5g Worcestershire Sauce",
-   "original": "5g Worcestershire Sauce"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "1/2 tsp Smoked Paprika",
-   "original": "1/2 tsp Smoked Paprika"
-  },
-  {
-   "line": "1/4 tsp Garlic Powder",
-   "original": "1/4 tsp Garlic Powder"
-  },
-  {
-   "line": "1/4 tsp Onion Powder",
-   "original": "1/4 tsp Onion Powder"
-  },
-  {
-   "line": "1/8 tsp Black Pepper",
-   "original": "1/8 tsp Black Pepper"
-  },
-  {
-   "line": "Pinch of Salt",
-   "original": "Pinch of Salt"
-  },
-  {
-   "line": "1 cup Korean pancake mix (or 1 cup flour)",
-   "original": "1 cup Korean pancake mix (or 1 cup flour)"
-  },
-  {
-   "line": "1/4 cup sweet rice powder*",
-   "original": "1/4 cup sweet rice powder*"
-  },
-  {
-   "line": "1 egg",
-   "original": "1 egg"
-  },
-  {
-   "line": "1 cup water (1/4 cup more if not using juice from kimchi)",
-   "original": "1 cup water (1/4 cup more if not using juice from kimchi)"
-  },
-  {
-   "line": "1 cup thinly sliced kimchi (fully fermented)",
-   "original": "1 cup thinly sliced kimchi (fully fermented)"
-  },
-  {
-   "line": "1/4 cup juice from the kimchi (if available)",
-   "original": "1/4 cup juice from the kimchi (if available)"
-  },
-  {
-   "line": "1 tablespoon red pepper paste (gochujang)",
-   "original": "1 tablespoon red pepper paste (gochujang)"
-  },
-  {
-   "line": "2-3 scallions, cut into 2-inch lengths",
-   "original": "2-3 scallions, cut into 2-inch lengths"
-  },
-  {
-   "line": "1/2 small onion, sliced",
-   "original": "1/2 small onion, sliced"
-  },
-  {
-   "line": "Vegetable or canola oil for pan frying",
-   "original": "Vegetable or canola oil for pan frying"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "bake",
-   "coat",
-   "spray",
-   "air fry",
-   "layer",
-   "heat",
-   "mix",
-   "cook",
-   "mix"
+  "slug": "kfc-style-chicken-tenders-w-kfc-sauce",
+  "name": "KFC Style Chicken Tenders w/KFC Sauce",
+  "paprika_uid": "549BB1E2-DA44-4DA8-9536-40E83EED2684",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "16 chicken tenders (serving size: 1 chicken tender)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "KFC Secret Seasoning Blend"
+    },
+    {
+      "line": "1 1/2 tsp Salt",
+      "original": "1 1/2 tsp Salt"
+    },
+    {
+      "line": "2 tsp White Pepper",
+      "original": "2 tsp White Pepper"
+    },
+    {
+      "line": "3/4 tsp Black Pepper",
+      "original": "3/4 tsp Black Pepper"
+    },
+    {
+      "line": "1 tsp Garlic Powder",
+      "original": "1 tsp Garlic Powder"
+    },
+    {
+      "line": "1 tsp Paprika",
+      "original": "1 tsp Paprika"
+    },
+    {
+      "line": "2 tsp Oregano",
+      "original": "2 tsp Oregano"
+    },
+    {
+      "line": "3 tsp Basil",
+      "original": "3 tsp Basil"
+    },
+    {
+      "line": "2 tsp Thyme",
+      "original": "2 tsp Thyme"
+    },
+    {
+      "line": "1/2 tsp Celery Salt",
+      "original": "1/2 tsp Celery Salt"
+    },
+    {
+      "line": "1/2 tsp Mustard Powder",
+      "original": "1/2 tsp Mustard Powder"
+    },
+    {
+      "line": "1/2 tsp Ginger Powder",
+      "original": "1/2 tsp Ginger Powder"
+    },
+    {
+      "heading": "Chicken Tenders"
+    },
+    {
+      "line": "680 g Chicken Tenderloins (24 oz)",
+      "original": "24oz Chicken Tenderloins"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "30g Franks Red Hot Buffalo Sauce",
+      "original": "30g Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "line": "35g All Purpose Flour",
+      "original": "35g All Purpose Flour"
+    },
+    {
+      "line": "8g Corn Starch",
+      "original": "8g Corn Starch"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "Avocado Oil Spray",
+      "original": "Avocado Oil Spray"
+    },
+    {
+      "heading": "KFC Sauce"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "113g 2% Cottage Cheese",
+      "original": "113g 2% Cottage Cheese"
+    },
+    {
+      "line": "45g Sugar Free Ketchup",
+      "original": "45g Sugar Free Ketchup"
+    },
+    {
+      "line": "15g Yellow Mustard",
+      "original": "15g Yellow Mustard"
+    },
+    {
+      "line": "15g Light Mayo",
+      "original": "15g Light Mayo"
+    },
+    {
+      "line": "10g Pickle Juice",
+      "original": "10g Pickle Juice"
+    },
+    {
+      "line": "5g Worcestershire Sauce",
+      "original": "5g Worcestershire Sauce"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "1/2 tsp Smoked Paprika",
+      "original": "1/2 tsp Smoked Paprika"
+    },
+    {
+      "line": "1/4 tsp Garlic Powder",
+      "original": "1/4 tsp Garlic Powder"
+    },
+    {
+      "line": "1/4 tsp Onion Powder",
+      "original": "1/4 tsp Onion Powder"
+    },
+    {
+      "line": "1/8 tsp Black Pepper",
+      "original": "1/8 tsp Black Pepper"
+    },
+    {
+      "line": "Pinch of Salt",
+      "original": "Pinch of Salt"
+    },
+    {
+      "line": "1 cup Korean pancake mix (or 1 cup flour)",
+      "original": "1 cup Korean pancake mix (or 1 cup flour)"
+    },
+    {
+      "line": "1/4 cup sweet rice powder*",
+      "original": "1/4 cup sweet rice powder*"
+    },
+    {
+      "line": "1 egg",
+      "original": "1 egg"
+    },
+    {
+      "line": "1 cup water (1/4 cup more if not using juice from kimchi)",
+      "original": "1 cup water (1/4 cup more if not using juice from kimchi)"
+    },
+    {
+      "line": "1 cup thinly sliced kimchi (fully fermented)",
+      "original": "1 cup thinly sliced kimchi (fully fermented)"
+    },
+    {
+      "line": "1/4 cup juice from the kimchi (if available)",
+      "original": "1/4 cup juice from the kimchi (if available)"
+    },
+    {
+      "line": "1 tablespoon red pepper paste (gochujang)",
+      "original": "1 tablespoon red pepper paste (gochujang)"
+    },
+    {
+      "line": "2-3 scallions, cut into 2-inch lengths",
+      "original": "2-3 scallions, cut into 2-inch lengths"
+    },
+    {
+      "line": "1/2 small onion, sliced",
+      "original": "1/2 small onion, sliced"
+    },
+    {
+      "line": "Vegetable or canola oil for pan frying",
+      "original": "Vegetable or canola oil for pan frying"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9-10",
-   "4",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 67.0,
-   "fat_g": 1.5,
-   "carbs_g": 2.0,
-   "protein_g": 10.5
+  "method_outline": {
+    "steps": [
+      "bake",
+      "coat",
+      "spray",
+      "air fry",
+      "layer",
+      "heat",
+      "mix",
+      "cook",
+      "mix"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9-10",
+      "4",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=KFC%20Style%20Chicken%20Tenders%20w/KFC%20Sauce",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 67.0,
+      "fat_g": 1.5,
+      "carbs_g": 2.0,
+      "protein_g": 10.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=KFC%20Style%20Chicken%20Tenders%20w/KFC%20Sauce",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

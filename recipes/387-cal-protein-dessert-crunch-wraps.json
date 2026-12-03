@@ -1,116 +1,119 @@
 {
- "slug": "387-cal-protein-dessert-crunch-wraps",
- "name": "387 Cal Protein Dessert Crunch Wraps",
- "paprika_uid": "F8E11DB0-6671-4B5F-A19B-EE242EE43939",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Crunch Wraps",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "2 Crunch Wraps:",
-   "original": "2 Crunch Wraps:"
-  },
-  {
-   "line": "2 Large Flour Tortillas (Mine had 34g Carbs each)",
-   "original": "2 Large Flour Tortillas (Mine had 34g Carbs each)"
-  },
-  {
-   "line": "60g Fresh Strawberries",
-   "original": "60g Fresh Strawberries"
-  },
-  {
-   "line": "80g Banana",
-   "original": "80g Banana"
-  },
-  {
-   "line": "Protein PB Layer (Ingredients below)",
-   "original": "Protein PB Layer (Ingredients below)"
-  },
-  {
-   "line": "Protein Brownie Batter Layer (Ingredients below)",
-   "original": "Protein Brownie Batter Layer (Ingredients below)"
-  },
-  {
-   "heading": "Protein PB Layer"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g PB Party Protein Cookie Butter Powder",
-   "original": "12g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Powdered PB",
-   "original": "8g Powdered PB"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "Small Pinch of Sea Salt",
-   "original": "Small Pinch of Sea Salt"
-  },
-  {
-   "heading": "Protein Brownie Batter Layer"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g Brownie Batter Protein Cookie Butter Powder",
-   "original": "12g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Unsweetened Baking Cocoa",
-   "original": "8g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "Small Pinch of Sea Salt",
-   "original": "Small Pinch of Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "layer",
-   "brown",
-   "fold",
-   "layer",
-   "top",
-   "slice",
-   "brown",
-   "slice",
-   "fold",
-   "wrap"
+  "slug": "387-cal-protein-dessert-crunch-wraps",
+  "name": "387 Cal Protein Dessert Crunch Wraps",
+  "paprika_uid": "F8E11DB0-6671-4B5F-A19B-EE242EE43939",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Crunch Wraps",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "2 Crunch Wraps:",
+      "original": "2 Crunch Wraps:"
+    },
+    {
+      "line": "2 Large Flour Tortillas (Mine had 34g Carbs each)",
+      "original": "2 Large Flour Tortillas (Mine had 34g Carbs each)"
+    },
+    {
+      "line": "60g Fresh Strawberries",
+      "original": "60g Fresh Strawberries"
+    },
+    {
+      "line": "80g Banana",
+      "original": "80g Banana"
+    },
+    {
+      "line": "Protein PB Layer (Ingredients below)",
+      "original": "Protein PB Layer (Ingredients below)"
+    },
+    {
+      "line": "Protein Brownie Batter Layer (Ingredients below)",
+      "original": "Protein Brownie Batter Layer (Ingredients below)"
+    },
+    {
+      "heading": "Protein PB Layer"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g PB Party Protein Cookie Butter Powder",
+      "original": "12g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Powdered PB",
+      "original": "8g Powdered PB"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "Small Pinch of Sea Salt",
+      "original": "Small Pinch of Sea Salt"
+    },
+    {
+      "heading": "Protein Brownie Batter Layer"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g Brownie Batter Protein Cookie Butter Powder",
+      "original": "12g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Unsweetened Baking Cocoa",
+      "original": "8g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "Small Pinch of Sea Salt",
+      "original": "Small Pinch of Sea Salt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 389.0,
-   "fat_g": 7.0,
-   "carbs_g": 56.0,
-   "protein_g": 25.0
+  "method_outline": {
+    "steps": [
+      "layer",
+      "brown",
+      "fold",
+      "layer",
+      "top",
+      "slice",
+      "brown",
+      "slice",
+      "fold",
+      "wrap"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/387-cal-protein-dessert-crunch-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 389.0,
+      "fat_g": 7.0,
+      "carbs_g": 56.0,
+      "protein_g": 25.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/387-cal-protein-dessert-crunch-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

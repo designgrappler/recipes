@@ -1,172 +1,175 @@
 {
- "slug": "sticky-black-pepper-chicken-rice-bowl",
- "name": "Sticky Black Pepper Chicken Rice Bowl",
- "paprika_uid": "F5786970-C36D-4F6E-963B-66DE980FB27A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 (1/4th of recipe)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "**Chicken Marinade**",
-   "original": "**Chicken Marinade**"
-  },
-  {
-   "line": "45 g Reduced Sodium Soy Sauce",
-   "original": "45 g Reduced Sodium Soy Sauce"
-  },
-  {
-   "line": "15 g Worcestershire Sauce",
-   "original": "15 g Worcestershire Sauce"
-  },
-  {
-   "line": "5 g Toasted Sesame Oil",
-   "original": "5 g Toasted Sesame Oil"
-  },
-  {
-   "line": "5 g Minced Garlic",
-   "original": "5 g Minced Garlic"
-  },
-  {
-   "line": "5 g Ginger Paste",
-   "original": "5 g Ginger Paste"
-  },
-  {
-   "line": "1 tsp Garlic Powder",
-   "original": "1 tsp Garlic Powder"
-  },
-  {
-   "line": "1 tsp Onion Powder",
-   "original": "1 tsp Onion Powder"
-  },
-  {
-   "line": "½ tsp Black Pepper",
-   "original": "½ tsp Black Pepper"
-  },
-  {
-   "line": "**Chicken & Vegetables**",
-   "original": "**Chicken & Vegetables**"
-  },
-  {
-   "line": "907 g Chicken Breast (2 lbs)",
-   "original": "2 lbs Chicken Breast"
-  },
-  {
-   "line": "150 g Frozen Carrots & Peas",
-   "original": "150 g Frozen Carrots & Peas"
-  },
-  {
-   "line": "100 g Yellow Onion, diced",
-   "original": "100 g Yellow Onion, diced"
-  },
-  {
-   "line": "75 g Red Bell Pepper, diced",
-   "original": "75 g Red Bell Pepper, diced"
-  },
-  {
-   "line": "75 g Green Bell Pepper, diced",
-   "original": "75 g Green Bell Pepper, diced"
-  },
-  {
-   "line": "Splash Chicken Bone Broth",
-   "original": "Splash Chicken Bone Broth"
-  },
-  {
-   "line": "Cooking Spray",
-   "original": "Cooking Spray"
-  },
-  {
-   "line": "**Black Pepper Sauce**",
-   "original": "**Black Pepper Sauce**"
-  },
-  {
-   "line": "150 g Chicken Bone Broth",
-   "original": "150 g Chicken Bone Broth"
-  },
-  {
-   "line": "20 g Oyster Sauce",
-   "original": "20 g Oyster Sauce"
-  },
-  {
-   "line": "15 g Dark Soy Sauce",
-   "original": "15 g Dark Soy Sauce"
-  },
-  {
-   "line": "8 g Light Brown Sugar",
-   "original": "8 g Light Brown Sugar"
-  },
-  {
-   "line": "8 g Cornstarch",
-   "original": "8 g Cornstarch"
-  },
-  {
-   "line": "8 g Rice Vinegar",
-   "original": "8 g Rice Vinegar"
-  },
-  {
-   "line": "1 tbsp Black Pepper",
-   "original": "1 tbsp Black Pepper"
-  },
-  {
-   "line": "**Base & Toppings**",
-   "original": "**Base & Toppings**"
-  },
-  {
-   "line": "600 g Cooked Jasmine Rice",
-   "original": "600 g Cooked Jasmine Rice"
-  },
-  {
-   "line": "600 g Cooked Cauliflower Rice",
-   "original": "600 g Cooked Cauliflower Rice"
-  },
-  {
-   "line": "½ tbsp Sea Salt (or to taste)",
-   "original": "½ tbsp Sea Salt (or to taste)"
-  },
-  {
-   "line": "40 g Green Onions (10g per serving)",
-   "original": "40 g Green Onions (10g per serving)"
-  },
-  {
-   "line": "Sesame Seeds",
-   "original": "Sesame Seeds"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "whisk",
-   "preheat",
-   "sear",
-   "heat",
-   "mix",
-   "microwave",
-   "combine",
-   "top",
-   "garnish"
+  "slug": "sticky-black-pepper-chicken-rice-bowl",
+  "name": "Sticky Black Pepper Chicken Rice Bowl",
+  "paprika_uid": "F5786970-C36D-4F6E-963B-66DE980FB27A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 (1/4th of recipe)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "**Chicken Marinade**",
+      "original": "**Chicken Marinade**"
+    },
+    {
+      "line": "45 g Reduced Sodium Soy Sauce",
+      "original": "45 g Reduced Sodium Soy Sauce"
+    },
+    {
+      "line": "15 g Worcestershire Sauce",
+      "original": "15 g Worcestershire Sauce"
+    },
+    {
+      "line": "5 g Toasted Sesame Oil",
+      "original": "5 g Toasted Sesame Oil"
+    },
+    {
+      "line": "5 g Minced Garlic",
+      "original": "5 g Minced Garlic"
+    },
+    {
+      "line": "5 g Ginger Paste",
+      "original": "5 g Ginger Paste"
+    },
+    {
+      "line": "1 tsp Garlic Powder",
+      "original": "1 tsp Garlic Powder"
+    },
+    {
+      "line": "1 tsp Onion Powder",
+      "original": "1 tsp Onion Powder"
+    },
+    {
+      "line": "½ tsp Black Pepper",
+      "original": "½ tsp Black Pepper"
+    },
+    {
+      "line": "**Chicken & Vegetables**",
+      "original": "**Chicken & Vegetables**"
+    },
+    {
+      "line": "907 g Chicken Breast (2 lbs)",
+      "original": "2 lbs Chicken Breast"
+    },
+    {
+      "line": "150 g Frozen Carrots & Peas",
+      "original": "150 g Frozen Carrots & Peas"
+    },
+    {
+      "line": "100 g Yellow Onion, diced",
+      "original": "100 g Yellow Onion, diced"
+    },
+    {
+      "line": "75 g Red Bell Pepper, diced",
+      "original": "75 g Red Bell Pepper, diced"
+    },
+    {
+      "line": "75 g Green Bell Pepper, diced",
+      "original": "75 g Green Bell Pepper, diced"
+    },
+    {
+      "line": "Splash Chicken Bone Broth",
+      "original": "Splash Chicken Bone Broth"
+    },
+    {
+      "line": "Cooking Spray",
+      "original": "Cooking Spray"
+    },
+    {
+      "line": "**Black Pepper Sauce**",
+      "original": "**Black Pepper Sauce**"
+    },
+    {
+      "line": "150 g Chicken Bone Broth",
+      "original": "150 g Chicken Bone Broth"
+    },
+    {
+      "line": "20 g Oyster Sauce",
+      "original": "20 g Oyster Sauce"
+    },
+    {
+      "line": "15 g Dark Soy Sauce",
+      "original": "15 g Dark Soy Sauce"
+    },
+    {
+      "line": "8 g Light Brown Sugar",
+      "original": "8 g Light Brown Sugar"
+    },
+    {
+      "line": "8 g Cornstarch",
+      "original": "8 g Cornstarch"
+    },
+    {
+      "line": "8 g Rice Vinegar",
+      "original": "8 g Rice Vinegar"
+    },
+    {
+      "line": "1 tbsp Black Pepper",
+      "original": "1 tbsp Black Pepper"
+    },
+    {
+      "line": "**Base & Toppings**",
+      "original": "**Base & Toppings**"
+    },
+    {
+      "line": "600 g Cooked Jasmine Rice",
+      "original": "600 g Cooked Jasmine Rice"
+    },
+    {
+      "line": "600 g Cooked Cauliflower Rice",
+      "original": "600 g Cooked Cauliflower Rice"
+    },
+    {
+      "line": "½ tbsp Sea Salt (or to taste)",
+      "original": "½ tbsp Sea Salt (or to taste)"
+    },
+    {
+      "line": "40 g Green Onions (10g per serving)",
+      "original": "40 g Green Onions (10g per serving)"
+    },
+    {
+      "line": "Sesame Seeds",
+      "original": "Sesame Seeds"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "30",
-   "2-3",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 603,
-   "fat_g": 9,
-   "carbs_g": 66.5,
-   "protein_g": 61.3
+  "method_outline": {
+    "steps": [
+      "slice",
+      "whisk",
+      "preheat",
+      "sear",
+      "heat",
+      "mix",
+      "microwave",
+      "combine",
+      "top",
+      "garnish"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "30",
+      "2-3",
+      "3-4"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Sticky%20Black%20Pepper%20Chicken%20Rice%20Bowl",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 603,
+      "fat_g": 9,
+      "carbs_g": 66.5,
+      "protein_g": 61.3
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Sticky%20Black%20Pepper%20Chicken%20Rice%20Bowl",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

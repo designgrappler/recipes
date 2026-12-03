@@ -1,89 +1,92 @@
 {
- "slug": "pepperoni-pizza",
- "name": "Pepperoni Pizza",
- "paprika_uid": "36CD9894-8E68-434C-B859-698468D94581",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Crust"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "3g Garlic Powder",
-   "original": "3g Garlic Powder"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "100g Plain Non-Fat Greek Yogurt",
-   "original": "100g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "60g Pizza Sauce of your choice",
-   "original": "60g Pizza Sauce of your choice"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "12 Turkey Pepperonis",
-   "original": "12 Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "air fry",
-   "wrap",
-   "spread",
-   "spray",
-   "spread",
-   "air fry",
-   "top",
-   "air fry"
+  "slug": "pepperoni-pizza",
+  "name": "Pepperoni Pizza",
+  "paprika_uid": "36CD9894-8E68-434C-B859-698468D94581",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Crust"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "3g Garlic Powder",
+      "original": "3g Garlic Powder"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "100g Plain Non-Fat Greek Yogurt",
+      "original": "100g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "60g Pizza Sauce of your choice",
+      "original": "60g Pizza Sauce of your choice"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "12 Turkey Pepperonis",
+      "original": "12 Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6",
-   "6",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 392.0,
-   "fat_g": 8.0,
-   "carbs_g": 49.0,
-   "protein_g": 31.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "air fry",
+      "wrap",
+      "spread",
+      "spray",
+      "spread",
+      "air fry",
+      "top",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6",
+      "6",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 392.0,
+      "fat_g": 8.0,
+      "carbs_g": 49.0,
+      "protein_g": 31.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

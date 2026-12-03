@@ -1,132 +1,135 @@
 {
- "slug": "frosted-cinnamon-roll-protein-dessert-pizza",
- "name": "Frosted Cinnamon Roll Protein Dessert Pizza",
- "paprika_uid": "EA1FED1E-FF70-48C0-8434-9843ED8A72CF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pizza Dough"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder",
-   "original": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Cinnamon Roll Protein Frosting"
-  },
-  {
-   "line": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder",
-   "original": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder"
-  },
-  {
-   "line": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your Choice (optional)",
-   "original": "2g Zero Cal Sweetener of your Choice (optional)"
-  },
-  {
-   "line": "50g Plain NonFat Greek Yogurt",
-   "original": "50g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "Cold Water",
-   "original": "Cold Water"
-  },
-  {
-   "heading": "Protein Icing"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Powdered Sugar",
-   "original": "5g Powdered Sugar"
-  },
-  {
-   "line": "15g Plain NonFat Greek Yogurt",
-   "original": "15g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
-   "original": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
-  },
-  {
-   "line": "1-2g Zero Cal Sweetener of your choice (optional)",
-   "original": "1-2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "heading": "Rest of Toppings"
-  },
-  {
-   "line": "10g Crushed Cinnamon Toast Crunch",
-   "original": "10g Crushed Cinnamon Toast Crunch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cover",
-   "spread",
-   "bake",
-   "cook",
-   "mix",
-   "cool"
+  "slug": "frosted-cinnamon-roll-protein-dessert-pizza",
+  "name": "Frosted Cinnamon Roll Protein Dessert Pizza",
+  "paprika_uid": "EA1FED1E-FF70-48C0-8434-9843ED8A72CF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pizza Dough"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+      "original": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Cinnamon Roll Protein Frosting"
+    },
+    {
+      "line": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder",
+      "original": "16g Frosted Cinnamon Roll Protein Cookie Butter Powder"
+    },
+    {
+      "line": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "16g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your Choice (optional)",
+      "original": "2g Zero Cal Sweetener of your Choice (optional)"
+    },
+    {
+      "line": "50g Plain NonFat Greek Yogurt",
+      "original": "50g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "Cold Water",
+      "original": "Cold Water"
+    },
+    {
+      "heading": "Protein Icing"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Powdered Sugar",
+      "original": "5g Powdered Sugar"
+    },
+    {
+      "line": "15g Plain NonFat Greek Yogurt",
+      "original": "15g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+      "original": "2g Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+    },
+    {
+      "line": "1-2g Zero Cal Sweetener of your choice (optional)",
+      "original": "1-2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "heading": "Rest of Toppings"
+    },
+    {
+      "line": "10g Crushed Cinnamon Toast Crunch",
+      "original": "10g Crushed Cinnamon Toast Crunch"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 537.0,
-   "fat_g": 5.0,
-   "carbs_g": 61.0,
-   "protein_g": 62.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cover",
+      "spread",
+      "bake",
+      "cook",
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 537.0,
+      "fat_g": 5.0,
+      "carbs_g": 61.0,
+      "protein_g": 62.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

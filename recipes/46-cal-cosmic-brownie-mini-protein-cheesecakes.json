@@ -1,72 +1,75 @@
 {
- "slug": "46-cal-cosmic-brownie-mini-protein-cheesecakes",
- "name": "46 Cal Cosmic Brownie Mini Protein Cheesecakes",
- "paprika_uid": "CFB728A0-413A-480D-8D74-E03FDE72B3B4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 8)"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "150g 2% Cottage Cheese",
-   "original": "150g 2% Cottage Cheese"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "30g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "30g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "5g Black Cocoa Powder",
-   "original": "5g Black Cocoa Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "46-cal-cosmic-brownie-mini-protein-cheesecakes",
+  "name": "46 Cal Cosmic Brownie Mini Protein Cheesecakes",
+  "paprika_uid": "CFB728A0-413A-480D-8D74-E03FDE72B3B4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 8)"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "150g 2% Cottage Cheese",
+      "original": "150g 2% Cottage Cheese"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "30g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "30g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "5g Black Cocoa Powder",
+      "original": "5g Black Cocoa Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "15-17",
-   "10",
-   "30-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 46.0,
-   "fat_g": 0.5,
-   "carbs_g": 2.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "15-17",
+      "10",
+      "30-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/46-cal-cosmic-brownie-mini-protein-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 46.0,
+      "fat_g": 0.5,
+      "carbs_g": 2.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/46-cal-cosmic-brownie-mini-protein-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

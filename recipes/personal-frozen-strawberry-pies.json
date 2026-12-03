@@ -1,65 +1,68 @@
 {
- "slug": "personal-frozen-strawberry-pies",
- "name": "Personal Frozen Strawberry Pies",
- "paprika_uid": "49B79238-368F-4E07-B495-4E3A4F99FDC8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 pies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredient for 6 Pies"
-  },
-  {
-   "line": "6 Keebler 100 Cal Mini Pie Crusts",
-   "original": "6 Keebler 100 Cal Mini Pie Crusts"
-  },
-  {
-   "line": "112g Fat Free Cool Whip",
-   "original": "112g Fat Free Cool Whip"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "1 Dannon Light & Fit Strawberry Greek Yogurt",
-   "original": "1 Dannon Light & Fit Strawberry Greek Yogurt"
-  },
-  {
-   "line": "100g Fresh Chopped Strawberries",
-   "original": "100g Fresh Chopped Strawberries"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "fold"
+  "slug": "personal-frozen-strawberry-pies",
+  "name": "Personal Frozen Strawberry Pies",
+  "paprika_uid": "49B79238-368F-4E07-B495-4E3A4F99FDC8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 pies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredient for 6 Pies"
+    },
+    {
+      "line": "6 Keebler 100 Cal Mini Pie Crusts",
+      "original": "6 Keebler 100 Cal Mini Pie Crusts"
+    },
+    {
+      "line": "112g Fat Free Cool Whip",
+      "original": "112g Fat Free Cool Whip"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "1 Dannon Light & Fit Strawberry Greek Yogurt",
+      "original": "1 Dannon Light & Fit Strawberry Greek Yogurt"
+    },
+    {
+      "line": "100g Fresh Chopped Strawberries",
+      "original": "100g Fresh Chopped Strawberries"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 169.0,
-   "fat_g": 5.0,
-   "carbs_g": 24.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "fold"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-frozen-strawberry-pies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 169.0,
+      "fat_g": 5.0,
+      "carbs_g": 24.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-frozen-strawberry-pies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

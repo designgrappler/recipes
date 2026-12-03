@@ -1,71 +1,74 @@
 {
- "slug": "58-cal-garlic-naan-bread",
- "name": "58 Cal Garlic Naan Bread",
- "paprika_uid": "784F58D1-48DD-472E-B775-F302AA9EED9F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Pieces",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 8 Pieces)"
-  },
-  {
-   "line": "90g Self Rising Flour",
-   "original": "90g Self Rising Flour"
-  },
-  {
-   "line": "18g Coconut Flour",
-   "original": "18g Coconut Flour"
-  },
-  {
-   "line": "1g Zero Cal Sweetener",
-   "original": "1g Zero Cal Sweetener"
-  },
-  {
-   "line": "140g Plain Non Fat Greek Yogurt",
-   "original": "140g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "2 Cloves Minced Garlic",
-   "original": "2 Cloves Minced Garlic"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  },
-  {
-   "line": "Fresh Minced Parsley or Cilantro",
-   "original": "Fresh Minced Parsley or Cilantro"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "roll",
-   "bread",
-   "roll",
-   "spray",
-   "cook"
+  "slug": "58-cal-garlic-naan-bread",
+  "name": "58 Cal Garlic Naan Bread",
+  "paprika_uid": "784F58D1-48DD-472E-B775-F302AA9EED9F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Pieces",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 8 Pieces)"
+    },
+    {
+      "line": "90g Self Rising Flour",
+      "original": "90g Self Rising Flour"
+    },
+    {
+      "line": "18g Coconut Flour",
+      "original": "18g Coconut Flour"
+    },
+    {
+      "line": "1g Zero Cal Sweetener",
+      "original": "1g Zero Cal Sweetener"
+    },
+    {
+      "line": "140g Plain Non Fat Greek Yogurt",
+      "original": "140g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "2 Cloves Minced Garlic",
+      "original": "2 Cloves Minced Garlic"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    },
+    {
+      "line": "Fresh Minced Parsley or Cilantro",
+      "original": "Fresh Minced Parsley or Cilantro"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 58.0,
-   "fat_g": 0.75,
-   "carbs_g": 10.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "roll",
+      "bread",
+      "roll",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/58-cal-garlic-naan-bread/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 58.0,
+      "fat_g": 0.75,
+      "carbs_g": 10.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/58-cal-garlic-naan-bread/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

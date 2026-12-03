@@ -1,80 +1,83 @@
 {
- "slug": "74-cal-biscoff-mini-protein-cheesecakes",
- "name": "74 Cal Biscoff Mini Protein Cheesecakes",
- "paprika_uid": "0043BF8F-9683-4C42-8F3E-B0C6D50F4DC7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 12)"
-  },
-  {
-   "line": "240g Plain Non Fat Greek Yogurt",
-   "original": "240g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "190g 2% Cottage Cheese",
-   "original": "190g 2% Cottage Cheese"
-  },
-  {
-   "line": "50g Biscoff Spread",
-   "original": "50g Biscoff Spread"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "35g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "35g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "14g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "14g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "10g Zero Cal Sweetener",
-   "original": "10g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "fold",
-   "bake",
-   "combine",
-   "cook",
-   "cover",
-   "cool"
+  "slug": "74-cal-biscoff-mini-protein-cheesecakes",
+  "name": "74 Cal Biscoff Mini Protein Cheesecakes",
+  "paprika_uid": "0043BF8F-9683-4C42-8F3E-B0C6D50F4DC7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 12)"
+    },
+    {
+      "line": "240g Plain Non Fat Greek Yogurt",
+      "original": "240g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "190g 2% Cottage Cheese",
+      "original": "190g 2% Cottage Cheese"
+    },
+    {
+      "line": "50g Biscoff Spread",
+      "original": "50g Biscoff Spread"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "35g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "35g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "14g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "14g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "10g Zero Cal Sweetener",
+      "original": "10g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": "300",
-  "times_min": [
-   "25",
-   "25",
-   "25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 74.0,
-   "fat_g": 2.0,
-   "carbs_g": 6.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "fold",
+      "bake",
+      "combine",
+      "cook",
+      "cover",
+      "cool"
+    ],
+    "oven_temp_f": "300",
+    "times_min": [
+      "25",
+      "25",
+      "25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/74-cal-biscoff-mini-protein-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 74.0,
+      "fat_g": 2.0,
+      "carbs_g": 6.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/74-cal-biscoff-mini-protein-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

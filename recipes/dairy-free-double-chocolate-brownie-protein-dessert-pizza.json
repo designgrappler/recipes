@@ -1,96 +1,99 @@
 {
- "slug": "dairy-free-double-chocolate-brownie-protein-dessert-pizza",
- "name": "Dairy Free Double Chocolate Brownie Protein Dessert Pizza",
- "paprika_uid": "B81E2FB5-ACAA-4A64-8405-05422BDF91F6",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Crust"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "90g Dairy Free Yogurt of your choice (Zach used Silk Soy Yogurt)",
-   "original": "90g Dairy Free Yogurt of your choice (Zach used Silk Soy Yogurt)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "10g Mini Chocolate Chips",
-   "original": "10g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Cookie Dough Frosting"
-  },
-  {
-   "line": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice (optional)",
-   "original": "2g Zero Cal Sweetener of your choice (optional)"
-  },
-  {
-   "line": "10g Mini Chocolate Chips",
-   "original": "10g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cover",
-   "spread",
-   "bake",
-   "spread",
-   "cool",
-   "cook",
-   "cool",
-   "mix"
+  "slug": "dairy-free-double-chocolate-brownie-protein-dessert-pizza",
+  "name": "Dairy Free Double Chocolate Brownie Protein Dessert Pizza",
+  "paprika_uid": "B81E2FB5-ACAA-4A64-8405-05422BDF91F6",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Crust"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "90g Dairy Free Yogurt of your choice (Zach used Silk Soy Yogurt)",
+      "original": "90g Dairy Free Yogurt of your choice (Zach used Silk Soy Yogurt)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "10g Mini Chocolate Chips",
+      "original": "10g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Cookie Dough Frosting"
+    },
+    {
+      "line": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Chocolate Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice (optional)",
+      "original": "2g Zero Cal Sweetener of your choice (optional)"
+    },
+    {
+      "line": "10g Mini Chocolate Chips",
+      "original": "10g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 490.0,
-   "fat_g": 11.0,
-   "carbs_g": 55.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cover",
+      "spread",
+      "bake",
+      "spread",
+      "cool",
+      "cook",
+      "cool",
+      "mix"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/dairy-free-double-chocolate-brownie-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 490.0,
+      "fat_g": 11.0,
+      "carbs_g": 55.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/dairy-free-double-chocolate-brownie-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

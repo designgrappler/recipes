@@ -1,92 +1,95 @@
 {
- "slug": "frosted-cinnamon-roll-protein-frosty-165-cals",
- "name": "Frosted Cinnamon Roll Protein Frosty (165 Cals)",
- "paprika_uid": "D27A51D6-7004-4CAA-9E0F-0CA3FFAD2660",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "One Whole Frosty",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for the Frosty"
-  },
-  {
-   "line": "31g31g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)",
-   "original": "31g31g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Xanthan Gum",
-   "original": "3g Xanthan Gum"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "360ml Unsweetened Vanilla Cashew Milk",
-   "original": "360ml Unsweetened Vanilla Cashew Milk"
-  },
-  {
-   "line": "450g Crushed Ice (can use whole cubes like I did)",
-   "original": "450g Crushed Ice (can use whole cubes like I did)"
-  },
-  {
-   "line": "Protein Icing on top (used maybe 1/4th of this to drizzle on top. Not taken into account in the macros listed above):",
-   "original": "Protein Icing on top (used maybe 1/4th of this to drizzle on top. Not taken into account in the macros listed above):"
-  },
-  {
-   "line": "8g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)",
-   "original": "8g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "20g Plain Non Fat Greek Yogurt",
-   "original": "20g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "10ml Cold Water",
-   "original": "10ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend"
+  "slug": "frosted-cinnamon-roll-protein-frosty-165-cals",
+  "name": "Frosted Cinnamon Roll Protein Frosty (165 Cals)",
+  "paprika_uid": "D27A51D6-7004-4CAA-9E0F-0CA3FFAD2660",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "One Whole Frosty",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for the Frosty"
+    },
+    {
+      "line": "31g31g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)",
+      "original": "31g31g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Xanthan Gum",
+      "original": "3g Xanthan Gum"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "360ml Unsweetened Vanilla Cashew Milk",
+      "original": "360ml Unsweetened Vanilla Cashew Milk"
+    },
+    {
+      "line": "450g Crushed Ice (can use whole cubes like I did)",
+      "original": "450g Crushed Ice (can use whole cubes like I did)"
+    },
+    {
+      "line": "Protein Icing on top (used maybe 1/4th of this to drizzle on top. Not taken into account in the macros listed above):",
+      "original": "Protein Icing on top (used maybe 1/4th of this to drizzle on top. Not taken into account in the macros listed above):"
+    },
+    {
+      "line": "8g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)",
+      "original": "8g Flex Brands Vanilla Whey Protein (“FDL Saves 15%)"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "20g Plain Non Fat Greek Yogurt",
+      "original": "20g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "10ml Cold Water",
+      "original": "10ml Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "8-12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 165.0,
-   "fat_g": 5.0,
-   "carbs_g": 7.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "8-12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-frosty-165-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 165.0,
+      "fat_g": 5.0,
+      "carbs_g": 7.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-frosty-165-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

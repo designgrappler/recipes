@@ -1,71 +1,74 @@
 {
- "slug": "146-cal-turkey-ham-cranberry-sliders",
- "name": "146 Cal Turkey, Ham & Cranberry Sliders",
- "paprika_uid": "934C1057-435D-4802-8A75-91D6305CCE1A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12 Sliders",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)",
-   "original": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)"
-  },
-  {
-   "line": "454 g Carve Cut Deli Oven Roasted Turkey Breast (1 lb)",
-   "original": "1lb Carve Cut Deli Oven Roasted Turkey Breast"
-  },
-  {
-   "line": "227 g Carve Cut Deli Honey Glaze Ham (1/2 lb)",
-   "original": "1/2lb Carve Cut Deli Honey Glaze Ham"
-  },
-  {
-   "line": "56g Part Skim Mozzarella",
-   "original": "56g Part Skim Mozzarella"
-  },
-  {
-   "line": "140g Whole Berry Cranberry Sauce",
-   "original": "140g Whole Berry Cranberry Sauce"
-  },
-  {
-   "line": "10g Parmesan Cheese",
-   "original": "10g Parmesan Cheese"
-  },
-  {
-   "line": "Dried Parsley",
-   "original": "Dried Parsley"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "top",
-   "spray",
-   "top"
+  "slug": "146-cal-turkey-ham-cranberry-sliders",
+  "name": "146 Cal Turkey, Ham & Cranberry Sliders",
+  "paprika_uid": "934C1057-435D-4802-8A75-91D6305CCE1A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12 Sliders",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)",
+      "original": "1 Package Brioche Dinner Rolls (I used Natures Own Brand)"
+    },
+    {
+      "line": "454 g Carve Cut Deli Oven Roasted Turkey Breast (1 lb)",
+      "original": "1lb Carve Cut Deli Oven Roasted Turkey Breast"
+    },
+    {
+      "line": "227 g Carve Cut Deli Honey Glaze Ham (1/2 lb)",
+      "original": "1/2lb Carve Cut Deli Honey Glaze Ham"
+    },
+    {
+      "line": "56g Part Skim Mozzarella",
+      "original": "56g Part Skim Mozzarella"
+    },
+    {
+      "line": "140g Whole Berry Cranberry Sauce",
+      "original": "140g Whole Berry Cranberry Sauce"
+    },
+    {
+      "line": "10g Parmesan Cheese",
+      "original": "10g Parmesan Cheese"
+    },
+    {
+      "line": "Dried Parsley",
+      "original": "Dried Parsley"
+    }
   ],
-  "oven_temp_f": "375",
-  "times_min": [
-   "18"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 146.0,
-   "fat_g": 2.0,
-   "carbs_g": 21.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "top",
+      "spray",
+      "top"
+    ],
+    "oven_temp_f": "375",
+    "times_min": [
+      "18"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/146-cal-turkey-ham-cranberry-sliders/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 146.0,
+      "fat_g": 2.0,
+      "carbs_g": 21.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/146-cal-turkey-ham-cranberry-sliders/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

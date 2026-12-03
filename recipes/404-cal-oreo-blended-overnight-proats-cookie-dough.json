@@ -1,75 +1,78 @@
 {
- "slug": "404-cal-oreo-blended-overnight-proats-cookie-dough",
- "name": "404 Cal OREO Blended Overnight Proats Cookie Dough",
- "paprika_uid": "398B4A3D-AAF1-47E3-9583-BD1CFE6A626D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "40g Oats",
-   "original": "40g Oats"
-  },
-  {
-   "line": "30g Vegan Chocolate Protein Powder",
-   "original": "30g Vegan Chocolate Protein Powder"
-  },
-  {
-   "line": "12g Brownie Batter Protein Cookie Butter Powder",
-   "original": "12g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "Baby Pinch of Sea Salt",
-   "original": "Baby Pinch of Sea Salt"
-  },
-  {
-   "line": "1.5 Oreo Thins",
-   "original": "1.5 Oreo Thins"
-  },
-  {
-   "line": "* Whey/Casein Blend Protein should work fine as well! Just know it’s not as absorbent (about 30% less) as vegan protein so keep that in mind with how much water you use.",
-   "original": "* Whey/Casein Blend Protein should work fine as well! Just know it’s not as absorbent (about 30% less) as vegan protein so keep that in mind with how much water you use."
-  },
-  {
-   "line": "* If subbing out cookie butter powder, use a half and half of more protein powder and more cocoa powder to make up the difference.",
-   "original": "* If subbing out cookie butter powder, use a half and half of more protein powder and more cocoa powder to make up the difference."
-  },
-  {
-   "line": "*You can use milk instead of water as well. Just keep in mind that it will add some extra calories.",
-   "original": "*You can use milk instead of water as well. Just keep in mind that it will add some extra calories."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook"
+  "slug": "404-cal-oreo-blended-overnight-proats-cookie-dough",
+  "name": "404 Cal OREO Blended Overnight Proats Cookie Dough",
+  "paprika_uid": "398B4A3D-AAF1-47E3-9583-BD1CFE6A626D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "40g Oats",
+      "original": "40g Oats"
+    },
+    {
+      "line": "30g Vegan Chocolate Protein Powder",
+      "original": "30g Vegan Chocolate Protein Powder"
+    },
+    {
+      "line": "12g Brownie Batter Protein Cookie Butter Powder",
+      "original": "12g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "Baby Pinch of Sea Salt",
+      "original": "Baby Pinch of Sea Salt"
+    },
+    {
+      "line": "1.5 Oreo Thins",
+      "original": "1.5 Oreo Thins"
+    },
+    {
+      "line": "* Whey/Casein Blend Protein should work fine as well! Just know it’s not as absorbent (about 30% less) as vegan protein so keep that in mind with how much water you use.",
+      "original": "* Whey/Casein Blend Protein should work fine as well! Just know it’s not as absorbent (about 30% less) as vegan protein so keep that in mind with how much water you use."
+    },
+    {
+      "line": "* If subbing out cookie butter powder, use a half and half of more protein powder and more cocoa powder to make up the difference.",
+      "original": "* If subbing out cookie butter powder, use a half and half of more protein powder and more cocoa powder to make up the difference."
+    },
+    {
+      "line": "*You can use milk instead of water as well. Just keep in mind that it will add some extra calories.",
+      "original": "*You can use milk instead of water as well. Just keep in mind that it will add some extra calories."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 404.0,
-   "fat_g": 8.0,
-   "carbs_g": 45.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/404-cal-oreo-blended-overnight-proats-cookie-dough-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 404.0,
+      "fat_g": 8.0,
+      "carbs_g": 45.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/404-cal-oreo-blended-overnight-proats-cookie-dough-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

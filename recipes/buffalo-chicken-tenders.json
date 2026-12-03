@@ -1,65 +1,68 @@
 {
- "slug": "buffalo-chicken-tenders",
- "name": "Buffalo Chicken Tenders",
- "paprika_uid": "1FE28231-D058-4FF9-B8EF-4EBD2BCB2C4B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 26.0,
- "servings_label": "Makes 26 Chicken Tenders",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1134 g Chicken Breast (40 oz)",
-   "original": "40oz Chicken Breast"
-  },
-  {
-   "line": "1oog All-Purpose Flour",
-   "original": "1oog All-Purpose Flour"
-  },
-  {
-   "line": "120g Panko Bread Crumbs",
-   "original": "120g Panko Bread Crumbs"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "cut",
-   "dredge",
-   "line",
-   "dip",
-   "air fry",
-   "spray",
-   "cook"
+  "slug": "buffalo-chicken-tenders",
+  "name": "Buffalo Chicken Tenders",
+  "paprika_uid": "1FE28231-D058-4FF9-B8EF-4EBD2BCB2C4B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 26.0,
+  "servings_label": "Makes 26 Chicken Tenders",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1134 g Chicken Breast (40 oz)",
+      "original": "40oz Chicken Breast"
+    },
+    {
+      "line": "1oog All-Purpose Flour",
+      "original": "1oog All-Purpose Flour"
+    },
+    {
+      "line": "120g Panko Bread Crumbs",
+      "original": "120g Panko Bread Crumbs"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "9",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 81.0,
-   "fat_g": 1.0,
-   "carbs_g": 7.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "cut",
+      "dredge",
+      "line",
+      "dip",
+      "air fry",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "9",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-tenders/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 81.0,
+      "fat_g": 1.0,
+      "carbs_g": 7.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-tenders/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

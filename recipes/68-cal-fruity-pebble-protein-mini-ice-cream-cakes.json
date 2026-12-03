@@ -1,55 +1,58 @@
 {
- "slug": "68-cal-fruity-pebble-protein-mini-ice-cream-cakes",
- "name": "68 Cal Fruity Pebble Protein Mini Ice Cream Cakes",
- "paprika_uid": "5CE7CE35-7674-43C8-8C63-811AC4FB793D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 9.0,
- "servings_label": "9",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 9 Ice Cream Cakes)"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "1 Container Fat Free Cool Whip (about 215g)",
-   "original": "1 Container Fat Free Cool Whip (about 215g)"
-  },
-  {
-   "line": "28g Crushed Fruity Pebbles",
-   "original": "28g Crushed Fruity Pebbles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "melt"
+  "slug": "68-cal-fruity-pebble-protein-mini-ice-cream-cakes",
+  "name": "68 Cal Fruity Pebble Protein Mini Ice Cream Cakes",
+  "paprika_uid": "5CE7CE35-7674-43C8-8C63-811AC4FB793D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 9.0,
+  "servings_label": "9",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 9 Ice Cream Cakes)"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "1 Container Fat Free Cool Whip (about 215g)",
+      "original": "1 Container Fat Free Cool Whip (about 215g)"
+    },
+    {
+      "line": "28g Crushed Fruity Pebbles",
+      "original": "28g Crushed Fruity Pebbles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 68.0,
-   "fat_g": 0.5,
-   "carbs_g": 11.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "melt"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/68-cal-fruity-pebble-protein-mini-ice-cream-cakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 68.0,
+      "fat_g": 0.5,
+      "carbs_g": 11.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/68-cal-fruity-pebble-protein-mini-ice-cream-cakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

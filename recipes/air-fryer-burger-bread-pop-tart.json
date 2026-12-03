@@ -1,66 +1,69 @@
 {
- "slug": "air-fryer-burger-bread-pop-tart",
- "name": "Air Fryer Burger Bread Pop Tart",
- "paprika_uid": "834E88DD-AD7E-4A41-9A3B-B6B15CF4E4E8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "12 Slices of Bread of your choice (Used Sara Lee Whole Wheat- Low Calorie Bread)",
-   "original": "12 Slices of Bread of your choice (Used Sara Lee Whole Wheat- Low Calorie Bread)"
-  },
-  {
-   "line": "340 g 96/4 Lean Ground Beef (12 oz)",
-   "original": "12oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "60g Fresh Avocado",
-   "original": "60g Fresh Avocado"
-  },
-  {
-   "line": "42g Light Shredded Mozzarella",
-   "original": "42g Light Shredded Mozzarella"
-  },
-  {
-   "line": "Egg Whites for Egg Wash",
-   "original": "Egg Whites for Egg Wash"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "roll",
-   "slice",
-   "preheat",
-   "season",
-   "cook",
-   "slice",
-   "top",
-   "brush",
-   "cook"
+  "slug": "air-fryer-burger-bread-pop-tart",
+  "name": "Air Fryer Burger Bread Pop Tart",
+  "paprika_uid": "834E88DD-AD7E-4A41-9A3B-B6B15CF4E4E8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "12 Slices of Bread of your choice (Used Sara Lee Whole Wheat- Low Calorie Bread)",
+      "original": "12 Slices of Bread of your choice (Used Sara Lee Whole Wheat- Low Calorie Bread)"
+    },
+    {
+      "line": "340 g 96/4 Lean Ground Beef (12 oz)",
+      "original": "12oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "60g Fresh Avocado",
+      "original": "60g Fresh Avocado"
+    },
+    {
+      "line": "42g Light Shredded Mozzarella",
+      "original": "42g Light Shredded Mozzarella"
+    },
+    {
+      "line": "Egg Whites for Egg Wash",
+      "original": "Egg Whites for Egg Wash"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 197.0,
-   "fat_g": 5.0,
-   "carbs_g": 20.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "roll",
+      "slice",
+      "preheat",
+      "season",
+      "cook",
+      "slice",
+      "top",
+      "brush",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/air-fryer-burger-bread-pop-tart/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 197.0,
+      "fat_g": 5.0,
+      "carbs_g": 20.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/air-fryer-burger-bread-pop-tart/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

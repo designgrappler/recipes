@@ -1,78 +1,81 @@
 {
- "slug": "mac-cheese-burger",
- "name": "Mac & Cheese Burger",
- "paprika_uid": "11CE6B74-DFF4-49A5-9456-4DC1B5FD70DF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
-   "original": "5oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "Sesame Seed Hamburger Bun of Your Choice",
-   "original": "Sesame Seed Hamburger Bun of Your Choice"
-  },
-  {
-   "line": "Ingredients for Mac & Cheese",
-   "original": "Ingredients for Mac & Cheese"
-  },
-  {
-   "line": "(This batch make 4 servings of Mac & Cheese. 1 serving is on top of the burger):",
-   "original": "(This batch make 4 servings of Mac & Cheese. 1 serving is on top of the burger):"
-  },
-  {
-   "line": "112g Elbow Pasta",
-   "original": "112g Elbow Pasta"
-  },
-  {
-   "line": "2 Slices Fat Free American Cheese",
-   "original": "2 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "30g Low Fat Queso",
-   "original": "30g Low Fat Queso"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "top",
-   "boil",
-   "mix",
-   "drain",
-   "toss",
-   "mix",
-   "cook"
+  "slug": "mac-cheese-burger",
+  "name": "Mac & Cheese Burger",
+  "paprika_uid": "11CE6B74-DFF4-49A5-9456-4DC1B5FD70DF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+      "original": "5oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "Sesame Seed Hamburger Bun of Your Choice",
+      "original": "Sesame Seed Hamburger Bun of Your Choice"
+    },
+    {
+      "line": "Ingredients for Mac & Cheese",
+      "original": "Ingredients for Mac & Cheese"
+    },
+    {
+      "line": "(This batch make 4 servings of Mac & Cheese. 1 serving is on top of the burger):",
+      "original": "(This batch make 4 servings of Mac & Cheese. 1 serving is on top of the burger):"
+    },
+    {
+      "line": "112g Elbow Pasta",
+      "original": "112g Elbow Pasta"
+    },
+    {
+      "line": "2 Slices Fat Free American Cheese",
+      "original": "2 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "30g Low Fat Queso",
+      "original": "30g Low Fat Queso"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 458.0,
-   "fat_g": 10.0,
-   "carbs_g": 49.0,
-   "protein_g": 43.0
+  "method_outline": {
+    "steps": [
+      "top",
+      "boil",
+      "mix",
+      "drain",
+      "toss",
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/mac-cheese-burger/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 458.0,
+      "fat_g": 10.0,
+      "carbs_g": 49.0,
+      "protein_g": 43.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/mac-cheese-burger/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

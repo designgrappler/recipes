@@ -1,77 +1,80 @@
 {
- "slug": "93-cal-protein-reeses-peanut-butter-cups",
- "name": "93 Cal Protein Reese’s Peanut Butter Cups",
- "paprika_uid": "49A69F81-0AA0-4D02-B8E3-086F60F87B7F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 12)"
-  },
-  {
-   "line": "120g Dark Chocolate",
-   "original": "120g Dark Chocolate"
-  },
-  {
-   "line": "12g Coconut Oil",
-   "original": "12g Coconut Oil"
-  },
-  {
-   "line": "32g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "32g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "32g Peanut Nutter Cookie Protein Cookie Butter Powder",
-   "original": "32g Peanut Nutter Cookie Protein Cookie Butter Powder"
-  },
-  {
-   "line": "32g Powdered PB",
-   "original": "32g Powdered PB"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "Sea Salt Flakes for topping",
-   "original": "Sea Salt Flakes for topping"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "microwave",
-   "melt",
-   "spread",
-   "freeze",
-   "combine",
-   "fill",
-   "pour",
-   "freeze"
+  "slug": "93-cal-protein-reeses-peanut-butter-cups",
+  "name": "93 Cal Protein Reese’s Peanut Butter Cups",
+  "paprika_uid": "49A69F81-0AA0-4D02-B8E3-086F60F87B7F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 12)"
+    },
+    {
+      "line": "120g Dark Chocolate",
+      "original": "120g Dark Chocolate"
+    },
+    {
+      "line": "12g Coconut Oil",
+      "original": "12g Coconut Oil"
+    },
+    {
+      "line": "32g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "32g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "32g Peanut Nutter Cookie Protein Cookie Butter Powder",
+      "original": "32g Peanut Nutter Cookie Protein Cookie Butter Powder"
+    },
+    {
+      "line": "32g Powdered PB",
+      "original": "32g Powdered PB"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "Sea Salt Flakes for topping",
+      "original": "Sea Salt Flakes for topping"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 95,
-   "fat_g": 5.8,
-   "carbs_g": 6.5,
-   "protein_g": 4.9
+  "method_outline": {
+    "steps": [
+      "microwave",
+      "melt",
+      "spread",
+      "freeze",
+      "combine",
+      "fill",
+      "pour",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 12 servings from the mold count in the directions."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=93%20Cal%20Protein%20Reese%E2%80%99s%20Peanut%20Butter%20Cups",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 95,
+      "fat_g": 5.8,
+      "carbs_g": 6.5,
+      "protein_g": 4.9
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 12 servings from the mold count in the directions."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=93%20Cal%20Protein%20Reese%E2%80%99s%20Peanut%20Butter%20Cups",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

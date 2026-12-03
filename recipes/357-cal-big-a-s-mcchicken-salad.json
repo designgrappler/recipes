@@ -1,46 +1,49 @@
 {
- "slug": "357-cal-big-a-s-mcchicken-salad",
- "name": "357 Cal Big A*S McChicken Salad",
- "paprika_uid": "B6ED4CB3-088C-47DD-8719-84A6ED61F276",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Macros for each Spicy McChicken Patty"
-  },
-  {
-   "line": "142 Cals, 6g Carbs, 1.5g Fat, 26g Protein",
-   "original": "142 Cals, 6g Carbs, 1.5g Fat, 26g Protein"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "blend",
-   "spray"
+  "slug": "357-cal-big-a-s-mcchicken-salad",
+  "name": "357 Cal Big A*S McChicken Salad",
+  "paprika_uid": "B6ED4CB3-088C-47DD-8719-84A6ED61F276",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Macros for each Spicy McChicken Patty"
+    },
+    {
+      "line": "142 Cals, 6g Carbs, 1.5g Fat, 26g Protein",
+      "original": "142 Cals, 6g Carbs, 1.5g Fat, 26g Protein"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 357.0,
-   "fat_g": 5.0,
-   "carbs_g": 28.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "blend",
+      "spray"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/357-cal-big-as-mcchicken-salad/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 357.0,
+      "fat_g": 5.0,
+      "carbs_g": 28.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/357-cal-big-as-mcchicken-salad/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,97 +1,100 @@
 {
- "slug": "353-cal-spring-roll-salad",
- "name": "353 Cal Spring Roll Salad",
- "paprika_uid": "0A897B78-6D2F-415A-B3DD-22A611010D9C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Spring Roll Salad",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Salad"
-  },
-  {
-   "line": "1.5 Cup Romaine",
-   "original": "1.5 Cup Romaine"
-  },
-  {
-   "line": "50g Bell Pepper",
-   "original": "50g Bell Pepper"
-  },
-  {
-   "line": "50g Red Cabbage",
-   "original": "50g Red Cabbage"
-  },
-  {
-   "line": "30g Cucumber",
-   "original": "30g Cucumber"
-  },
-  {
-   "line": "30g Carrots",
-   "original": "30g Carrots"
-  },
-  {
-   "line": "3g Fresh Chopped Basil",
-   "original": "3g Fresh Chopped Basil"
-  },
-  {
-   "line": "57 g Rice Noodles (weighed raw) (2 oz)",
-   "original": "2oz Rice Noodles (weighed raw)"
-  },
-  {
-   "heading": "Low Cal Thai Peanut Dressing"
-  },
-  {
-   "line": "32g Powdered PB",
-   "original": "32g Powdered PB"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "17g Reduced Sodium Soy Sauce",
-   "original": "17g Reduced Sodium Soy Sauce"
-  },
-  {
-   "line": "4g Rice Vinegar",
-   "original": "4g Rice Vinegar"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "227 g Fresh Large Shrimp (8 oz)",
-   "original": "8oz Fresh Large Shrimp"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "top",
-   "season"
+  "slug": "353-cal-spring-roll-salad",
+  "name": "353 Cal Spring Roll Salad",
+  "paprika_uid": "0A897B78-6D2F-415A-B3DD-22A611010D9C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Spring Roll Salad",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Salad"
+    },
+    {
+      "line": "1.5 Cup Romaine",
+      "original": "1.5 Cup Romaine"
+    },
+    {
+      "line": "50g Bell Pepper",
+      "original": "50g Bell Pepper"
+    },
+    {
+      "line": "50g Red Cabbage",
+      "original": "50g Red Cabbage"
+    },
+    {
+      "line": "30g Cucumber",
+      "original": "30g Cucumber"
+    },
+    {
+      "line": "30g Carrots",
+      "original": "30g Carrots"
+    },
+    {
+      "line": "3g Fresh Chopped Basil",
+      "original": "3g Fresh Chopped Basil"
+    },
+    {
+      "line": "57 g Rice Noodles (weighed raw) (2 oz)",
+      "original": "2oz Rice Noodles (weighed raw)"
+    },
+    {
+      "heading": "Low Cal Thai Peanut Dressing"
+    },
+    {
+      "line": "32g Powdered PB",
+      "original": "32g Powdered PB"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "17g Reduced Sodium Soy Sauce",
+      "original": "17g Reduced Sodium Soy Sauce"
+    },
+    {
+      "line": "4g Rice Vinegar",
+      "original": "4g Rice Vinegar"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "227 g Fresh Large Shrimp (8 oz)",
+      "original": "8oz Fresh Large Shrimp"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 353.0,
-   "fat_g": 5.0,
-   "carbs_g": 24.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "top",
+      "season"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/353-cal-spring-roll-salad/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 353.0,
+      "fat_g": 5.0,
+      "carbs_g": 24.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/353-cal-spring-roll-salad/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

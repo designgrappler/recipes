@@ -1,72 +1,75 @@
 {
- "slug": "236-cal-melted-ice-cream-protein-cookie-dough-cereal",
- "name": "236 Cal Melted Ice Cream Protein Cookie Dough Cereal",
- "paprika_uid": "D79FFE6E-1CC1-49D0-83E0-B45EF43D7306",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients"
-  },
-  {
-   "line": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
-   "original": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
-  },
-  {
-   "line": "20g PB Party @ProteinCookieButter Powder",
-   "original": "20g PB Party @ProteinCookieButter Powder"
-  },
-  {
-   "line": "10g Powdered PB",
-   "original": "10g Powdered PB"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "1g Ground Cinnamon",
-   "original": "1g Ground Cinnamon"
-  },
-  {
-   "line": "Dash of Nutmeg",
-   "original": "Dash of Nutmeg"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook"
+  "slug": "236-cal-melted-ice-cream-protein-cookie-dough-cereal",
+  "name": "236 Cal Melted Ice Cream Protein Cookie Dough Cereal",
+  "paprika_uid": "D79FFE6E-1CC1-49D0-83E0-B45EF43D7306",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients"
+    },
+    {
+      "line": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+      "original": "30g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+    },
+    {
+      "line": "20g PB Party @ProteinCookieButter Powder",
+      "original": "20g PB Party @ProteinCookieButter Powder"
+    },
+    {
+      "line": "10g Powdered PB",
+      "original": "10g Powdered PB"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "1g Ground Cinnamon",
+      "original": "1g Ground Cinnamon"
+    },
+    {
+      "line": "Dash of Nutmeg",
+      "original": "Dash of Nutmeg"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "30-45"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 236.0,
-   "fat_g": 4.0,
-   "carbs_g": 11.0,
-   "protein_g": 39.0
+  "method_outline": {
+    "steps": [
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "30-45"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/236-cal-melted-ice-cream-protein-cookie-dough-cereal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 236.0,
+      "fat_g": 4.0,
+      "carbs_g": 11.0,
+      "protein_g": 39.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/236-cal-melted-ice-cream-protein-cookie-dough-cereal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

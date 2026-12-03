@@ -1,76 +1,79 @@
 {
- "slug": "soft-and-fluffy-garlic-knots",
- "name": "Soft and Fluffy Garlic Knots",
- "paprika_uid": "5664BBCF-79B5-4209-AF9F-01AC7FC8EA38",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Garlic Knots",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 8 Garlic Knots"
-  },
-  {
-   "line": "180g All Purpose Flour",
-   "original": "180g All Purpose Flour"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "280g Plain Nonfat Greek Yogurt",
-   "original": "280g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "28g Olive Oil",
-   "original": "28g Olive Oil"
-  },
-  {
-   "line": "3 Cloves Garlic",
-   "original": "3 Cloves Garlic"
-  },
-  {
-   "line": "Parsley",
-   "original": "Parsley"
-  },
-  {
-   "line": "*Some of the Olive Oil will be leftover so I estimated I used 21g of the 28g needed for the recipe",
-   "original": "*Some of the Olive Oil will be leftover so I estimated I used 21g of the 28g needed for the recipe"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "top",
-   "roll",
-   "brush"
+  "slug": "soft-and-fluffy-garlic-knots",
+  "name": "Soft and Fluffy Garlic Knots",
+  "paprika_uid": "5664BBCF-79B5-4209-AF9F-01AC7FC8EA38",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Garlic Knots",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 8 Garlic Knots"
+    },
+    {
+      "line": "180g All Purpose Flour",
+      "original": "180g All Purpose Flour"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "280g Plain Nonfat Greek Yogurt",
+      "original": "280g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "28g Olive Oil",
+      "original": "28g Olive Oil"
+    },
+    {
+      "line": "3 Cloves Garlic",
+      "original": "3 Cloves Garlic"
+    },
+    {
+      "line": "Parsley",
+      "original": "Parsley"
+    },
+    {
+      "line": "*Some of the Olive Oil will be leftover so I estimated I used 21g of the 28g needed for the recipe",
+      "original": "*Some of the Olive Oil will be leftover so I estimated I used 21g of the 28g needed for the recipe"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "20",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 141.0,
-   "fat_g": 3.5,
-   "carbs_g": 21.0,
-   "protein_g": 6.5
+  "method_outline": {
+    "steps": [
+      "cool",
+      "top",
+      "roll",
+      "brush"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "20",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/soft-and-fluffy-garlic-knots/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 141.0,
+      "fat_g": 3.5,
+      "carbs_g": 21.0,
+      "protein_g": 6.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/soft-and-fluffy-garlic-knots/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

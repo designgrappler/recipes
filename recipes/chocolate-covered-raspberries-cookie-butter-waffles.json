@@ -1,88 +1,91 @@
 {
- "slug": "chocolate-covered-raspberries-cookie-butter-waffles",
- "name": "Chocolate Covered Raspberries Cookie Butter Waffles",
- "paprika_uid": "9AA580E7-F08A-492E-8ACE-8DADA5B12746",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6 Waffles or 2 Belgian Waffles",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Waffles"
-  },
-  {
-   "line": "64g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "64g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "1 Whole Large Egg",
-   "original": "1 Whole Large Egg"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Cookie Butter Icing"
-  },
-  {
-   "line": "24g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "24g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30-40ml Cold Water",
-   "original": "30-40ml Cold Water"
-  },
-  {
-   "heading": "Other Toppings"
-  },
-  {
-   "line": "50g Red Raspberries",
-   "original": "50g Red Raspberries"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "mix",
-   "preheat",
-   "cook",
-   "cool",
-   "prep",
-   "toast",
-   "cook",
-   "mix",
-   "freeze"
+  "slug": "chocolate-covered-raspberries-cookie-butter-waffles",
+  "name": "Chocolate Covered Raspberries Cookie Butter Waffles",
+  "paprika_uid": "9AA580E7-F08A-492E-8ACE-8DADA5B12746",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6 Waffles or 2 Belgian Waffles",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Waffles"
+    },
+    {
+      "line": "64g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "64g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "1 Whole Large Egg",
+      "original": "1 Whole Large Egg"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Cookie Butter Icing"
+    },
+    {
+      "line": "24g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "24g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30-40ml Cold Water",
+      "original": "30-40ml Cold Water"
+    },
+    {
+      "heading": "Other Toppings"
+    },
+    {
+      "line": "50g Red Raspberries",
+      "original": "50g Red Raspberries"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10-15",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 416.0,
-   "fat_g": 12.0,
-   "carbs_g": 33.0,
-   "protein_g": 44.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "mix",
+      "preheat",
+      "cook",
+      "cool",
+      "prep",
+      "toast",
+      "cook",
+      "mix",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10-15",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-covered-raspberries-cookie-butter-waffles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 416.0,
+      "fat_g": 12.0,
+      "carbs_g": 33.0,
+      "protein_g": 44.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-covered-raspberries-cookie-butter-waffles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

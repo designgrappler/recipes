@@ -1,56 +1,59 @@
 {
- "slug": "fudge-brownie-cheesecake-protein-frosting",
- "name": "Fudge Brownie Cheesecake Protein Frosting",
- "paprika_uid": "BBA7B73F-3F4D-4F30-AE52-B1EF0C5ECADC",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "16",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 16 2Tbs Servings"
+  "slug": "fudge-brownie-cheesecake-protein-frosting",
+  "name": "Fudge Brownie Cheesecake Protein Frosting",
+  "paprika_uid": "BBA7B73F-3F4D-4F30-AE52-B1EF0C5ECADC",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "16",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 16 2Tbs Servings"
+    },
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "227g Plain NonFat Greek Yogurt",
+      "original": "227g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Brownie Batter Protein Cookie Butter Powder",
+      "original": "20g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 36,
+      "fat_g": 0.4,
+      "carbs_g": 2,
+      "protein_g": 6.2
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
   },
-  {
-   "line": "227g Plain NonFat Greek Yogurt",
-   "original": "227g Plain NonFat Greek Yogurt"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/fudge-brownie-cheesecake-protein-frosting/",
+    "exact_page": true
   },
-  {
-   "line": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "40g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Brownie Batter Protein Cookie Butter Powder",
-   "original": "20g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 36,
-   "fat_g": 0.4,
-   "carbs_g": 2,
-   "protein_g": 6.2
-  },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/fudge-brownie-cheesecake-protein-frosting/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

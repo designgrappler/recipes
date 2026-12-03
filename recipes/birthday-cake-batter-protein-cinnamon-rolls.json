@@ -1,95 +1,98 @@
 {
- "slug": "birthday-cake-batter-protein-cinnamon-rolls",
- "name": "Birthday Cake Batter Protein Cinnamon Rolls",
- "paprika_uid": "1D3DE1A5-7AB3-4441-A101-48FF1C7E0153",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Birthday Cake Roll Dough"
-  },
-  {
-   "line": "150g Self rising Flour",
-   "original": "150g Self rising Flour"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g Birthday Cake Batter Vegan Protein Cookie Butter Powder",
-   "original": "30g Birthday Cake Batter Vegan Protein Cookie Butter Powder"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "227g Plain Non Fat Greek Yogurt",
-   "original": "227g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "28g Light Butter",
-   "original": "28g Light Butter"
-  },
-  {
-   "line": "Ingredients for Filling & Frosting (makes 16 servings)",
-   "original": "Ingredients for Filling & Frosting (makes 16 servings)"
-  },
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
-  },
-  {
-   "line": "227g Plain Non Fat Greek Yogurt",
-   "original": "227g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cool",
-   "combine",
-   "cool",
-   "roll",
-   "layer",
-   "roll",
-   "bread",
-   "roll",
-   "spray"
+  "slug": "birthday-cake-batter-protein-cinnamon-rolls",
+  "name": "Birthday Cake Batter Protein Cinnamon Rolls",
+  "paprika_uid": "1D3DE1A5-7AB3-4441-A101-48FF1C7E0153",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Birthday Cake Roll Dough"
+    },
+    {
+      "line": "150g Self rising Flour",
+      "original": "150g Self rising Flour"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g Birthday Cake Batter Vegan Protein Cookie Butter Powder",
+      "original": "30g Birthday Cake Batter Vegan Protein Cookie Butter Powder"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "227g Plain Non Fat Greek Yogurt",
+      "original": "227g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "28g Light Butter",
+      "original": "28g Light Butter"
+    },
+    {
+      "line": "Ingredients for Filling & Frosting (makes 16 servings)",
+      "original": "Ingredients for Filling & Frosting (makes 16 servings)"
+    },
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "227g Plain Non Fat Greek Yogurt",
+      "original": "227g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "20",
-   "22",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 128.0,
-   "fat_g": 1.75,
-   "carbs_g": 15.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cool",
+      "combine",
+      "cool",
+      "roll",
+      "layer",
+      "roll",
+      "bread",
+      "roll",
+      "spray"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "20",
+      "22",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/birthday-cake-batter-protein-cinnamon-rolls/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 128.0,
+      "fat_g": 1.75,
+      "carbs_g": 15.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/birthday-cake-batter-protein-cinnamon-rolls/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

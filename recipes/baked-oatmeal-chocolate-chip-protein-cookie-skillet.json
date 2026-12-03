@@ -1,90 +1,93 @@
 {
- "slug": "baked-oatmeal-chocolate-chip-protein-cookie-skillet",
- "name": "Baked Oatmeal Chocolate Chip Protein Cookie Skillet",
- "paprika_uid": "94EE8C00-06D5-4889-B57E-5EAAE94DE0DA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for One Skillet"
-  },
-  {
-   "line": "60g Oats (I ground them into oat flour but this is optional)",
-   "original": "60g Oats (I ground them into oat flour but this is optional)"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter Powder",
-   "original": "15g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g All Purpose Flour",
-   "original": "10g All Purpose Flour"
-  },
-  {
-   "line": "6g Coconut Flour",
-   "original": "6g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Soda",
-   "original": "5g Baking Soda"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "50g Unsweetened Apple Sauce",
-   "original": "50g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "50g Plain NonFat Greek Yogurt",
-   "original": "50g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "cook",
-   "spray",
-   "bake",
-   "cook"
+  "slug": "baked-oatmeal-chocolate-chip-protein-cookie-skillet",
+  "name": "Baked Oatmeal Chocolate Chip Protein Cookie Skillet",
+  "paprika_uid": "94EE8C00-06D5-4889-B57E-5EAAE94DE0DA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for One Skillet"
+    },
+    {
+      "line": "60g Oats (I ground them into oat flour but this is optional)",
+      "original": "60g Oats (I ground them into oat flour but this is optional)"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter Powder",
+      "original": "15g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g All Purpose Flour",
+      "original": "10g All Purpose Flour"
+    },
+    {
+      "line": "6g Coconut Flour",
+      "original": "6g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Soda",
+      "original": "5g Baking Soda"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "50g Unsweetened Apple Sauce",
+      "original": "50g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "50g Plain NonFat Greek Yogurt",
+      "original": "50g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "15",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 593.0,
-   "fat_g": 16.0,
-   "carbs_g": 74.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "cook",
+      "spray",
+      "bake",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "15",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/baked-oatmeal-chocolate-chip-protein-cookie-skillet/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 593.0,
+      "fat_g": 16.0,
+      "carbs_g": 74.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/baked-oatmeal-chocolate-chip-protein-cookie-skillet/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,55 +1,58 @@
 {
- "slug": "birthday-cake-milkshake",
- "name": "Birthday Cake Milkshake",
- "paprika_uid": "361DC220-6D2D-418D-B89B-16EE62A240A2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Whole Milkshake"
-  },
-  {
-   "line": "150g Frozen Strawberries",
-   "original": "150g Frozen Strawberries"
-  },
-  {
-   "line": "250ml Unsweetened Vanilla Almond Milk",
-   "original": "250ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "16g Golden Cookie Sandwich Protein Cookie Butter Powder",
-   "original": "16g Golden Cookie Sandwich Protein Cookie Butter Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "combine",
-   "blend"
+  "slug": "birthday-cake-milkshake",
+  "name": "Birthday Cake Milkshake",
+  "paprika_uid": "361DC220-6D2D-418D-B89B-16EE62A240A2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Whole Milkshake"
+    },
+    {
+      "line": "150g Frozen Strawberries",
+      "original": "150g Frozen Strawberries"
+    },
+    {
+      "line": "250ml Unsweetened Vanilla Almond Milk",
+      "original": "250ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "16g Golden Cookie Sandwich Protein Cookie Butter Powder",
+      "original": "16g Golden Cookie Sandwich Protein Cookie Butter Powder"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 265.0,
-   "fat_g": 5.0,
-   "carbs_g": 22.0,
-   "protein_g": 33.0
+  "method_outline": {
+    "steps": [
+      "combine",
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/birthday-cake-milkshake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 265.0,
+      "fat_g": 5.0,
+      "carbs_g": 22.0,
+      "protein_g": 33.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/birthday-cake-milkshake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

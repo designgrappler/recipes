@@ -1,103 +1,106 @@
 {
- "slug": "696-cal-12-oreo-protein-dessert-pizza",
- "name": "696 Cal 12” OREO Protein Dessert Pizza",
- "paprika_uid": "E0CB8507-8556-486F-8B7C-26C54D116D09",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 12” Protein Dessert Crust"
-  },
-  {
-   "line": "40g Self Rising Flour",
-   "original": "40g Self Rising Flour"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for OREO Frosting"
-  },
-  {
-   "line": "45g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "45g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "22g Black Cocoa Powder",
-   "original": "22g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "heading": "Ingredients for Protein Icing (only used a little bit of it)"
-  },
-  {
-   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  },
-  {
-   "heading": "Additional Toppings"
-  },
-  {
-   "line": "Crushed OREO Thins (not in macros)",
-   "original": "Crushed OREO Thins (not in macros)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread",
-   "cool",
-   "slice"
+  "slug": "696-cal-12-oreo-protein-dessert-pizza",
+  "name": "696 Cal 12” OREO Protein Dessert Pizza",
+  "paprika_uid": "E0CB8507-8556-486F-8B7C-26C54D116D09",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 12” Protein Dessert Crust"
+    },
+    {
+      "line": "40g Self Rising Flour",
+      "original": "40g Self Rising Flour"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for OREO Frosting"
+    },
+    {
+      "line": "45g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "45g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "22g Black Cocoa Powder",
+      "original": "22g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "heading": "Ingredients for Protein Icing (only used a little bit of it)"
+    },
+    {
+      "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    },
+    {
+      "heading": "Additional Toppings"
+    },
+    {
+      "line": "Crushed OREO Thins (not in macros)",
+      "original": "Crushed OREO Thins (not in macros)"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 696.0,
-   "fat_g": 8.0,
-   "carbs_g": 60.0,
-   "protein_g": 90.0
+  "method_outline": {
+    "steps": [
+      "spread",
+      "cool",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/696-cal-12-oreo-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 696.0,
+      "fat_g": 8.0,
+      "carbs_g": 60.0,
+      "protein_g": 90.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/696-cal-12-oreo-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

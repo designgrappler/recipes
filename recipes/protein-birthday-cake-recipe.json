@@ -1,102 +1,105 @@
 {
- "slug": "protein-birthday-cake-recipe",
- "name": "Protein Birthday Cake Recipe",
- "paprika_uid": "E8068223-5098-4278-B5F5-B28085748006",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "Makes 3 8in Cakes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 3 8in Cakes made into Triple Layer Cake"
-  },
-  {
-   "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "75g All Purpose Flour",
-   "original": "75g All Purpose Flour"
-  },
-  {
-   "line": "36g Birthday Cake Batter Protein Cookie Butter Powder",
-   "original": "36g Birthday Cake Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g Coconut Flour",
-   "original": "30g Coconut Flour"
-  },
-  {
-   "line": "15g Zero Cal Sweetener of your choice",
-   "original": "15g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "15g Baking Powder",
-   "original": "15g Baking Powder"
-  },
-  {
-   "line": "412g Plain Nonfat Greek Yogurt",
-   "original": "412g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "412g Egg Whites",
-   "original": "412g Egg Whites"
-  },
-  {
-   "line": "150g Unsweetened Apple Sauce",
-   "original": "150g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "30g Sprinkles",
-   "original": "30g Sprinkles"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
-  },
-  {
-   "line": "227g Plain NonFat Greek Yogurt",
-   "original": "227g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "60g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "60g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "spray",
-   "bake",
-   "cool"
+  "slug": "protein-birthday-cake-recipe",
+  "name": "Protein Birthday Cake Recipe",
+  "paprika_uid": "E8068223-5098-4278-B5F5-B28085748006",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "Makes 3 8in Cakes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 3 8in Cakes made into Triple Layer Cake"
+    },
+    {
+      "line": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "75g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "75g All Purpose Flour",
+      "original": "75g All Purpose Flour"
+    },
+    {
+      "line": "36g Birthday Cake Batter Protein Cookie Butter Powder",
+      "original": "36g Birthday Cake Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g Coconut Flour",
+      "original": "30g Coconut Flour"
+    },
+    {
+      "line": "15g Zero Cal Sweetener of your choice",
+      "original": "15g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "15g Baking Powder",
+      "original": "15g Baking Powder"
+    },
+    {
+      "line": "412g Plain Nonfat Greek Yogurt",
+      "original": "412g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "412g Egg Whites",
+      "original": "412g Egg Whites"
+    },
+    {
+      "line": "150g Unsweetened Apple Sauce",
+      "original": "150g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "30g Sprinkles",
+      "original": "30g Sprinkles"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "227g Plain NonFat Greek Yogurt",
+      "original": "227g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "60g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "60g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "20-25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 210.0,
-   "fat_g": 2.5,
-   "carbs_g": 20.0,
-   "protein_g": 27.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "spray",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "20-25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-birthday-cake-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 210.0,
+      "fat_g": 2.5,
+      "carbs_g": 20.0,
+      "protein_g": 27.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-birthday-cake-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

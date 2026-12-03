@@ -1,77 +1,83 @@
 {
- "slug": "thai-green-curry-with-tofu-and-vegetables",
- "name": "Thai Green Curry with Tofu and Vegetables",
- "paprika_uid": "4F3F6E31-B2B3-452E-8211-0682EBC4772B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "198 g chicken, cut into strips (7 oz)",
-   "original": "7oz  chicken, cut into strips"
-  },
-  {
-   "line": "1 cup Chinese eggplant, sliced",
-   "original": "1 cup Chinese eggplant, sliced"
-  },
-  {
-   "line": "1/2 cup Red bell pepper, sliced",
-   "original": "1/2 cup Red bell pepper, sliced"
-  },
-  {
-   "line": "1/3 cup Light coconut milk",
-   "original": "1/3 cup Light coconut milk"
-  },
-  {
-   "line": "1 tbsp Thai green curry paste",
-   "original": "1 tbsp Thai green curry paste"
-  },
-  {
-   "line": "1/2 cup Low-sodium vegetable broth",
-   "original": "1/2 cup Low-sodium vegetable broth"
-  },
-  {
-   "line": "1/3 cup Cooked jasmine rice",
-   "original": "1/3 cup Cooked jasmine rice"
-  },
-  {
-   "line": "1 tbsp Fresh cilantro, chopped",
-   "original": "1 tbsp Fresh cilantro, chopped"
-  },
-  {
-   "line": "1 tsp Lime juice",
-   "original": "1 tsp Lime juice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "pour",
-   "stir"
+  "slug": "thai-green-curry-with-tofu-and-vegetables",
+  "name": "Thai Green Curry with Tofu and Vegetables",
+  "paprika_uid": "4F3F6E31-B2B3-452E-8211-0682EBC4772B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "198 g chicken, cut into strips (7 oz)",
+      "original": "7oz  chicken, cut into strips"
+    },
+    {
+      "line": "1 cup Chinese eggplant, sliced",
+      "original": "1 cup Chinese eggplant, sliced"
+    },
+    {
+      "line": "1/2 cup Red bell pepper, sliced",
+      "original": "1/2 cup Red bell pepper, sliced"
+    },
+    {
+      "line": "1/3 cup Light coconut milk",
+      "original": "1/3 cup Light coconut milk"
+    },
+    {
+      "line": "1 tbsp Thai green curry paste",
+      "original": "1 tbsp Thai green curry paste"
+    },
+    {
+      "line": "1/2 cup Low-sodium vegetable broth",
+      "original": "1/2 cup Low-sodium vegetable broth"
+    },
+    {
+      "line": "1/3 cup Cooked jasmine rice",
+      "original": "1/3 cup Cooked jasmine rice"
+    },
+    {
+      "line": "1 tbsp Fresh cilantro, chopped",
+      "original": "1 tbsp Fresh cilantro, chopped"
+    },
+    {
+      "line": "1 tsp Lime juice",
+      "original": "1 tsp Lime juice"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "1",
-   "10",
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 515.0,
-   "fat_g": 15.0,
-   "carbs_g": 62.0,
-   "protein_g": 33.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "pour",
+      "stir"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "1",
+      "10",
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/1/lunch",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 515.0,
+      "fat_g": 15.0,
+      "carbs_g": 62.0,
+      "protein_g": 33.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/1/lunch",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Lunch",
+    "Thai"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

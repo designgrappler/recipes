@@ -1,104 +1,107 @@
 {
- "slug": "protein-chocolate-chip-cookie-butter-pie",
- "name": "Protein Chocolate Chip Cookie Butter Pie",
- "paprika_uid": "74F52BE2-4EB6-49CA-BF21-E02D2E6F1ED3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Ingredients for Pie Crust (makes 4 crusts)",
-   "original": "Ingredients for Pie Crust (makes 4 crusts)"
-  },
-  {
-   "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "8g Ultra Fine Almond Flour",
-   "original": "8g Ultra Fine Almond Flour"
-  },
-  {
-   "line": "8g All Purpose Flour",
-   "original": "8g All Purpose Flour"
-  },
-  {
-   "line": "8g Powdered PB",
-   "original": "8g Powdered PB"
-  },
-  {
-   "line": "11g Light Butter",
-   "original": "11g Light Butter"
-  },
-  {
-   "line": "22g Plain NonFat Greek Yogurt",
-   "original": "22g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "4g Stevia",
-   "original": "4g Stevia"
-  },
-  {
-   "heading": "Ingredients for Protein Cookie Butter (for 4 pies)"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "24g Powdered PB",
-   "original": "24g Powdered PB"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "8g Stevia",
-   "original": "8g Stevia"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cover",
-   "cool",
-   "fill",
-   "bake",
-   "freeze",
-   "cool"
+  "slug": "protein-chocolate-chip-cookie-butter-pie",
+  "name": "Protein Chocolate Chip Cookie Butter Pie",
+  "paprika_uid": "74F52BE2-4EB6-49CA-BF21-E02D2E6F1ED3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Ingredients for Pie Crust (makes 4 crusts)",
+      "original": "Ingredients for Pie Crust (makes 4 crusts)"
+    },
+    {
+      "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "8g Ultra Fine Almond Flour",
+      "original": "8g Ultra Fine Almond Flour"
+    },
+    {
+      "line": "8g All Purpose Flour",
+      "original": "8g All Purpose Flour"
+    },
+    {
+      "line": "8g Powdered PB",
+      "original": "8g Powdered PB"
+    },
+    {
+      "line": "11g Light Butter",
+      "original": "11g Light Butter"
+    },
+    {
+      "line": "22g Plain NonFat Greek Yogurt",
+      "original": "22g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "4g Stevia",
+      "original": "4g Stevia"
+    },
+    {
+      "heading": "Ingredients for Protein Cookie Butter (for 4 pies)"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "24g Powdered PB",
+      "original": "24g Powdered PB"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "8g Stevia",
+      "original": "8g Stevia"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10-15",
-   "4-6",
-   "10-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 177.0,
-   "fat_g": 5.0,
-   "carbs_g": 14.0,
-   "protein_g": 19.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cover",
+      "cool",
+      "fill",
+      "bake",
+      "freeze",
+      "cool"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10-15",
+      "4-6",
+      "10-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-butter-pie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 177.0,
+      "fat_g": 5.0,
+      "carbs_g": 14.0,
+      "protein_g": 19.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-chocolate-chip-cookie-butter-pie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

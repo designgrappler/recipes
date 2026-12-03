@@ -1,143 +1,146 @@
 {
- "slug": "bacon-egg-cheese-breakfast-dippers",
- "name": "Bacon, Egg & Cheese Breakfast Dippers",
- "paprika_uid": "D5DB3A74-FD8C-4612-990A-644CF7F28592",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12 servings (serving size: 1 dipper)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "12 Rice Paper Wraps (1 pack)",
-   "original": "12 Rice Paper Wraps (1 pack)"
-  },
-  {
-   "line": "400g Egg Beaters (300g filling + 100g dipping)",
-   "original": "400g Egg Beaters (300g filling + 100g dipping)"
-  },
-  {
-   "line": "180g Chicken Sausage",
-   "original": "180g Chicken Sausage"
-  },
-  {
-   "line": "60g 2% Cheddar Cheese",
-   "original": "60g 2% Cheddar Cheese"
-  },
-  {
-   "line": "12 Slices Center Cut Bacon",
-   "original": "12 Slices Center Cut Bacon"
-  },
-  {
-   "line": "Pinch Garlic Powder",
-   "original": "Pinch Garlic Powder"
-  },
-  {
-   "line": "Pinch Sea Salt",
-   "original": "Pinch Sea Salt"
-  },
-  {
-   "line": "Pinch Black Pepper",
-   "original": "Pinch Black Pepper"
-  },
-  {
-   "line": "Cooking Spray",
-   "original": "Cooking Spray"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "Everything Bagel Seasoning",
-   "original": "Everything Bagel Seasoning"
-  },
-  {
-   "heading": "Creamy Chipotle Maple Sauce"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "113g 2% Cottage Cheese",
-   "original": "113g 2% Cottage Cheese"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "2 Chipotle Peppers in Adobo",
-   "original": "2 Chipotle Peppers in Adobo"
-  },
-  {
-   "line": "10g Adobo Sauce",
-   "original": "10g Adobo Sauce"
-  },
-  {
-   "line": "7g Lime Juice",
-   "original": "7g Lime Juice"
-  },
-  {
-   "line": "30g Water (more if needed)",
-   "original": "30g Water (more if needed)"
-  },
-  {
-   "line": "½ tsp Sea Salt",
-   "original": "½ tsp Sea Salt"
-  },
-  {
-   "line": "½ tsp Garlic Powder",
-   "original": "½ tsp Garlic Powder"
-  },
-  {
-   "line": "½ tsp Onion Powder",
-   "original": "½ tsp Onion Powder"
-  },
-  {
-   "line": "½ tsp Smoked Paprika",
-   "original": "½ tsp Smoked Paprika"
-  },
-  {
-   "line": "¼ tsp Black Pepper",
-   "original": "¼ tsp Black Pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "heat",
-   "cook",
-   "dip",
-   "slice",
-   "fold",
-   "wrap",
-   "spray",
-   "air fry"
+  "slug": "bacon-egg-cheese-breakfast-dippers",
+  "name": "Bacon, Egg & Cheese Breakfast Dippers",
+  "paprika_uid": "D5DB3A74-FD8C-4612-990A-644CF7F28592",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12 servings (serving size: 1 dipper)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "12 Rice Paper Wraps (1 pack)",
+      "original": "12 Rice Paper Wraps (1 pack)"
+    },
+    {
+      "line": "400g Egg Beaters (300g filling + 100g dipping)",
+      "original": "400g Egg Beaters (300g filling + 100g dipping)"
+    },
+    {
+      "line": "180g Chicken Sausage",
+      "original": "180g Chicken Sausage"
+    },
+    {
+      "line": "60g 2% Cheddar Cheese",
+      "original": "60g 2% Cheddar Cheese"
+    },
+    {
+      "line": "12 Slices Center Cut Bacon",
+      "original": "12 Slices Center Cut Bacon"
+    },
+    {
+      "line": "Pinch Garlic Powder",
+      "original": "Pinch Garlic Powder"
+    },
+    {
+      "line": "Pinch Sea Salt",
+      "original": "Pinch Sea Salt"
+    },
+    {
+      "line": "Pinch Black Pepper",
+      "original": "Pinch Black Pepper"
+    },
+    {
+      "line": "Cooking Spray",
+      "original": "Cooking Spray"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "Everything Bagel Seasoning",
+      "original": "Everything Bagel Seasoning"
+    },
+    {
+      "heading": "Creamy Chipotle Maple Sauce"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "113g 2% Cottage Cheese",
+      "original": "113g 2% Cottage Cheese"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "2 Chipotle Peppers in Adobo",
+      "original": "2 Chipotle Peppers in Adobo"
+    },
+    {
+      "line": "10g Adobo Sauce",
+      "original": "10g Adobo Sauce"
+    },
+    {
+      "line": "7g Lime Juice",
+      "original": "7g Lime Juice"
+    },
+    {
+      "line": "30g Water (more if needed)",
+      "original": "30g Water (more if needed)"
+    },
+    {
+      "line": "½ tsp Sea Salt",
+      "original": "½ tsp Sea Salt"
+    },
+    {
+      "line": "½ tsp Garlic Powder",
+      "original": "½ tsp Garlic Powder"
+    },
+    {
+      "line": "½ tsp Onion Powder",
+      "original": "½ tsp Onion Powder"
+    },
+    {
+      "line": "½ tsp Smoked Paprika",
+      "original": "½ tsp Smoked Paprika"
+    },
+    {
+      "line": "¼ tsp Black Pepper",
+      "original": "¼ tsp Black Pepper"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15-18",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 112.0,
-   "fat_g": 3.0,
-   "carbs_g": 9.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "heat",
+      "cook",
+      "dip",
+      "slice",
+      "fold",
+      "wrap",
+      "spray",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15-18",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Bacon%2C%20Egg%20%26%20Cheese%20Breakfast%20Dippers",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 112.0,
+      "fat_g": 3.0,
+      "carbs_g": 9.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Bacon%2C%20Egg%20%26%20Cheese%20Breakfast%20Dippers",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

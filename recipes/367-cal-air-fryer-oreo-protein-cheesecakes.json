@@ -1,107 +1,110 @@
 {
- "slug": "367-cal-air-fryer-oreo-protein-cheesecakes",
- "name": "367 Cal Air Fryer OREO Protein Cheesecakes",
- "paprika_uid": "82FB47A6-4A59-437E-B32F-CD236FF49C36",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Protein Cheesecake",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for OREO Cheesecake (makes 2 Protein Cheesecakes):",
-   "original": "Ingredients for OREO Cheesecake (makes 2 Protein Cheesecakes):"
-  },
-  {
-   "line": "240g 2% Cottage Cheese",
-   "original": "240g 2% Cottage Cheese"
-  },
-  {
-   "line": "240g Plain Non Fat Greek Yogurt",
-   "original": "240g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "50g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "50g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "12g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "4 Crushed OREO Thins",
-   "original": "4 Crushed OREO Thins"
-  },
-  {
-   "heading": "Ingredients for OREO Frosting"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  },
-  {
-   "heading": "Ingredients for Protein Icing (only used a little bit of it)"
-  },
-  {
-   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "cool",
-   "cover",
-   "cool"
+  "slug": "367-cal-air-fryer-oreo-protein-cheesecakes",
+  "name": "367 Cal Air Fryer OREO Protein Cheesecakes",
+  "paprika_uid": "82FB47A6-4A59-437E-B32F-CD236FF49C36",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Protein Cheesecake",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for OREO Cheesecake (makes 2 Protein Cheesecakes):",
+      "original": "Ingredients for OREO Cheesecake (makes 2 Protein Cheesecakes):"
+    },
+    {
+      "line": "240g 2% Cottage Cheese",
+      "original": "240g 2% Cottage Cheese"
+    },
+    {
+      "line": "240g Plain Non Fat Greek Yogurt",
+      "original": "240g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "50g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "50g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "12g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "4 Crushed OREO Thins",
+      "original": "4 Crushed OREO Thins"
+    },
+    {
+      "heading": "Ingredients for OREO Frosting"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    },
+    {
+      "heading": "Ingredients for Protein Icing (only used a little bit of it)"
+    },
+    {
+      "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "17",
-   "30"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 476,
-   "fat_g": 9.2,
-   "carbs_g": 33.3,
-   "protein_g": 67.8
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "cool",
+      "cover",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "17",
+      "30"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/367-cal-air-fryer-oreo-protein-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 476,
+      "fat_g": 9.2,
+      "carbs_g": 33.3,
+      "protein_g": 67.8
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/367-cal-air-fryer-oreo-protein-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

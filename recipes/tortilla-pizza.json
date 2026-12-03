@@ -1,50 +1,53 @@
 {
- "slug": "tortilla-pizza",
- "name": "Tortilla Pizza",
- "paprika_uid": "4605DA9A-D9D4-4B89-AFD4-64049DD211E2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Pizza",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 Large Tortilla (mine had 34g carbs)",
-   "original": "1 Large Tortilla (mine had 34g carbs)"
-  },
-  {
-   "line": "90g Marinara",
-   "original": "90g Marinara"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice"
+  "slug": "tortilla-pizza",
+  "name": "Tortilla Pizza",
+  "paprika_uid": "4605DA9A-D9D4-4B89-AFD4-64049DD211E2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Pizza",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 Large Tortilla (mine had 34g carbs)",
+      "original": "1 Large Tortilla (mine had 34g carbs)"
+    },
+    {
+      "line": "90g Marinara",
+      "original": "90g Marinara"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 360.0,
-   "fat_g": 13.0,
-   "carbs_g": 38.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/tortilla-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 360.0,
+      "fat_g": 13.0,
+      "carbs_g": 38.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/tortilla-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,88 +1,91 @@
 {
- "slug": "226-cal-cosmic-brownie-uncrustable-protein-pop-tarts",
- "name": "226 Cal Cosmic Brownie Uncrustable Protein Pop Tarts",
- "paprika_uid": "A42014A6-2629-4CAD-8D31-4993716BEF59",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Brownie Batter Filling and Frosting"
-  },
-  {
-   "line": "60g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "60g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "30g Brownie Batter Protein Cookie Butter Powder",
-   "original": "30g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "15g Unsweetened Baking Cocoa",
-   "original": "15g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "7g Black Cocoa Powder",
-   "original": "7g Black Cocoa Powder"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "Water to consistency (be careful not to add too much!)",
-   "original": "Water to consistency (be careful not to add too much!)"
-  },
-  {
-   "heading": "Rest of ingredients (Make 4 Pop Tarts)"
-  },
-  {
-   "line": "8 Slice Low Calorie Bread of Choice",
-   "original": "8 Slice Low Calorie Bread of Choice"
-  },
-  {
-   "line": "30g Rainbow Chips",
-   "original": "30g Rainbow Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "brown",
-   "slice",
-   "brush",
-   "fill",
-   "slice",
-   "air fry"
+  "slug": "226-cal-cosmic-brownie-uncrustable-protein-pop-tarts",
+  "name": "226 Cal Cosmic Brownie Uncrustable Protein Pop Tarts",
+  "paprika_uid": "A42014A6-2629-4CAD-8D31-4993716BEF59",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Brownie Batter Filling and Frosting"
+    },
+    {
+      "line": "60g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "60g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "30g Brownie Batter Protein Cookie Butter Powder",
+      "original": "30g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "15g Unsweetened Baking Cocoa",
+      "original": "15g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "7g Black Cocoa Powder",
+      "original": "7g Black Cocoa Powder"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "Water to consistency (be careful not to add too much!)",
+      "original": "Water to consistency (be careful not to add too much!)"
+    },
+    {
+      "heading": "Rest of ingredients (Make 4 Pop Tarts)"
+    },
+    {
+      "line": "8 Slice Low Calorie Bread of Choice",
+      "original": "8 Slice Low Calorie Bread of Choice"
+    },
+    {
+      "line": "30g Rainbow Chips",
+      "original": "30g Rainbow Chips"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 226.0,
-   "fat_g": 3.5,
-   "carbs_g": 29.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "brown",
+      "slice",
+      "brush",
+      "fill",
+      "slice",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/226-cal-cosmic-brownie-uncrustable-protein-pop-tarts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 226.0,
+      "fat_g": 3.5,
+      "carbs_g": 29.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/226-cal-cosmic-brownie-uncrustable-protein-pop-tarts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

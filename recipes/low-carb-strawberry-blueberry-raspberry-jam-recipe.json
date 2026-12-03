@@ -1,69 +1,72 @@
 {
- "slug": "low-carb-strawberry-blueberry-raspberry-jam-recipe",
- "name": "Low Carb Strawberry, Blueberry, Raspberry Jam Recipe",
- "paprika_uid": "C799F0AA-5E84-44E1-B2DF-8782F4E529E9",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "227 g Fresh Strawberries, Blueberries or Raspberries (8 oz)",
-   "original": "8oz Fresh Strawberries, Blueberries or Raspberries"
-  },
-  {
-   "line": "4g Stevia",
-   "original": "4g Stevia"
-  },
-  {
-   "line": "2ml Vanilla Extract",
-   "original": "2ml Vanilla Extract"
-  },
-  {
-   "line": "56ml (¼ cup) Water",
-   "original": "56ml (¼ cup) Water"
-  },
-  {
-   "line": "14ml (1 Tbsp) Lemon Juice",
-   "original": "14ml (1 Tbsp) Lemon Juice"
-  },
-  {
-   "line": "4g Sugar Free Strawberry Jello Mix (Can sub 3g Knox Gelatin Powder)",
-   "original": "4g Sugar Free Strawberry Jello Mix (Can sub 3g Knox Gelatin Powder)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "cover",
-   "boil",
-   "mix",
-   "simmer",
-   "mix",
-   "cool"
+  "slug": "low-carb-strawberry-blueberry-raspberry-jam-recipe",
+  "name": "Low Carb Strawberry, Blueberry, Raspberry Jam Recipe",
+  "paprika_uid": "C799F0AA-5E84-44E1-B2DF-8782F4E529E9",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "227 g Fresh Strawberries, Blueberries or Raspberries (8 oz)",
+      "original": "8oz Fresh Strawberries, Blueberries or Raspberries"
+    },
+    {
+      "line": "4g Stevia",
+      "original": "4g Stevia"
+    },
+    {
+      "line": "2ml Vanilla Extract",
+      "original": "2ml Vanilla Extract"
+    },
+    {
+      "line": "56ml (¼ cup) Water",
+      "original": "56ml (¼ cup) Water"
+    },
+    {
+      "line": "14ml (1 Tbsp) Lemon Juice",
+      "original": "14ml (1 Tbsp) Lemon Juice"
+    },
+    {
+      "line": "4g Sugar Free Strawberry Jello Mix (Can sub 3g Knox Gelatin Powder)",
+      "original": "4g Sugar Free Strawberry Jello Mix (Can sub 3g Knox Gelatin Powder)"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "20",
-   "20",
-   "20"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 17,
-   "fat_g": 0.1,
-   "carbs_g": 4.2,
-   "protein_g": 0.2
+  "method_outline": {
+    "steps": [
+      "heat",
+      "cover",
+      "boil",
+      "mix",
+      "simmer",
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "20",
+      "20",
+      "20"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 8 servings (about 1 oz each), enough to fill an 8 oz jar."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-carb-strawberry-blueberry-raspberry-jam-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 17,
+      "fat_g": 0.1,
+      "carbs_g": 4.2,
+      "protein_g": 0.2
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 8 servings (about 1 oz each), enough to fill an 8 oz jar."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-carb-strawberry-blueberry-raspberry-jam-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,119 +1,122 @@
 {
- "slug": "dark-chocolate-raspberry-protein-pop-tart",
- "name": "Dark Chocolate Raspberry Protein Pop Tart",
- "paprika_uid": "E348A040-6DC7-4994-8E42-3C4E555F0ADA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients (Enough for 4 Protein Pop Tarts)"
-  },
-  {
-   "line": "70g All Purpose Flour",
-   "original": "70g All Purpose Flour"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "24g Black Cocoa Powder",
-   "original": "24g Black Cocoa Powder"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "140 Plain Nonfat Greek Yogurt",
-   "original": "140 Plain Nonfat Greek Yogurt"
-  },
-  {
-   "heading": "Raspberry Filling"
-  },
-  {
-   "line": "120g Low Carb Raspberry Jam Recipe",
-   "original": "120g Low Carb Raspberry Jam Recipe"
-  },
-  {
-   "heading": "Ingredients for Chocolate Icing"
-  },
-  {
-   "line": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free Chocolate Pudding Mix (optional)",
-   "original": "4g Sugar Free/Fat Free Chocolate Pudding Mix (optional)"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice (Optional)",
-   "original": "2g Zero Cal Sweetener of your choice (Optional)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "100g Fresh Raspberries",
-   "original": "100g Fresh Raspberries"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Directions"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "freeze",
-   "cool",
-   "roll",
-   "pat",
-   "roll",
-   "brush",
-   "cut",
-   "top",
-   "cool",
-   "bake"
+  "slug": "dark-chocolate-raspberry-protein-pop-tart",
+  "name": "Dark Chocolate Raspberry Protein Pop Tart",
+  "paprika_uid": "E348A040-6DC7-4994-8E42-3C4E555F0ADA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Enough for 4 Protein Pop Tarts)"
+    },
+    {
+      "line": "70g All Purpose Flour",
+      "original": "70g All Purpose Flour"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "24g Black Cocoa Powder",
+      "original": "24g Black Cocoa Powder"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "140 Plain Nonfat Greek Yogurt",
+      "original": "140 Plain Nonfat Greek Yogurt"
+    },
+    {
+      "heading": "Raspberry Filling"
+    },
+    {
+      "line": "120g Low Carb Raspberry Jam Recipe",
+      "original": "120g Low Carb Raspberry Jam Recipe"
+    },
+    {
+      "heading": "Ingredients for Chocolate Icing"
+    },
+    {
+      "line": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Chocolate Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free Chocolate Pudding Mix (optional)",
+      "original": "4g Sugar Free/Fat Free Chocolate Pudding Mix (optional)"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice (Optional)",
+      "original": "2g Zero Cal Sweetener of your choice (Optional)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "100g Fresh Raspberries",
+      "original": "100g Fresh Raspberries"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Directions"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15-20",
-   "7",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 232.0,
-   "fat_g": 4.0,
-   "carbs_g": 29.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "freeze",
+      "cool",
+      "roll",
+      "pat",
+      "roll",
+      "brush",
+      "cut",
+      "top",
+      "cool",
+      "bake"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15-20",
+      "7",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/dark-chocolate-raspberry-protein-pop-tart/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 232.0,
+      "fat_g": 4.0,
+      "carbs_g": 29.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/dark-chocolate-raspberry-protein-pop-tart/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

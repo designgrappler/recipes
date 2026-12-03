@@ -1,87 +1,90 @@
 {
- "slug": "personal-pan-oreo-protein-cake",
- "name": "Personal Pan Oreo Protein Cake",
- "paprika_uid": "9411EB48-1920-47B7-944C-D5D6FB60388B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 5.0,
- "servings_label": "Makes 5 Cakes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 8in Cakes"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "30g Brownie Batter Protein Cookie Butter Powder",
-   "original": "30g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "30g Black Cocoa Powder",
-   "original": "30g Black Cocoa Powder"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "275g Plain Nonfat Greek Yogurt",
-   "original": "275g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "275g Egg Whites",
-   "original": "275g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Apple Sauce",
-   "original": "100g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "128g Protein Cheesecake Frosting",
-   "original": "128g Protein Cheesecake Frosting"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "personal-pan-oreo-protein-cake",
+  "name": "Personal Pan Oreo Protein Cake",
+  "paprika_uid": "9411EB48-1920-47B7-944C-D5D6FB60388B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 5.0,
+  "servings_label": "Makes 5 Cakes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 8in Cakes"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "30g Brownie Batter Protein Cookie Butter Powder",
+      "original": "30g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "30g Black Cocoa Powder",
+      "original": "30g Black Cocoa Powder"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "275g Plain Nonfat Greek Yogurt",
+      "original": "275g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "275g Egg Whites",
+      "original": "275g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Apple Sauce",
+      "original": "100g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "128g Protein Cheesecake Frosting",
+      "original": "128g Protein Cheesecake Frosting"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "20",
-   "18-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 323.0,
-   "fat_g": 3.0,
-   "carbs_g": 24.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "20",
+      "18-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-pan-oreo-protein-cake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 323.0,
+      "fat_g": 3.0,
+      "carbs_g": 24.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-pan-oreo-protein-cake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

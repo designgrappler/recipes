@@ -1,103 +1,106 @@
 {
- "slug": "protein-brownie-pumpkin-swirl-pimped-out-rice-cakes-100-5-cals",
- "name": "Protein Brownie Pumpkin Swirl Pimped Out Rice Cakes (100.5 Cals)",
- "paprika_uid": "ADB72172-6EDC-4611-856B-F9296419C66A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Protein Pumpkin Frosting for all 4 Rice Cakes"
-  },
-  {
-   "line": "100g Canned Pure Pumpkin (I use Libby’s Brand)",
-   "original": "100g Canned Pure Pumpkin (I use Libby’s Brand)"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "4g Coconut Flour",
-   "original": "4g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2g Pumpkin Spice",
-   "original": "2g Pumpkin Spice"
-  },
-  {
-   "line": "1g Ground Cinnamon",
-   "original": "1g Ground Cinnamon"
-  },
-  {
-   "heading": "Ingredients for Protein Brownie Icing"
-  },
-  {
-   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Unsweetened Baking Cocoa",
-   "original": "8g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "25g Plain Non Fat Greek Yogurt",
-   "original": "25g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "10-20ml Cold Water",
-   "original": "10-20ml Cold Water"
-  },
-  {
-   "heading": "Extra toppings"
-  },
-  {
-   "line": "7g Mini Chocolate Chips",
-   "original": "7g Mini Chocolate Chips"
-  },
-  {
-   "line": "7g Crushed Peanuts",
-   "original": "7g Crushed Peanuts"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "chill"
+  "slug": "protein-brownie-pumpkin-swirl-pimped-out-rice-cakes-100-5-cals",
+  "name": "Protein Brownie Pumpkin Swirl Pimped Out Rice Cakes (100.5 Cals)",
+  "paprika_uid": "ADB72172-6EDC-4611-856B-F9296419C66A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Protein Pumpkin Frosting for all 4 Rice Cakes"
+    },
+    {
+      "line": "100g Canned Pure Pumpkin (I use Libby’s Brand)",
+      "original": "100g Canned Pure Pumpkin (I use Libby’s Brand)"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "4g Coconut Flour",
+      "original": "4g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2g Pumpkin Spice",
+      "original": "2g Pumpkin Spice"
+    },
+    {
+      "line": "1g Ground Cinnamon",
+      "original": "1g Ground Cinnamon"
+    },
+    {
+      "heading": "Ingredients for Protein Brownie Icing"
+    },
+    {
+      "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Unsweetened Baking Cocoa",
+      "original": "8g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "25g Plain Non Fat Greek Yogurt",
+      "original": "25g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "10-20ml Cold Water",
+      "original": "10-20ml Cold Water"
+    },
+    {
+      "heading": "Extra toppings"
+    },
+    {
+      "line": "7g Mini Chocolate Chips",
+      "original": "7g Mini Chocolate Chips"
+    },
+    {
+      "line": "7g Crushed Peanuts",
+      "original": "7g Crushed Peanuts"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "5-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 100.5,
-   "fat_g": 2.5,
-   "carbs_g": 13.25,
-   "protein_g": 6.25
+  "method_outline": {
+    "steps": [
+      "mix",
+      "chill"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "5-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-brownie-pumpkin-swirl-pimped-out-rice-cakes-100-5-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 100.5,
+      "fat_g": 2.5,
+      "carbs_g": 13.25,
+      "protein_g": 6.25
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-brownie-pumpkin-swirl-pimped-out-rice-cakes-100-5-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

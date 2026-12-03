@@ -1,59 +1,62 @@
 {
- "slug": "24-serving-pizza-dough-mix-in-bulk",
- "name": "24 Serving Pizza Dough Mix in Bulk",
- "paprika_uid": "D1731407-668F-4171-ADBE-70BBDA76DD1D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Base Pizza Dough Ingredients per One Pizza"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "3g Garlic Powder",
-   "original": "3g Garlic Powder"
-  },
-  {
-   "line": "When making multiple pizza doughs, and thus multiplying the amount of ingredients, make sure when separating the dough, to add up to 58 grams per pizza to make sure the macros are accurate.",
-   "original": "When making multiple pizza doughs, and thus multiplying the amount of ingredients, make sure when separating the dough, to add up to 58 grams per pizza to make sure the macros are accurate."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "mix"
+  "slug": "24-serving-pizza-dough-mix-in-bulk",
+  "name": "24 Serving Pizza Dough Mix in Bulk",
+  "paprika_uid": "D1731407-668F-4171-ADBE-70BBDA76DD1D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Base Pizza Dough Ingredients per One Pizza"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "3g Garlic Powder",
+      "original": "3g Garlic Powder"
+    },
+    {
+      "line": "When making multiple pizza doughs, and thus multiplying the amount of ingredients, make sure when separating the dough, to add up to 58 grams per pizza to make sure the macros are accurate.",
+      "original": "When making multiple pizza doughs, and thus multiplying the amount of ingredients, make sure when separating the dough, to add up to 58 grams per pizza to make sure the macros are accurate."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 210.0,
-   "fat_g": 1.0,
-   "carbs_g": 40.0,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/24-serving-pizza-dough-mix-in-bulk/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 210.0,
+      "fat_g": 1.0,
+      "carbs_g": 40.0,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/24-serving-pizza-dough-mix-in-bulk/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

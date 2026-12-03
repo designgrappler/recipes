@@ -1,64 +1,67 @@
 {
- "slug": "oreo-lovers-protein-cookie-butter-doughnut-197-cals",
- "name": "Oreo Lovers Protein Cookie Butter Doughnut (197 cals)",
- "paprika_uid": "E847EB9E-F2B3-448F-B23A-4A70AF410537",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "75g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
-   "original": "75g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
-  },
-  {
-   "line": "30g Black Cocoa Powder12g Coconut Flour",
-   "original": "30g Black Cocoa Powder12g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "115g Plain Non Fat Greek Yogurt",
-   "original": "115g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "2 Reduced Fat Oreos",
-   "original": "2 Reduced Fat Oreos"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "cool",
-   "chill",
-   "roll"
+  "slug": "oreo-lovers-protein-cookie-butter-doughnut-197-cals",
+  "name": "Oreo Lovers Protein Cookie Butter Doughnut (197 cals)",
+  "paprika_uid": "E847EB9E-F2B3-448F-B23A-4A70AF410537",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "75g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)",
+      "original": "75g PEScience Gourmet Vanilla Select Protein (“FDL” Save You 15%)"
+    },
+    {
+      "line": "30g Black Cocoa Powder12g Coconut Flour",
+      "original": "30g Black Cocoa Powder12g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "115g Plain Non Fat Greek Yogurt",
+      "original": "115g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "2 Reduced Fat Oreos",
+      "original": "2 Reduced Fat Oreos"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "15",
-   "15-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 197.0,
-   "fat_g": 3.33,
-   "carbs_g": 16.25,
-   "protein_g": 25.5
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "cool",
+      "chill",
+      "roll"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "15",
+      "15-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-cookie-butter-doughnut-197-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 197.0,
+      "fat_g": 3.33,
+      "carbs_g": 16.25,
+      "protein_g": 25.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-cookie-butter-doughnut-197-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

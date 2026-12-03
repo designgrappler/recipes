@@ -1,82 +1,85 @@
 {
- "slug": "mac-cheese-burger-crunch-wrap-475-cals",
- "name": "Mac & Cheese Burger Crunch Wrap (475 Cals)",
- "paprika_uid": "CC303D53-5EB7-43D0-AB64-1E4E79ACB870",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "142 g 96/4 Lean Ground Beef (5 oz)",
-   "original": "5oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "Large Size Flour Tortilla (34g Carbs for the Whole Tortilla)",
-   "original": "Large Size Flour Tortilla (34g Carbs for the Whole Tortilla)"
-  },
-  {
-   "line": "5g Egg Whites for egg wash",
-   "original": "5g Egg Whites for egg wash"
-  },
-  {
-   "line": "Ingredients for Mac & Cheese (this batch makes 4 servings. 1 serving is in the Crunch Wrap):",
-   "original": "Ingredients for Mac & Cheese (this batch makes 4 servings. 1 serving is in the Crunch Wrap):"
-  },
-  {
-   "line": "112g Elbows Pasta",
-   "original": "112g Elbows Pasta"
-  },
-  {
-   "line": "2 Slices Fat Free American Cheese",
-   "original": "2 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "30g Low Fat Queso",
-   "original": "30g Low Fat Queso"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "top",
-   "boil",
-   "cover",
-   "mix",
-   "toss",
-   "mix",
-   "cook",
-   "dip",
-   "slice"
+  "slug": "mac-cheese-burger-crunch-wrap-475-cals",
+  "name": "Mac & Cheese Burger Crunch Wrap (475 Cals)",
+  "paprika_uid": "CC303D53-5EB7-43D0-AB64-1E4E79ACB870",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "142 g 96/4 Lean Ground Beef (5 oz)",
+      "original": "5oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "Large Size Flour Tortilla (34g Carbs for the Whole Tortilla)",
+      "original": "Large Size Flour Tortilla (34g Carbs for the Whole Tortilla)"
+    },
+    {
+      "line": "5g Egg Whites for egg wash",
+      "original": "5g Egg Whites for egg wash"
+    },
+    {
+      "line": "Ingredients for Mac & Cheese (this batch makes 4 servings. 1 serving is in the Crunch Wrap):",
+      "original": "Ingredients for Mac & Cheese (this batch makes 4 servings. 1 serving is in the Crunch Wrap):"
+    },
+    {
+      "line": "112g Elbows Pasta",
+      "original": "112g Elbows Pasta"
+    },
+    {
+      "line": "2 Slices Fat Free American Cheese",
+      "original": "2 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "30g Low Fat Queso",
+      "original": "30g Low Fat Queso"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "4-6",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 475.0,
-   "fat_g": 11.0,
-   "carbs_g": 56.0,
-   "protein_g": 38.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "top",
+      "boil",
+      "cover",
+      "mix",
+      "toss",
+      "mix",
+      "cook",
+      "dip",
+      "slice"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "4-6",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/mac-cheese-burger-crunch-wrap-475-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 475.0,
+      "fat_g": 11.0,
+      "carbs_g": 56.0,
+      "protein_g": 38.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/mac-cheese-burger-crunch-wrap-475-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

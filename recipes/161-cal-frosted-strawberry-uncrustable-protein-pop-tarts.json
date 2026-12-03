@@ -1,73 +1,76 @@
 {
- "slug": "161-cal-frosted-strawberry-uncrustable-protein-pop-tarts",
- "name": "161 Cal Frosted Strawberry Uncrustable Protein Pop Tarts",
- "paprika_uid": "2090E871-C690-49AB-8BEA-CD516EDD1021",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 4)"
-  },
-  {
-   "line": "8 Slices Low Calorie Bread of Choice (I didn’t use a low calorie bread so the macros could be even better. I used a Natures Own Butterbread)",
-   "original": "8 Slices Low Calorie Bread of Choice (I didn’t use a low calorie bread so the macros could be even better. I used a Natures Own Butterbread)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "136g Sugar Free Strawberry Jam",
-   "original": "136g Sugar Free Strawberry Jam"
-  },
-  {
-   "line": "20g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "20g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "4g White Chocolate Sugar Free/Fat Free Pudding Mix",
-   "original": "4g White Chocolate Sugar Free/Fat Free Pudding Mix"
-  },
-  {
-   "line": "60g Plain Non Fat Greek Yogurt",
-   "original": "60g Plain Non Fat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "brush",
-   "slice",
-   "air fry",
-   "top",
-   "cook"
+  "slug": "161-cal-frosted-strawberry-uncrustable-protein-pop-tarts",
+  "name": "161 Cal Frosted Strawberry Uncrustable Protein Pop Tarts",
+  "paprika_uid": "2090E871-C690-49AB-8BEA-CD516EDD1021",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 4)"
+    },
+    {
+      "line": "8 Slices Low Calorie Bread of Choice (I didn’t use a low calorie bread so the macros could be even better. I used a Natures Own Butterbread)",
+      "original": "8 Slices Low Calorie Bread of Choice (I didn’t use a low calorie bread so the macros could be even better. I used a Natures Own Butterbread)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "136g Sugar Free Strawberry Jam",
+      "original": "136g Sugar Free Strawberry Jam"
+    },
+    {
+      "line": "20g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "20g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "4g White Chocolate Sugar Free/Fat Free Pudding Mix",
+      "original": "4g White Chocolate Sugar Free/Fat Free Pudding Mix"
+    },
+    {
+      "line": "60g Plain Non Fat Greek Yogurt",
+      "original": "60g Plain Non Fat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 161.0,
-   "fat_g": 1.0,
-   "carbs_g": 29.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "brush",
+      "slice",
+      "air fry",
+      "top",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/161-cal-frosted-strawberry-uncrustable-protein-pop-tarts/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 161.0,
+      "fat_g": 1.0,
+      "carbs_g": 29.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/161-cal-frosted-strawberry-uncrustable-protein-pop-tarts/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

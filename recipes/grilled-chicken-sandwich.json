@@ -1,141 +1,144 @@
 {
- "slug": "grilled-chicken-sandwich",
- "name": "Grilled Chicken Sandwich",
- "paprika_uid": "D123CF2C-2DF8-4F24-907D-5399ED0510C2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Buns (Makes 4 Buns)"
-  },
-  {
-   "line": "90g All Purpose Flour",
-   "original": "90g All Purpose Flour"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "10g Baking Powder",
-   "original": "10g Baking Powder"
-  },
-  {
-   "line": "8g Garlic Powder",
-   "original": "8g Garlic Powder"
-  },
-  {
-   "line": "4g Sea Salt",
-   "original": "4g Sea Salt"
-  },
-  {
-   "line": "300g Plain NonFat Greek Yogurt",
-   "original": "300g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "150g Egg whites",
-   "original": "150g Egg whites"
-  },
-  {
-   "line": "10g Sesame Seeds",
-   "original": "10g Sesame Seeds"
-  },
-  {
-   "heading": "Ingredients for rest of Sandwich"
-  },
-  {
-   "line": "680 g Chicken Breast (24 oz)",
-   "original": "24oz Chicken Breast"
-  },
-  {
-   "line": "4 Slices Fat Free Cheese",
-   "original": "4 Slices Fat Free Cheese"
-  },
-  {
-   "line": "16 large shrimp, peeled and deveined",
-   "original": "16 large shrimp, peeled and deveined"
-  },
-  {
-   "line": "1 large mango, peeled and cut into 12 1-inch chunks",
-   "original": "1 large mango, peeled and cut into 12 1-inch chunks"
-  },
-  {
-   "line": "1 red pepper, cut into 12 slices",
-   "original": "1 red pepper, cut into 12 slices"
-  },
-  {
-   "line": "1 lime, cut into 8 pieces- quartered then halved",
-   "original": "1 lime, cut into 8 pieces- quartered then halved"
-  },
-  {
-   "line": "1 small red onion, cut into 8 pieces",
-   "original": "1 small red onion, cut into 8 pieces"
-  },
-  {
-   "line": "1 tablespoon olive oil",
-   "original": "1 tablespoon olive oil"
-  },
-  {
-   "line": "Salt and pepper",
-   "original": "Salt and pepper"
-  },
-  {
-   "heading": "For the jalapeno butter"
-  },
-  {
-   "line": "113 g softened, unsalted butter (4 oz)",
-   "original": "4 ounces softened, unsalted butter"
-  },
-  {
-   "line": "1/2 teaspoon ground cumin",
-   "original": "1/2 teaspoon ground cumin"
-  },
-  {
-   "line": "1 tablespoon chopped cilantro",
-   "original": "1 tablespoon chopped cilantro"
-  },
-  {
-   "line": "1/2 teaspoon finely chopped jalapeno",
-   "original": "1/2 teaspoon finely chopped jalapeno"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "line",
-   "rest",
-   "top",
-   "cook",
-   "season",
-   "preheat",
-   "spray",
-   "cover"
+  "slug": "grilled-chicken-sandwich",
+  "name": "Grilled Chicken Sandwich",
+  "paprika_uid": "D123CF2C-2DF8-4F24-907D-5399ED0510C2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Buns (Makes 4 Buns)"
+    },
+    {
+      "line": "90g All Purpose Flour",
+      "original": "90g All Purpose Flour"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "10g Baking Powder",
+      "original": "10g Baking Powder"
+    },
+    {
+      "line": "8g Garlic Powder",
+      "original": "8g Garlic Powder"
+    },
+    {
+      "line": "4g Sea Salt",
+      "original": "4g Sea Salt"
+    },
+    {
+      "line": "300g Plain NonFat Greek Yogurt",
+      "original": "300g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "150g Egg whites",
+      "original": "150g Egg whites"
+    },
+    {
+      "line": "10g Sesame Seeds",
+      "original": "10g Sesame Seeds"
+    },
+    {
+      "heading": "Ingredients for rest of Sandwich"
+    },
+    {
+      "line": "680 g Chicken Breast (24 oz)",
+      "original": "24oz Chicken Breast"
+    },
+    {
+      "line": "4 Slices Fat Free Cheese",
+      "original": "4 Slices Fat Free Cheese"
+    },
+    {
+      "line": "16 large shrimp, peeled and deveined",
+      "original": "16 large shrimp, peeled and deveined"
+    },
+    {
+      "line": "1 large mango, peeled and cut into 12 1-inch chunks",
+      "original": "1 large mango, peeled and cut into 12 1-inch chunks"
+    },
+    {
+      "line": "1 red pepper, cut into 12 slices",
+      "original": "1 red pepper, cut into 12 slices"
+    },
+    {
+      "line": "1 lime, cut into 8 pieces- quartered then halved",
+      "original": "1 lime, cut into 8 pieces- quartered then halved"
+    },
+    {
+      "line": "1 small red onion, cut into 8 pieces",
+      "original": "1 small red onion, cut into 8 pieces"
+    },
+    {
+      "line": "1 tablespoon olive oil",
+      "original": "1 tablespoon olive oil"
+    },
+    {
+      "line": "Salt and pepper",
+      "original": "Salt and pepper"
+    },
+    {
+      "heading": "For the jalapeno butter"
+    },
+    {
+      "line": "113 g softened, unsalted butter (4 oz)",
+      "original": "4 ounces softened, unsalted butter"
+    },
+    {
+      "line": "1/2 teaspoon ground cumin",
+      "original": "1/2 teaspoon ground cumin"
+    },
+    {
+      "line": "1 tablespoon chopped cilantro",
+      "original": "1 tablespoon chopped cilantro"
+    },
+    {
+      "line": "1/2 teaspoon finely chopped jalapeno",
+      "original": "1/2 teaspoon finely chopped jalapeno"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-12",
-   "4",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 366.0,
-   "fat_g": 6.0,
-   "carbs_g": 25.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "line",
+      "rest",
+      "top",
+      "cook",
+      "season",
+      "preheat",
+      "spray",
+      "cover"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-12",
+      "4",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/grilled-chicken-sandwich/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 366.0,
+      "fat_g": 6.0,
+      "carbs_g": 25.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/grilled-chicken-sandwich/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

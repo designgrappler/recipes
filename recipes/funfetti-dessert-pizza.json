@@ -1,110 +1,113 @@
 {
- "slug": "funfetti-dessert-pizza",
- "name": "Funfetti Dessert Pizza",
- "paprika_uid": "11C3272B-A5CA-4FB4-AFB6-7B31E4C92FDA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Birthday Cake Pizza Dough"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of Choice",
-   "original": "3g Zero Cal Sweetener of Choice"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of choice",
-   "original": "1g Zero Cal Sweetener of choice"
-  },
-  {
-   "line": "20g Plain Nonfat Greek Yogurt",
-   "original": "20g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "10-20ml Cold Water",
-   "original": "10-20ml Cold Water"
-  },
-  {
-   "heading": "Other Toppings"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cover",
-   "shape",
-   "bake",
-   "cool",
-   "mix",
-   "freeze"
+  "slug": "funfetti-dessert-pizza",
+  "name": "Funfetti Dessert Pizza",
+  "paprika_uid": "11C3272B-A5CA-4FB4-AFB6-7B31E4C92FDA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Birthday Cake Pizza Dough"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of Choice",
+      "original": "3g Zero Cal Sweetener of Choice"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of choice",
+      "original": "1g Zero Cal Sweetener of choice"
+    },
+    {
+      "line": "20g Plain Nonfat Greek Yogurt",
+      "original": "20g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "10-20ml Cold Water",
+      "original": "10-20ml Cold Water"
+    },
+    {
+      "heading": "Other Toppings"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 501.0,
-   "fat_g": 9.0,
-   "carbs_g": 56.0,
-   "protein_g": 49.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cover",
+      "shape",
+      "bake",
+      "cool",
+      "mix",
+      "freeze"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 501.0,
+      "fat_g": 9.0,
+      "carbs_g": 56.0,
+      "protein_g": 49.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

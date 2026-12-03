@@ -1,66 +1,69 @@
 {
- "slug": "cheesy-cauliflower-mashed-potatoes",
- "name": "Cheesy Cauliflower “Mashed Potatoes”",
- "paprika_uid": "86A764E0-41BD-4643-BC00-E32585A78FD3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for One Bowl"
-  },
-  {
-   "line": "1 16oz Bag Riced Cauliflower",
-   "original": "1 16oz Bag Riced Cauliflower"
-  },
-  {
-   "line": "14g Light Butter",
-   "original": "14g Light Butter"
-  },
-  {
-   "line": "28g Plain NonFat Greek Yogurt",
-   "original": "28g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "Sea Salt, Black Pepper, Garlic Powder",
-   "original": "Sea Salt, Black Pepper, Garlic Powder"
-  },
-  {
-   "line": "28g 2% Colby Jack Cheese",
-   "original": "28g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "*Before I begin, if I did have a bigger pot, I could’ve made a much bigger batch of this. I only had a small pot for this but you can follow the same process to make a much bigger batch.",
-   "original": "*Before I begin, if I did have a bigger pot, I could’ve made a much bigger batch of this. I only had a small pot for this but you can follow the same process to make a much bigger batch."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "drain",
-   "season",
-   "combine"
+  "slug": "cheesy-cauliflower-mashed-potatoes",
+  "name": "Cheesy Cauliflower “Mashed Potatoes”",
+  "paprika_uid": "86A764E0-41BD-4643-BC00-E32585A78FD3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for One Bowl"
+    },
+    {
+      "line": "1 16oz Bag Riced Cauliflower",
+      "original": "1 16oz Bag Riced Cauliflower"
+    },
+    {
+      "line": "14g Light Butter",
+      "original": "14g Light Butter"
+    },
+    {
+      "line": "28g Plain NonFat Greek Yogurt",
+      "original": "28g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "Sea Salt, Black Pepper, Garlic Powder",
+      "original": "Sea Salt, Black Pepper, Garlic Powder"
+    },
+    {
+      "line": "28g 2% Colby Jack Cheese",
+      "original": "28g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "*Before I begin, if I did have a bigger pot, I could’ve made a much bigger batch of this. I only had a small pot for this but you can follow the same process to make a much bigger batch.",
+      "original": "*Before I begin, if I did have a bigger pot, I could’ve made a much bigger batch of this. I only had a small pot for this but you can follow the same process to make a much bigger batch."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 237.0,
-   "fat_g": 9.0,
-   "carbs_g": 15.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "drain",
+      "season",
+      "combine"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cheesy-cauliflower-mashed-potatoes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 237.0,
+      "fat_g": 9.0,
+      "carbs_g": 15.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cheesy-cauliflower-mashed-potatoes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

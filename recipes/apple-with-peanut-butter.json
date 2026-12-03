@@ -1,94 +1,99 @@
 {
- "slug": "apple-with-peanut-butter",
- "name": "Apple with Peanut Butter",
- "paprika_uid": "69FC704E-0BF6-405A-AAAF-894138C388F8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Apple, sliced",
-   "original": "Apple, sliced"
-  },
-  {
-   "line": "1 bunch (6 large) scallions, trimmed and thinly sliced",
-   "original": "1 bunch (6 large) scallions, trimmed and thinly sliced"
-  },
-  {
-   "line": "2 (16-ounce) bags coleslaw mix or 1 (16-ounce) bag each of shredded green and shredded red cabbage",
-   "original": "2 (16-ounce) bags coleslaw mix or 1 (16-ounce) bag each of shredded green and shredded red cabbage"
-  },
-  {
-   "line": "1 small red onion, thinly sliced",
-   "original": "1 small red onion, thinly sliced"
-  },
-  {
-   "line": "1/4 cup soy sauce",
-   "original": "1/4 cup soy sauce"
-  },
-  {
-   "line": "1/4 cup lemon juice",
-   "original": "1/4 cup lemon juice"
-  },
-  {
-   "line": "1/4 cup vegetable oil",
-   "original": "1/4 cup vegetable oil"
-  },
-  {
-   "line": "2 tablespoons grated fresh ginger (from about a 1-inch piece)",
-   "original": "2 tablespoons grated fresh ginger (from about a 1-inch piece)"
-  },
-  {
-   "line": "2 tablespoons white vinegar",
-   "original": "2 tablespoons white vinegar"
-  },
-  {
-   "line": "2 tablespoons dark brown sugar",
-   "original": "2 tablespoons dark brown sugar"
-  },
-  {
-   "line": "2 teaspoons Asian sesame oil",
-   "original": "2 teaspoons Asian sesame oil"
-  },
-  {
-   "line": "2 teaspoons sesame seeds, optional",
-   "original": "2 teaspoons sesame seeds, optional"
-  },
-  {
-   "line": "1 teaspoon salt",
-   "original": "1 teaspoon salt"
-  },
-  {
-   "line": "20 grinds black pepper",
-   "original": "20 grinds black pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "toss",
-   "refrigerate",
-   "stir"
+  "slug": "apple-with-peanut-butter",
+  "name": "Apple with Peanut Butter",
+  "paprika_uid": "69FC704E-0BF6-405A-AAAF-894138C388F8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Apple, sliced",
+      "original": "Apple, sliced"
+    },
+    {
+      "line": "1 bunch (6 large) scallions, trimmed and thinly sliced",
+      "original": "1 bunch (6 large) scallions, trimmed and thinly sliced"
+    },
+    {
+      "line": "2 (16-ounce) bags coleslaw mix or 1 (16-ounce) bag each of shredded green and shredded red cabbage",
+      "original": "2 (16-ounce) bags coleslaw mix or 1 (16-ounce) bag each of shredded green and shredded red cabbage"
+    },
+    {
+      "line": "1 small red onion, thinly sliced",
+      "original": "1 small red onion, thinly sliced"
+    },
+    {
+      "line": "1/4 cup soy sauce",
+      "original": "1/4 cup soy sauce"
+    },
+    {
+      "line": "1/4 cup lemon juice",
+      "original": "1/4 cup lemon juice"
+    },
+    {
+      "line": "1/4 cup vegetable oil",
+      "original": "1/4 cup vegetable oil"
+    },
+    {
+      "line": "2 tablespoons grated fresh ginger (from about a 1-inch piece)",
+      "original": "2 tablespoons grated fresh ginger (from about a 1-inch piece)"
+    },
+    {
+      "line": "2 tablespoons white vinegar",
+      "original": "2 tablespoons white vinegar"
+    },
+    {
+      "line": "2 tablespoons dark brown sugar",
+      "original": "2 tablespoons dark brown sugar"
+    },
+    {
+      "line": "2 teaspoons Asian sesame oil",
+      "original": "2 teaspoons Asian sesame oil"
+    },
+    {
+      "line": "2 teaspoons sesame seeds, optional",
+      "original": "2 teaspoons sesame seeds, optional"
+    },
+    {
+      "line": "1 teaspoon salt",
+      "original": "1 teaspoon salt"
+    },
+    {
+      "line": "20 grinds black pepper",
+      "original": "20 grinds black pepper"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 230.0,
-   "fat_g": 14.0,
-   "carbs_g": 24.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "toss",
+      "refrigerate",
+      "stir"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/6/snack",
-  "exact_page": true
- },
- "photo": false
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 230.0,
+      "fat_g": 14.0,
+      "carbs_g": 24.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/6/snack",
+    "exact_page": true
+  },
+  "photo": false,
+  "categories": [
+    "Snacks"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

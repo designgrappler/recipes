@@ -1,82 +1,85 @@
 {
- "slug": "chicken-cheesy-mac-power-plate",
- "name": "Chicken & Cheesy Mac Power Plate",
- "paprika_uid": "C816164B-6474-44EE-B197-AFA043BB8EFB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Bowls",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "112g Elbow Macaroni",
-   "original": "112g Elbow Macaroni"
-  },
-  {
-   "line": "2 Slices Fat Free American Cheese",
-   "original": "2 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "30g Low Fat Queso (around 3g fat per serving)",
-   "original": "30g Low Fat Queso (around 3g fat per serving)"
-  },
-  {
-   "line": "227 g Raw Chicken Breast (8 oz)",
-   "original": "8oz Raw Chicken Breast"
-  },
-  {
-   "line": "200g Frozen Broccoli",
-   "original": "200g Frozen Broccoli"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Everything But The Bagel Seasoning",
-   "original": "Everything But The Bagel Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fill",
-   "preheat",
-   "boil",
-   "mix",
-   "cook",
-   "mix",
-   "cut",
-   "season",
-   "drain",
-   "heat"
+  "slug": "chicken-cheesy-mac-power-plate",
+  "name": "Chicken & Cheesy Mac Power Plate",
+  "paprika_uid": "C816164B-6474-44EE-B197-AFA043BB8EFB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Bowls",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "112g Elbow Macaroni",
+      "original": "112g Elbow Macaroni"
+    },
+    {
+      "line": "2 Slices Fat Free American Cheese",
+      "original": "2 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "30g Low Fat Queso (around 3g fat per serving)",
+      "original": "30g Low Fat Queso (around 3g fat per serving)"
+    },
+    {
+      "line": "227 g Raw Chicken Breast (8 oz)",
+      "original": "8oz Raw Chicken Breast"
+    },
+    {
+      "line": "200g Frozen Broccoli",
+      "original": "200g Frozen Broccoli"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Everything But The Bagel Seasoning",
+      "original": "Everything But The Bagel Seasoning"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 353.0,
-   "fat_g": 5.0,
-   "carbs_g": 28.0,
-   "protein_g": 49.0
+  "method_outline": {
+    "steps": [
+      "fill",
+      "preheat",
+      "boil",
+      "mix",
+      "cook",
+      "mix",
+      "cut",
+      "season",
+      "drain",
+      "heat"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chicken-cheesy-bacon-mac-power-bowl-326-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 353.0,
+      "fat_g": 5.0,
+      "carbs_g": 28.0,
+      "protein_g": 49.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chicken-cheesy-bacon-mac-power-bowl-326-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

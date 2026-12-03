@@ -1,56 +1,59 @@
 {
- "slug": "protein-strawberry-mousse-frosting",
- "name": "Protein Strawberry Mousse Frosting",
- "paprika_uid": "A1656C7F-A403-4522-8820-ACE00E01E4F9",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1 Small Box Strawberry Sugar Free Jello Mix",
-   "original": "1 Small Box Strawberry Sugar Free Jello Mix"
-  },
-  {
-   "line": "½ Cup Hot Water",
-   "original": "½ Cup Hot Water"
-  },
-  {
-   "line": "275g Plain NonFat Greek Yogurt",
-   "original": "275g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "microwave",
-   "mix"
+  "slug": "protein-strawberry-mousse-frosting",
+  "name": "Protein Strawberry Mousse Frosting",
+  "paprika_uid": "A1656C7F-A403-4522-8820-ACE00E01E4F9",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1 Small Box Strawberry Sugar Free Jello Mix",
+      "original": "1 Small Box Strawberry Sugar Free Jello Mix"
+    },
+    {
+      "line": "½ Cup Hot Water",
+      "original": "½ Cup Hot Water"
+    },
+    {
+      "line": "275g Plain NonFat Greek Yogurt",
+      "original": "275g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 92.0,
-   "fat_g": 0.0,
-   "carbs_g": 3.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "microwave",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-strawberry-mousse-frosting/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 92.0,
+      "fat_g": 0.0,
+      "carbs_g": 3.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-strawberry-mousse-frosting/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

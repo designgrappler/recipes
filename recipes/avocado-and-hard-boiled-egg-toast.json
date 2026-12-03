@@ -1,64 +1,69 @@
 {
- "slug": "avocado-and-hard-boiled-egg-toast",
- "name": "Avocado and Hard-Boiled Egg Toast",
- "paprika_uid": "2AB17E45-7009-4BF0-9882-7E893EF6C8FF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Eggs",
-   "original": "Eggs"
-  },
-  {
-   "line": "Avocado",
-   "original": "Avocado"
-  },
-  {
-   "line": "Whole wheat bread",
-   "original": "Whole wheat bread"
-  },
-  {
-   "line": "Lemon juice",
-   "original": "Lemon juice"
-  },
-  {
-   "line": "1 tsp",
-   "original": "1 tsp"
-  },
-  {
-   "line": "Ground black pepper",
-   "original": "Ground black pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cover",
-   "toast",
-   "mash",
-   "spread"
+  "slug": "avocado-and-hard-boiled-egg-toast",
+  "name": "Avocado and Hard-Boiled Egg Toast",
+  "paprika_uid": "2AB17E45-7009-4BF0-9882-7E893EF6C8FF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Eggs",
+      "original": "Eggs"
+    },
+    {
+      "line": "Avocado",
+      "original": "Avocado"
+    },
+    {
+      "line": "Whole wheat bread",
+      "original": "Whole wheat bread"
+    },
+    {
+      "line": "Lemon juice",
+      "original": "Lemon juice"
+    },
+    {
+      "line": "1 tsp",
+      "original": "1 tsp"
+    },
+    {
+      "line": "Ground black pepper",
+      "original": "Ground black pepper"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "9"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 360.0,
-   "fat_g": 20.0,
-   "carbs_g": 27.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "cover",
+      "toast",
+      "mash",
+      "spread"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "9"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/breakfast",
-  "exact_page": true
- },
- "photo": false
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 360.0,
+      "fat_g": 20.0,
+      "carbs_g": 27.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/breakfast",
+    "exact_page": true
+  },
+  "photo": false,
+  "categories": [
+    "Breakfast"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

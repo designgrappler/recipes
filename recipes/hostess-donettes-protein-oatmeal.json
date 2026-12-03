@@ -1,113 +1,116 @@
 {
- "slug": "hostess-donettes-protein-oatmeal",
- "name": "Hostess Donettes Protein Oatmeal",
- "paprika_uid": "316138A6-BEC3-471D-AE5F-8020E5D3C152",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Oatmeal"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "line": "440ml Water",
-   "original": "440ml Water"
-  },
-  {
-   "line": "4g Zero Calorie Sweetener of Your Choice",
-   "original": "4g Zero Calorie Sweetener of Your Choice"
-  },
-  {
-   "line": "Few Pinches of Sea Salt",
-   "original": "Few Pinches of Sea Salt"
-  },
-  {
-   "heading": "Ingredient for Protein Cookie Butter on top"
-  },
-  {
-   "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "4g Powdered PB",
-   "original": "4g Powdered PB"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Mini Chocolate Chips",
-   "original": "5g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Extra Toppings"
-  },
-  {
-   "line": "15g Hostess Donettes Cereal",
-   "original": "15g Hostess Donettes Cereal"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "stir",
-   "cook",
-   "cool",
-   "blend",
-   "cut"
+  "slug": "hostess-donettes-protein-oatmeal",
+  "name": "Hostess Donettes Protein Oatmeal",
+  "paprika_uid": "316138A6-BEC3-471D-AE5F-8020E5D3C152",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Oatmeal"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "line": "440ml Water",
+      "original": "440ml Water"
+    },
+    {
+      "line": "4g Zero Calorie Sweetener of Your Choice",
+      "original": "4g Zero Calorie Sweetener of Your Choice"
+    },
+    {
+      "line": "Few Pinches of Sea Salt",
+      "original": "Few Pinches of Sea Salt"
+    },
+    {
+      "heading": "Ingredient for Protein Cookie Butter on top"
+    },
+    {
+      "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "4g Powdered PB",
+      "original": "4g Powdered PB"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Mini Chocolate Chips",
+      "original": "5g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Extra Toppings"
+    },
+    {
+      "line": "15g Hostess Donettes Cereal",
+      "original": "15g Hostess Donettes Cereal"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 387.0,
-   "fat_g": 7.0,
-   "carbs_g": 58.0,
-   "protein_g": 23.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "stir",
+      "cook",
+      "cool",
+      "blend",
+      "cut"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/hostess-donettes-protein-oatmeal/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 387.0,
+      "fat_g": 7.0,
+      "carbs_g": 58.0,
+      "protein_g": 23.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/hostess-donettes-protein-oatmeal/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

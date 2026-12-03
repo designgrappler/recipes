@@ -1,67 +1,73 @@
 {
- "slug": "turkey-and-black-bean-burrito-with-spicy-pico-de-gallo",
- "name": "Turkey and Black Bean Burrito with Spicy Pico De Gallo",
- "paprika_uid": "4C2F7952-0965-471F-AF41-D10E434A962F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Whole wheat tortilla",
-   "original": "Whole wheat tortilla"
-  },
-  {
-   "line": "1 large",
-   "original": "1 large"
-  },
-  {
-   "line": "Lean ground turkey breast, cooked 4.5 oz",
-   "original": "Lean ground turkey breast, cooked 4.5 oz"
-  },
-  {
-   "line": "Canned black beans, rinsed and drained 1/2 cup",
-   "original": "Canned black beans, rinsed and drained 1/2 cup"
-  },
-  {
-   "line": "Fresh spicy pico de gallo 1/4 cup",
-   "original": "Fresh spicy pico de gallo 1/4 cup"
-  },
-  {
-   "line": "Ground cumin",
-   "original": "Ground cumin"
-  },
-  {
-   "line": "Chili powder",
-   "original": "Chili powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "mix",
-   "top"
+  "slug": "turkey-and-black-bean-burrito-with-spicy-pico-de-gallo",
+  "name": "Turkey and Black Bean Burrito with Spicy Pico De Gallo",
+  "paprika_uid": "4C2F7952-0965-471F-AF41-D10E434A962F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Whole wheat tortilla",
+      "original": "Whole wheat tortilla"
+    },
+    {
+      "line": "1 large",
+      "original": "1 large"
+    },
+    {
+      "line": "Lean ground turkey breast, cooked 4.5 oz",
+      "original": "Lean ground turkey breast, cooked 4.5 oz"
+    },
+    {
+      "line": "Canned black beans, rinsed and drained 1/2 cup",
+      "original": "Canned black beans, rinsed and drained 1/2 cup"
+    },
+    {
+      "line": "Fresh spicy pico de gallo 1/4 cup",
+      "original": "Fresh spicy pico de gallo 1/4 cup"
+    },
+    {
+      "line": "Ground cumin",
+      "original": "Ground cumin"
+    },
+    {
+      "line": "Chili powder",
+      "original": "Chili powder"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 450.0,
-   "fat_g": 8.0,
-   "carbs_g": 52.0,
-   "protein_g": 42.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "mix",
+      "top"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/lunch",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 450.0,
+      "fat_g": 8.0,
+      "carbs_g": 52.0,
+      "protein_g": 42.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/lunch",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Lunch",
+    "Turkey"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

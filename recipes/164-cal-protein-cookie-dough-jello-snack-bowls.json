@@ -1,89 +1,92 @@
 {
- "slug": "164-cal-protein-cookie-dough-jello-snack-bowls",
- "name": "164 Cal Protein Cookie Dough Jello Snack Bowls",
- "paprika_uid": "6FE42B2C-2883-4E38-BD41-3AFEE520B389",
- "category": "Flexible Dieting Lifestyle",
- "servings": 5.0,
- "servings_label": "5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Jello Bowls (makes 5)"
-  },
-  {
-   "line": "2 Boxes Sugar Free Raspberry Jello Mix",
-   "original": "2 Boxes Sugar Free Raspberry Jello Mix"
-  },
-  {
-   "line": "2 Cups Hot Water",
-   "original": "2 Cups Hot Water"
-  },
-  {
-   "line": "2 Cups Cold Water",
-   "original": "2 Cups Cold Water"
-  },
-  {
-   "heading": "Ingredients for Protein Cookie Dough (enough for 2 bowls)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter",
-   "original": "15g PB Party Protein Cookie Butter"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "line": "Cold Water",
-   "original": "Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "prep",
-   "mix",
-   "cook"
+  "slug": "164-cal-protein-cookie-dough-jello-snack-bowls",
+  "name": "164 Cal Protein Cookie Dough Jello Snack Bowls",
+  "paprika_uid": "6FE42B2C-2883-4E38-BD41-3AFEE520B389",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 5.0,
+  "servings_label": "5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Jello Bowls (makes 5)"
+    },
+    {
+      "line": "2 Boxes Sugar Free Raspberry Jello Mix",
+      "original": "2 Boxes Sugar Free Raspberry Jello Mix"
+    },
+    {
+      "line": "2 Cups Hot Water",
+      "original": "2 Cups Hot Water"
+    },
+    {
+      "line": "2 Cups Cold Water",
+      "original": "2 Cups Cold Water"
+    },
+    {
+      "heading": "Ingredients for Protein Cookie Dough (enough for 2 bowls)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter",
+      "original": "15g PB Party Protein Cookie Butter"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Cheesecake Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "line": "Cold Water",
+      "original": "Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "5"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 159,
-   "fat_g": 4.4,
-   "carbs_g": 14.2,
-   "protein_g": 18.4
+  "method_outline": {
+    "steps": [
+      "prep",
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "5"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/164-cal-protein-cookie-dough-jello-snack-bowls/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 159,
+      "fat_g": 4.4,
+      "carbs_g": 14.2,
+      "protein_g": 18.4
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/164-cal-protein-cookie-dough-jello-snack-bowls/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

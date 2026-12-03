@@ -1,63 +1,66 @@
 {
- "slug": "509-cal-pizzadilla",
- "name": "509 Cal PizzaDilla",
- "paprika_uid": "C784350B-2628-4435-9F82-470C15A02668",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 1 PizzaDilla)"
-  },
-  {
-   "line": "1 Large Burrito Tortilla (Mine wasn’t low carb, had 34g carbs)",
-   "original": "1 Large Burrito Tortilla (Mine wasn’t low carb, had 34g carbs)"
-  },
-  {
-   "line": "200g Egg Whites (I promise you won’t taste them. They help really up the protein)",
-   "original": "200g Egg Whites (I promise you won’t taste them. They help really up the protein)"
-  },
-  {
-   "line": "40g Pizza Sauce",
-   "original": "40g Pizza Sauce"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  },
-  {
-   "line": "20 Turkey Pepperonis",
-   "original": "20 Turkey Pepperonis"
-  },
-  {
-   "line": "Oregano, Basil, Red Pepper Flakes",
-   "original": "Oregano, Basil, Red Pepper Flakes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "slice"
+  "slug": "509-cal-pizzadilla",
+  "name": "509 Cal PizzaDilla",
+  "paprika_uid": "C784350B-2628-4435-9F82-470C15A02668",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 1 PizzaDilla)"
+    },
+    {
+      "line": "1 Large Burrito Tortilla (Mine wasn’t low carb, had 34g carbs)",
+      "original": "1 Large Burrito Tortilla (Mine wasn’t low carb, had 34g carbs)"
+    },
+    {
+      "line": "200g Egg Whites (I promise you won’t taste them. They help really up the protein)",
+      "original": "200g Egg Whites (I promise you won’t taste them. They help really up the protein)"
+    },
+    {
+      "line": "40g Pizza Sauce",
+      "original": "40g Pizza Sauce"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    },
+    {
+      "line": "20 Turkey Pepperonis",
+      "original": "20 Turkey Pepperonis"
+    },
+    {
+      "line": "Oregano, Basil, Red Pepper Flakes",
+      "original": "Oregano, Basil, Red Pepper Flakes"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 509.0,
-   "fat_g": 17.0,
-   "carbs_g": 38.0,
-   "protein_g": 51.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/509-cal-pizzadilla/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 509.0,
+      "fat_g": 17.0,
+      "carbs_g": 38.0,
+      "protein_g": 51.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/509-cal-pizzadilla/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

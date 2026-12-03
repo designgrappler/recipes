@@ -1,73 +1,76 @@
 {
- "slug": "fruity-pebbles-lovers-uncrustable",
- "name": "Fruity Pebbles Lovers Uncrustable",
- "paprika_uid": "B24ACC60-575C-4340-B2C3-F0EA08D46F8E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3)"
-  },
-  {
-   "line": "6 Slices Sara Lee 45 Cals Bread",
-   "original": "6 Slices Sara Lee 45 Cals Bread"
-  },
-  {
-   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "6g Coconut Flour",
-   "original": "6g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "50g Plain NonFat Greek Yogurt",
-   "original": "50g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "15g Crushed Fruity Pebbles",
-   "original": "15g Crushed Fruity Pebbles"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice",
-   "bread",
-   "slice",
-   "dip",
-   "cool"
+  "slug": "fruity-pebbles-lovers-uncrustable",
+  "name": "Fruity Pebbles Lovers Uncrustable",
+  "paprika_uid": "B24ACC60-575C-4340-B2C3-F0EA08D46F8E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3)"
+    },
+    {
+      "line": "6 Slices Sara Lee 45 Cals Bread",
+      "original": "6 Slices Sara Lee 45 Cals Bread"
+    },
+    {
+      "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "6g Coconut Flour",
+      "original": "6g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "50g Plain NonFat Greek Yogurt",
+      "original": "50g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "15g Crushed Fruity Pebbles",
+      "original": "15g Crushed Fruity Pebbles"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 131.0,
-   "fat_g": 1.0,
-   "carbs_g": 20.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice",
+      "bread",
+      "slice",
+      "dip",
+      "cool"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/fruity-pebbles-lovers-uncrustable/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 131.0,
+      "fat_g": 1.0,
+      "carbs_g": 20.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/fruity-pebbles-lovers-uncrustable/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

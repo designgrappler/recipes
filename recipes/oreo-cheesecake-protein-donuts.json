@@ -1,110 +1,113 @@
 {
- "slug": "oreo-cheesecake-protein-donuts",
- "name": "Oreo Cheesecake Protein Donuts",
- "paprika_uid": "150385EE-2CDF-4646-8ED3-F1E35CC66876",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Donuts (makes 6)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Black Cocoa Powder (Can use Unsweetened Baking Cocoa as a substitute but you will need to use twice as much (40g) and then up the coconut flour to 12g)",
-   "original": "20g Black Cocoa Powder (Can use Unsweetened Baking Cocoa as a substitute but you will need to use twice as much (40g) and then up the coconut flour to 12g)"
-  },
-  {
-   "line": "10g All Purpose Flour",
-   "original": "10g All Purpose Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting for 6 Donuts"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "45g Plain NonFat Greek Yogurt",
-   "original": "45g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
-   "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Cold Water to consistency of frosting",
-   "original": "Cold Water to consistency of frosting"
-  },
-  {
-   "heading": "Ingredients for toppings"
-  },
-  {
-   "line": "3 Crushed Oreo Thins",
-   "original": "3 Crushed Oreo Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "spray",
-   "bake",
-   "cool"
+  "slug": "oreo-cheesecake-protein-donuts",
+  "name": "Oreo Cheesecake Protein Donuts",
+  "paprika_uid": "150385EE-2CDF-4646-8ED3-F1E35CC66876",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Donuts (makes 6)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Black Cocoa Powder (Can use Unsweetened Baking Cocoa as a substitute but you will need to use twice as much (40g) and then up the coconut flour to 12g)",
+      "original": "20g Black Cocoa Powder (Can use Unsweetened Baking Cocoa as a substitute but you will need to use twice as much (40g) and then up the coconut flour to 12g)"
+    },
+    {
+      "line": "10g All Purpose Flour",
+      "original": "10g All Purpose Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting for 6 Donuts"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "45g Plain NonFat Greek Yogurt",
+      "original": "45g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)",
+      "original": "4g Sugar Free/Fat Free Cheesecake Pudding Mix (optional)"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Cold Water to consistency of frosting",
+      "original": "Cold Water to consistency of frosting"
+    },
+    {
+      "heading": "Ingredients for toppings"
+    },
+    {
+      "line": "3 Crushed Oreo Thins",
+      "original": "3 Crushed Oreo Thins"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 50.3,
-   "fat_g": 0.33,
-   "carbs_g": 4.5,
-   "protein_g": 7.33
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "spray",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-donuts-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 50.3,
+      "fat_g": 0.33,
+      "carbs_g": 4.5,
+      "protein_g": 7.33
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-cheesecake-protein-donuts-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

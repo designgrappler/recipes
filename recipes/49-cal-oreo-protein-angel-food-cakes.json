@@ -1,66 +1,69 @@
 {
- "slug": "49-cal-oreo-protein-angel-food-cakes",
- "name": "49 Cal OREO Protein Angel Food Cakes",
- "paprika_uid": "AB911DE4-0540-4308-9241-6270A84A6D6D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients (makes 3)"
-  },
-  {
-   "line": "6 Egg Whites from Large Eggs (about 210g)",
-   "original": "6 Egg Whites from Large Eggs (about 210g)"
-  },
-  {
-   "line": "12g Whey/Casein Blend Chocolate Protein Powder (I use @flex_brands aka my brand aka the best baking protein in the game! “FDL” saves you 15%!)",
-   "original": "12g Whey/Casein Blend Chocolate Protein Powder (I use @flex_brands aka my brand aka the best baking protein in the game! “FDL” saves you 15%!)"
-  },
-  {
-   "line": "5g Black Cocoa Powder",
-   "original": "5g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Cream of Tartar Powder",
-   "original": "5g Cream of Tartar Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "fold",
-   "rest",
-   "grease",
-   "cool"
+  "slug": "49-cal-oreo-protein-angel-food-cakes",
+  "name": "49 Cal OREO Protein Angel Food Cakes",
+  "paprika_uid": "AB911DE4-0540-4308-9241-6270A84A6D6D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients (makes 3)"
+    },
+    {
+      "line": "6 Egg Whites from Large Eggs (about 210g)",
+      "original": "6 Egg Whites from Large Eggs (about 210g)"
+    },
+    {
+      "line": "12g Whey/Casein Blend Chocolate Protein Powder (I use @flex_brands aka my brand aka the best baking protein in the game! “FDL” saves you 15%!)",
+      "original": "12g Whey/Casein Blend Chocolate Protein Powder (I use @flex_brands aka my brand aka the best baking protein in the game! “FDL” saves you 15%!)"
+    },
+    {
+      "line": "5g Black Cocoa Powder",
+      "original": "5g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Cream of Tartar Powder",
+      "original": "5g Cream of Tartar Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "1-2",
-   "20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 49.0,
-   "fat_g": 0.33,
-   "carbs_g": 1.5,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "fold",
+      "rest",
+      "grease",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "1-2",
+      "20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/49-cal-protein-angel-food-cakes-2/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 49.0,
+      "fat_g": 0.33,
+      "carbs_g": 1.5,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/49-cal-protein-angel-food-cakes-2/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

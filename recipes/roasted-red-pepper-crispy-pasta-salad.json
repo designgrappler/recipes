@@ -1,152 +1,155 @@
 {
- "slug": "roasted-red-pepper-crispy-pasta-salad",
- "name": "Roasted Red Pepper Crispy Pasta Salad",
- "paprika_uid": "DDE1FB58-50D2-41D0-B145-A776AEB61D42",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 (1/4th of recipe)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "**Salad Base**",
-   "original": "**Salad Base**"
-  },
-  {
-   "line": "454 g Chicken Breast (weighed raw) (1 lb)",
-   "original": "1 lb Chicken Breast (weighed raw)"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "300 g Romaine",
-   "original": "300 g Romaine"
-  },
-  {
-   "line": "150 g Yellow Bell Pepper",
-   "original": "150 g Yellow Bell Pepper"
-  },
-  {
-   "line": "150 g Orange Bell Pepper",
-   "original": "150 g Orange Bell Pepper"
-  },
-  {
-   "line": "150 g Grape Tomatoes",
-   "original": "150 g Grape Tomatoes"
-  },
-  {
-   "line": "¼th Roasted Red Pepper Sauce",
-   "original": "¼th Roasted Red Pepper Sauce"
-  },
-  {
-   "line": "**Crispy Pasta**",
-   "original": "**Crispy Pasta**"
-  },
-  {
-   "line": "200 g Bowtie Pasta (weighed raw)",
-   "original": "200 g Bowtie Pasta (weighed raw)"
-  },
-  {
-   "line": "20 g Grated Parmesan Cheese",
-   "original": "20 g Grated Parmesan Cheese"
-  },
-  {
-   "line": "1 tsp Sea Salt",
-   "original": "1 tsp Sea Salt"
-  },
-  {
-   "line": "1 tsp Garlic Powder",
-   "original": "1 tsp Garlic Powder"
-  },
-  {
-   "line": "1 tsp Paprika",
-   "original": "1 tsp Paprika"
-  },
-  {
-   "line": "½ tsp Black Pepper",
-   "original": "½ tsp Black Pepper"
-  },
-  {
-   "line": "Cooking Spray",
-   "original": "Cooking Spray"
-  },
-  {
-   "line": "**Roasted Red Pepper Sauce**",
-   "original": "**Roasted Red Pepper Sauce**"
-  },
-  {
-   "line": "2 Roasted Red Bell Peppers",
-   "original": "2 Roasted Red Bell Peppers"
-  },
-  {
-   "line": "120 g Fat-Free Feta",
-   "original": "120 g Fat-Free Feta"
-  },
-  {
-   "line": "120 g 2% Cottage Cheese",
-   "original": "120 g 2% Cottage Cheese"
-  },
-  {
-   "line": "4 Cloves Minced Garlic",
-   "original": "4 Cloves Minced Garlic"
-  },
-  {
-   "line": "15 g Honey",
-   "original": "15 g Honey"
-  },
-  {
-   "line": "8 g Nutritional Yeast",
-   "original": "8 g Nutritional Yeast"
-  },
-  {
-   "line": "1 tsp Sea Salt",
-   "original": "1 tsp Sea Salt"
-  },
-  {
-   "line": "½ tsp Black Pepper",
-   "original": "½ tsp Black Pepper"
-  },
-  {
-   "line": "¼ tsp Red Pepper Flakes",
-   "original": "¼ tsp Red Pepper Flakes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "roast",
-   "spray",
-   "blend",
-   "cook",
-   "pat",
-   "spray",
-   "air fry",
-   "cool",
-   "season",
-   "dice"
+  "slug": "roasted-red-pepper-crispy-pasta-salad",
+  "name": "Roasted Red Pepper Crispy Pasta Salad",
+  "paprika_uid": "DDE1FB58-50D2-41D0-B145-A776AEB61D42",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 (1/4th of recipe)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "**Salad Base**",
+      "original": "**Salad Base**"
+    },
+    {
+      "line": "454 g Chicken Breast (weighed raw) (1 lb)",
+      "original": "1 lb Chicken Breast (weighed raw)"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "300 g Romaine",
+      "original": "300 g Romaine"
+    },
+    {
+      "line": "150 g Yellow Bell Pepper",
+      "original": "150 g Yellow Bell Pepper"
+    },
+    {
+      "line": "150 g Orange Bell Pepper",
+      "original": "150 g Orange Bell Pepper"
+    },
+    {
+      "line": "150 g Grape Tomatoes",
+      "original": "150 g Grape Tomatoes"
+    },
+    {
+      "line": "¼th Roasted Red Pepper Sauce",
+      "original": "¼th Roasted Red Pepper Sauce"
+    },
+    {
+      "line": "**Crispy Pasta**",
+      "original": "**Crispy Pasta**"
+    },
+    {
+      "line": "200 g Bowtie Pasta (weighed raw)",
+      "original": "200 g Bowtie Pasta (weighed raw)"
+    },
+    {
+      "line": "20 g Grated Parmesan Cheese",
+      "original": "20 g Grated Parmesan Cheese"
+    },
+    {
+      "line": "1 tsp Sea Salt",
+      "original": "1 tsp Sea Salt"
+    },
+    {
+      "line": "1 tsp Garlic Powder",
+      "original": "1 tsp Garlic Powder"
+    },
+    {
+      "line": "1 tsp Paprika",
+      "original": "1 tsp Paprika"
+    },
+    {
+      "line": "½ tsp Black Pepper",
+      "original": "½ tsp Black Pepper"
+    },
+    {
+      "line": "Cooking Spray",
+      "original": "Cooking Spray"
+    },
+    {
+      "line": "**Roasted Red Pepper Sauce**",
+      "original": "**Roasted Red Pepper Sauce**"
+    },
+    {
+      "line": "2 Roasted Red Bell Peppers",
+      "original": "2 Roasted Red Bell Peppers"
+    },
+    {
+      "line": "120 g Fat-Free Feta",
+      "original": "120 g Fat-Free Feta"
+    },
+    {
+      "line": "120 g 2% Cottage Cheese",
+      "original": "120 g 2% Cottage Cheese"
+    },
+    {
+      "line": "4 Cloves Minced Garlic",
+      "original": "4 Cloves Minced Garlic"
+    },
+    {
+      "line": "15 g Honey",
+      "original": "15 g Honey"
+    },
+    {
+      "line": "8 g Nutritional Yeast",
+      "original": "8 g Nutritional Yeast"
+    },
+    {
+      "line": "1 tsp Sea Salt",
+      "original": "1 tsp Sea Salt"
+    },
+    {
+      "line": "½ tsp Black Pepper",
+      "original": "½ tsp Black Pepper"
+    },
+    {
+      "line": "¼ tsp Red Pepper Flakes",
+      "original": "¼ tsp Red Pepper Flakes"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10",
-   "1-2",
-   "10-14"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 480,
-   "fat_g": 6.8,
-   "carbs_g": 57,
-   "protein_g": 45.8
+  "method_outline": {
+    "steps": [
+      "roast",
+      "spray",
+      "blend",
+      "cook",
+      "pat",
+      "spray",
+      "air fry",
+      "cool",
+      "season",
+      "dice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10",
+      "1-2",
+      "10-14"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Roasted%20Red%20Pepper%20Crispy%20Pasta%20Salad",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 480,
+      "fat_g": 6.8,
+      "carbs_g": 57,
+      "protein_g": 45.8
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Roasted%20Red%20Pepper%20Crispy%20Pasta%20Salad",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

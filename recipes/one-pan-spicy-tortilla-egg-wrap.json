@@ -1,99 +1,102 @@
 {
- "slug": "one-pan-spicy-tortilla-egg-wrap",
- "name": "One Pan Spicy Tortilla Egg Wrap",
- "paprika_uid": "BEC70A9E-7323-4A39-B9EA-35CAB47E54F8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Wraps",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Wraps"
-  },
-  {
-   "line": "2 Grande Size Tortillas",
-   "original": "2 Grande Size Tortillas"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "120g Egg Whites",
-   "original": "120g Egg Whites"
-  },
-  {
-   "line": "56g Avocado",
-   "original": "56g Avocado"
-  },
-  {
-   "line": "20g Sriracha",
-   "original": "20g Sriracha"
-  },
-  {
-   "line": "100g Baby Cucumbers",
-   "original": "100g Baby Cucumbers"
-  },
-  {
-   "line": "100g Red Bell Peppers",
-   "original": "100g Red Bell Peppers"
-  },
-  {
-   "line": "100g Grape Tomatoes",
-   "original": "100g Grape Tomatoes"
-  },
-  {
-   "line": "4g Cilantro",
-   "original": "4g Cilantro"
-  },
-  {
-   "line": "1 Clove Minced Garlic",
-   "original": "1 Clove Minced Garlic"
-  },
-  {
-   "line": "½ Fresh Lime",
-   "original": "½ Fresh Lime"
-  },
-  {
-   "line": "1-2g Sea Salt",
-   "original": "1-2g Sea Salt"
-  },
-  {
-   "line": "1-2g Black Pepper",
-   "original": "1-2g Black Pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "dice",
-   "slice",
-   "chop",
-   "mix",
-   "preheat",
-   "whisk",
-   "top",
-   "cook",
-   "wrap",
-   "fold"
+  "slug": "one-pan-spicy-tortilla-egg-wrap",
+  "name": "One Pan Spicy Tortilla Egg Wrap",
+  "paprika_uid": "BEC70A9E-7323-4A39-B9EA-35CAB47E54F8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Wraps",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Wraps"
+    },
+    {
+      "line": "2 Grande Size Tortillas",
+      "original": "2 Grande Size Tortillas"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "120g Egg Whites",
+      "original": "120g Egg Whites"
+    },
+    {
+      "line": "56g Avocado",
+      "original": "56g Avocado"
+    },
+    {
+      "line": "20g Sriracha",
+      "original": "20g Sriracha"
+    },
+    {
+      "line": "100g Baby Cucumbers",
+      "original": "100g Baby Cucumbers"
+    },
+    {
+      "line": "100g Red Bell Peppers",
+      "original": "100g Red Bell Peppers"
+    },
+    {
+      "line": "100g Grape Tomatoes",
+      "original": "100g Grape Tomatoes"
+    },
+    {
+      "line": "4g Cilantro",
+      "original": "4g Cilantro"
+    },
+    {
+      "line": "1 Clove Minced Garlic",
+      "original": "1 Clove Minced Garlic"
+    },
+    {
+      "line": "½ Fresh Lime",
+      "original": "½ Fresh Lime"
+    },
+    {
+      "line": "1-2g Sea Salt",
+      "original": "1-2g Sea Salt"
+    },
+    {
+      "line": "1-2g Black Pepper",
+      "original": "1-2g Black Pepper"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 279.0,
-   "fat_g": 10.0,
-   "carbs_g": 29.0,
-   "protein_g": 17.0
+  "method_outline": {
+    "steps": [
+      "dice",
+      "slice",
+      "chop",
+      "mix",
+      "preheat",
+      "whisk",
+      "top",
+      "cook",
+      "wrap",
+      "fold"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/one-pan-spicy-tortilla-egg-wrap/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 279.0,
+      "fat_g": 10.0,
+      "carbs_g": 29.0,
+      "protein_g": 17.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/one-pan-spicy-tortilla-egg-wrap/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

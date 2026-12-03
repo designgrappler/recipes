@@ -1,74 +1,77 @@
 {
- "slug": "grilled-cheese-uncrustables-as-buns-burgers",
- "name": "Grilled Cheese Uncrustables As Buns Burgers",
- "paprika_uid": "9935C5E2-4AB7-4F5E-AF2E-297A14ED5AFD",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Burger"
-  },
-  {
-   "line": "156 g 96/4 Lean Ground Beef (5.5 oz)",
-   "original": "5.5oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "4 Slices of Bread of your choice (I used Natures Own Butter Bread)",
-   "original": "4 Slices of Bread of your choice (I used Natures Own Butter Bread)"
-  },
-  {
-   "line": "35g 2% Colby Jack Cheese",
-   "original": "35g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "20g Egg Whites",
-   "original": "20g Egg Whites"
-  },
-  {
-   "line": "*When you weigh out the leftover bread, you end up with only using 2.5 slices of bread for the uncrustables so that’s what is used for the macros.",
-   "original": "*When you weigh out the leftover bread, you end up with only using 2.5 slices of bread for the uncrustables so that’s what is used for the macros."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pat",
-   "slice",
-   "cut",
-   "brush",
-   "dip",
-   "preheat",
-   "spray",
-   "top",
-   "cook",
-   "slice"
+  "slug": "grilled-cheese-uncrustables-as-buns-burgers",
+  "name": "Grilled Cheese Uncrustables As Buns Burgers",
+  "paprika_uid": "9935C5E2-4AB7-4F5E-AF2E-297A14ED5AFD",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Burger"
+    },
+    {
+      "line": "156 g 96/4 Lean Ground Beef (5.5 oz)",
+      "original": "5.5oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "4 Slices of Bread of your choice (I used Natures Own Butter Bread)",
+      "original": "4 Slices of Bread of your choice (I used Natures Own Butter Bread)"
+    },
+    {
+      "line": "35g 2% Colby Jack Cheese",
+      "original": "35g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "20g Egg Whites",
+      "original": "20g Egg Whites"
+    },
+    {
+      "line": "*When you weigh out the leftover bread, you end up with only using 2.5 slices of bread for the uncrustables so that’s what is used for the macros.",
+      "original": "*When you weigh out the leftover bread, you end up with only using 2.5 slices of bread for the uncrustables so that’s what is used for the macros."
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "4",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 498.0,
-   "fat_g": 18.0,
-   "carbs_g": 32.0,
-   "protein_g": 52.0
+  "method_outline": {
+    "steps": [
+      "pat",
+      "slice",
+      "cut",
+      "brush",
+      "dip",
+      "preheat",
+      "spray",
+      "top",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "4",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/grilled-cheese-uncrustables-as-buns-burgers/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 498.0,
+      "fat_g": 18.0,
+      "carbs_g": 32.0,
+      "protein_g": 52.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/grilled-cheese-uncrustables-as-buns-burgers/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

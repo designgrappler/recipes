@@ -1,82 +1,85 @@
 {
- "slug": "protein-banana-nut-muffins",
- "name": "Protein Banana Nut Muffins",
- "paprika_uid": "CA27F17C-6D5D-4719-8C8F-DDD687B2138B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Muffins"
-  },
-  {
-   "line": "400g Banana",
-   "original": "400g Banana"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Vanilla Almond Milk",
-   "original": "100g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "90g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "90g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "45g Coconut Flour",
-   "original": "45g Coconut Flour"
-  },
-  {
-   "line": "12g Zero Cal Sweetener of your Choice",
-   "original": "12g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "5g Ground Cinnamon",
-   "original": "5g Ground Cinnamon"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "30g Crushed Walnuts",
-   "original": "30g Crushed Walnuts"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "combine",
-   "spray",
-   "cool"
+  "slug": "protein-banana-nut-muffins",
+  "name": "Protein Banana Nut Muffins",
+  "paprika_uid": "CA27F17C-6D5D-4719-8C8F-DDD687B2138B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Muffins"
+    },
+    {
+      "line": "400g Banana",
+      "original": "400g Banana"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Vanilla Almond Milk",
+      "original": "100g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "90g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "90g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "45g Coconut Flour",
+      "original": "45g Coconut Flour"
+    },
+    {
+      "line": "12g Zero Cal Sweetener of your Choice",
+      "original": "12g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "5g Ground Cinnamon",
+      "original": "5g Ground Cinnamon"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "30g Crushed Walnuts",
+      "original": "30g Crushed Walnuts"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 234.0,
-   "fat_g": 6.0,
-   "carbs_g": 23.0,
-   "protein_g": 22.0
+  "method_outline": {
+    "steps": [
+      "combine",
+      "spray",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-banana-nut-muffins/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 234.0,
+      "fat_g": 6.0,
+      "carbs_g": 23.0,
+      "protein_g": 22.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-banana-nut-muffins/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

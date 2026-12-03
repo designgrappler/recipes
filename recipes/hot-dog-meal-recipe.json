@@ -1,60 +1,63 @@
 {
- "slug": "hot-dog-meal-recipe",
- "name": "Hot Dog Meal Recipe",
- "paprika_uid": "12A4112B-F43B-4D46-9621-765FF2C75B9A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Garlic & Herb Chicken Sausages from @TraderJoes",
-   "original": "2 Garlic & Herb Chicken Sausages from @TraderJoes"
-  },
-  {
-   "line": "2 Hot Dog Buns (22g Carbs per Bun) from @TraderJoes",
-   "original": "2 Hot Dog Buns (22g Carbs per Bun) from @TraderJoes"
-  },
-  {
-   "line": "150g White Potato",
-   "original": "150g White Potato"
-  },
-  {
-   "line": "150g Frozen Broccoli",
-   "original": "150g Frozen Broccoli"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice",
-   "line",
-   "spray",
-   "line",
-   "spray"
+  "slug": "hot-dog-meal-recipe",
+  "name": "Hot Dog Meal Recipe",
+  "paprika_uid": "12A4112B-F43B-4D46-9621-765FF2C75B9A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Garlic & Herb Chicken Sausages from @TraderJoes",
+      "original": "2 Garlic & Herb Chicken Sausages from @TraderJoes"
+    },
+    {
+      "line": "2 Hot Dog Buns (22g Carbs per Bun) from @TraderJoes",
+      "original": "2 Hot Dog Buns (22g Carbs per Bun) from @TraderJoes"
+    },
+    {
+      "line": "150g White Potato",
+      "original": "150g White Potato"
+    },
+    {
+      "line": "150g Frozen Broccoli",
+      "original": "150g Frozen Broccoli"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "12-15",
-   "10",
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 669.0,
-   "fat_g": 17.0,
-   "carbs_g": 79.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice",
+      "line",
+      "spray",
+      "line",
+      "spray"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "12-15",
+      "10",
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/hot-dog-meal-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 669.0,
+      "fat_g": 17.0,
+      "carbs_g": 79.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/hot-dog-meal-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

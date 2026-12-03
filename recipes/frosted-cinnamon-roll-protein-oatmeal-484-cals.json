@@ -1,123 +1,126 @@
 {
- "slug": "frosted-cinnamon-roll-protein-oatmeal-484-cals",
- "name": "Frosted Cinnamon Roll Protein Oatmeal (484 Cals)",
- "paprika_uid": "FFA849BE-5DE1-410D-BA43-09DF26817D86",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cinnamon Roll Protein Oatmeal"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "390ml Water",
-   "original": "390ml Water"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "15g PEScience Snickerdoodle Select Protein (can use vanilla. Just add in 1g more cinnamon)",
-   "original": "15g PEScience Snickerdoodle Select Protein (can use vanilla. Just add in 1g more cinnamon)"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "heading": "Ingredients for Protein Icing on top"
-  },
-  {
-   "line": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)",
-   "original": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "1g Zero Cal Sweetener of your choice",
-   "original": "1g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "20g Plain Non Fat Greek Yogurt",
-   "original": "20g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "Cold Water to consistency of icing",
-   "original": "Cold Water to consistency of icing"
-  },
-  {
-   "heading": "Toppings: (not included in macros)"
-  },
-  {
-   "line": "1 Serving (32g) Frosted Cinnamon Protein Cookie Butter",
-   "original": "1 Serving (32g) Frosted Cinnamon Protein Cookie Butter"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "line": "8g Crushed Cinnamon Toast Crunch",
-   "original": "8g Crushed Cinnamon Toast Crunch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "mix",
-   "microwave",
-   "stir",
-   "freeze",
-   "cool",
-   "mix"
+  "slug": "frosted-cinnamon-roll-protein-oatmeal-484-cals",
+  "name": "Frosted Cinnamon Roll Protein Oatmeal (484 Cals)",
+  "paprika_uid": "FFA849BE-5DE1-410D-BA43-09DF26817D86",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cinnamon Roll Protein Oatmeal"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "390ml Water",
+      "original": "390ml Water"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "15g PEScience Snickerdoodle Select Protein (can use vanilla. Just add in 1g more cinnamon)",
+      "original": "15g PEScience Snickerdoodle Select Protein (can use vanilla. Just add in 1g more cinnamon)"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "heading": "Ingredients for Protein Icing on top"
+    },
+    {
+      "line": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)",
+      "original": "8g PEScience Gourmet Vanilla Select Protein (“FDL” Saves you 15%)"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "1g Zero Cal Sweetener of your choice",
+      "original": "1g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "20g Plain Non Fat Greek Yogurt",
+      "original": "20g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "Cold Water to consistency of icing",
+      "original": "Cold Water to consistency of icing"
+    },
+    {
+      "heading": "Toppings: (not included in macros)"
+    },
+    {
+      "line": "1 Serving (32g) Frosted Cinnamon Protein Cookie Butter",
+      "original": "1 Serving (32g) Frosted Cinnamon Protein Cookie Butter"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "line": "8g Crushed Cinnamon Toast Crunch",
+      "original": "8g Crushed Cinnamon Toast Crunch"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 484.0,
-   "fat_g": 8.0,
-   "carbs_g": 64.0,
-   "protein_g": 39.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "mix",
+      "microwave",
+      "stir",
+      "freeze",
+      "cool",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-oatmeal-484-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 484.0,
+      "fat_g": 8.0,
+      "carbs_g": 64.0,
+      "protein_g": 39.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-cinnamon-roll-protein-oatmeal-484-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

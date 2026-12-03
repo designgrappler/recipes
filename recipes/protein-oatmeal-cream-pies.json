@@ -1,119 +1,122 @@
 {
- "slug": "protein-oatmeal-cream-pies",
- "name": "Protein Oatmeal Cream Pies",
- "paprika_uid": "94AF9498-0970-4C39-8DEF-EA01BCCD8C2B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 5 Oatmeal Cream Pies"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "40g Ground Quick Oats or Oat Flour",
-   "original": "40g Ground Quick Oats or Oat Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "70g Unsweetened Apple Sauce",
-   "original": "70g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "70g Plain NonFat Greek Yogurt",
-   "original": "70g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "2g Maple Extract",
-   "original": "2g Maple Extract"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "heading": "Ingredients for Cream Filling"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "45g Plain NonFat Greek Yogurt",
-   "original": "45g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "Cold Water",
-   "original": "Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "freeze",
-   "cook",
-   "cool",
-   "cook"
+  "slug": "protein-oatmeal-cream-pies",
+  "name": "Protein Oatmeal Cream Pies",
+  "paprika_uid": "94AF9498-0970-4C39-8DEF-EA01BCCD8C2B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 5 Oatmeal Cream Pies"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "40g Ground Quick Oats or Oat Flour",
+      "original": "40g Ground Quick Oats or Oat Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "70g Unsweetened Apple Sauce",
+      "original": "70g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "70g Plain NonFat Greek Yogurt",
+      "original": "70g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "2g Maple Extract",
+      "original": "2g Maple Extract"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "heading": "Ingredients for Cream Filling"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "45g Plain NonFat Greek Yogurt",
+      "original": "45g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "Cold Water",
+      "original": "Cold Water"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5-10",
-   "5-10",
-   "6-7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 121.0,
-   "fat_g": 1.0,
-   "carbs_g": 16.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "freeze",
+      "cook",
+      "cool",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5-10",
+      "5-10",
+      "6-7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-oatmeal-cream-pies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 121.0,
+      "fat_g": 1.0,
+      "carbs_g": 16.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-oatmeal-cream-pies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

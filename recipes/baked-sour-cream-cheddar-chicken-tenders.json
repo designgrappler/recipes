@@ -1,66 +1,69 @@
 {
- "slug": "baked-sour-cream-cheddar-chicken-tenders",
- "name": "Baked Sour Cream & Cheddar Chicken Tenders",
- "paprika_uid": "D270F6A9-8F41-451A-86B8-713FDAE27828",
- "category": "Flexible Dieting Lifestyle",
- "servings": 20.0,
- "servings_label": "Makes 20 Chicken Tenders",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "1134 g Chicken Breast (40 oz)",
-   "original": "40oz Chicken Breast"
-  },
-  {
-   "line": "100g All-Purpose Flour",
-   "original": "100g All-Purpose Flour"
-  },
-  {
-   "line": "150g Chips of your choice (these will affect the macros!)",
-   "original": "150g Chips of your choice (these will affect the macros!)"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "cut",
-   "coat",
-   "dredge",
-   "line",
-   "dip",
-   "air fry",
-   "spray",
-   "cook"
+  "slug": "baked-sour-cream-cheddar-chicken-tenders",
+  "name": "Baked Sour Cream & Cheddar Chicken Tenders",
+  "paprika_uid": "D270F6A9-8F41-451A-86B8-713FDAE27828",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 20.0,
+  "servings_label": "Makes 20 Chicken Tenders",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "1134 g Chicken Breast (40 oz)",
+      "original": "40oz Chicken Breast"
+    },
+    {
+      "line": "100g All-Purpose Flour",
+      "original": "100g All-Purpose Flour"
+    },
+    {
+      "line": "150g Chips of your choice (these will affect the macros!)",
+      "original": "150g Chips of your choice (these will affect the macros!)"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "10",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 110.0,
-   "fat_g": 2.0,
-   "carbs_g": 11.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "cut",
+      "coat",
+      "dredge",
+      "line",
+      "dip",
+      "air fry",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "10",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/baked-sour-cream-cheddar-chicken-tenders/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 110.0,
+      "fat_g": 2.0,
+      "carbs_g": 11.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/baked-sour-cream-cheddar-chicken-tenders/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

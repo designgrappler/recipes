@@ -1,152 +1,155 @@
 {
- "slug": "raspberry-protein-pop-tart-recipe",
- "name": "Raspberry Protein Pop Tart Recipe",
- "paprika_uid": "85B45AEA-C067-47CF-8A83-79195424FC2F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Dough Ingredients for 6 Pop Tarts"
-  },
-  {
-   "line": "135g All Purpose flour",
-   "original": "135g All Purpose flour"
-  },
-  {
-   "line": "36g Powered Peanut Butter",
-   "original": "36g Powered Peanut Butter"
-  },
-  {
-   "line": "150g Plain Non-fat Greek Yogurt",
-   "original": "150g Plain Non-fat Greek Yogurt"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your Choice",
-   "original": "10g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "heading": "Ingredients for Filling"
-  },
-  {
-   "line": "100g Fresh Raspberries",
-   "original": "100g Fresh Raspberries"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Powered Sugar",
-   "original": "15g Powered Sugar"
-  },
-  {
-   "line": "4g of Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
-   "original": "4g of Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "heading": "Ingredients for Toppings"
-  },
-  {
-   "line": "20g Sprinkles",
-   "original": "20g Sprinkles"
-  },
-  {
-   "line": "1/4 cup olive oil, plus more as needed",
-   "original": "1/4 cup olive oil, plus more as needed"
-  },
-  {
-   "line": "1 1/2 cups small diced yellow onion",
-   "original": "1 1/2 cups small diced yellow onion"
-  },
-  {
-   "line": "1 teaspoon minced garlic",
-   "original": "1 teaspoon minced garlic"
-  },
-  {
-   "line": "2 cups medium diced eggplant, skin on",
-   "original": "2 cups medium diced eggplant, skin on"
-  },
-  {
-   "line": "1/2 teaspoon fresh thyme leaves",
-   "original": "1/2 teaspoon fresh thyme leaves"
-  },
-  {
-   "line": "1 cup diced green bell peppers",
-   "original": "1 cup diced green bell peppers"
-  },
-  {
-   "line": "1 cup diced red bell peppers",
-   "original": "1 cup diced red bell peppers"
-  },
-  {
-   "line": "1 cup diced zucchini squash",
-   "original": "1 cup diced zucchini squash"
-  },
-  {
-   "line": "1 cup diced yellow squash",
-   "original": "1 cup diced yellow squash"
-  },
-  {
-   "line": "1 1/2 cups peeled, seeded and chopped tomatoes",
-   "original": "1 1/2 cups peeled, seeded and chopped tomatoes"
-  },
-  {
-   "line": "1 tablespoon thinly sliced fresh basil leaves",
-   "original": "1 tablespoon thinly sliced fresh basil leaves"
-  },
-  {
-   "line": "1 tablespoon chopped fresh parsley leaves",
-   "original": "1 tablespoon chopped fresh parsley leaves"
-  },
-  {
-   "line": "Salt and freshly ground black pepper",
-   "original": "Salt and freshly ground black pepper"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "combine",
-   "mix",
-   "cool",
-   "roll",
-   "toss",
-   "cut",
-   "top",
-   "combine",
-   "cut"
+  "slug": "raspberry-protein-pop-tart-recipe",
+  "name": "Raspberry Protein Pop Tart Recipe",
+  "paprika_uid": "85B45AEA-C067-47CF-8A83-79195424FC2F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Dough Ingredients for 6 Pop Tarts"
+    },
+    {
+      "line": "135g All Purpose flour",
+      "original": "135g All Purpose flour"
+    },
+    {
+      "line": "36g Powered Peanut Butter",
+      "original": "36g Powered Peanut Butter"
+    },
+    {
+      "line": "150g Plain Non-fat Greek Yogurt",
+      "original": "150g Plain Non-fat Greek Yogurt"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your Choice",
+      "original": "10g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "heading": "Ingredients for Filling"
+    },
+    {
+      "line": "100g Fresh Raspberries",
+      "original": "100g Fresh Raspberries"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Powered Sugar",
+      "original": "15g Powered Sugar"
+    },
+    {
+      "line": "4g of Sugar Free/Fat Free White Chocolate Pudding Mix (optional)",
+      "original": "4g of Sugar Free/Fat Free White Chocolate Pudding Mix (optional)"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "heading": "Ingredients for Toppings"
+    },
+    {
+      "line": "20g Sprinkles",
+      "original": "20g Sprinkles"
+    },
+    {
+      "line": "1/4 cup olive oil, plus more as needed",
+      "original": "1/4 cup olive oil, plus more as needed"
+    },
+    {
+      "line": "1 1/2 cups small diced yellow onion",
+      "original": "1 1/2 cups small diced yellow onion"
+    },
+    {
+      "line": "1 teaspoon minced garlic",
+      "original": "1 teaspoon minced garlic"
+    },
+    {
+      "line": "2 cups medium diced eggplant, skin on",
+      "original": "2 cups medium diced eggplant, skin on"
+    },
+    {
+      "line": "1/2 teaspoon fresh thyme leaves",
+      "original": "1/2 teaspoon fresh thyme leaves"
+    },
+    {
+      "line": "1 cup diced green bell peppers",
+      "original": "1 cup diced green bell peppers"
+    },
+    {
+      "line": "1 cup diced red bell peppers",
+      "original": "1 cup diced red bell peppers"
+    },
+    {
+      "line": "1 cup diced zucchini squash",
+      "original": "1 cup diced zucchini squash"
+    },
+    {
+      "line": "1 cup diced yellow squash",
+      "original": "1 cup diced yellow squash"
+    },
+    {
+      "line": "1 1/2 cups peeled, seeded and chopped tomatoes",
+      "original": "1 1/2 cups peeled, seeded and chopped tomatoes"
+    },
+    {
+      "line": "1 tablespoon thinly sliced fresh basil leaves",
+      "original": "1 tablespoon thinly sliced fresh basil leaves"
+    },
+    {
+      "line": "1 tablespoon chopped fresh parsley leaves",
+      "original": "1 tablespoon chopped fresh parsley leaves"
+    },
+    {
+      "line": "Salt and freshly ground black pepper",
+      "original": "Salt and freshly ground black pepper"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15",
-   "15",
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 174.0,
-   "fat_g": 2.0,
-   "carbs_g": 28.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "combine",
+      "mix",
+      "cool",
+      "roll",
+      "toss",
+      "cut",
+      "top",
+      "combine",
+      "cut"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15",
+      "15",
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/raspberry-protein-pop-tart-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 174.0,
+      "fat_g": 2.0,
+      "carbs_g": 28.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/raspberry-protein-pop-tart-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

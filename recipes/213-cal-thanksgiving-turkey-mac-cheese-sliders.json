@@ -1,95 +1,98 @@
 {
- "slug": "213-cal-thanksgiving-turkey-mac-cheese-sliders",
- "name": "213 Cal Thanksgiving Turkey Mac & Cheese Sliders",
- "paprika_uid": "DF694FE6-828B-43BA-AEDC-934DE309D65C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for One Pot Mac & Cheese"
-  },
-  {
-   "line": "8oz (224g) Banza Elbows",
-   "original": "8oz (224g) Banza Elbows"
-  },
-  {
-   "line": "320g (ml) Water",
-   "original": "320g (ml) Water"
-  },
-  {
-   "line": "320ml Fat Free Fairlife Milk(can sub with whatever milk you like)",
-   "original": "320ml Fat Free Fairlife Milk(can sub with whatever milk you like)"
-  },
-  {
-   "line": "40g All Purpose Flour",
-   "original": "40g All Purpose Flour"
-  },
-  {
-   "line": "15g Nutritional Yeast",
-   "original": "15g Nutritional Yeast"
-  },
-  {
-   "line": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)",
-   "original": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)"
-  },
-  {
-   "line": "112g 2% Sharp Cheddar Cheese",
-   "original": "112g 2% Sharp Cheddar Cheese"
-  },
-  {
-   "line": "68g Part Skim Mozzarella",
-   "original": "68g Part Skim Mozzarella"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "Pack of Hawaiian Rolls",
-   "original": "Pack of Hawaiian Rolls"
-  },
-  {
-   "line": "454 g Thanksgiving Turkey (16 oz)",
-   "original": "16oz Thanksgiving Turkey"
-  },
-  {
-   "line": "12g Parmesan Cheese",
-   "original": "12g Parmesan Cheese"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "simmer",
-   "slice",
-   "spray",
-   "bake"
+  "slug": "213-cal-thanksgiving-turkey-mac-cheese-sliders",
+  "name": "213 Cal Thanksgiving Turkey Mac & Cheese Sliders",
+  "paprika_uid": "DF694FE6-828B-43BA-AEDC-934DE309D65C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for One Pot Mac & Cheese"
+    },
+    {
+      "line": "8oz (224g) Banza Elbows",
+      "original": "8oz (224g) Banza Elbows"
+    },
+    {
+      "line": "320g (ml) Water",
+      "original": "320g (ml) Water"
+    },
+    {
+      "line": "320ml Fat Free Fairlife Milk(can sub with whatever milk you like)",
+      "original": "320ml Fat Free Fairlife Milk(can sub with whatever milk you like)"
+    },
+    {
+      "line": "40g All Purpose Flour",
+      "original": "40g All Purpose Flour"
+    },
+    {
+      "line": "15g Nutritional Yeast",
+      "original": "15g Nutritional Yeast"
+    },
+    {
+      "line": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)",
+      "original": "30g Yellow Mustard (you can omit it but I promise you won’t taste it!)"
+    },
+    {
+      "line": "112g 2% Sharp Cheddar Cheese",
+      "original": "112g 2% Sharp Cheddar Cheese"
+    },
+    {
+      "line": "68g Part Skim Mozzarella",
+      "original": "68g Part Skim Mozzarella"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "Pack of Hawaiian Rolls",
+      "original": "Pack of Hawaiian Rolls"
+    },
+    {
+      "line": "454 g Thanksgiving Turkey (16 oz)",
+      "original": "16oz Thanksgiving Turkey"
+    },
+    {
+      "line": "12g Parmesan Cheese",
+      "original": "12g Parmesan Cheese"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 213.0,
-   "fat_g": 5.0,
-   "carbs_g": 24.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "simmer",
+      "slice",
+      "spray",
+      "bake"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/213-cal-thanksgiving-turkey-mac-cheese-sliders/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 213.0,
+      "fat_g": 5.0,
+      "carbs_g": 24.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/213-cal-thanksgiving-turkey-mac-cheese-sliders/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

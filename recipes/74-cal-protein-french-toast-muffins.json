@@ -1,90 +1,93 @@
 {
- "slug": "74-cal-protein-french-toast-muffins",
- "name": "74 Cal Protein French Toast Muffins",
- "paprika_uid": "164428D5-D709-4388-A363-9685A450EEB2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 10)"
-  },
-  {
-   "line": "9 Slices Low Calorie Bread of your choice",
-   "original": "9 Slices Low Calorie Bread of your choice"
-  },
-  {
-   "line": "300g Egg Whites",
-   "original": "300g Egg Whites"
-  },
-  {
-   "line": "40g Vanilla Whey/Casein Blend Protein Powder (",
-   "original": "40g Vanilla Whey/Casein Blend Protein Powder ("
-  },
-  {
-   "line": "30g Sugar Free Pancake Syrup",
-   "original": "30g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "4g Cinnamon",
-   "original": "4g Cinnamon"
-  },
-  {
-   "line": "2g Nutmeg",
-   "original": "2g Nutmeg"
-  },
-  {
-   "line": "Big Pinch of Sea Salt",
-   "original": "Big Pinch of Sea Salt"
-  },
-  {
-   "heading": "Ingredients for Protein Icing"
-  },
-  {
-   "line": "20g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "20g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "10g Powdered Sugar",
-   "original": "10g Powdered Sugar"
-  },
-  {
-   "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "combine",
-   "spray",
-   "cook"
+  "slug": "74-cal-protein-french-toast-muffins",
+  "name": "74 Cal Protein French Toast Muffins",
+  "paprika_uid": "164428D5-D709-4388-A363-9685A450EEB2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 10)"
+    },
+    {
+      "line": "9 Slices Low Calorie Bread of your choice",
+      "original": "9 Slices Low Calorie Bread of your choice"
+    },
+    {
+      "line": "300g Egg Whites",
+      "original": "300g Egg Whites"
+    },
+    {
+      "line": "40g Vanilla Whey/Casein Blend Protein Powder (",
+      "original": "40g Vanilla Whey/Casein Blend Protein Powder ("
+    },
+    {
+      "line": "30g Sugar Free Pancake Syrup",
+      "original": "30g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "4g Cinnamon",
+      "original": "4g Cinnamon"
+    },
+    {
+      "line": "2g Nutmeg",
+      "original": "2g Nutmeg"
+    },
+    {
+      "line": "Big Pinch of Sea Salt",
+      "original": "Big Pinch of Sea Salt"
+    },
+    {
+      "heading": "Ingredients for Protein Icing"
+    },
+    {
+      "line": "20g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "20g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "10g Powdered Sugar",
+      "original": "10g Powdered Sugar"
+    },
+    {
+      "line": "4g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "4g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "12-15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 76.0,
-   "fat_g": 0.75,
-   "carbs_g": 8.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "combine",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "12-15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/74-cal-protein-french-toast-muffins/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 76.0,
+      "fat_g": 0.75,
+      "carbs_g": 8.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/74-cal-protein-french-toast-muffins/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

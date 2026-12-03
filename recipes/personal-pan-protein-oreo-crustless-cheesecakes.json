@@ -1,62 +1,65 @@
 {
- "slug": "personal-pan-protein-oreo-crustless-cheesecakes",
- "name": "Personal Pan Protein Oreo Crustless Cheesecakes",
- "paprika_uid": "C7E8D062-2882-43B5-BFE8-3B85C4468AFC",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12,
- "servings_label": "Makes 3 Cheesecake with 4 Slice per Cake",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
-  },
-  {
-   "line": "2 Whole Eggs (can sub 100g Egg Whites)",
-   "original": "2 Whole Eggs (can sub 100g Egg Whites)"
-  },
-  {
-   "line": "227g Plain Nonfat Greek Yogurt",
-   "original": "227g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2 Oreo Thins",
-   "original": "2 Oreo Thins"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "cool"
+  "slug": "personal-pan-protein-oreo-crustless-cheesecakes",
+  "name": "Personal Pan Protein Oreo Crustless Cheesecakes",
+  "paprika_uid": "C7E8D062-2882-43B5-BFE8-3B85C4468AFC",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12,
+  "servings_label": "Makes 3 Cheesecake with 4 Slice per Cake",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "2 Whole Eggs (can sub 100g Egg Whites)",
+      "original": "2 Whole Eggs (can sub 100g Egg Whites)"
+    },
+    {
+      "line": "227g Plain Nonfat Greek Yogurt",
+      "original": "227g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2 Oreo Thins",
+      "original": "2 Oreo Thins"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 61.0,
-   "fat_g": 1.0,
-   "carbs_g": 3.0,
-   "protein_g": 10.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/personal-pan-protein-oreo-crustless-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 61.0,
+      "fat_g": 1.0,
+      "carbs_g": 3.0,
+      "protein_g": 10.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/personal-pan-protein-oreo-crustless-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

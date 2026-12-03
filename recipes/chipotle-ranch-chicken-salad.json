@@ -109,17 +109,18 @@
     }
   ],
   "macros": {
-    "source": "paprika",
+    "source": "estimate",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 531,
-      "fat_g": 7,
-      "carbs_g": 59,
-      "protein_g": 58
+      "calories": 558,
+      "fat_g": 9.8,
+      "carbs_g": 59.6,
+      "protein_g": 57.8
     },
     "parseable": true,
-    "estimate": false,
-    "note": null
+    "estimate": true,
+    "note": "Estimated from the gram ingredient lines with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein).",
+    "status": "estimate"
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
@@ -160,5 +161,13 @@
     "6 chipotle peppers had no weight; 90 g (15 g each) is an estimate.",
     "Drained bean weight (250 g per can) is an estimate; brands vary."
   ],
-  "image": "https://designgrappler.github.io/recipes/chipotle-ranch-chicken-salad/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/chipotle-ranch-chicken-salad/photo.jpg",
+  "categories": [
+    "Chicken",
+    "Lunch",
+    "Meal prep",
+    "Salads"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

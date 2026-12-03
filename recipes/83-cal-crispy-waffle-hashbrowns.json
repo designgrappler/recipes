@@ -1,72 +1,75 @@
 {
- "slug": "83-cal-crispy-waffle-hashbrowns",
- "name": "83 Cal Crispy Waffle Hashbrowns",
- "paprika_uid": "8F639834-F0A3-4536-B55D-7127DF9E2669",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10 Hashbrowns",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 10)"
-  },
-  {
-   "line": "2 Large Russet Potatoes (about 900g Total)",
-   "original": "2 Large Russet Potatoes (about 900g Total)"
-  },
-  {
-   "line": "15g Corn Starch",
-   "original": "15g Corn Starch"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Non Stick Butter Spray (added 1g Fat per Hashbrown)",
-   "original": "Non Stick Butter Spray (added 1g Fat per Hashbrown)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "brown",
-   "drain",
-   "mix",
-   "preheat",
-   "air fry",
-   "fill",
-   "air fry"
+  "slug": "83-cal-crispy-waffle-hashbrowns",
+  "name": "83 Cal Crispy Waffle Hashbrowns",
+  "paprika_uid": "8F639834-F0A3-4536-B55D-7127DF9E2669",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10 Hashbrowns",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 10)"
+    },
+    {
+      "line": "2 Large Russet Potatoes (about 900g Total)",
+      "original": "2 Large Russet Potatoes (about 900g Total)"
+    },
+    {
+      "line": "15g Corn Starch",
+      "original": "15g Corn Starch"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Non Stick Butter Spray (added 1g Fat per Hashbrown)",
+      "original": "Non Stick Butter Spray (added 1g Fat per Hashbrown)"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15-20",
-   "15-20",
-   "5-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 83.0,
-   "fat_g": 1.0,
-   "carbs_g": 17.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "brown",
+      "drain",
+      "mix",
+      "preheat",
+      "air fry",
+      "fill",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15-20",
+      "15-20",
+      "5-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/83-cal-crispy-waffle-hashbrowns/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 83.0,
+      "fat_g": 1.0,
+      "carbs_g": 17.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/83-cal-crispy-waffle-hashbrowns/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

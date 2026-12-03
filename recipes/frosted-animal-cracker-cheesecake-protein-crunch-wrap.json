@@ -1,53 +1,56 @@
 {
- "slug": "frosted-animal-cracker-cheesecake-protein-crunch-wrap",
- "name": "Frosted Animal Cracker Cheesecake Protein Crunch Wrap",
- "paprika_uid": "D3014B06-6F70-470E-9405-0B63104413FE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "Makes 4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "4 Medium Tortillas (Mine were 21g Carbs per)",
-   "original": "4 Medium Tortillas (Mine were 21g Carbs per)"
-  },
-  {
-   "line": "280g Protein Cheesecake Frosting",
-   "original": "280g Protein Cheesecake Frosting"
-  },
-  {
-   "line": "40g Crushed Frosted Animal Crackers",
-   "original": "40g Crushed Frosted Animal Crackers"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "air fry",
-   "cool",
-   "cut"
+  "slug": "frosted-animal-cracker-cheesecake-protein-crunch-wrap",
+  "name": "Frosted Animal Cracker Cheesecake Protein Crunch Wrap",
+  "paprika_uid": "D3014B06-6F70-470E-9405-0B63104413FE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "Makes 4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "4 Medium Tortillas (Mine were 21g Carbs per)",
+      "original": "4 Medium Tortillas (Mine were 21g Carbs per)"
+    },
+    {
+      "line": "280g Protein Cheesecake Frosting",
+      "original": "280g Protein Cheesecake Frosting"
+    },
+    {
+      "line": "40g Crushed Frosted Animal Crackers",
+      "original": "40g Crushed Frosted Animal Crackers"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4",
-   "30-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 246.0,
-   "fat_g": 6.0,
-   "carbs_g": 31.0,
-   "protein_g": 17.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "air fry",
+      "cool",
+      "cut"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4",
+      "30-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-cheesecake-protein-crunch-wrap/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 246.0,
+      "fat_g": 6.0,
+      "carbs_g": 31.0,
+      "protein_g": 17.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-animal-cracker-cheesecake-protein-crunch-wrap/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

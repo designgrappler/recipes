@@ -1,61 +1,64 @@
 {
- "slug": "pepperoni-pizza-panini",
- "name": "Pepperoni Pizza Panini",
- "paprika_uid": "566858EF-6C3F-4571-A679-BA25B7B6B489",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)",
-   "original": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)"
-  },
-  {
-   "line": "80g Pizza Sauce",
-   "original": "80g Pizza Sauce"
-  },
-  {
-   "line": "70g Part Skim Mozzarella",
-   "original": "70g Part Skim Mozzarella"
-  },
-  {
-   "line": "20 Turkey Pepperonis",
-   "original": "20 Turkey Pepperonis"
-  },
-  {
-   "line": "Fresh Basil & Oregano",
-   "original": "Fresh Basil & Oregano"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice",
-   "preheat",
-   "slice"
+  "slug": "pepperoni-pizza-panini",
+  "name": "Pepperoni Pizza Panini",
+  "paprika_uid": "566858EF-6C3F-4571-A679-BA25B7B6B489",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)",
+      "original": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)"
+    },
+    {
+      "line": "80g Pizza Sauce",
+      "original": "80g Pizza Sauce"
+    },
+    {
+      "line": "70g Part Skim Mozzarella",
+      "original": "70g Part Skim Mozzarella"
+    },
+    {
+      "line": "20 Turkey Pepperonis",
+      "original": "20 Turkey Pepperonis"
+    },
+    {
+      "line": "Fresh Basil & Oregano",
+      "original": "Fresh Basil & Oregano"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "3-4",
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 550.0,
-   "fat_g": 21.0,
-   "carbs_g": 49.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice",
+      "preheat",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "3-4",
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-panini/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 550.0,
+      "fat_g": 21.0,
+      "carbs_g": 49.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-panini/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

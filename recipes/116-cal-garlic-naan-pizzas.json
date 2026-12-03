@@ -1,58 +1,61 @@
 {
- "slug": "116-cal-garlic-naan-pizzas",
- "name": "116 Cal Garlic Naan Pizzas",
- "paprika_uid": "D3BD714B-B49D-4AC8-8443-EE4C772DF2C1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for each Garlic Naan Pizza"
-  },
-  {
-   "line": "1 Garlic Naan (see Garlic Naan Recipe)",
-   "original": "1 Garlic Naan (see Garlic Naan Recipe)"
-  },
-  {
-   "line": "30g Marinara",
-   "original": "30g Marinara"
-  },
-  {
-   "line": "14g Part Skim Mozzarella",
-   "original": "14g Part Skim Mozzarella"
-  },
-  {
-   "line": "3 Turkey Pepperonis",
-   "original": "3 Turkey Pepperonis"
-  },
-  {
-   "line": "Pinch of Fresh Chopped Basil",
-   "original": "Pinch of Fresh Chopped Basil"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "bake"
+  "slug": "116-cal-garlic-naan-pizzas",
+  "name": "116 Cal Garlic Naan Pizzas",
+  "paprika_uid": "D3BD714B-B49D-4AC8-8443-EE4C772DF2C1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for each Garlic Naan Pizza"
+    },
+    {
+      "line": "1 Garlic Naan (see Garlic Naan Recipe)",
+      "original": "1 Garlic Naan (see Garlic Naan Recipe)"
+    },
+    {
+      "line": "30g Marinara",
+      "original": "30g Marinara"
+    },
+    {
+      "line": "14g Part Skim Mozzarella",
+      "original": "14g Part Skim Mozzarella"
+    },
+    {
+      "line": "3 Turkey Pepperonis",
+      "original": "3 Turkey Pepperonis"
+    },
+    {
+      "line": "Pinch of Fresh Chopped Basil",
+      "original": "Pinch of Fresh Chopped Basil"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 116.0,
-   "fat_g": 4.0,
-   "carbs_g": 12.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "bake"
+    ],
+    "oven_temp_f": "450",
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/116-cal-garlic-naan-pizzas/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 116.0,
+      "fat_g": 4.0,
+      "carbs_g": 12.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/116-cal-garlic-naan-pizzas/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

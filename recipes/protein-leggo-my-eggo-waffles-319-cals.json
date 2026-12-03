@@ -1,99 +1,102 @@
 {
- "slug": "protein-leggo-my-eggo-waffles-319-cals",
- "name": "Protein Leggo My Eggo Waffles (319 Cals)",
- "paprika_uid": "E6708E3B-EE6F-47C3-9983-6EAA886CEEE3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)",
-   "original": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your Choice",
-   "original": "4g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Protein PB Icing"
-  },
-  {
-   "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "15g Powdered PB",
-   "original": "15g Powdered PB"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "30-40ml Cold Water",
-   "original": "30-40ml Cold Water"
-  },
-  {
-   "heading": "Other Toppings"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  },
-  {
-   "line": "8g Crushed Peanuts",
-   "original": "8g Crushed Peanuts"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "prep",
-   "toast"
+  "slug": "protein-leggo-my-eggo-waffles-319-cals",
+  "name": "Protein Leggo My Eggo Waffles (319 Cals)",
+  "paprika_uid": "E6708E3B-EE6F-47C3-9983-6EAA886CEEE3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)",
+      "original": "40g All Purpose Flour (Can sub 40g Pancake Mix of your choice)"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your Choice",
+      "original": "4g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Protein PB Icing"
+    },
+    {
+      "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Powdered PB",
+      "original": "15g Powdered PB"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "30-40ml Cold Water",
+      "original": "30-40ml Cold Water"
+    },
+    {
+      "heading": "Other Toppings"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    },
+    {
+      "line": "8g Crushed Peanuts",
+      "original": "8g Crushed Peanuts"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 319.0,
-   "fat_g": 3.0,
-   "carbs_g": 39.0,
-   "protein_g": 34.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "prep",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-leggo-my-eggo-waffles-319-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 319.0,
+      "fat_g": 3.0,
+      "carbs_g": 39.0,
+      "protein_g": 34.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-leggo-my-eggo-waffles-319-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

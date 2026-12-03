@@ -1,81 +1,84 @@
 {
- "slug": "vegan-pizza",
- "name": "Vegan Pizza",
- "paprika_uid": "76C7AF39-661A-4796-9850-93753F22D574",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Crust"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "3g Garlic Powder",
-   "original": "3g Garlic Powder"
-  },
-  {
-   "line": "3g Baking Powder",
-   "original": "3g Baking Powder"
-  },
-  {
-   "line": "15g Egg Replacement Powder",
-   "original": "15g Egg Replacement Powder"
-  },
-  {
-   "line": "90g Non Dairy Yogurt (I used Silk Soy)",
-   "original": "90g Non Dairy Yogurt (I used Silk Soy)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "60g Pizza Sauce of your choice",
-   "original": "60g Pizza Sauce of your choice"
-  },
-  {
-   "line": "28g Vegan Mozzarella Cheese of your choice",
-   "original": "28g Vegan Mozzarella Cheese of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "bake"
+  "slug": "vegan-pizza",
+  "name": "Vegan Pizza",
+  "paprika_uid": "76C7AF39-661A-4796-9850-93753F22D574",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Crust"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "3g Garlic Powder",
+      "original": "3g Garlic Powder"
+    },
+    {
+      "line": "3g Baking Powder",
+      "original": "3g Baking Powder"
+    },
+    {
+      "line": "15g Egg Replacement Powder",
+      "original": "15g Egg Replacement Powder"
+    },
+    {
+      "line": "90g Non Dairy Yogurt (I used Silk Soy)",
+      "original": "90g Non Dairy Yogurt (I used Silk Soy)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "60g Pizza Sauce of your choice",
+      "original": "60g Pizza Sauce of your choice"
+    },
+    {
+      "line": "28g Vegan Mozzarella Cheese of your choice",
+      "original": "28g Vegan Mozzarella Cheese of your choice"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 450.0,
-   "fat_g": 12.0,
-   "carbs_g": 64.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "bake"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/vegan-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 450.0,
+      "fat_g": 12.0,
+      "carbs_g": 64.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/vegan-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

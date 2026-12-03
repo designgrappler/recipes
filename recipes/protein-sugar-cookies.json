@@ -1,91 +1,94 @@
 {
- "slug": "protein-sugar-cookies",
- "name": "Protein Sugar Cookies",
- "paprika_uid": "892059E1-2927-4F85-BDC6-E580342174E1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Cookies"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "12g All Purpose Flour",
-   "original": "12g All Purpose Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2g Baking Soda",
-   "original": "2g Baking Soda"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "40g Plain Nonfat Greek Yogurt",
-   "original": "40g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "line": "15g Sprinkles",
-   "original": "15g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "freeze",
-   "line",
-   "cook",
-   "cool"
+  "slug": "protein-sugar-cookies",
+  "name": "Protein Sugar Cookies",
+  "paprika_uid": "892059E1-2927-4F85-BDC6-E580342174E1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Cookies"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "12g All Purpose Flour",
+      "original": "12g All Purpose Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2g Baking Soda",
+      "original": "2g Baking Soda"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "40g Plain Nonfat Greek Yogurt",
+      "original": "40g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "line": "15g Sprinkles",
+      "original": "15g Sprinkles"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5-7",
-   "4-6",
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 69,
-   "fat_g": 0.9,
-   "carbs_g": 6.7,
-   "protein_g": 8.5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "freeze",
+      "line",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5-7",
+      "4-6",
+      "4-5"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 6 servings from the ingredient list."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-sugar-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 69,
+      "fat_g": 0.9,
+      "carbs_g": 6.7,
+      "protein_g": 8.5
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 6 servings from the ingredient list."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-sugar-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

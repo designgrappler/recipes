@@ -1,71 +1,74 @@
 {
- "slug": "chocolate-chip-protein-pumpkin-butter",
- "name": "Chocolate Chip Protein Pumpkin Butter",
- "paprika_uid": "442CD2E5-B26F-4629-9557-D6D54305002F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 9.5,
- "servings_label": "9.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "14g Powdered PB",
-   "original": "14g Powdered PB"
-  },
-  {
-   "line": "14g Coconut Flour",
-   "original": "14g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "Few Dashes of Pumpkin Spice",
-   "original": "Few Dashes of Pumpkin Spice"
-  },
-  {
-   "line": "125g Pure Pumpkin",
-   "original": "125g Pure Pumpkin"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  },
-  {
-   "line": "75ml Cold Water",
-   "original": "75ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stuff",
-   "cover"
+  "slug": "chocolate-chip-protein-pumpkin-butter",
+  "name": "Chocolate Chip Protein Pumpkin Butter",
+  "paprika_uid": "442CD2E5-B26F-4629-9557-D6D54305002F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 9.5,
+  "servings_label": "9.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "14g Powdered PB",
+      "original": "14g Powdered PB"
+    },
+    {
+      "line": "14g Coconut Flour",
+      "original": "14g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "Few Dashes of Pumpkin Spice",
+      "original": "Few Dashes of Pumpkin Spice"
+    },
+    {
+      "line": "125g Pure Pumpkin",
+      "original": "125g Pure Pumpkin"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    },
+    {
+      "line": "75ml Cold Water",
+      "original": "75ml Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 52.0,
-   "fat_g": 1.3,
-   "carbs_g": 5.0,
-   "protein_g": 5.1
+  "method_outline": {
+    "steps": [
+      "stuff",
+      "cover"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-protein-pumpkin-butter-51-2-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 52.0,
+      "fat_g": 1.3,
+      "carbs_g": 5.0,
+      "protein_g": 5.1
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-protein-pumpkin-butter-51-2-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

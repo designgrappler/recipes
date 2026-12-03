@@ -1,103 +1,106 @@
 {
- "slug": "protein-french-toast-sticks",
- "name": "Protein French Toast Sticks",
- "paprika_uid": "012FCE2B-0377-4D0C-BB69-C3EEE97311C2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 24.0,
- "servings_label": "24",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 24 French Toast Sticks"
-  },
-  {
-   "line": "8 Slices of Bread (I used Natures Own Butter Bread)",
-   "original": "8 Slices of Bread (I used Natures Own Butter Bread)"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "60g Unsweetened Vanilla Almond Milk",
-   "original": "60g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "2g Vanilla Extract",
-   "original": "2g Vanilla Extract"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g PB Party Protein Cookie Butter Powder",
-   "original": "15g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "1g Nutmeg",
-   "original": "1g Nutmeg"
-  },
-  {
-   "heading": "Ingredients for Cinnamon Brown Sugar Outside Coating"
-  },
-  {
-   "line": "30g Brown Sugar",
-   "original": "30g Brown Sugar"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Ground Cinnamon",
-   "original": "4g Ground Cinnamon"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "cut",
-   "mix",
-   "air fry",
-   "cook",
-   "spray",
-   "air fry",
-   "coat",
-   "brown"
+  "slug": "protein-french-toast-sticks",
+  "name": "Protein French Toast Sticks",
+  "paprika_uid": "012FCE2B-0377-4D0C-BB69-C3EEE97311C2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 24.0,
+  "servings_label": "24",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 24 French Toast Sticks"
+    },
+    {
+      "line": "8 Slices of Bread (I used Natures Own Butter Bread)",
+      "original": "8 Slices of Bread (I used Natures Own Butter Bread)"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "60g Unsweetened Vanilla Almond Milk",
+      "original": "60g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "2g Vanilla Extract",
+      "original": "2g Vanilla Extract"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g PB Party Protein Cookie Butter Powder",
+      "original": "15g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "1g Nutmeg",
+      "original": "1g Nutmeg"
+    },
+    {
+      "heading": "Ingredients for Cinnamon Brown Sugar Outside Coating"
+    },
+    {
+      "line": "30g Brown Sugar",
+      "original": "30g Brown Sugar"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Ground Cinnamon",
+      "original": "4g Ground Cinnamon"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 34.0,
-   "fat_g": 0.5,
-   "carbs_g": 4.0,
-   "protein_g": 3.5
+  "method_outline": {
+    "steps": [
+      "slice",
+      "cut",
+      "mix",
+      "air fry",
+      "cook",
+      "spray",
+      "air fry",
+      "coat",
+      "brown"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/french-toast-sticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 34.0,
+      "fat_g": 0.5,
+      "carbs_g": 4.0,
+      "protein_g": 3.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/french-toast-sticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

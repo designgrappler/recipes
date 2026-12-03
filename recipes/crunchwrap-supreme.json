@@ -1,88 +1,91 @@
 {
- "slug": "crunchwrap-supreme",
- "name": "CrunchWrap Supreme",
- "paprika_uid": "F6DFD279-E53E-4046-9284-C1EA6D605641",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "One Crunchwrap",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2 Crunch Wrap Supremes)"
-  },
-  {
-   "line": "2 Large Flour Tortillas (mine had 34g carbs per)",
-   "original": "2 Large Flour Tortillas (mine had 34g carbs per)"
-  },
-  {
-   "line": "2 Tostadas",
-   "original": "2 Tostadas"
-  },
-  {
-   "line": "284 g 96/4 Lean Ground Beef (10 oz)",
-   "original": "10oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "42g 2% Mexican Cheese",
-   "original": "42g 2% Mexican Cheese"
-  },
-  {
-   "line": "42g Avocado",
-   "original": "42g Avocado"
-  },
-  {
-   "line": "Lettuce",
-   "original": "Lettuce"
-  },
-  {
-   "line": "Fresh Chopped Tomatoes",
-   "original": "Fresh Chopped Tomatoes"
-  },
-  {
-   "line": "Yellow Mustard (for ground beef)",
-   "original": "Yellow Mustard (for ground beef)"
-  },
-  {
-   "line": "Sea Salt, Garlic Powder",
-   "original": "Sea Salt, Garlic Powder"
-  },
-  {
-   "line": "10g Sriracha",
-   "original": "10g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "wrap",
-   "heat",
-   "wrap",
-   "air fry",
-   "top",
-   "cook",
-   "slice"
+  "slug": "crunchwrap-supreme",
+  "name": "CrunchWrap Supreme",
+  "paprika_uid": "F6DFD279-E53E-4046-9284-C1EA6D605641",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "One Crunchwrap",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2 Crunch Wrap Supremes)"
+    },
+    {
+      "line": "2 Large Flour Tortillas (mine had 34g carbs per)",
+      "original": "2 Large Flour Tortillas (mine had 34g carbs per)"
+    },
+    {
+      "line": "2 Tostadas",
+      "original": "2 Tostadas"
+    },
+    {
+      "line": "284 g 96/4 Lean Ground Beef (10 oz)",
+      "original": "10oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "42g 2% Mexican Cheese",
+      "original": "42g 2% Mexican Cheese"
+    },
+    {
+      "line": "42g Avocado",
+      "original": "42g Avocado"
+    },
+    {
+      "line": "Lettuce",
+      "original": "Lettuce"
+    },
+    {
+      "line": "Fresh Chopped Tomatoes",
+      "original": "Fresh Chopped Tomatoes"
+    },
+    {
+      "line": "Yellow Mustard (for ground beef)",
+      "original": "Yellow Mustard (for ground beef)"
+    },
+    {
+      "line": "Sea Salt, Garlic Powder",
+      "original": "Sea Salt, Garlic Powder"
+    },
+    {
+      "line": "10g Sriracha",
+      "original": "10g Sriracha"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 503.0,
-   "fat_g": 19.0,
-   "carbs_g": 45.0,
-   "protein_g": 38.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "wrap",
+      "heat",
+      "wrap",
+      "air fry",
+      "top",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crunchwrap-supreme/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 503.0,
+      "fat_g": 19.0,
+      "carbs_g": 45.0,
+      "protein_g": 38.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crunchwrap-supreme/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,56 +1,59 @@
 {
- "slug": "buffalo-chicken-tender-panini",
- "name": "Buffalo Chicken Tender Panini",
- "paprika_uid": "33C7AA0D-8A4F-4496-A7CB-BB9BA1F8FD30",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)",
-   "original": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)"
-  },
-  {
-   "line": "2.5 Buffalo Chicken Tenders (see my last post for recipe!)",
-   "original": "2.5 Buffalo Chicken Tenders (see my last post for recipe!)"
-  },
-  {
-   "line": "1.5 Slices 2% Colby Jack Cheese",
-   "original": "1.5 Slices 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "chop",
-   "slice",
-   "preheat",
-   "slice"
+  "slug": "buffalo-chicken-tender-panini",
+  "name": "Buffalo Chicken Tender Panini",
+  "paprika_uid": "33C7AA0D-8A4F-4496-A7CB-BB9BA1F8FD30",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)",
+      "original": "2 Slices of Bread of your choice (mine was Sourdough and had 40g Carbs for 2 Slices)"
+    },
+    {
+      "line": "2.5 Buffalo Chicken Tenders (see my last post for recipe!)",
+      "original": "2.5 Buffalo Chicken Tenders (see my last post for recipe!)"
+    },
+    {
+      "line": "1.5 Slices 2% Colby Jack Cheese",
+      "original": "1.5 Slices 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 608.0,
-   "fat_g": 11.0,
-   "carbs_g": 72.0,
-   "protein_g": 55.0
+  "method_outline": {
+    "steps": [
+      "chop",
+      "slice",
+      "preheat",
+      "slice"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-tender-panini/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 608.0,
+      "fat_g": 11.0,
+      "carbs_g": 72.0,
+      "protein_g": 55.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-tender-panini/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

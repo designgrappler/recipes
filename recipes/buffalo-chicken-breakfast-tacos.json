@@ -1,61 +1,64 @@
 {
- "slug": "buffalo-chicken-breakfast-tacos",
- "name": "Buffalo Chicken Breakfast Tacos",
- "paprika_uid": "7CD482D2-401A-4957-AB4B-17DF4091E157",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "4 White Corn Tortillas",
-   "original": "4 White Corn Tortillas"
-  },
-  {
-   "line": "2 @thelaughingcowusa Cheese Wedges",
-   "original": "2 @thelaughingcowusa Cheese Wedges"
-  },
-  {
-   "line": "85 g Cooked Chicken (I meal prepped Chicken on Thursday) (3 oz)",
-   "original": "3oz Cooked Chicken (I meal prepped Chicken on Thursday)"
-  },
-  {
-   "line": "42g Fresh Avocado",
-   "original": "42g Fresh Avocado"
-  },
-  {
-   "line": "28g @BolthouseFarms Ranch",
-   "original": "28g @BolthouseFarms Ranch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread",
-   "mix",
-   "spray",
-   "cook",
-   "air fry"
+  "slug": "buffalo-chicken-breakfast-tacos",
+  "name": "Buffalo Chicken Breakfast Tacos",
+  "paprika_uid": "7CD482D2-401A-4957-AB4B-17DF4091E157",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "4 White Corn Tortillas",
+      "original": "4 White Corn Tortillas"
+    },
+    {
+      "line": "2 @thelaughingcowusa Cheese Wedges",
+      "original": "2 @thelaughingcowusa Cheese Wedges"
+    },
+    {
+      "line": "85 g Cooked Chicken (I meal prepped Chicken on Thursday) (3 oz)",
+      "original": "3oz Cooked Chicken (I meal prepped Chicken on Thursday)"
+    },
+    {
+      "line": "42g Fresh Avocado",
+      "original": "42g Fresh Avocado"
+    },
+    {
+      "line": "28g @BolthouseFarms Ranch",
+      "original": "28g @BolthouseFarms Ranch"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 124.0,
-   "fat_g": 4.0,
-   "carbs_g": 13.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "spread",
+      "mix",
+      "spray",
+      "cook",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-breakfast-tacos/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 124.0,
+      "fat_g": 4.0,
+      "carbs_g": 13.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-breakfast-tacos/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

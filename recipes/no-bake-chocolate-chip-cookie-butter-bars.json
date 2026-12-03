@@ -1,66 +1,69 @@
 {
- "slug": "no-bake-chocolate-chip-cookie-butter-bars",
- "name": "No Bake Chocolate Chip Cookie Butter Bars",
- "paprika_uid": "9D960BE0-379E-4A6C-82C6-984F2D63992C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 9 Bars"
-  },
-  {
-   "line": "192g Golden Cookie Sandwich Protein Cookie Butter Powder",
-   "original": "192g Golden Cookie Sandwich Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Plain Nonfat Greek Yogurt",
-   "original": "120g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "45g Melted Chocolate",
-   "original": "45g Melted Chocolate"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "combine",
-   "cook",
-   "mix",
-   "shape",
-   "freeze",
-   "melt",
-   "dip",
-   "freeze"
+  "slug": "no-bake-chocolate-chip-cookie-butter-bars",
+  "name": "No Bake Chocolate Chip Cookie Butter Bars",
+  "paprika_uid": "9D960BE0-379E-4A6C-82C6-984F2D63992C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 9 Bars"
+    },
+    {
+      "line": "192g Golden Cookie Sandwich Protein Cookie Butter Powder",
+      "original": "192g Golden Cookie Sandwich Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Plain Nonfat Greek Yogurt",
+      "original": "120g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "45g Melted Chocolate",
+      "original": "45g Melted Chocolate"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "10",
-   "5-10",
-   "45-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 185.0,
-   "fat_g": 5.0,
-   "carbs_g": 17.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "combine",
+      "cook",
+      "mix",
+      "shape",
+      "freeze",
+      "melt",
+      "dip",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "10",
+      "5-10",
+      "45-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-chocolate-chip-cookie-butter-bars-185-25-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 185.0,
+      "fat_g": 5.0,
+      "carbs_g": 17.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-chocolate-chip-cookie-butter-bars-185-25-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

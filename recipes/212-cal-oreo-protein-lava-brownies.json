@@ -1,91 +1,94 @@
 {
- "slug": "212-cal-oreo-protein-lava-brownies",
- "name": "212 Cal OREO Protein Lava Brownies",
- "paprika_uid": "739B8F4B-5182-4C3E-BFC4-5DED958908FA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2)"
-  },
-  {
-   "line": "30g Self Rising Flour",
-   "original": "30g Self Rising Flour"
-  },
-  {
-   "line": "30g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "30g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Black Cocoa Powder",
-   "original": "20g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Canned Pumpkin",
-   "original": "100g Canned Pumpkin"
-  },
-  {
-   "line": "30g Sugar Free Pancake Syrup",
-   "original": "30g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "1 OREO Thin",
-   "original": "1 OREO Thin"
-  },
-  {
-   "line": "Zero Cal Powdered Sugar made into an icing",
-   "original": "Zero Cal Powdered Sugar made into an icing"
-  },
-  {
-   "line": "*You can sub the whey/casein blend protein powder to make it this dairy free. Same with subbing the dairy free chocolate chips as well.",
-   "original": "*You can sub the whey/casein blend protein powder to make it this dairy free. Same with subbing the dairy free chocolate chips as well."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "microwave",
-   "spray",
-   "air fry",
-   "microwave"
+  "slug": "212-cal-oreo-protein-lava-brownies",
+  "name": "212 Cal OREO Protein Lava Brownies",
+  "paprika_uid": "739B8F4B-5182-4C3E-BFC4-5DED958908FA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2)"
+    },
+    {
+      "line": "30g Self Rising Flour",
+      "original": "30g Self Rising Flour"
+    },
+    {
+      "line": "30g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "30g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Black Cocoa Powder",
+      "original": "20g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Canned Pumpkin",
+      "original": "100g Canned Pumpkin"
+    },
+    {
+      "line": "30g Sugar Free Pancake Syrup",
+      "original": "30g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "1 OREO Thin",
+      "original": "1 OREO Thin"
+    },
+    {
+      "line": "Zero Cal Powdered Sugar made into an icing",
+      "original": "Zero Cal Powdered Sugar made into an icing"
+    },
+    {
+      "line": "*You can sub the whey/casein blend protein powder to make it this dairy free. Same with subbing the dairy free chocolate chips as well.",
+      "original": "*You can sub the whey/casein blend protein powder to make it this dairy free. Same with subbing the dairy free chocolate chips as well."
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "8-10",
-   "12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 212.0,
-   "fat_g": 4.0,
-   "carbs_g": 26.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "microwave",
+      "spray",
+      "air fry",
+      "microwave"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "8-10",
+      "12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/212-cal-oreo-protein-lava-brownies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 212.0,
+      "fat_g": 4.0,
+      "carbs_g": 26.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/212-cal-oreo-protein-lava-brownies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

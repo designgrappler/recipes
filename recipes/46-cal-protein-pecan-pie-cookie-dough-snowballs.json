@@ -1,79 +1,82 @@
 {
- "slug": "46-cal-protein-pecan-pie-cookie-dough-snowballs",
- "name": "46 Cal Protein Pecan Pie Cookie Dough Snowballs",
- "paprika_uid": "54F1E195-A631-49D5-AF7A-043A00C8232D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "✳️ Ingredients for Protein Pecan Cookie Dough"
-  },
-  {
-   "line": "40g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
-   "original": "40g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
-  },
-  {
-   "line": "20g PB Party @ProteinCookieButter Powder",
-   "original": "20g PB Party @ProteinCookieButter Powder"
-  },
-  {
-   "line": "20g Homemade Pecan Flour",
-   "original": "20g Homemade Pecan Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "30g Sugar Free Pancake Syrup",
-   "original": "30g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "100g Unsweetened Vanilla Almond Milk",
-   "original": "100g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "15g Chopped Pecans",
-   "original": "15g Chopped Pecans"
-  },
-  {
-   "heading": "✳️ Rest of Ingredients"
-  },
-  {
-   "line": "60g Mini Chocolate Chips",
-   "original": "60g Mini Chocolate Chips"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "cook",
-   "melt"
+  "slug": "46-cal-protein-pecan-pie-cookie-dough-snowballs",
+  "name": "46 Cal Protein Pecan Pie Cookie Dough Snowballs",
+  "paprika_uid": "54F1E195-A631-49D5-AF7A-043A00C8232D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "✳️ Ingredients for Protein Pecan Cookie Dough"
+    },
+    {
+      "line": "40g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+      "original": "40g Vegan Vanilla Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+    },
+    {
+      "line": "20g PB Party @ProteinCookieButter Powder",
+      "original": "20g PB Party @ProteinCookieButter Powder"
+    },
+    {
+      "line": "20g Homemade Pecan Flour",
+      "original": "20g Homemade Pecan Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "30g Sugar Free Pancake Syrup",
+      "original": "30g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "100g Unsweetened Vanilla Almond Milk",
+      "original": "100g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "15g Chopped Pecans",
+      "original": "15g Chopped Pecans"
+    },
+    {
+      "heading": "✳️ Rest of Ingredients"
+    },
+    {
+      "line": "60g Mini Chocolate Chips",
+      "original": "60g Mini Chocolate Chips"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 46.0,
-   "fat_g": 2.5,
-   "carbs_g": 1.5,
-   "protein_g": 4.5
+  "method_outline": {
+    "steps": [
+      "blend",
+      "cook",
+      "melt"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/46-cal-protein-pecan-pie-cookie-dough-snowballs/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 46.0,
+      "fat_g": 2.5,
+      "carbs_g": 1.5,
+      "protein_g": 4.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/46-cal-protein-pecan-pie-cookie-dough-snowballs/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

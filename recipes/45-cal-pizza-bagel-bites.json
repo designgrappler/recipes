@@ -1,77 +1,80 @@
 {
- "slug": "45-cal-pizza-bagel-bites",
- "name": "45 Cal Pizza Bagel Bites",
- "paprika_uid": "12B3025E-4E8C-443C-AD33-0D5017A68C8F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 9.0,
- "servings_label": "9 bagels",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Bagels (makes 9 Bagels)"
-  },
-  {
-   "line": "90g Self Rising Flour",
-   "original": "90g Self Rising Flour"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "200g Plain Non Fat Greek Yogurt",
-   "original": "200g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Rest of Toppings"
-  },
-  {
-   "line": "180g Marinara Sauce",
-   "original": "180g Marinara Sauce"
-  },
-  {
-   "line": "90g Part Skim Mozzarella",
-   "original": "90g Part Skim Mozzarella"
-  },
-  {
-   "line": "Small Bunch of Basil",
-   "original": "Small Bunch of Basil"
-  },
-  {
-   "line": "18 Turkey Pepperonis",
-   "original": "18 Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "bake",
-   "slice"
+  "slug": "45-cal-pizza-bagel-bites",
+  "name": "45 Cal Pizza Bagel Bites",
+  "paprika_uid": "12B3025E-4E8C-443C-AD33-0D5017A68C8F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 9.0,
+  "servings_label": "9 bagels",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Bagels (makes 9 Bagels)"
+    },
+    {
+      "line": "90g Self Rising Flour",
+      "original": "90g Self Rising Flour"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "200g Plain Non Fat Greek Yogurt",
+      "original": "200g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Rest of Toppings"
+    },
+    {
+      "line": "180g Marinara Sauce",
+      "original": "180g Marinara Sauce"
+    },
+    {
+      "line": "90g Part Skim Mozzarella",
+      "original": "90g Part Skim Mozzarella"
+    },
+    {
+      "line": "Small Bunch of Basil",
+      "original": "Small Bunch of Basil"
+    },
+    {
+      "line": "18 Turkey Pepperonis",
+      "original": "18 Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "20-25",
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 45.0,
-   "fat_g": 1.0,
-   "carbs_g": 4.0,
-   "protein_g": 4.0
+  "method_outline": {
+    "steps": [
+      "bake",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "20-25",
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/45-cal-pizza-bagel-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 45.0,
+      "fat_g": 1.0,
+      "carbs_g": 4.0,
+      "protein_g": 4.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/45-cal-pizza-bagel-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

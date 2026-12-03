@@ -1,76 +1,79 @@
 {
- "slug": "glazed-chocolate-protein-donut-holes",
- "name": "Glazed Chocolate Protein Donut Holes",
- "paprika_uid": "8051415C-CDFF-427A-A306-E09210FB5C97",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)",
-   "original": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "30g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "36g Unsweetened Baking Cocoa",
-   "original": "36g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "280g Plain Non Fat Greek Yogurt",
-   "original": "280g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "120g Powdered Sugar",
-   "original": "120g Powdered Sugar"
-  },
-  {
-   "line": "20ml Unsweetened Vanilla Almond Milk",
-   "original": "20ml Unsweetened Vanilla Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "rest",
-   "roll",
-   "spray",
-   "cook",
-   "cool"
+  "slug": "glazed-chocolate-protein-donut-holes",
+  "name": "Glazed Chocolate Protein Donut Holes",
+  "paprika_uid": "8051415C-CDFF-427A-A306-E09210FB5C97",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)",
+      "original": "120g Self Rising Flour (can sub with All Purpose Flour but just use 12g Baking Powder if you do)"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "30g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "36g Unsweetened Baking Cocoa",
+      "original": "36g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "280g Plain Non Fat Greek Yogurt",
+      "original": "280g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "120g Powdered Sugar",
+      "original": "120g Powdered Sugar"
+    },
+    {
+      "line": "20ml Unsweetened Vanilla Almond Milk",
+      "original": "20ml Unsweetened Vanilla Almond Milk"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "15-20",
-   "5",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 26.0,
-   "fat_g": 0.2,
-   "carbs_g": 4.0,
-   "protein_g": 2.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "rest",
+      "roll",
+      "spray",
+      "cook",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "15-20",
+      "5",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/glazed-chocolate-protein-donut-holes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 26.0,
+      "fat_g": 0.2,
+      "carbs_g": 4.0,
+      "protein_g": 2.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/glazed-chocolate-protein-donut-holes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

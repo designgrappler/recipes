@@ -1,91 +1,94 @@
 {
- "slug": "251-cal-crispy-buffalo-chicken-pockets",
- "name": "251 Cal Crispy Buffalo Chicken Pockets",
- "paprika_uid": "C7F9B8A7-7A2B-4BF9-9E49-ADC4E6A73187",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 8 Pockets)"
-  },
-  {
-   "line": "1 Roll of Pillsbury Pie Crust",
-   "original": "1 Roll of Pillsbury Pie Crust"
-  },
-  {
-   "line": "680 g Chicken Breast (weighed raw) (24 oz)",
-   "original": "24oz Chicken Breast (weighed raw)"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "line": "Non Stick Olive Oil Spray",
-   "original": "Non Stick Olive Oil Spray"
-  },
-  {
-   "line": "24g Parmesan Cheese",
-   "original": "24g Parmesan Cheese"
-  },
-  {
-   "line": "112g Part Skim Mozzarella",
-   "original": "112g Part Skim Mozzarella"
-  },
-  {
-   "line": "1 Large Egg for Egg Wash",
-   "original": "1 Large Egg for Egg Wash"
-  },
-  {
-   "line": "Fresh Chopped Parsely",
-   "original": "Fresh Chopped Parsely"
-  },
-  {
-   "line": "Red Pepper Flakes’",
-   "original": "Red Pepper Flakes’"
-  },
-  {
-   "line": "*If reheating this, 3 minutes in the air fryer on 400 degrees F is perfect!",
-   "original": "*If reheating this, 3 minutes in the air fryer on 400 degrees F is perfect!"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "roll",
-   "slice",
-   "roll",
-   "cover",
-   "mix",
-   "brush",
-   "dip"
+  "slug": "251-cal-crispy-buffalo-chicken-pockets",
+  "name": "251 Cal Crispy Buffalo Chicken Pockets",
+  "paprika_uid": "C7F9B8A7-7A2B-4BF9-9E49-ADC4E6A73187",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 8 Pockets)"
+    },
+    {
+      "line": "1 Roll of Pillsbury Pie Crust",
+      "original": "1 Roll of Pillsbury Pie Crust"
+    },
+    {
+      "line": "680 g Chicken Breast (weighed raw) (24 oz)",
+      "original": "24oz Chicken Breast (weighed raw)"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "line": "Non Stick Olive Oil Spray",
+      "original": "Non Stick Olive Oil Spray"
+    },
+    {
+      "line": "24g Parmesan Cheese",
+      "original": "24g Parmesan Cheese"
+    },
+    {
+      "line": "112g Part Skim Mozzarella",
+      "original": "112g Part Skim Mozzarella"
+    },
+    {
+      "line": "1 Large Egg for Egg Wash",
+      "original": "1 Large Egg for Egg Wash"
+    },
+    {
+      "line": "Fresh Chopped Parsely",
+      "original": "Fresh Chopped Parsely"
+    },
+    {
+      "line": "Red Pepper Flakes’",
+      "original": "Red Pepper Flakes’"
+    },
+    {
+      "line": "*If reheating this, 3 minutes in the air fryer on 400 degrees F is perfect!",
+      "original": "*If reheating this, 3 minutes in the air fryer on 400 degrees F is perfect!"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 251.0,
-   "fat_g": 11.0,
-   "carbs_g": 12.0,
-   "protein_g": 26.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "roll",
+      "slice",
+      "roll",
+      "cover",
+      "mix",
+      "brush",
+      "dip"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/251-cal-crispy-buffalo-chicken-pockets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 251.0,
+      "fat_g": 11.0,
+      "carbs_g": 12.0,
+      "protein_g": 26.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/251-cal-crispy-buffalo-chicken-pockets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

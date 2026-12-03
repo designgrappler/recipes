@@ -1,99 +1,102 @@
 {
- "slug": "everything-bagel-pepperoni-pizza-411-cals",
- "name": "Everything Bagel Pepperoni Pizza (411 Cals)",
- "paprika_uid": "72D380C1-7711-4A94-A72A-91A23647DC67",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Pizza",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pizza Crust"
-  },
-  {
-   "line": "45g All Purpose Flour (Gluten Free works too)",
-   "original": "45g All Purpose Flour (Gluten Free works too)"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "6g Baking Powder",
-   "original": "6g Baking Powder"
-  },
-  {
-   "line": "4g Garlic Powder",
-   "original": "4g Garlic Powder"
-  },
-  {
-   "line": "2g Sea Salt",
-   "original": "2g Sea Salt"
-  },
-  {
-   "line": "8g Everything But The Bagel Seasoning",
-   "original": "8g Everything But The Bagel Seasoning"
-  },
-  {
-   "line": "100g Plain Non Fat Greek Yogurt",
-   "original": "100g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "60g Pasta Sauce of your Choice",
-   "original": "60g Pasta Sauce of your Choice"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "12 Turkey Pepperonis",
-   "original": "12 Turkey Pepperonis"
-  },
-  {
-   "line": "*HIGHLY HIGHLY recommend getting a Ventilated Pizza Pan like this one (https://amzn.to/2XTf6KT)",
-   "original": "*HIGHLY HIGHLY recommend getting a Ventilated Pizza Pan like this one (https://amzn.to/2XTf6KT)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "bake",
-   "season",
-   "slice"
+  "slug": "everything-bagel-pepperoni-pizza-411-cals",
+  "name": "Everything Bagel Pepperoni Pizza (411 Cals)",
+  "paprika_uid": "72D380C1-7711-4A94-A72A-91A23647DC67",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Pizza",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pizza Crust"
+    },
+    {
+      "line": "45g All Purpose Flour (Gluten Free works too)",
+      "original": "45g All Purpose Flour (Gluten Free works too)"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "6g Baking Powder",
+      "original": "6g Baking Powder"
+    },
+    {
+      "line": "4g Garlic Powder",
+      "original": "4g Garlic Powder"
+    },
+    {
+      "line": "2g Sea Salt",
+      "original": "2g Sea Salt"
+    },
+    {
+      "line": "8g Everything But The Bagel Seasoning",
+      "original": "8g Everything But The Bagel Seasoning"
+    },
+    {
+      "line": "100g Plain Non Fat Greek Yogurt",
+      "original": "100g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "60g Pasta Sauce of your Choice",
+      "original": "60g Pasta Sauce of your Choice"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "12 Turkey Pepperonis",
+      "original": "12 Turkey Pepperonis"
+    },
+    {
+      "line": "*HIGHLY HIGHLY recommend getting a Ventilated Pizza Pan like this one (https://amzn.to/2XTf6KT)",
+      "original": "*HIGHLY HIGHLY recommend getting a Ventilated Pizza Pan like this one (https://amzn.to/2XTf6KT)"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 411.0,
-   "fat_g": 7.0,
-   "carbs_g": 51.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "bake",
+      "season",
+      "slice"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/everything-bagel-pepperoni-pizza-411-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 411.0,
+      "fat_g": 7.0,
+      "carbs_g": 51.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/everything-bagel-pepperoni-pizza-411-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

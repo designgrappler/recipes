@@ -1,113 +1,116 @@
 {
- "slug": "oreo-lovers-protein-oatmeal-468-cals",
- "name": "Oreo Lovers Protein Oatmeal (468 Cals)",
- "paprika_uid": "5495AD5E-9AD7-4ED6-A1A0-548DC1D7ABC3",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "390ml of Water",
-   "original": "390ml of Water"
-  },
-  {
-   "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1g Vanilla Extract (optional)",
-   "original": "1g Vanilla Extract (optional)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "heading": "Ingredient for Protein Icing Swirl on top"
-  },
-  {
-   "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "2g Coconut Flour",
-   "original": "2g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "20g Plain Non Fat Greek Yogurt",
-   "original": "20g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "10ml Cold Water",
-   "original": "10ml Cold Water"
-  },
-  {
-   "line": "Optional Extra Toppings (not accounted for in macros above)",
-   "original": "Optional Extra Toppings (not accounted for in macros above)"
-  },
-  {
-   "line": "1 Reduced Fat Oreo",
-   "original": "1 Reduced Fat Oreo"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "mix",
-   "microwave",
-   "stir",
-   "freeze",
-   "cool",
-   "mix",
-   "cut"
+  "slug": "oreo-lovers-protein-oatmeal-468-cals",
+  "name": "Oreo Lovers Protein Oatmeal (468 Cals)",
+  "paprika_uid": "5495AD5E-9AD7-4ED6-A1A0-548DC1D7ABC3",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "390ml of Water",
+      "original": "390ml of Water"
+    },
+    {
+      "line": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "10g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1g Vanilla Extract (optional)",
+      "original": "1g Vanilla Extract (optional)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "heading": "Ingredient for Protein Icing Swirl on top"
+    },
+    {
+      "line": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "8g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "2g Coconut Flour",
+      "original": "2g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "20g Plain Non Fat Greek Yogurt",
+      "original": "20g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "10ml Cold Water",
+      "original": "10ml Cold Water"
+    },
+    {
+      "line": "Optional Extra Toppings (not accounted for in macros above)",
+      "original": "Optional Extra Toppings (not accounted for in macros above)"
+    },
+    {
+      "line": "1 Reduced Fat Oreo",
+      "original": "1 Reduced Fat Oreo"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 468.0,
-   "fat_g": 8.0,
-   "carbs_g": 65.0,
-   "protein_g": 34.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "mix",
+      "microwave",
+      "stir",
+      "freeze",
+      "cool",
+      "mix",
+      "cut"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-oatmeal-468-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 468.0,
+      "fat_g": 8.0,
+      "carbs_g": 65.0,
+      "protein_g": 34.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-lovers-protein-oatmeal-468-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

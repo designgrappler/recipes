@@ -1,123 +1,126 @@
 {
- "slug": "new-protein-slutty-brownies",
- "name": "New Protein Slutty Brownies",
- "paprika_uid": "F4C88843-E28C-4E2F-BBE6-D911B97C8451",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Brownie Layer"
-  },
-  {
-   "line": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "40g Black Cocoa Powder",
-   "original": "40g Black Cocoa Powder"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "60g Low Cal Maple Syrup of your choice",
-   "original": "60g Low Cal Maple Syrup of your choice"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "28g Light Butter at room temperature (5g fat per 14g)",
-   "original": "28g Light Butter at room temperature (5g fat per 14g)"
-  },
-  {
-   "line": "12 Reduced Fat Oreos",
-   "original": "12 Reduced Fat Oreos"
-  },
-  {
-   "heading": "Ingredients for Chocolate Chip Cookie Layer"
-  },
-  {
-   "line": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "30g Powdered Peanut Butter",
-   "original": "30g Powdered Peanut Butter"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "60g Low Cal Maple Syrup of your choice",
-   "original": "60g Low Cal Maple Syrup of your choice"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  },
-  {
-   "line": "20g Light Butter at room temperature (5g fat per 14g)",
-   "original": "20g Light Butter at room temperature (5g fat per 14g)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "mix",
-   "cool",
-   "line",
-   "brown",
-   "bake",
-   "slice"
+  "slug": "new-protein-slutty-brownies",
+  "name": "New Protein Slutty Brownies",
+  "paprika_uid": "F4C88843-E28C-4E2F-BBE6-D911B97C8451",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Brownie Layer"
+    },
+    {
+      "line": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "40g Black Cocoa Powder",
+      "original": "40g Black Cocoa Powder"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "60g Low Cal Maple Syrup of your choice",
+      "original": "60g Low Cal Maple Syrup of your choice"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "28g Light Butter at room temperature (5g fat per 14g)",
+      "original": "28g Light Butter at room temperature (5g fat per 14g)"
+    },
+    {
+      "line": "12 Reduced Fat Oreos",
+      "original": "12 Reduced Fat Oreos"
+    },
+    {
+      "heading": "Ingredients for Chocolate Chip Cookie Layer"
+    },
+    {
+      "line": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "84g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "30g Powdered Peanut Butter",
+      "original": "30g Powdered Peanut Butter"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "60g Low Cal Maple Syrup of your choice",
+      "original": "60g Low Cal Maple Syrup of your choice"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    },
+    {
+      "line": "20g Light Butter at room temperature (5g fat per 14g)",
+      "original": "20g Light Butter at room temperature (5g fat per 14g)"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "10",
-   "12-18"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 155.0,
-   "fat_g": 3.0,
-   "carbs_g": 17.0,
-   "protein_g": 15.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "mix",
+      "cool",
+      "line",
+      "brown",
+      "bake",
+      "slice"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "10",
+      "12-18"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/new-protein-slutty-brownies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 155.0,
+      "fat_g": 3.0,
+      "carbs_g": 17.0,
+      "protein_g": 15.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/new-protein-slutty-brownies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

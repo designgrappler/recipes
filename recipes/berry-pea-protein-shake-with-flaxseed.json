@@ -1,34 +1,39 @@
 {
- "slug": "berry-pea-protein-shake-with-flaxseed",
- "name": "Berry Pea Protein Shake with Flaxseed",
- "paprika_uid": "C8D4D803-2DC9-412C-9CBD-EFC485A0315E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [],
- "method_outline": {
-  "steps": [
-   "blend"
-  ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 270.0,
-   "fat_g": 6.0,
-   "carbs_g": 30.0,
-   "protein_g": 24.0
+  "slug": "berry-pea-protein-shake-with-flaxseed",
+  "name": "Berry Pea Protein Shake with Flaxseed",
+  "paprika_uid": "C8D4D803-2DC9-412C-9CBD-EFC485A0315E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [],
+  "method_outline": {
+    "steps": [
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/4/breakfast",
-  "exact_page": true
- },
- "photo": false
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 270.0,
+      "fat_g": 6.0,
+      "carbs_g": 30.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/4/breakfast",
+    "exact_page": true
+  },
+  "photo": false,
+  "categories": [
+    "Breakfast"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

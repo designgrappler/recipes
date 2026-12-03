@@ -1,107 +1,110 @@
 {
- "slug": "373-cal-spring-roll-salad-with-low-cal-thai-peanut-dressing",
- "name": "373 Cal Spring Roll Salad with Low Cal Thai Peanut Dressing",
- "paprika_uid": "86675D10-91B3-4634-87E5-B5063BCACA76",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "680 g Medium Shrimp (Deveined, Tails off) (1.5 lbs)",
-   "original": "1.5lbs Medium Shrimp (Deveined, Tails off)"
-  },
-  {
-   "line": "Blackened Seasoning",
-   "original": "Blackened Seasoning"
-  },
-  {
-   "line": "250g Romaine",
-   "original": "250g Romaine"
-  },
-  {
-   "line": "150g Red/Purple Cabbage",
-   "original": "150g Red/Purple Cabbage"
-  },
-  {
-   "line": "150g Carrots",
-   "original": "150g Carrots"
-  },
-  {
-   "line": "150g Cucumber",
-   "original": "150g Cucumber"
-  },
-  {
-   "line": "150g Red Peppers",
-   "original": "150g Red Peppers"
-  },
-  {
-   "line": "40g Jalapenos",
-   "original": "40g Jalapenos"
-  },
-  {
-   "line": "15g Cilantro",
-   "original": "15g Cilantro"
-  },
-  {
-   "line": "25g Green Onion",
-   "original": "25g Green Onion"
-  },
-  {
-   "line": "20g Minced Garlic",
-   "original": "20g Minced Garlic"
-  },
-  {
-   "line": "5g Minced Ginger",
-   "original": "5g Minced Ginger"
-  },
-  {
-   "heading": "Low Cal Thai Peanut Dressing"
-  },
-  {
-   "line": "96g Powdered PB",
-   "original": "96g Powdered PB"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "50g Soy Sauce",
-   "original": "50g Soy Sauce"
-  },
-  {
-   "line": "12g Rice Vinegar",
-   "original": "12g Rice Vinegar"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "season",
-   "cook",
-   "prep"
+  "slug": "373-cal-spring-roll-salad-with-low-cal-thai-peanut-dressing",
+  "name": "373 Cal Spring Roll Salad with Low Cal Thai Peanut Dressing",
+  "paprika_uid": "86675D10-91B3-4634-87E5-B5063BCACA76",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "680 g Medium Shrimp (Deveined, Tails off) (1.5 lbs)",
+      "original": "1.5lbs Medium Shrimp (Deveined, Tails off)"
+    },
+    {
+      "line": "Blackened Seasoning",
+      "original": "Blackened Seasoning"
+    },
+    {
+      "line": "250g Romaine",
+      "original": "250g Romaine"
+    },
+    {
+      "line": "150g Red/Purple Cabbage",
+      "original": "150g Red/Purple Cabbage"
+    },
+    {
+      "line": "150g Carrots",
+      "original": "150g Carrots"
+    },
+    {
+      "line": "150g Cucumber",
+      "original": "150g Cucumber"
+    },
+    {
+      "line": "150g Red Peppers",
+      "original": "150g Red Peppers"
+    },
+    {
+      "line": "40g Jalapenos",
+      "original": "40g Jalapenos"
+    },
+    {
+      "line": "15g Cilantro",
+      "original": "15g Cilantro"
+    },
+    {
+      "line": "25g Green Onion",
+      "original": "25g Green Onion"
+    },
+    {
+      "line": "20g Minced Garlic",
+      "original": "20g Minced Garlic"
+    },
+    {
+      "line": "5g Minced Ginger",
+      "original": "5g Minced Ginger"
+    },
+    {
+      "heading": "Low Cal Thai Peanut Dressing"
+    },
+    {
+      "line": "96g Powdered PB",
+      "original": "96g Powdered PB"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "50g Soy Sauce",
+      "original": "50g Soy Sauce"
+    },
+    {
+      "line": "12g Rice Vinegar",
+      "original": "12g Rice Vinegar"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2-3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 373.0,
-   "fat_g": 5.5,
-   "carbs_g": 29.0,
-   "protein_g": 52.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "season",
+      "cook",
+      "prep"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2-3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/373-cal-spring-roll-salad-with-low-cal-thai-peanut-dressing/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 373.0,
+      "fat_g": 5.5,
+      "carbs_g": 29.0,
+      "protein_g": 52.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/373-cal-spring-roll-salad-with-low-cal-thai-peanut-dressing/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

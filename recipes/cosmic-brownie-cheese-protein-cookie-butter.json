@@ -1,88 +1,91 @@
 {
- "slug": "cosmic-brownie-cheese-protein-cookie-butter",
- "name": "Cosmic Brownie Cheese Protein Cookie Butter",
- "paprika_uid": "C18C58AA-CED1-4365-8DCC-D5ABD3F2E5A1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.5,
- "servings_label": "8.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Cookie Butter Base"
-  },
-  {
-   "line": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "20g Black Cocoa Powder",
-   "original": "20g Black Cocoa Powder"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "6g Stevia",
-   "original": "6g Stevia"
-  },
-  {
-   "line": "120ml Cold Water",
-   "original": "120ml Cold Water"
-  },
-  {
-   "line": "30g Rainbow Chips",
-   "original": "30g Rainbow Chips"
-  },
-  {
-   "heading": "Ingredient for Frosting Swirls"
-  },
-  {
-   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "45g Plain Nonfat Greek Yogurt",
-   "original": "45g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "20ml Cold Water",
-   "original": "20ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "combine",
-   "fill",
-   "cook"
+  "slug": "cosmic-brownie-cheese-protein-cookie-butter",
+  "name": "Cosmic Brownie Cheese Protein Cookie Butter",
+  "paprika_uid": "C18C58AA-CED1-4365-8DCC-D5ABD3F2E5A1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.5,
+  "servings_label": "8.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Cookie Butter Base"
+    },
+    {
+      "line": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "40g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "20g Black Cocoa Powder",
+      "original": "20g Black Cocoa Powder"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "6g Stevia",
+      "original": "6g Stevia"
+    },
+    {
+      "line": "120ml Cold Water",
+      "original": "120ml Cold Water"
+    },
+    {
+      "line": "30g Rainbow Chips",
+      "original": "30g Rainbow Chips"
+    },
+    {
+      "heading": "Ingredient for Frosting Swirls"
+    },
+    {
+      "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "45g Plain Nonfat Greek Yogurt",
+      "original": "45g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "20ml Cold Water",
+      "original": "20ml Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 66.0,
-   "fat_g": 2.0,
-   "carbs_g": 5.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "combine",
+      "fill",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cosmic-brownie-cheese-protein-cookie-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 66.0,
+      "fat_g": 2.0,
+      "carbs_g": 5.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cosmic-brownie-cheese-protein-cookie-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -79,17 +79,18 @@
     }
   ],
   "macros": {
-    "source": "paprika",
+    "source": "estimate",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 486,
-      "fat_g": 6,
-      "carbs_g": 62,
-      "protein_g": 46
+      "calories": 633,
+      "fat_g": 9.5,
+      "carbs_g": 80.4,
+      "protein_g": 52.5
     },
     "parseable": true,
-    "estimate": false,
-    "note": null
+    "estimate": true,
+    "note": "Estimated from the gram ingredient lines with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein).",
+    "status": "estimate"
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
@@ -133,5 +134,13 @@
     "Sesame seeds were a 'pinch' per bowl; 1 g each is an estimate.",
     "The original recipe allows 6 or 7 servings; published here as 6."
   ],
-  "image": "https://designgrappler.github.io/recipes/chicken-rice-veggies-burrito-bowl/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/chicken-rice-veggies-burrito-bowl/photo.jpg",
+  "categories": [
+    "Chicken",
+    "Dinner",
+    "Lunch",
+    "Meal prep"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

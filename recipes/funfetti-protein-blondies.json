@@ -1,78 +1,81 @@
 {
- "slug": "funfetti-protein-blondies",
- "name": "Funfetti Protein Blondies",
- "paprika_uid": "3BDDDD33-A38A-4022-A8BD-1D06F38B19ED",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Birthday Cake Batter (vegan or whey) Protein Cookie Butter Powder",
-   "original": "20g Birthday Cake Batter (vegan or whey) Protein Cookie Butter Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "50g Plain Non Fat Greek Yogurt (can sub with non dairy yogurt to make dairy free!)",
-   "original": "50g Plain Non Fat Greek Yogurt (can sub with non dairy yogurt to make dairy free!)"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "15g Mini White Chocolate Chips",
-   "original": "15g Mini White Chocolate Chips"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "microwave",
-   "spray"
+  "slug": "funfetti-protein-blondies",
+  "name": "Funfetti Protein Blondies",
+  "paprika_uid": "3BDDDD33-A38A-4022-A8BD-1D06F38B19ED",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Birthday Cake Batter (vegan or whey) Protein Cookie Butter Powder",
+      "original": "20g Birthday Cake Batter (vegan or whey) Protein Cookie Butter Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "50g Plain Non Fat Greek Yogurt (can sub with non dairy yogurt to make dairy free!)",
+      "original": "50g Plain Non Fat Greek Yogurt (can sub with non dairy yogurt to make dairy free!)"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "15g Mini White Chocolate Chips",
+      "original": "15g Mini White Chocolate Chips"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    }
   ],
-  "oven_temp_f": "275",
-  "times_min": [
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 123.0,
-   "fat_g": 3.0,
-   "carbs_g": 12.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "microwave",
+      "spray"
+    ],
+    "oven_temp_f": "275",
+    "times_min": [
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-protein-blondies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 123.0,
+      "fat_g": 3.0,
+      "carbs_g": 12.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-protein-blondies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

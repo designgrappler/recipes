@@ -1,87 +1,95 @@
 {
- "slug": "spicy-thai-basil-chicken-pad-kra-prow-with-jasmine-rice",
- "name": "Spicy Thai Basil Chicken (Pad Kra Prow) with Jasmine Rice",
- "paprika_uid": "6AACB4E5-ADB0-44DC-8752-520A979A3CA4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "156 g Minced chicken breast (5.5 oz)",
-   "original": "5.5 oz Minced chicken breast"
-  },
-  {
-   "line": "1 cup Cooked jasmine rice",
-   "original": "1 cup Cooked jasmine rice"
-  },
-  {
-   "line": "1 cup Cucumber, sliced",
-   "original": "1 cup Cucumber, sliced"
-  },
-  {
-   "line": "2 tbsp  Red onion, sliced",
-   "original": "2 tbsp  Red onion, sliced"
-  },
-  {
-   "line": "2 cloves  Garlic, minced",
-   "original": "2 cloves  Garlic, minced"
-  },
-  {
-   "line": "2 Thai bird's eye chilies, minced",
-   "original": "2 Thai bird's eye chilies, minced"
-  },
-  {
-   "line": "1/2 cup Fresh Thai basil leaves",
-   "original": "1/2 cup Fresh Thai basil leaves"
-  },
-  {
-   "line": "1 tsp Low-sodium soy sauce",
-   "original": "1 tsp Low-sodium soy sauce"
-  },
-  {
-   "line": "1 tsp Fish sauce",
-   "original": "1 tsp Fish sauce"
-  },
-  {
-   "line": "2 tsp Canola oil",
-   "original": "2 tsp Canola oil"
-  },
-  {
-   "line": "1 tsp Sesame oil",
-   "original": "1 tsp Sesame oil"
-  },
-  {
-   "line": "1 tsp Honey",
-   "original": "1 tsp Honey"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "stir",
-   "whisk"
+  "slug": "spicy-thai-basil-chicken-pad-kra-prow-with-jasmine-rice",
+  "name": "Spicy Thai Basil Chicken (Pad Kra Prow) with Jasmine Rice",
+  "paprika_uid": "6AACB4E5-ADB0-44DC-8752-520A979A3CA4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "156 g Minced chicken breast (5.5 oz)",
+      "original": "5.5 oz Minced chicken breast"
+    },
+    {
+      "line": "1 cup Cooked jasmine rice",
+      "original": "1 cup Cooked jasmine rice"
+    },
+    {
+      "line": "1 cup Cucumber, sliced",
+      "original": "1 cup Cucumber, sliced"
+    },
+    {
+      "line": "2 tbsp  Red onion, sliced",
+      "original": "2 tbsp  Red onion, sliced"
+    },
+    {
+      "line": "2 cloves  Garlic, minced",
+      "original": "2 cloves  Garlic, minced"
+    },
+    {
+      "line": "2 Thai bird's eye chilies, minced",
+      "original": "2 Thai bird's eye chilies, minced"
+    },
+    {
+      "line": "1/2 cup Fresh Thai basil leaves",
+      "original": "1/2 cup Fresh Thai basil leaves"
+    },
+    {
+      "line": "1 tsp Low-sodium soy sauce",
+      "original": "1 tsp Low-sodium soy sauce"
+    },
+    {
+      "line": "1 tsp Fish sauce",
+      "original": "1 tsp Fish sauce"
+    },
+    {
+      "line": "2 tsp Canola oil",
+      "original": "2 tsp Canola oil"
+    },
+    {
+      "line": "1 tsp Sesame oil",
+      "original": "1 tsp Sesame oil"
+    },
+    {
+      "line": "1 tsp Honey",
+      "original": "1 tsp Honey"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "5-7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 640.0,
-   "fat_g": 18.0,
-   "carbs_g": 76.0,
-   "protein_g": 43.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "stir",
+      "whisk"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "5-7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Berry Street",
-  "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/dinner",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 640.0,
+      "fat_g": 18.0,
+      "carbs_g": 76.0,
+      "protein_g": 43.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Berry Street",
+    "url": "https://app.berrystreet.com/appointment/1536409146/meal-plan/5/dinner",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Asian",
+    "Chicken",
+    "Dinner",
+    "Thai"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

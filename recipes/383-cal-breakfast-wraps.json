@@ -1,83 +1,86 @@
 {
- "slug": "383-cal-breakfast-wraps",
- "name": "383 Cal Breakfast Wraps",
- "paprika_uid": "CE9139F5-2836-455E-B8B6-D5F8B59F7BFE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Josephs Lavash Breads",
-   "original": "2 Josephs Lavash Breads"
-  },
-  {
-   "line": "300g Egg Whites",
-   "original": "300g Egg Whites"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "2 Laughing Cow Cheese Wedges",
-   "original": "2 Laughing Cow Cheese Wedges"
-  },
-  {
-   "line": "20g Green Onion",
-   "original": "20g Green Onion"
-  },
-  {
-   "line": "Pinch of Parsley",
-   "original": "Pinch of Parsley"
-  },
-  {
-   "line": "30g Roasted Red Peppers",
-   "original": "30g Roasted Red Peppers"
-  },
-  {
-   "line": "42g 2% Shredded Colby Jack Cheese",
-   "original": "42g 2% Shredded Colby Jack Cheese"
-  },
-  {
-   "line": "56g Avocado",
-   "original": "56g Avocado"
-  },
-  {
-   "line": "20g Sriracha",
-   "original": "20g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "bread",
-   "roll",
-   "preheat",
-   "air fry",
-   "slice"
+  "slug": "383-cal-breakfast-wraps",
+  "name": "383 Cal Breakfast Wraps",
+  "paprika_uid": "CE9139F5-2836-455E-B8B6-D5F8B59F7BFE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Josephs Lavash Breads",
+      "original": "2 Josephs Lavash Breads"
+    },
+    {
+      "line": "300g Egg Whites",
+      "original": "300g Egg Whites"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "2 Laughing Cow Cheese Wedges",
+      "original": "2 Laughing Cow Cheese Wedges"
+    },
+    {
+      "line": "20g Green Onion",
+      "original": "20g Green Onion"
+    },
+    {
+      "line": "Pinch of Parsley",
+      "original": "Pinch of Parsley"
+    },
+    {
+      "line": "30g Roasted Red Peppers",
+      "original": "30g Roasted Red Peppers"
+    },
+    {
+      "line": "42g 2% Shredded Colby Jack Cheese",
+      "original": "42g 2% Shredded Colby Jack Cheese"
+    },
+    {
+      "line": "56g Avocado",
+      "original": "56g Avocado"
+    },
+    {
+      "line": "20g Sriracha",
+      "original": "20g Sriracha"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "8",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 383.0,
-   "fat_g": 15.0,
-   "carbs_g": 24.0,
-   "protein_g": 38.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "bread",
+      "roll",
+      "preheat",
+      "air fry",
+      "slice"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "8",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/383-cal-breakfast-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 383.0,
+      "fat_g": 15.0,
+      "carbs_g": 24.0,
+      "protein_g": 38.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/383-cal-breakfast-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

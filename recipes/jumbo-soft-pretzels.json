@@ -1,88 +1,91 @@
 {
- "slug": "jumbo-soft-pretzels",
- "name": "Jumbo Soft Pretzels",
- "paprika_uid": "BA55DAFF-3E15-4404-B222-865A3A608340",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Each Pretzel",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "180g All Purpose Flour",
-   "original": "180g All Purpose Flour"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "280g Plain NonFat Greek Yogurt",
-   "original": "280g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "1.5cup Water",
-   "original": "1.5cup Water"
-  },
-  {
-   "line": "42g Baking Soda",
-   "original": "42g Baking Soda"
-  },
-  {
-   "line": "Pretzel Salt",
-   "original": "Pretzel Salt"
-  },
-  {
-   "line": "1/4 cup vegetable oil",
-   "original": "1/4 cup vegetable oil"
-  },
-  {
-   "line": "1/4 cup white sugar",
-   "original": "1/4 cup white sugar"
-  },
-  {
-   "line": "1/2 cup unpopped popcorn kernels",
-   "original": "1/2 cup unpopped popcorn kernels"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "top",
-   "roll",
-   "boil",
-   "air fry",
-   "cook",
-   "air fry",
-   "heat",
-   "stir",
-   "cover"
+  "slug": "jumbo-soft-pretzels",
+  "name": "Jumbo Soft Pretzels",
+  "paprika_uid": "BA55DAFF-3E15-4404-B222-865A3A608340",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Each Pretzel",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "180g All Purpose Flour",
+      "original": "180g All Purpose Flour"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "280g Plain NonFat Greek Yogurt",
+      "original": "280g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "1.5cup Water",
+      "original": "1.5cup Water"
+    },
+    {
+      "line": "42g Baking Soda",
+      "original": "42g Baking Soda"
+    },
+    {
+      "line": "Pretzel Salt",
+      "original": "Pretzel Salt"
+    },
+    {
+      "line": "1/4 cup vegetable oil",
+      "original": "1/4 cup vegetable oil"
+    },
+    {
+      "line": "1/4 cup white sugar",
+      "original": "1/4 cup white sugar"
+    },
+    {
+      "line": "1/2 cup unpopped popcorn kernels",
+      "original": "1/2 cup unpopped popcorn kernels"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "20",
-   "6",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 242.0,
-   "fat_g": 2.0,
-   "carbs_g": 42.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "cool",
+      "top",
+      "roll",
+      "boil",
+      "air fry",
+      "cook",
+      "air fry",
+      "heat",
+      "stir",
+      "cover"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "20",
+      "6",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/jumbo-soft-pretzels/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 242.0,
+      "fat_g": 2.0,
+      "carbs_g": 42.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/jumbo-soft-pretzels/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,61 +1,64 @@
 {
- "slug": "vanilla-protein-icing",
- "name": "Vanilla Protein Icing",
- "paprika_uid": "E1885653-36C7-4FF3-B1AC-465BF6831058",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for 8 2Tbs Servings",
-   "original": "Ingredients for 8 2Tbs Servings"
+  "slug": "vanilla-protein-icing",
+  "name": "Vanilla Protein Icing",
+  "paprika_uid": "E1885653-36C7-4FF3-B1AC-465BF6831058",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for 8 2Tbs Servings",
+      "original": "Ingredients for 8 2Tbs Servings"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "100g Plain NonFat Greek Yogurt",
+      "original": "100g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "100g Cold Water",
+      "original": "100g Cold Water"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 32,
+      "fat_g": 0.2,
+      "carbs_g": 3.4,
+      "protein_g": 4.3
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
   },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/vanilla-protein-icing/",
+    "exact_page": true
   },
-  {
-   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "100g Plain NonFat Greek Yogurt",
-   "original": "100g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "100g Cold Water",
-   "original": "100g Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 32,
-   "fat_g": 0.2,
-   "carbs_g": 3.4,
-   "protein_g": 4.3
-  },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/vanilla-protein-icing/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

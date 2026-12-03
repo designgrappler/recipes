@@ -1,61 +1,64 @@
 {
- "slug": "59-cal-mini-protein-bagels",
- "name": "59 Cal Mini Protein Bagels",
- "paprika_uid": "7829AB99-E0BA-453D-8116-F4ACFCF06ADD",
- "category": "Flexible Dieting Lifestyle",
- "servings": 9.0,
- "servings_label": "9 bagels",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 9 Bagels"
-  },
-  {
-   "line": "90g Self Rising Flour",
-   "original": "90g Self Rising Flour"
-  },
-  {
-   "line": "16g Coconut Flour",
-   "original": "16g Coconut Flour"
-  },
-  {
-   "line": "200g Plain Non Fat Greek Yogurt",
-   "original": "200g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "100g Egg Whites",
-   "original": "100g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "cook",
-   "slice",
-   "bake"
+  "slug": "59-cal-mini-protein-bagels",
+  "name": "59 Cal Mini Protein Bagels",
+  "paprika_uid": "7829AB99-E0BA-453D-8116-F4ACFCF06ADD",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 9.0,
+  "servings_label": "9 bagels",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 9 Bagels"
+    },
+    {
+      "line": "90g Self Rising Flour",
+      "original": "90g Self Rising Flour"
+    },
+    {
+      "line": "16g Coconut Flour",
+      "original": "16g Coconut Flour"
+    },
+    {
+      "line": "200g Plain Non Fat Greek Yogurt",
+      "original": "200g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "100g Egg Whites",
+      "original": "100g Egg Whites"
+    }
   ],
-  "oven_temp_f": "360",
-  "times_min": [
-   "8",
-   "2-3",
-   "20-25"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 59.0,
-   "fat_g": 0.33,
-   "carbs_g": 9.5,
-   "protein_g": 4.5
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "cook",
+      "slice",
+      "bake"
+    ],
+    "oven_temp_f": "360",
+    "times_min": [
+      "8",
+      "2-3",
+      "20-25"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/59-cal-mini-protein-bagels/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 59.0,
+      "fat_g": 0.33,
+      "carbs_g": 9.5,
+      "protein_g": 4.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/59-cal-mini-protein-bagels/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

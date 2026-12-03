@@ -1,60 +1,63 @@
 {
- "slug": "protein-sugar-cookie-dough-bites",
- "name": "Protein Sugar Cookie Dough Bites",
- "paprika_uid": "0D8CFD3D-74D2-46E5-8EAC-51B3CB9DEA83",
- "category": "Flexible Dieting Lifestyle",
- "servings": 45.0,
- "servings_label": "Makes 45 Bites",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 45 Bites"
-  },
-  {
-   "line": "90g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "90g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "25g Coconut Flour",
-   "original": "25g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener of your choice",
-   "original": "4g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "115g Plain Nonfat Greek Yogurt",
-   "original": "115g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sprinkles",
-   "original": "30g Sprinkles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "top"
+  "slug": "protein-sugar-cookie-dough-bites",
+  "name": "Protein Sugar Cookie Dough Bites",
+  "paprika_uid": "0D8CFD3D-74D2-46E5-8EAC-51B3CB9DEA83",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 45.0,
+  "servings_label": "Makes 45 Bites",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 45 Bites"
+    },
+    {
+      "line": "90g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "90g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "25g Coconut Flour",
+      "original": "25g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener of your choice",
+      "original": "4g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "115g Plain Nonfat Greek Yogurt",
+      "original": "115g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sprinkles",
+      "original": "30g Sprinkles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "45-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 94.0,
-   "fat_g": 2.0,
-   "carbs_g": 7.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "top"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "45-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-sugar-cookie-dough-bites/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 94.0,
+      "fat_g": 2.0,
+      "carbs_g": 7.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-sugar-cookie-dough-bites/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,122 +1,125 @@
 {
- "slug": "383-cal-spaghetti-os-meatballs",
- "name": "383 Cal Spaghetti O’s & Meatballs",
- "paprika_uid": "939CFF03-9E29-40C8-A59D-D3C2B5064F47",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Spaghetti O’s"
-  },
-  {
-   "line": "200g Ring Pasta (bought off amazon and yes it was expensive lol. Any pasta will work fine!)",
-   "original": "200g Ring Pasta (bought off amazon and yes it was expensive lol. Any pasta will work fine!)"
-  },
-  {
-   "line": "65g Tomato Paste",
-   "original": "65g Tomato Paste"
-  },
-  {
-   "line": "3 Cloves Minced Garlic",
-   "original": "3 Cloves Minced Garlic"
-  },
-  {
-   "line": "4 Cups Reduced Sodium Beef Broth",
-   "original": "4 Cups Reduced Sodium Beef Broth"
-  },
-  {
-   "line": "225g Marinara (Pick the lowest cal one you can! These can end up being super high cal)",
-   "original": "225g Marinara (Pick the lowest cal one you can! These can end up being super high cal)"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  },
-  {
-   "line": "Big Pinch Sea Salt (can always add more)",
-   "original": "Big Pinch Sea Salt (can always add more)"
-  },
-  {
-   "line": "15g Parmesan",
-   "original": "15g Parmesan"
-  },
-  {
-   "line": "8g Nutritional Yeast",
-   "original": "8g Nutritional Yeast"
-  },
-  {
-   "line": "Basil",
-   "original": "Basil"
-  },
-  {
-   "heading": "Ingredients for Mini Meatballs (makes 45)"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
-   "original": "16oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "25g Yellow Mustard",
-   "original": "25g Yellow Mustard"
-  },
-  {
-   "line": "15g Parmesan",
-   "original": "15g Parmesan"
-  },
-  {
-   "line": "8g Parsley",
-   "original": "8g Parsley"
-  },
-  {
-   "line": "2g Basil",
-   "original": "2g Basil"
-  },
-  {
-   "line": "3 Cloves Minced Garlic",
-   "original": "3 Cloves Minced Garlic"
-  },
-  {
-   "line": "Sea Salt, Black Pepper, Oregano",
-   "original": "Sea Salt, Black Pepper, Oregano"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray",
-   "cook",
-   "simmer",
-   "cook",
-   "mix"
+  "slug": "383-cal-spaghetti-os-meatballs",
+  "name": "383 Cal Spaghetti O’s & Meatballs",
+  "paprika_uid": "939CFF03-9E29-40C8-A59D-D3C2B5064F47",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Spaghetti O’s"
+    },
+    {
+      "line": "200g Ring Pasta (bought off amazon and yes it was expensive lol. Any pasta will work fine!)",
+      "original": "200g Ring Pasta (bought off amazon and yes it was expensive lol. Any pasta will work fine!)"
+    },
+    {
+      "line": "65g Tomato Paste",
+      "original": "65g Tomato Paste"
+    },
+    {
+      "line": "3 Cloves Minced Garlic",
+      "original": "3 Cloves Minced Garlic"
+    },
+    {
+      "line": "4 Cups Reduced Sodium Beef Broth",
+      "original": "4 Cups Reduced Sodium Beef Broth"
+    },
+    {
+      "line": "225g Marinara (Pick the lowest cal one you can! These can end up being super high cal)",
+      "original": "225g Marinara (Pick the lowest cal one you can! These can end up being super high cal)"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    },
+    {
+      "line": "Big Pinch Sea Salt (can always add more)",
+      "original": "Big Pinch Sea Salt (can always add more)"
+    },
+    {
+      "line": "15g Parmesan",
+      "original": "15g Parmesan"
+    },
+    {
+      "line": "8g Nutritional Yeast",
+      "original": "8g Nutritional Yeast"
+    },
+    {
+      "line": "Basil",
+      "original": "Basil"
+    },
+    {
+      "heading": "Ingredients for Mini Meatballs (makes 45)"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+      "original": "16oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "25g Yellow Mustard",
+      "original": "25g Yellow Mustard"
+    },
+    {
+      "line": "15g Parmesan",
+      "original": "15g Parmesan"
+    },
+    {
+      "line": "8g Parsley",
+      "original": "8g Parsley"
+    },
+    {
+      "line": "2g Basil",
+      "original": "2g Basil"
+    },
+    {
+      "line": "3 Cloves Minced Garlic",
+      "original": "3 Cloves Minced Garlic"
+    },
+    {
+      "line": "Sea Salt, Black Pepper, Oregano",
+      "original": "Sea Salt, Black Pepper, Oregano"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "12-15",
-   "10",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 383.0,
-   "fat_g": 7.5,
-   "carbs_g": 43.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray",
+      "cook",
+      "simmer",
+      "cook",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "12-15",
+      "10",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/383-cal-spaghetti-os-meatballs/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 383.0,
+      "fat_g": 7.5,
+      "carbs_g": 43.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/383-cal-spaghetti-os-meatballs/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

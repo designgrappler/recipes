@@ -1,72 +1,75 @@
 {
- "slug": "protein-belgian-waffles",
- "name": "Protein Belgian Waffles",
- "paprika_uid": "AE71134B-FB43-4474-A7A0-C9A2F1CCE0AB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Waffle",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Waffles"
-  },
-  {
-   "line": "120g All Purpose Flour",
-   "original": "120g All Purpose Flour"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "30g PB Party Protein Cookie Butter Powder",
-   "original": "30g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "24g Coconut Flour",
-   "original": "24g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "400ml Unsweetened Almond Milk",
-   "original": "400ml Unsweetened Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "preheat",
-   "cook"
+  "slug": "protein-belgian-waffles",
+  "name": "Protein Belgian Waffles",
+  "paprika_uid": "AE71134B-FB43-4474-A7A0-C9A2F1CCE0AB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Waffle",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Waffles"
+    },
+    {
+      "line": "120g All Purpose Flour",
+      "original": "120g All Purpose Flour"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "30g PB Party Protein Cookie Butter Powder",
+      "original": "30g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "24g Coconut Flour",
+      "original": "24g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "400ml Unsweetened Almond Milk",
+      "original": "400ml Unsweetened Almond Milk"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 247.0,
-   "fat_g": 3.5,
-   "carbs_g": 30.0,
-   "protein_g": 24.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "preheat",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-belgian-waffles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 247.0,
+      "fat_g": 3.5,
+      "carbs_g": 30.0,
+      "protein_g": 24.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-belgian-waffles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

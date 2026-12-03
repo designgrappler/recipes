@@ -1,73 +1,76 @@
 {
- "slug": "chicken-sweet-potato-avocado-power-bowl",
- "name": "Chicken, Sweet Potato & Avocado Power Bowl",
- "paprika_uid": "66B235C8-7311-4366-9A1E-84CD16479B94",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "170 g Raw Boneless, Skinless Chicken Breast (6 oz)",
-   "original": "6oz Raw Boneless, Skinless Chicken Breast"
-  },
-  {
-   "line": "150g Sweet Potato Raw with Skin",
-   "original": "150g Sweet Potato Raw with Skin"
-  },
-  {
-   "line": "300g Broccoli Slaw",
-   "original": "300g Broccoli Slaw"
-  },
-  {
-   "line": "30g Spring Mix",
-   "original": "30g Spring Mix"
-  },
-  {
-   "line": "1.5oz (42g) Avocado",
-   "original": "1.5oz (42g) Avocado"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Everything But The Bagel Seasoning",
-   "original": "Everything But The Bagel Seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cut",
-   "season",
-   "spray",
-   "cook"
+  "slug": "chicken-sweet-potato-avocado-power-bowl",
+  "name": "Chicken, Sweet Potato & Avocado Power Bowl",
+  "paprika_uid": "66B235C8-7311-4366-9A1E-84CD16479B94",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "170 g Raw Boneless, Skinless Chicken Breast (6 oz)",
+      "original": "6oz Raw Boneless, Skinless Chicken Breast"
+    },
+    {
+      "line": "150g Sweet Potato Raw with Skin",
+      "original": "150g Sweet Potato Raw with Skin"
+    },
+    {
+      "line": "300g Broccoli Slaw",
+      "original": "300g Broccoli Slaw"
+    },
+    {
+      "line": "30g Spring Mix",
+      "original": "30g Spring Mix"
+    },
+    {
+      "line": "1.5oz (42g) Avocado",
+      "original": "1.5oz (42g) Avocado"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Everything But The Bagel Seasoning",
+      "original": "Everything But The Bagel Seasoning"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 499.0,
-   "fat_g": 11.0,
-   "carbs_g": 52.0,
-   "protein_g": 48.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cut",
+      "season",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chicken-sweet-potato-avocado-power-bowl/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 499.0,
+      "fat_g": 11.0,
+      "carbs_g": 52.0,
+      "protein_g": 48.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chicken-sweet-potato-avocado-power-bowl/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

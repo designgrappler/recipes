@@ -1,104 +1,107 @@
 {
- "slug": "53-cal-pumpkin-snickerdoodle-protein-cookies",
- "name": "53 Cal Pumpkin Snickerdoodle Protein Cookies",
- "paprika_uid": "76D4C564-E05C-4A23-BF01-0ADD6508813A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 9.0,
- "servings_label": "9",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 9 Cookies)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Vegan Vanilla Protein Powder",
-   "original": "20g Vegan Vanilla Protein Powder"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "10g Almond Flour",
-   "original": "10g Almond Flour"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Baking Soda",
-   "original": "3g Baking Soda"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "75g Canned Pumpkin",
-   "original": "75g Canned Pumpkin"
-  },
-  {
-   "line": "30g Sugar Free Pancake Syrup",
-   "original": "30g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "15g Brown Sugar",
-   "original": "15g Brown Sugar"
-  },
-  {
-   "line": "2g Ground Cinnamon",
-   "original": "2g Ground Cinnamon"
-  },
-  {
-   "line": "2g Zero Cal Sweetener",
-   "original": "2g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "dip",
-   "cool",
-   "bake",
-   "melt"
+  "slug": "53-cal-pumpkin-snickerdoodle-protein-cookies",
+  "name": "53 Cal Pumpkin Snickerdoodle Protein Cookies",
+  "paprika_uid": "76D4C564-E05C-4A23-BF01-0ADD6508813A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 9.0,
+  "servings_label": "9",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 9 Cookies)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Vegan Vanilla Protein Powder",
+      "original": "20g Vegan Vanilla Protein Powder"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "10g Almond Flour",
+      "original": "10g Almond Flour"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Baking Soda",
+      "original": "3g Baking Soda"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "75g Canned Pumpkin",
+      "original": "75g Canned Pumpkin"
+    },
+    {
+      "line": "30g Sugar Free Pancake Syrup",
+      "original": "30g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "15g Brown Sugar",
+      "original": "15g Brown Sugar"
+    },
+    {
+      "line": "2g Ground Cinnamon",
+      "original": "2g Ground Cinnamon"
+    },
+    {
+      "line": "2g Zero Cal Sweetener",
+      "original": "2g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "4",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 53.0,
-   "fat_g": 1.5,
-   "carbs_g": 5.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "dip",
+      "cool",
+      "bake",
+      "melt"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "4",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/53-cal-pumpkin-snickerdoodle-protein-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 53.0,
+      "fat_g": 1.5,
+      "carbs_g": 5.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/53-cal-pumpkin-snickerdoodle-protein-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

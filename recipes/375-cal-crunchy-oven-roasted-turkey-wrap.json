@@ -1,75 +1,78 @@
 {
- "slug": "375-cal-crunchy-oven-roasted-turkey-wrap",
- "name": "375 Cal CRUNCHY Oven Roasted Turkey Wrap",
- "paprika_uid": "B4B0B32B-A571-4A9C-A1CD-D8C0E99210FB",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "1 Whole Wrap",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Wrap"
-  },
-  {
-   "line": "1 Josephs Lavash Bread (I order mine on their website!)",
-   "original": "1 Josephs Lavash Bread (I order mine on their website!)"
-  },
-  {
-   "line": "142 g Oven Roasted Turkey Breast (5 oz)",
-   "original": "5oz Oven Roasted Turkey Breast"
-  },
-  {
-   "line": "14g 2% Colby Jack Cheese",
-   "original": "14g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "21g Avocado",
-   "original": "21g Avocado"
-  },
-  {
-   "line": "10g Sriracha",
-   "original": "10g Sriracha"
-  },
-  {
-   "line": "10g Yellow Mustard",
-   "original": "10g Yellow Mustard"
-  },
-  {
-   "line": "30g Roasted Red Peppers",
-   "original": "30g Roasted Red Peppers"
-  },
-  {
-   "line": "Handful of Baby Spinach & Arugula",
-   "original": "Handful of Baby Spinach & Arugula"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "bread",
-   "roll",
-   "air fry",
-   "slice"
+  "slug": "375-cal-crunchy-oven-roasted-turkey-wrap",
+  "name": "375 Cal CRUNCHY Oven Roasted Turkey Wrap",
+  "paprika_uid": "B4B0B32B-A571-4A9C-A1CD-D8C0E99210FB",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "1 Whole Wrap",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Wrap"
+    },
+    {
+      "line": "1 Josephs Lavash Bread (I order mine on their website!)",
+      "original": "1 Josephs Lavash Bread (I order mine on their website!)"
+    },
+    {
+      "line": "142 g Oven Roasted Turkey Breast (5 oz)",
+      "original": "5oz Oven Roasted Turkey Breast"
+    },
+    {
+      "line": "14g 2% Colby Jack Cheese",
+      "original": "14g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "21g Avocado",
+      "original": "21g Avocado"
+    },
+    {
+      "line": "10g Sriracha",
+      "original": "10g Sriracha"
+    },
+    {
+      "line": "10g Yellow Mustard",
+      "original": "10g Yellow Mustard"
+    },
+    {
+      "line": "30g Roasted Red Peppers",
+      "original": "30g Roasted Red Peppers"
+    },
+    {
+      "line": "Handful of Baby Spinach & Arugula",
+      "original": "Handful of Baby Spinach & Arugula"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 375.0,
-   "fat_g": 11.0,
-   "carbs_g": 23.0,
-   "protein_g": 46.0
+  "method_outline": {
+    "steps": [
+      "bread",
+      "roll",
+      "air fry",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/375-cal-crunchy-oven-roasted-turkey-wrap/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 375.0,
+      "fat_g": 11.0,
+      "carbs_g": 23.0,
+      "protein_g": 46.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/375-cal-crunchy-oven-roasted-turkey-wrap/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

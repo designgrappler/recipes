@@ -1,71 +1,74 @@
 {
- "slug": "39-cal-crispy-chicken-nuggets",
- "name": "39 Cal Crispy Chicken Nuggets",
- "paprika_uid": "14954071-B4A9-4D9F-BC23-8D3D21C1038E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18.0,
- "servings_label": "18",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 18 Nuggets)"
-  },
-  {
-   "line": "454 g Ground Chicken Breast (16 oz)",
-   "original": "16oz Ground Chicken Breast"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Onion Powder",
-   "original": "Onion Powder"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  },
-  {
-   "line": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)",
-   "original": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "coat",
-   "bread",
-   "air fry"
+  "slug": "39-cal-crispy-chicken-nuggets",
+  "name": "39 Cal Crispy Chicken Nuggets",
+  "paprika_uid": "14954071-B4A9-4D9F-BC23-8D3D21C1038E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18.0,
+  "servings_label": "18",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 18 Nuggets)"
+    },
+    {
+      "line": "454 g Ground Chicken Breast (16 oz)",
+      "original": "16oz Ground Chicken Breast"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Onion Powder",
+      "original": "Onion Powder"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    },
+    {
+      "line": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)",
+      "original": "3 Slices Low Cal Bread (I used Sara Lee 45 Cal Bread)"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 39.0,
-   "fat_g": 1.0,
-   "carbs_g": 1.5,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "coat",
+      "bread",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/39-cal-crispy-chicken-nuggets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 39.0,
+      "fat_g": 1.0,
+      "carbs_g": 1.5,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/39-cal-crispy-chicken-nuggets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

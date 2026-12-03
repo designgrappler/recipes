@@ -1,81 +1,84 @@
 {
- "slug": "cheesy-garlic-bread-sticks",
- "name": "Cheesy Garlic Bread Sticks",
- "paprika_uid": "B10A2C4C-9858-43AA-8070-7FD97E7264BD",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Ingredients (makes 18 Breadsticks)",
-   "original": "Ingredients (makes 18 Breadsticks)"
-  },
-  {
-   "line": "135g All Purpose Flour",
-   "original": "135g All Purpose Flour"
-  },
-  {
-   "line": "24g Coconut Flour",
-   "original": "24g Coconut Flour"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "12g Garlic Powder",
-   "original": "12g Garlic Powder"
-  },
-  {
-   "line": "6g Sea Salt",
-   "original": "6g Sea Salt"
-  },
-  {
-   "line": "300g Plain NonFat Greek Yogurt",
-   "original": "300g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "84g Light Shredded Mozzarella",
-   "original": "84g Light Shredded Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "top",
-   "spread",
-   "spray",
-   "bread",
-   "melt",
-   "slice"
+  "slug": "cheesy-garlic-bread-sticks",
+  "name": "Cheesy Garlic Bread Sticks",
+  "paprika_uid": "B10A2C4C-9858-43AA-8070-7FD97E7264BD",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Ingredients (makes 18 Breadsticks)",
+      "original": "Ingredients (makes 18 Breadsticks)"
+    },
+    {
+      "line": "135g All Purpose Flour",
+      "original": "135g All Purpose Flour"
+    },
+    {
+      "line": "24g Coconut Flour",
+      "original": "24g Coconut Flour"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "12g Garlic Powder",
+      "original": "12g Garlic Powder"
+    },
+    {
+      "line": "6g Sea Salt",
+      "original": "6g Sea Salt"
+    },
+    {
+      "line": "300g Plain NonFat Greek Yogurt",
+      "original": "300g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "84g Light Shredded Mozzarella",
+      "original": "84g Light Shredded Mozzarella"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10",
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 158.0,
-   "fat_g": 2.0,
-   "carbs_g": 22.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "top",
+      "spread",
+      "spray",
+      "bread",
+      "melt",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10",
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/cheesy-garlic-bread-sticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 158.0,
+      "fat_g": 2.0,
+      "carbs_g": 22.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/cheesy-garlic-bread-sticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

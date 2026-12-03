@@ -1,84 +1,87 @@
 {
- "slug": "40-cal-pumpkin-spice-protein-mini-cheesecakes",
- "name": "40 Cal Pumpkin Spice Protein Mini Cheesecakes",
- "paprika_uid": "0CDF4F1E-AB84-435F-AD4F-93EA10E77F45",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Mini Cheesecakes",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 8)"
-  },
-  {
-   "line": "150g Canned Pumpkin",
-   "original": "150g Canned Pumpkin"
-  },
-  {
-   "line": "150g 2% Cottage Cheese",
-   "original": "150g 2% Cottage Cheese"
-  },
-  {
-   "line": "60g Egg Whites",
-   "original": "60g Egg Whites"
-  },
-  {
-   "line": "15g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "15g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "15g Pumpkin Spice Cake Protein Cookie Butter Powder",
-   "original": "15g Pumpkin Spice Cake Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "Dash of Pumpkin Spice",
-   "original": "Dash of Pumpkin Spice"
-  },
-  {
-   "line": "*If you don’t have the cookie butter, sub with more protein powder. It won’t have as much of a pumpkin spice flavor but it’ll still be really good!",
-   "original": "*If you don’t have the cookie butter, sub with more protein powder. It won’t have as much of a pumpkin spice flavor but it’ll still be really good!"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry",
-   "bake",
-   "cool"
+  "slug": "40-cal-pumpkin-spice-protein-mini-cheesecakes",
+  "name": "40 Cal Pumpkin Spice Protein Mini Cheesecakes",
+  "paprika_uid": "0CDF4F1E-AB84-435F-AD4F-93EA10E77F45",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Mini Cheesecakes",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 8)"
+    },
+    {
+      "line": "150g Canned Pumpkin",
+      "original": "150g Canned Pumpkin"
+    },
+    {
+      "line": "150g 2% Cottage Cheese",
+      "original": "150g 2% Cottage Cheese"
+    },
+    {
+      "line": "60g Egg Whites",
+      "original": "60g Egg Whites"
+    },
+    {
+      "line": "15g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "15g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "15g Pumpkin Spice Cake Protein Cookie Butter Powder",
+      "original": "15g Pumpkin Spice Cake Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "Dash of Pumpkin Spice",
+      "original": "Dash of Pumpkin Spice"
+    },
+    {
+      "line": "*If you don’t have the cookie butter, sub with more protein powder. It won’t have as much of a pumpkin spice flavor but it’ll still be really good!",
+      "original": "*If you don’t have the cookie butter, sub with more protein powder. It won’t have as much of a pumpkin spice flavor but it’ll still be really good!"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "15-17",
-   "10",
-   "30-60"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 40.0,
-   "fat_g": 0.5,
-   "carbs_g": 3.5,
-   "protein_g": 5.5
+  "method_outline": {
+    "steps": [
+      "air fry",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "15-17",
+      "10",
+      "30-60"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/40-cal-pumpkin-spice-protein-mini-cheesecakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 40.0,
+      "fat_g": 0.5,
+      "carbs_g": 3.5,
+      "protein_g": 5.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/40-cal-pumpkin-spice-protein-mini-cheesecakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

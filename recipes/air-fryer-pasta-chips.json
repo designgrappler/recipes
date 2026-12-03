@@ -1,61 +1,64 @@
 {
- "slug": "air-fryer-pasta-chips",
- "name": "Air Fryer Pasta Chips",
- "paprika_uid": "060C5852-CCAC-476E-BFD5-B1588357EAE5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "440g Pasta of your choice",
-   "original": "440g Pasta of your choice"
-  },
-  {
-   "line": "Cooking Spray of your choice (added 8g Fat to Macros for the sprays I used)",
-   "original": "Cooking Spray of your choice (added 8g Fat to Macros for the sprays I used)"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "60g Baked Flamin Hot Cheetos (these are added in the macros)",
-   "original": "60g Baked Flamin Hot Cheetos (these are added in the macros)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "drain",
-   "spray",
-   "air fry",
-   "cook"
+  "slug": "air-fryer-pasta-chips",
+  "name": "Air Fryer Pasta Chips",
+  "paprika_uid": "060C5852-CCAC-476E-BFD5-B1588357EAE5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "440g Pasta of your choice",
+      "original": "440g Pasta of your choice"
+    },
+    {
+      "line": "Cooking Spray of your choice (added 8g Fat to Macros for the sprays I used)",
+      "original": "Cooking Spray of your choice (added 8g Fat to Macros for the sprays I used)"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "60g Baked Flamin Hot Cheetos (these are added in the macros)",
+      "original": "60g Baked Flamin Hot Cheetos (these are added in the macros)"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10",
-   "7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 1972.0,
-   "fat_g": 27.0,
-   "carbs_g": 371.0,
-   "protein_g": 60.0
+  "method_outline": {
+    "steps": [
+      "drain",
+      "spray",
+      "air fry",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10",
+      "7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/air-fryer-pasta-chips/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 1972.0,
+      "fat_g": 27.0,
+      "carbs_g": 371.0,
+      "protein_g": 60.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/air-fryer-pasta-chips/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

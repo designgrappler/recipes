@@ -1,73 +1,76 @@
 {
- "slug": "55-cal-pizza-rolls",
- "name": "55 Cal Pizza Rolls",
- "paprika_uid": "99E27315-FE5A-4408-BBF3-841B50D59F97",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 12)"
-  },
-  {
-   "line": "3 Josephs Lavash Breads",
-   "original": "3 Josephs Lavash Breads"
-  },
-  {
-   "line": "1 Bag of Turkey Pepperonis",
-   "original": "1 Bag of Turkey Pepperonis"
-  },
-  {
-   "line": "84g Part Skim Mozzarella",
-   "original": "84g Part Skim Mozzarella"
-  },
-  {
-   "line": "Oregano (don’t be shy)",
-   "original": "Oregano (don’t be shy)"
-  },
-  {
-   "line": "Basil (don’t be shy)",
-   "original": "Basil (don’t be shy)"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "mix",
-   "slice",
-   "spray",
-   "air fry",
-   "dip"
+  "slug": "55-cal-pizza-rolls",
+  "name": "55 Cal Pizza Rolls",
+  "paprika_uid": "99E27315-FE5A-4408-BBF3-841B50D59F97",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 12)"
+    },
+    {
+      "line": "3 Josephs Lavash Breads",
+      "original": "3 Josephs Lavash Breads"
+    },
+    {
+      "line": "1 Bag of Turkey Pepperonis",
+      "original": "1 Bag of Turkey Pepperonis"
+    },
+    {
+      "line": "84g Part Skim Mozzarella",
+      "original": "84g Part Skim Mozzarella"
+    },
+    {
+      "line": "Oregano (don’t be shy)",
+      "original": "Oregano (don’t be shy)"
+    },
+    {
+      "line": "Basil (don’t be shy)",
+      "original": "Basil (don’t be shy)"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 55.0,
-   "fat_g": 3.0,
-   "carbs_g": 1.33,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "mix",
+      "slice",
+      "spray",
+      "air fry",
+      "dip"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/55-cal-pizza-rolls/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 55.0,
+      "fat_g": 3.0,
+      "carbs_g": 1.33,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/55-cal-pizza-rolls/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

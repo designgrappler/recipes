@@ -1,65 +1,68 @@
 {
- "slug": "no-bake-oreo-protein-oatmeal-cookie-dough",
- "name": "No Bake OREO Protein Oatmeal Cookie Dough",
- "paprika_uid": "67F49365-9F15-4931-B244-AD55A45A7D2E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "40g Old Fashioned or Quick Oats",
-   "original": "40g Old Fashioned or Quick Oats"
-  },
-  {
-   "line": "30g Flex Brands Chocolate Vegan Protein (“FDL” Saves 15%)",
-   "original": "30g Flex Brands Chocolate Vegan Protein (“FDL” Saves 15%)"
-  },
-  {
-   "line": "12g Brownie Batter Protein Cookie Butter Powder",
-   "original": "12g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Black Cocoa Powder",
-   "original": "10g Black Cocoa Powder"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "200ml Unsweetened Vanilla Almond Milk",
-   "original": "200ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "1.5 Reduced Fat OREOs",
-   "original": "1.5 Reduced Fat OREOs"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "mix",
-   "blend"
+  "slug": "no-bake-oreo-protein-oatmeal-cookie-dough",
+  "name": "No Bake OREO Protein Oatmeal Cookie Dough",
+  "paprika_uid": "67F49365-9F15-4931-B244-AD55A45A7D2E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "40g Old Fashioned or Quick Oats",
+      "original": "40g Old Fashioned or Quick Oats"
+    },
+    {
+      "line": "30g Flex Brands Chocolate Vegan Protein (“FDL” Saves 15%)",
+      "original": "30g Flex Brands Chocolate Vegan Protein (“FDL” Saves 15%)"
+    },
+    {
+      "line": "12g Brownie Batter Protein Cookie Butter Powder",
+      "original": "12g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Black Cocoa Powder",
+      "original": "10g Black Cocoa Powder"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "200ml Unsweetened Vanilla Almond Milk",
+      "original": "200ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "1.5 Reduced Fat OREOs",
+      "original": "1.5 Reduced Fat OREOs"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 456.0,
-   "fat_g": 12.0,
-   "carbs_g": 52.0,
-   "protein_g": 39.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "mix",
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-oreo-protein-oatmeal-cookie-dough/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 456.0,
+      "fat_g": 12.0,
+      "carbs_g": 52.0,
+      "protein_g": 39.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-oreo-protein-oatmeal-cookie-dough/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

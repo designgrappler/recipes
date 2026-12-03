@@ -1,72 +1,75 @@
 {
- "slug": "569-cal-cheesy-garlic-breadsticks",
- "name": "569 Cal Cheesy Garlic Breadsticks",
- "paprika_uid": "6D66384A-DB4D-48A8-9363-844ADF3F5165",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for the Crust"
-  },
-  {
-   "line": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)",
-   "original": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "72g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)",
-   "original": "72g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)"
-  },
-  {
-   "line": "8g Parmesan",
-   "original": "8g Parmesan"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread",
-   "slice"
+  "slug": "569-cal-cheesy-garlic-breadsticks",
+  "name": "569 Cal Cheesy Garlic Breadsticks",
+  "paprika_uid": "6D66384A-DB4D-48A8-9363-844ADF3F5165",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for the Crust"
+    },
+    {
+      "line": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)",
+      "original": "70g Self Rising Flour (can sub with AP Flour but just sub in a big pinch of salt and 4g baking powder)"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "72g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)",
+      "original": "72g Part Skim Mozzarella (I used Trader Joe’s Light Mozzarella which is 1.5g Fat per 28g)"
+    },
+    {
+      "line": "8g Parmesan",
+      "original": "8g Parmesan"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 569.0,
-   "fat_g": 9.0,
-   "carbs_g": 68.0,
-   "protein_g": 54.0
+  "method_outline": {
+    "steps": [
+      "spread",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/569-cal-cheesy-garlic-breadsticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 569.0,
+      "fat_g": 9.0,
+      "carbs_g": 68.0,
+      "protein_g": 54.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/569-cal-cheesy-garlic-breadsticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

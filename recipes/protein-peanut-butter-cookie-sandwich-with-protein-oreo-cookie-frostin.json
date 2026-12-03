@@ -1,112 +1,115 @@
 {
- "slug": "protein-peanut-butter-cookie-sandwich-with-protein-oreo-cookie-frostin",
- "name": "Protein Peanut Butter Cookie Sandwich with Protein Oreo Cookie Frosting! 157 Cals",
- "paprika_uid": "94F8FBA3-C67B-4CDC-82FC-4457162915C8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "6",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "Ingredients for Cookies (Makes 6 cookies)",
-   "original": "Ingredients for Cookies (Makes 6 cookies)"
-  },
-  {
-   "line": "100g Canned Drained & Rinsed Chickpeas",
-   "original": "100g Canned Drained & Rinsed Chickpeas"
-  },
-  {
-   "line": "16g PEScience PB Cookie Select Protein (“FDL” saves you 15%)",
-   "original": "16g PEScience PB Cookie Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "8g Powdered PB",
-   "original": "8g Powdered PB"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "1 Whole Egg",
-   "original": "1 Whole Egg"
-  },
-  {
-   "line": "2ml Vanilla Extract",
-   "original": "2ml Vanilla Extract"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "3g Stevia",
-   "original": "3g Stevia"
-  },
-  {
-   "line": "45ml Unsweetened Vanilla Almond Milk",
-   "original": "45ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "10g Crushed Peanuts",
-   "original": "10g Crushed Peanuts"
-  },
-  {
-   "line": "Ingredients for Protein Oreo Cookie Frosting (for 3 Cookies Sandwiches):",
-   "original": "Ingredients for Protein Oreo Cookie Frosting (for 3 Cookies Sandwiches):"
-  },
-  {
-   "line": "15g PEScience Gourmet Vanilla Select Protein",
-   "original": "15g PEScience Gourmet Vanilla Select Protein"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "10 Black Cocoa Powder ((https://amzn.to/2JFQL3i) (Can sub with Hershey’s Special Dark Cocoa Powder (https://amzn.to/2HG0tC4 but won’t have that strong oreo flavor)",
-   "original": "10 Black Cocoa Powder ((https://amzn.to/2JFQL3i) (Can sub with Hershey’s Special Dark Cocoa Powder (https://amzn.to/2HG0tC4 but won’t have that strong oreo flavor)"
-  },
-  {
-   "line": "1ml Vanilla Extract",
-   "original": "1ml Vanilla Extract"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "drain",
-   "mix",
-   "cook",
-   "spread",
-   "cook",
-   "mix",
-   "cook"
+  "slug": "protein-peanut-butter-cookie-sandwich-with-protein-oreo-cookie-frostin",
+  "name": "Protein Peanut Butter Cookie Sandwich with Protein Oreo Cookie Frosting! 157 Cals",
+  "paprika_uid": "94F8FBA3-C67B-4CDC-82FC-4457162915C8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "6",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "Ingredients for Cookies (Makes 6 cookies)",
+      "original": "Ingredients for Cookies (Makes 6 cookies)"
+    },
+    {
+      "line": "100g Canned Drained & Rinsed Chickpeas",
+      "original": "100g Canned Drained & Rinsed Chickpeas"
+    },
+    {
+      "line": "16g PEScience PB Cookie Select Protein (“FDL” saves you 15%)",
+      "original": "16g PEScience PB Cookie Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "8g Powdered PB",
+      "original": "8g Powdered PB"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "1 Whole Egg",
+      "original": "1 Whole Egg"
+    },
+    {
+      "line": "2ml Vanilla Extract",
+      "original": "2ml Vanilla Extract"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "3g Stevia",
+      "original": "3g Stevia"
+    },
+    {
+      "line": "45ml Unsweetened Vanilla Almond Milk",
+      "original": "45ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "10g Crushed Peanuts",
+      "original": "10g Crushed Peanuts"
+    },
+    {
+      "line": "Ingredients for Protein Oreo Cookie Frosting (for 3 Cookies Sandwiches):",
+      "original": "Ingredients for Protein Oreo Cookie Frosting (for 3 Cookies Sandwiches):"
+    },
+    {
+      "line": "15g PEScience Gourmet Vanilla Select Protein",
+      "original": "15g PEScience Gourmet Vanilla Select Protein"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "10 Black Cocoa Powder ((https://amzn.to/2JFQL3i) (Can sub with Hershey’s Special Dark Cocoa Powder (https://amzn.to/2HG0tC4 but won’t have that strong oreo flavor)",
+      "original": "10 Black Cocoa Powder ((https://amzn.to/2JFQL3i) (Can sub with Hershey’s Special Dark Cocoa Powder (https://amzn.to/2HG0tC4 but won’t have that strong oreo flavor)"
+    },
+    {
+      "line": "1ml Vanilla Extract",
+      "original": "1ml Vanilla Extract"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 157.25,
-   "fat_g": 5.25,
-   "carbs_g": 12.5,
-   "protein_g": 15.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "drain",
+      "mix",
+      "cook",
+      "spread",
+      "cook",
+      "mix",
+      "cook"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-peanut-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 157.25,
+      "fat_g": 5.25,
+      "carbs_g": 12.5,
+      "protein_g": 15.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-peanut-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

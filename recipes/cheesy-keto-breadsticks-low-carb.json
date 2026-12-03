@@ -1,105 +1,111 @@
 {
- "slug": "cheesy-keto-breadsticks-low-carb",
- "name": "Cheesy Keto Breadsticks (Low Carb)",
- "paprika_uid": "C2A1F4C0-B12E-4C72-9F97-61FF31B33941",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "Servings: 8 calories: 299",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "For the Breadsticks"
-  },
-  {
-   "line": "4½ tablespoons of butter (melted & cooled)",
-   "original": "4½ tablespoons of butter (melted & cooled)"
-  },
-  {
-   "line": "⅓ cup coconut flour",
-   "original": "⅓ cup coconut flour"
-  },
-  {
-   "line": "28 g cream cheese softened (1 oz)",
-   "original": "1 oz cream cheese softened"
-  },
-  {
-   "line": "4 eggs",
-   "original": "4 eggs"
-  },
-  {
-   "line": "¼ teaspoon salt",
-   "original": "¼ teaspoon salt"
-  },
-  {
-   "line": "¼ teaspoon baking powder",
-   "original": "¼ teaspoon baking powder"
-  },
-  {
-   "line": "1 teaspoon Italian seasoning",
-   "original": "1 teaspoon Italian seasoning"
-  },
-  {
-   "line": "1/2 teaspoon garlic powder",
-   "original": "1/2 teaspoon garlic powder"
-  },
-  {
-   "line": "1⅓ cup mozzarella cheese shredded",
-   "original": "1⅓ cup mozzarella cheese shredded"
-  },
-  {
-   "line": "1/2 cup parmesan cheese shredded",
-   "original": "1/2 cup parmesan cheese shredded"
-  },
-  {
-   "heading": "For the Top"
-  },
-  {
-   "line": "2 cups mozzarella cheese shredded",
-   "original": "2 cups mozzarella cheese shredded"
-  },
-  {
-   "line": "1/4 cup parmesan cheese shredded",
-   "original": "1/4 cup parmesan cheese shredded"
-  },
-  {
-   "line": "1/2 tsp Italian seasoning",
-   "original": "1/2 tsp Italian seasoning"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "stir",
-   "pour",
-   "top",
-   "bake",
-   "cut",
-   "bake",
-   "top"
+  "slug": "cheesy-keto-breadsticks-low-carb",
+  "name": "Cheesy Keto Breadsticks (Low Carb)",
+  "paprika_uid": "C2A1F4C0-B12E-4C72-9F97-61FF31B33941",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "Servings: 8 calories: 299",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "For the Breadsticks"
+    },
+    {
+      "line": "4½ tablespoons of butter (melted & cooled)",
+      "original": "4½ tablespoons of butter (melted & cooled)"
+    },
+    {
+      "line": "⅓ cup coconut flour",
+      "original": "⅓ cup coconut flour"
+    },
+    {
+      "line": "28 g cream cheese softened (1 oz)",
+      "original": "1 oz cream cheese softened"
+    },
+    {
+      "line": "4 eggs",
+      "original": "4 eggs"
+    },
+    {
+      "line": "¼ teaspoon salt",
+      "original": "¼ teaspoon salt"
+    },
+    {
+      "line": "¼ teaspoon baking powder",
+      "original": "¼ teaspoon baking powder"
+    },
+    {
+      "line": "1 teaspoon Italian seasoning",
+      "original": "1 teaspoon Italian seasoning"
+    },
+    {
+      "line": "1/2 teaspoon garlic powder",
+      "original": "1/2 teaspoon garlic powder"
+    },
+    {
+      "line": "1⅓ cup mozzarella cheese shredded",
+      "original": "1⅓ cup mozzarella cheese shredded"
+    },
+    {
+      "line": "1/2 cup parmesan cheese shredded",
+      "original": "1/2 cup parmesan cheese shredded"
+    },
+    {
+      "heading": "For the Top"
+    },
+    {
+      "line": "2 cups mozzarella cheese shredded",
+      "original": "2 cups mozzarella cheese shredded"
+    },
+    {
+      "line": "1/4 cup parmesan cheese shredded",
+      "original": "1/4 cup parmesan cheese shredded"
+    },
+    {
+      "line": "1/2 tsp Italian seasoning",
+      "original": "1/2 tsp Italian seasoning"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5",
-   "15",
-   "1-2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 299.0,
-   "fat_g": 23.0,
-   "carbs_g": 4.0,
-   "protein_g": 17.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "stir",
+      "pour",
+      "top",
+      "bake",
+      "cut",
+      "bake",
+      "top"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5",
+      "15",
+      "1-2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Kasey Trenum",
-  "url": "https://kaseytrenum.com/keto-low-carb-cheesy-breadsticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 299.0,
+      "fat_g": 23.0,
+      "carbs_g": 4.0,
+      "protein_g": 17.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Kasey Trenum",
+    "url": "https://kaseytrenum.com/keto-low-carb-cheesy-breadsticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [
+    "Breadsticks",
+    "CSID Friendly"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": false
 }

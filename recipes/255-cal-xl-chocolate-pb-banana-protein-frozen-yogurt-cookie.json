@@ -1,71 +1,74 @@
 {
- "slug": "255-cal-xl-chocolate-pb-banana-protein-frozen-yogurt-cookie",
- "name": "255 Cal XL Chocolate PB Banana Protein Frozen Yogurt Cookie",
- "paprika_uid": "047D37EF-F7AC-419E-B7C8-793B2BAD0338",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Protein Cookie",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
+  "slug": "255-cal-xl-chocolate-pb-banana-protein-frozen-yogurt-cookie",
+  "name": "255 Cal XL Chocolate PB Banana Protein Frozen Yogurt Cookie",
+  "paprika_uid": "047D37EF-F7AC-419E-B7C8-793B2BAD0338",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Protein Cookie",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "80g Plain Non Fat Greek Yogurt",
+      "original": "80g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "8g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "8g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "4g Unsweetened Baking Cocoa",
+      "original": "4g Unsweetened Baking Cocoa"
+    },
+    {
+      "line": "3g Zero Cal Sweetener",
+      "original": "3g Zero Cal Sweetener"
+    },
+    {
+      "line": "14g Quick Oats",
+      "original": "14g Quick Oats"
+    },
+    {
+      "line": "35g Frozen Banana",
+      "original": "35g Frozen Banana"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "8g Kashi PB Cereal",
+      "original": "8g Kashi PB Cereal"
+    },
+    {
+      "line": "7g Melted PB",
+      "original": "7g Melted PB"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "80g Plain Non Fat Greek Yogurt",
-   "original": "80g Plain Non Fat Greek Yogurt"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 255.0,
+      "fat_g": 2.0,
+      "carbs_g": 28.0,
+      "protein_g": 16.0
+    },
+    "note": null
   },
-  {
-   "line": "8g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "8g Vanilla Whey/Casein Blend Protein Powder"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/255-cal-xl-chocolate-pb-banana-protein-frozen-yogurt-cookie/",
+    "exact_page": true
   },
-  {
-   "line": "4g Unsweetened Baking Cocoa",
-   "original": "4g Unsweetened Baking Cocoa"
-  },
-  {
-   "line": "3g Zero Cal Sweetener",
-   "original": "3g Zero Cal Sweetener"
-  },
-  {
-   "line": "14g Quick Oats",
-   "original": "14g Quick Oats"
-  },
-  {
-   "line": "35g Frozen Banana",
-   "original": "35g Frozen Banana"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "8g Kashi PB Cereal",
-   "original": "8g Kashi PB Cereal"
-  },
-  {
-   "line": "7g Melted PB",
-   "original": "7g Melted PB"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 255.0,
-   "fat_g": 2.0,
-   "carbs_g": 28.0,
-   "protein_g": 16.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/255-cal-xl-chocolate-pb-banana-protein-frozen-yogurt-cookie/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

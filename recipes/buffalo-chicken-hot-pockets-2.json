@@ -1,137 +1,140 @@
 {
- "slug": "buffalo-chicken-hot-pockets-2",
- "name": "Buffalo Chicken Hot Pockets 🍗",
- "paprika_uid": "F98B69FC-4C0C-45BB-B6A8-39F2B712D525",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10 hot pockets",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "**Dough**",
-   "original": "**Dough**"
-  },
-  {
-   "line": "Self Rising Flour (500g)",
-   "original": "Self Rising Flour (500g)"
-  },
-  {
-   "line": "Greek Yogurt (0% Fat) (520g)",
-   "original": "Greek Yogurt (0% Fat) (520g)"
-  },
-  {
-   "line": "1 Tbsp Garlic Salt (15g)",
-   "original": "1 Tbsp Garlic Salt (15g)"
-  },
-  {
-   "line": "1 Tbsp Italian Seasoning (8g)",
-   "original": "1 Tbsp Italian Seasoning (8g)"
-  },
-  {
-   "line": "**Buffalo Chicken Filling**",
-   "original": "**Buffalo Chicken Filling**"
-  },
-  {
-   "line": "40oz Chicken Breast (1135g)",
-   "original": "40oz Chicken Breast (1135g)"
-  },
-  {
-   "line": "0.5 Tbsp Garlic Salt (7g)",
-   "original": "0.5 Tbsp Garlic Salt (7g)"
-  },
-  {
-   "line": "0.5 Tbsp Smoked Paprika (3g)",
-   "original": "0.5 Tbsp Smoked Paprika (3g)"
-  },
-  {
-   "line": "2 Tbsps Ranch Seasoning (8g)",
-   "original": "2 Tbsps Ranch Seasoning (8g)"
-  },
-  {
-   "line": "0.5 Tbsp Black Pepper (3g)",
-   "original": "0.5 Tbsp Black Pepper (3g)"
-  },
-  {
-   "line": "4 Tbsps Tomato Salsa (60g)",
-   "original": "4 Tbsps Tomato Salsa (60g)"
-  },
-  {
-   "line": "1 Cup Diced White Onions (100g)",
-   "original": "1 Cup Diced White Onions (100g)"
-  },
-  {
-   "line": "0.5 Cup Buffalo Sauce (120g)",
-   "original": "0.5 Cup Buffalo Sauce (120g)"
-  },
-  {
-   "line": "3.5 Cups Fat Free Mozzarella (392g)",
-   "original": "3.5 Cups Fat Free Mozzarella (392g)"
-  },
-  {
-   "line": "Fresh Chives (10g)",
-   "original": "Fresh Chives (10g)"
-  },
-  {
-   "line": "**High Protein Buffalo Sauce**",
-   "original": "**High Protein Buffalo Sauce**"
-  },
-  {
-   "line": "1.5 Cups Cottage Cheese (335g)",
-   "original": "1.5 Cups Cottage Cheese (335g)"
-  },
-  {
-   "line": "2oz 1/3 Fat Cream Cheese (56g)",
-   "original": "2oz 1/3 Fat Cream Cheese (56g)"
-  },
-  {
-   "line": "0.5 Tbsp Garlic Salt (7g)",
-   "original": "0.5 Tbsp Garlic Salt (7g)"
-  },
-  {
-   "line": "0.5 Tbsp Black Pepper (3g)",
-   "original": "0.5 Tbsp Black Pepper (3g)"
-  },
-  {
-   "line": "0.5 Tbsp Onion Powder (3g)",
-   "original": "0.5 Tbsp Onion Powder (3g)"
-  },
-  {
-   "line": "0.5 Cup Buffalo Sauce (120g)",
-   "original": "0.5 Cup Buffalo Sauce (120g)"
-  },
-  {
-   "line": "0.25 Cup Fat Free Milk (60g)",
-   "original": "0.25 Cup Fat Free Milk (60g)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "wrap",
-   "freeze",
-   "wrap",
-   "microwave",
-   "toast"
+  "slug": "buffalo-chicken-hot-pockets-2",
+  "name": "Buffalo Chicken Hot Pockets 🍗",
+  "paprika_uid": "F98B69FC-4C0C-45BB-B6A8-39F2B712D525",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10 hot pockets",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "**Dough**",
+      "original": "**Dough**"
+    },
+    {
+      "line": "Self Rising Flour (500g)",
+      "original": "Self Rising Flour (500g)"
+    },
+    {
+      "line": "Greek Yogurt (0% Fat) (520g)",
+      "original": "Greek Yogurt (0% Fat) (520g)"
+    },
+    {
+      "line": "1 Tbsp Garlic Salt (15g)",
+      "original": "1 Tbsp Garlic Salt (15g)"
+    },
+    {
+      "line": "1 Tbsp Italian Seasoning (8g)",
+      "original": "1 Tbsp Italian Seasoning (8g)"
+    },
+    {
+      "line": "**Buffalo Chicken Filling**",
+      "original": "**Buffalo Chicken Filling**"
+    },
+    {
+      "line": "40oz Chicken Breast (1135g)",
+      "original": "40oz Chicken Breast (1135g)"
+    },
+    {
+      "line": "0.5 Tbsp Garlic Salt (7g)",
+      "original": "0.5 Tbsp Garlic Salt (7g)"
+    },
+    {
+      "line": "0.5 Tbsp Smoked Paprika (3g)",
+      "original": "0.5 Tbsp Smoked Paprika (3g)"
+    },
+    {
+      "line": "2 Tbsps Ranch Seasoning (8g)",
+      "original": "2 Tbsps Ranch Seasoning (8g)"
+    },
+    {
+      "line": "0.5 Tbsp Black Pepper (3g)",
+      "original": "0.5 Tbsp Black Pepper (3g)"
+    },
+    {
+      "line": "4 Tbsps Tomato Salsa (60g)",
+      "original": "4 Tbsps Tomato Salsa (60g)"
+    },
+    {
+      "line": "1 Cup Diced White Onions (100g)",
+      "original": "1 Cup Diced White Onions (100g)"
+    },
+    {
+      "line": "0.5 Cup Buffalo Sauce (120g)",
+      "original": "0.5 Cup Buffalo Sauce (120g)"
+    },
+    {
+      "line": "3.5 Cups Fat Free Mozzarella (392g)",
+      "original": "3.5 Cups Fat Free Mozzarella (392g)"
+    },
+    {
+      "line": "Fresh Chives (10g)",
+      "original": "Fresh Chives (10g)"
+    },
+    {
+      "line": "**High Protein Buffalo Sauce**",
+      "original": "**High Protein Buffalo Sauce**"
+    },
+    {
+      "line": "1.5 Cups Cottage Cheese (335g)",
+      "original": "1.5 Cups Cottage Cheese (335g)"
+    },
+    {
+      "line": "2oz 1/3 Fat Cream Cheese (56g)",
+      "original": "2oz 1/3 Fat Cream Cheese (56g)"
+    },
+    {
+      "line": "0.5 Tbsp Garlic Salt (7g)",
+      "original": "0.5 Tbsp Garlic Salt (7g)"
+    },
+    {
+      "line": "0.5 Tbsp Black Pepper (3g)",
+      "original": "0.5 Tbsp Black Pepper (3g)"
+    },
+    {
+      "line": "0.5 Tbsp Onion Powder (3g)",
+      "original": "0.5 Tbsp Onion Powder (3g)"
+    },
+    {
+      "line": "0.5 Cup Buffalo Sauce (120g)",
+      "original": "0.5 Cup Buffalo Sauce (120g)"
+    },
+    {
+      "line": "0.25 Cup Fat Free Milk (60g)",
+      "original": "0.25 Cup Fat Free Milk (60g)"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 425.0,
-   "fat_g": 4.0,
-   "carbs_g": 44.0,
-   "protein_g": 50.0
+  "method_outline": {
+    "steps": [
+      "wrap",
+      "freeze",
+      "wrap",
+      "microwave",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "Instagram",
-  "url": "https://www.instagram.com/p/DSQOzfBCPcg/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 425.0,
+      "fat_g": 4.0,
+      "carbs_g": 44.0,
+      "protein_g": 50.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/p/DSQOzfBCPcg/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,68 +1,71 @@
 {
- "slug": "crispy-sweet-potato-fries",
- "name": "Crispy Sweet Potato Fries",
- "paprika_uid": "72D71708-3D98-46F5-A49B-1212DA2ED76B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "3 Medium Sweet Potatoes (about 275g each)",
-   "original": "3 Medium Sweet Potatoes (about 275g each)"
-  },
-  {
-   "line": "40ml Vinegar",
-   "original": "40ml Vinegar"
-  },
-  {
-   "line": "Salt",
-   "original": "Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Basil & Parsley",
-   "original": "Basil & Parsley"
-  },
-  {
-   "line": "Non Stick Butter or Olive Oil Spray",
-   "original": "Non Stick Butter or Olive Oil Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cut",
-   "boil",
-   "line",
-   "mix",
-   "bake"
+  "slug": "crispy-sweet-potato-fries",
+  "name": "Crispy Sweet Potato Fries",
+  "paprika_uid": "72D71708-3D98-46F5-A49B-1212DA2ED76B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "3 Medium Sweet Potatoes (about 275g each)",
+      "original": "3 Medium Sweet Potatoes (about 275g each)"
+    },
+    {
+      "line": "40ml Vinegar",
+      "original": "40ml Vinegar"
+    },
+    {
+      "line": "Salt",
+      "original": "Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Basil & Parsley",
+      "original": "Basil & Parsley"
+    },
+    {
+      "line": "Non Stick Butter or Olive Oil Spray",
+      "original": "Non Stick Butter or Olive Oil Spray"
+    }
   ],
-  "oven_temp_f": "475",
-  "times_min": [
-   "6",
-   "15",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 288.0,
-   "fat_g": 2.0,
-   "carbs_g": 49.0,
-   "protein_g": 3.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cut",
+      "boil",
+      "line",
+      "mix",
+      "bake"
+    ],
+    "oven_temp_f": "475",
+    "times_min": [
+      "6",
+      "15",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crispy-sweet-potato-fries/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 288.0,
+      "fat_g": 2.0,
+      "carbs_g": 49.0,
+      "protein_g": 3.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crispy-sweet-potato-fries/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

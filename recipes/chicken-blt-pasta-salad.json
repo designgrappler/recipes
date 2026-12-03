@@ -85,17 +85,18 @@
     }
   ],
   "macros": {
-    "source": "paprika",
+    "source": "estimate",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 453,
-      "fat_g": 9,
-      "carbs_g": 39,
-      "protein_g": 54
+      "calories": 503,
+      "fat_g": 12.9,
+      "carbs_g": 41.2,
+      "protein_g": 53.8
     },
     "parseable": true,
-    "estimate": false,
-    "note": null
+    "estimate": true,
+    "note": "Estimated from the gram ingredient lines with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein).",
+    "status": "estimate"
   },
   "estimated_macros": {
     "basis": "USDA-ish values on the gram ingredient lines, per serving",
@@ -141,5 +142,14 @@
     "Cilantro was a 'handful' with no weight; 15 g is an estimate.",
     "Center-cut bacon slice weight varies by brand; 8 g/slice follows a common 2-slice (16 g) label and may be light if slices are thicker."
   ],
-  "image": "https://designgrappler.github.io/recipes/chicken-blt-pasta-salad/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/chicken-blt-pasta-salad/photo.jpg",
+  "categories": [
+    "Chicken",
+    "Dinner",
+    "Lunch",
+    "Meal prep",
+    "Salads"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

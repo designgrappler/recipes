@@ -1,104 +1,107 @@
 {
- "slug": "686-cal-12-cosmic-brownie-protein-dessert-pizza",
- "name": "686 Cal 12” Cosmic Brownie Protein Dessert Pizza",
- "paprika_uid": "0DCA868E-A84E-4678-8497-40E30817CEAF",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Brownie Protein Pizza Crust"
-  },
-  {
-   "line": "40g Self Rising Flour",
-   "original": "40g Self Rising Flour"
-  },
-  {
-   "line": "20g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "20g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g Brownie Batter Protein Cookie Butter Powder",
-   "original": "12g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Special Dark Cocoa Powder",
-   "original": "10g Special Dark Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "150g Plain NonFat Greek Yogurt",
-   "original": "150g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "heading": "Ingredients for Protein Icing"
-  },
-  {
-   "line": "45g Chocolate Whey/Casein Blend Protein Powder",
-   "original": "45g Chocolate Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Brownie Batter Protein Cookie Butter Powder",
-   "original": "20g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Special Dark Cocoa Powder",
-   "original": "10g Special Dark Cocoa Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "heading": "Additional Toppings"
-  },
-  {
-   "line": "Cosmic Brownie Bits (not in macros)",
-   "original": "Cosmic Brownie Bits (not in macros)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread",
-   "cool",
-   "slice"
+  "slug": "686-cal-12-cosmic-brownie-protein-dessert-pizza",
+  "name": "686 Cal 12” Cosmic Brownie Protein Dessert Pizza",
+  "paprika_uid": "0DCA868E-A84E-4678-8497-40E30817CEAF",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Brownie Protein Pizza Crust"
+    },
+    {
+      "line": "40g Self Rising Flour",
+      "original": "40g Self Rising Flour"
+    },
+    {
+      "line": "20g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "20g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g Brownie Batter Protein Cookie Butter Powder",
+      "original": "12g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Special Dark Cocoa Powder",
+      "original": "10g Special Dark Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "150g Plain NonFat Greek Yogurt",
+      "original": "150g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "heading": "Ingredients for Protein Icing"
+    },
+    {
+      "line": "45g Chocolate Whey/Casein Blend Protein Powder",
+      "original": "45g Chocolate Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Brownie Batter Protein Cookie Butter Powder",
+      "original": "20g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Special Dark Cocoa Powder",
+      "original": "10g Special Dark Cocoa Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free Chocolate Pudding Mix"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "heading": "Additional Toppings"
+    },
+    {
+      "line": "Cosmic Brownie Bits (not in macros)",
+      "original": "Cosmic Brownie Bits (not in macros)"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 686.0,
-   "fat_g": 6.0,
-   "carbs_g": 63.0,
-   "protein_g": 95.0
+  "method_outline": {
+    "steps": [
+      "spread",
+      "cool",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/686-cal-12-cosmic-brownie-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 686.0,
+      "fat_g": 6.0,
+      "carbs_g": 63.0,
+      "protein_g": 95.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/686-cal-12-cosmic-brownie-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

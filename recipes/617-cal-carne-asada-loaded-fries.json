@@ -1,126 +1,129 @@
 {
- "slug": "617-cal-carne-asada-loaded-fries",
- "name": "617 Cal Carne Asada Loaded Fries",
- "paprika_uid": "E5F874B0-A290-4D8F-90C2-8ACC60EA3397",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "WHOLE Batch of Loaded Fries",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "680 g Flank Steak (you will only use 6oz on the skillet) (1.5 lbs)",
-   "original": "1.5lbs Flank Steak (you will only use 6oz on the skillet)"
-  },
-  {
-   "line": "5 Cloves Garlic",
-   "original": "5 Cloves Garlic"
-  },
-  {
-   "line": "40g White Onion",
-   "original": "40g White Onion"
-  },
-  {
-   "line": "1 Serrano Pepper",
-   "original": "1 Serrano Pepper"
-  },
-  {
-   "line": "Handful Cilantro",
-   "original": "Handful Cilantro"
-  },
-  {
-   "line": "Juice 1 Small Lime",
-   "original": "Juice 1 Small Lime"
-  },
-  {
-   "line": "Juice from ½ Orange",
-   "original": "Juice from ½ Orange"
-  },
-  {
-   "line": "50g Reduced Sodium Soy Sauce",
-   "original": "50g Reduced Sodium Soy Sauce"
-  },
-  {
-   "line": "25g Red Wine Vinegar",
-   "original": "25g Red Wine Vinegar"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Chili Powder",
-   "original": "Chili Powder"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Red Pepper Flakes",
-   "original": "Red Pepper Flakes"
-  },
-  {
-   "line": "250g Russet Potatoes",
-   "original": "250g Russet Potatoes"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "28g 2% Colby Jack Cheese",
-   "original": "28g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Homemade Pico",
-   "original": "Homemade Pico"
-  },
-  {
-   "line": "43 g Guac (1.5 oz)",
-   "original": "1.5oz Guac"
-  },
-  {
-   "line": "40g Plain Non Fat Greek Yogurt",
-   "original": "40g Plain Non Fat Greek Yogurt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "cook",
-   "freeze",
-   "blend",
-   "combine",
-   "slice",
-   "cut",
-   "pat",
-   "season",
-   "cook"
+  "slug": "617-cal-carne-asada-loaded-fries",
+  "name": "617 Cal Carne Asada Loaded Fries",
+  "paprika_uid": "E5F874B0-A290-4D8F-90C2-8ACC60EA3397",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "WHOLE Batch of Loaded Fries",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "680 g Flank Steak (you will only use 6oz on the skillet) (1.5 lbs)",
+      "original": "1.5lbs Flank Steak (you will only use 6oz on the skillet)"
+    },
+    {
+      "line": "5 Cloves Garlic",
+      "original": "5 Cloves Garlic"
+    },
+    {
+      "line": "40g White Onion",
+      "original": "40g White Onion"
+    },
+    {
+      "line": "1 Serrano Pepper",
+      "original": "1 Serrano Pepper"
+    },
+    {
+      "line": "Handful Cilantro",
+      "original": "Handful Cilantro"
+    },
+    {
+      "line": "Juice 1 Small Lime",
+      "original": "Juice 1 Small Lime"
+    },
+    {
+      "line": "Juice from ½ Orange",
+      "original": "Juice from ½ Orange"
+    },
+    {
+      "line": "50g Reduced Sodium Soy Sauce",
+      "original": "50g Reduced Sodium Soy Sauce"
+    },
+    {
+      "line": "25g Red Wine Vinegar",
+      "original": "25g Red Wine Vinegar"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Chili Powder",
+      "original": "Chili Powder"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Red Pepper Flakes",
+      "original": "Red Pepper Flakes"
+    },
+    {
+      "line": "250g Russet Potatoes",
+      "original": "250g Russet Potatoes"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "28g 2% Colby Jack Cheese",
+      "original": "28g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Homemade Pico",
+      "original": "Homemade Pico"
+    },
+    {
+      "line": "43 g Guac (1.5 oz)",
+      "original": "1.5oz Guac"
+    },
+    {
+      "line": "40g Plain Non Fat Greek Yogurt",
+      "original": "40g Plain Non Fat Greek Yogurt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10-15",
-   "30",
-   "18-20"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 617.0,
-   "fat_g": 23.0,
-   "carbs_g": 50.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "cook",
+      "freeze",
+      "blend",
+      "combine",
+      "slice",
+      "cut",
+      "pat",
+      "season",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10-15",
+      "30",
+      "18-20"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/617-cal-carne-asada-loaded-fries/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 617.0,
+      "fat_g": 23.0,
+      "carbs_g": 50.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/617-cal-carne-asada-loaded-fries/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

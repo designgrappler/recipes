@@ -1,65 +1,68 @@
 {
- "slug": "strawberry-banana-protein-soft-serve",
- "name": "Strawberry Banana Protein Soft Serve",
- "paprika_uid": "486892C9-CDAA-4D9A-8244-4F806924B543",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Big Bowl"
-  },
-  {
-   "line": "150g Frozen Bananas",
-   "original": "150g Frozen Bananas"
-  },
-  {
-   "line": "150g Frozen Strawberries",
-   "original": "150g Frozen Strawberries"
-  },
-  {
-   "line": "150ml Unsweetened Vanilla Almond Milk",
-   "original": "150ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "40g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "40g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "20g Birthday Cake Batter Protein Cookie Butter Powder",
-   "original": "20g Birthday Cake Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "melt"
+  "slug": "strawberry-banana-protein-soft-serve",
+  "name": "Strawberry Banana Protein Soft Serve",
+  "paprika_uid": "486892C9-CDAA-4D9A-8244-4F806924B543",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Big Bowl"
+    },
+    {
+      "line": "150g Frozen Bananas",
+      "original": "150g Frozen Bananas"
+    },
+    {
+      "line": "150g Frozen Strawberries",
+      "original": "150g Frozen Strawberries"
+    },
+    {
+      "line": "150ml Unsweetened Vanilla Almond Milk",
+      "original": "150ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "40g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "40g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "20g Birthday Cake Batter Protein Cookie Butter Powder",
+      "original": "20g Birthday Cake Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 223.0,
-   "fat_g": 3.0,
-   "carbs_g": 27.0,
-   "protein_g": 22.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "melt"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/strawberry-banana-protein-soft-serve/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 223.0,
+      "fat_g": 3.0,
+      "carbs_g": 27.0,
+      "protein_g": 22.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/strawberry-banana-protein-soft-serve/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

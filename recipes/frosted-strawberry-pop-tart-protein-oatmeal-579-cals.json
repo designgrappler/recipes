@@ -1,106 +1,109 @@
 {
- "slug": "frosted-strawberry-pop-tart-protein-oatmeal-579-cals",
- "name": "Frosted Strawberry Pop Tart Protein Oatmeal (579 Cals)",
- "paprika_uid": "CDA250CB-A142-462D-A64A-116F64A3E9C8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "Ingredients for Protein Oatmeal",
-   "original": "Ingredients for Protein Oatmeal"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "390ml of Watercolor",
-   "original": "390ml of Watercolor"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "1g Vanilla Extract (optional)",
-   "original": "1g Vanilla Extract (optional)"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "70g No Sugar Added Homemade Strawberry Jam Recipe (link to that recipe)",
-   "original": "70g No Sugar Added Homemade Strawberry Jam Recipe (link to that recipe)"
-  },
-  {
-   "heading": "Ingredient for Protein Icing on top"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "30g Plain Non Fat Greek Yogurt",
-   "original": "30g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "30ml Cold Water",
-   "original": "30ml Cold Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "mix",
-   "microwave",
-   "stir",
-   "freeze",
-   "cool",
-   "mix",
-   "cut"
+  "slug": "frosted-strawberry-pop-tart-protein-oatmeal-579-cals",
+  "name": "Frosted Strawberry Pop Tart Protein Oatmeal (579 Cals)",
+  "paprika_uid": "CDA250CB-A142-462D-A64A-116F64A3E9C8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "Ingredients for Protein Oatmeal",
+      "original": "Ingredients for Protein Oatmeal"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "390ml of Watercolor",
+      "original": "390ml of Watercolor"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "1g Vanilla Extract (optional)",
+      "original": "1g Vanilla Extract (optional)"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "70g No Sugar Added Homemade Strawberry Jam Recipe (link to that recipe)",
+      "original": "70g No Sugar Added Homemade Strawberry Jam Recipe (link to that recipe)"
+    },
+    {
+      "heading": "Ingredient for Protein Icing on top"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "30g Plain Non Fat Greek Yogurt",
+      "original": "30g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "30ml Cold Water",
+      "original": "30ml Cold Water"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 579.0,
-   "fat_g": 11.0,
-   "carbs_g": 77.0,
-   "protein_g": 43.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "mix",
+      "microwave",
+      "stir",
+      "freeze",
+      "cool",
+      "mix",
+      "cut"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/frosted-strawberry-pop-tart-protein-oatmeal-579-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 579.0,
+      "fat_g": 11.0,
+      "carbs_g": 77.0,
+      "protein_g": 43.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/frosted-strawberry-pop-tart-protein-oatmeal-579-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

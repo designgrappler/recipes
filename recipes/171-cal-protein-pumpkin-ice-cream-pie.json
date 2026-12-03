@@ -1,72 +1,75 @@
 {
- "slug": "171-cal-protein-pumpkin-ice-cream-pie",
- "name": "171 Cal Protein Pumpkin Ice Cream Pie",
- "paprika_uid": "1E7BA212-CC15-44A5-8C9A-0E0D7225CEC6",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8 Slices",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pumpkin Ice Cream Pie Filling"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Pumpkin Spice",
-   "original": "3g Pumpkin Spice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "300g Canned Pumpkin",
-   "original": "300g Canned Pumpkin"
-  },
-  {
-   "line": "1 Container Fat Free Cool Whip (weighed out to be 225g)",
-   "original": "1 Container Fat Free Cool Whip (weighed out to be 225g)"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "1 Keebler Pie Crust",
-   "original": "1 Keebler Pie Crust"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "mix",
-   "slice",
-   "freeze"
+  "slug": "171-cal-protein-pumpkin-ice-cream-pie",
+  "name": "171 Cal Protein Pumpkin Ice Cream Pie",
+  "paprika_uid": "1E7BA212-CC15-44A5-8C9A-0E0D7225CEC6",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8 Slices",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pumpkin Ice Cream Pie Filling"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Pumpkin Spice",
+      "original": "3g Pumpkin Spice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "300g Canned Pumpkin",
+      "original": "300g Canned Pumpkin"
+    },
+    {
+      "line": "1 Container Fat Free Cool Whip (weighed out to be 225g)",
+      "original": "1 Container Fat Free Cool Whip (weighed out to be 225g)"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "1 Keebler Pie Crust",
+      "original": "1 Keebler Pie Crust"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 80.0,
-   "fat_g": 0.5,
-   "carbs_g": 13.0,
-   "protein_g": 6.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "mix",
+      "slice",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/171-cal-protein-pumpkin-ice-cream-pie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 80.0,
+      "fat_g": 0.5,
+      "carbs_g": 13.0,
+      "protein_g": 6.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/171-cal-protein-pumpkin-ice-cream-pie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

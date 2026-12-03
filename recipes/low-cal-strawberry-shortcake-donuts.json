@@ -1,131 +1,134 @@
 {
- "slug": "low-cal-strawberry-shortcake-donuts",
- "name": "Low Cal Strawberry Shortcake Donuts",
- "paprika_uid": "AF29D06E-F991-4CDB-95C4-6722A6A0B16F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12.0,
- "servings_label": "12 (1 donut)",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "**Strawberry Filling**",
-   "original": "**Strawberry Filling**"
-  },
-  {
-   "line": "100 g Plain Nonfat Greek Yogurt",
-   "original": "100 g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "120 g Fairlife Fat Free Milk",
-   "original": "120 g Fairlife Fat Free Milk"
-  },
-  {
-   "line": "5 g Strawberry Emulsion",
-   "original": "5 g Strawberry Emulsion"
-  },
-  {
-   "line": "½ tsp Vanilla Extract",
-   "original": "½ tsp Vanilla Extract"
-  },
-  {
-   "line": "16 g Vanilla Whey/Casein Protein Powder",
-   "original": "16 g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "20 g Sugar Free Cheesecake Pudding Mix",
-   "original": "20 g Sugar Free Cheesecake Pudding Mix"
-  },
-  {
-   "line": "4 g Zero Cal Sweetener",
-   "original": "4 g Zero Cal Sweetener"
-  },
-  {
-   "line": "60 g Fresh Strawberries, Diced",
-   "original": "60 g Fresh Strawberries, Diced"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "**Vanilla Protein Icing**",
-   "original": "**Vanilla Protein Icing**"
-  },
-  {
-   "line": "30 g Vanilla Whey/Casein Protein Powder",
-   "original": "30 g Vanilla Whey/Casein Protein Powder"
-  },
-  {
-   "line": "15 g Powdered Sugar",
-   "original": "15 g Powdered Sugar"
-  },
-  {
-   "line": "4 g Sugar Free White Chocolate Pudding Mix",
-   "original": "4 g Sugar Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "Cold Water (as needed)",
-   "original": "Cold Water (as needed)"
-  },
-  {
-   "line": "**Strawberry Shortcake Crumble**",
-   "original": "**Strawberry Shortcake Crumble**"
-  },
-  {
-   "line": "8 Golden OREO Thins (Cream Removed)",
-   "original": "8 Golden OREO Thins (Cream Removed)"
-  },
-  {
-   "line": "8 g Freeze-Dried Strawberries",
-   "original": "8 g Freeze-Dried Strawberries"
-  },
-  {
-   "line": "**Rest of Ingredients**",
-   "original": "**Rest of Ingredients**"
-  },
-  {
-   "line": "12 Hawaiian Sweet Rolls",
-   "original": "12 Hawaiian Sweet Rolls"
-  },
-  {
-   "line": "Nonstick Cooking Spray (Optional)",
-   "original": "Nonstick Cooking Spray (Optional)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cool",
-   "toast",
-   "fill",
-   "top",
-   "chill"
+  "slug": "low-cal-strawberry-shortcake-donuts",
+  "name": "Low Cal Strawberry Shortcake Donuts",
+  "paprika_uid": "AF29D06E-F991-4CDB-95C4-6722A6A0B16F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12.0,
+  "servings_label": "12 (1 donut)",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "**Strawberry Filling**",
+      "original": "**Strawberry Filling**"
+    },
+    {
+      "line": "100 g Plain Nonfat Greek Yogurt",
+      "original": "100 g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "120 g Fairlife Fat Free Milk",
+      "original": "120 g Fairlife Fat Free Milk"
+    },
+    {
+      "line": "5 g Strawberry Emulsion",
+      "original": "5 g Strawberry Emulsion"
+    },
+    {
+      "line": "½ tsp Vanilla Extract",
+      "original": "½ tsp Vanilla Extract"
+    },
+    {
+      "line": "16 g Vanilla Whey/Casein Protein Powder",
+      "original": "16 g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "20 g Sugar Free Cheesecake Pudding Mix",
+      "original": "20 g Sugar Free Cheesecake Pudding Mix"
+    },
+    {
+      "line": "4 g Zero Cal Sweetener",
+      "original": "4 g Zero Cal Sweetener"
+    },
+    {
+      "line": "60 g Fresh Strawberries, Diced",
+      "original": "60 g Fresh Strawberries, Diced"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "**Vanilla Protein Icing**",
+      "original": "**Vanilla Protein Icing**"
+    },
+    {
+      "line": "30 g Vanilla Whey/Casein Protein Powder",
+      "original": "30 g Vanilla Whey/Casein Protein Powder"
+    },
+    {
+      "line": "15 g Powdered Sugar",
+      "original": "15 g Powdered Sugar"
+    },
+    {
+      "line": "4 g Sugar Free White Chocolate Pudding Mix",
+      "original": "4 g Sugar Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "Cold Water (as needed)",
+      "original": "Cold Water (as needed)"
+    },
+    {
+      "line": "**Strawberry Shortcake Crumble**",
+      "original": "**Strawberry Shortcake Crumble**"
+    },
+    {
+      "line": "8 Golden OREO Thins (Cream Removed)",
+      "original": "8 Golden OREO Thins (Cream Removed)"
+    },
+    {
+      "line": "8 g Freeze-Dried Strawberries",
+      "original": "8 g Freeze-Dried Strawberries"
+    },
+    {
+      "line": "**Rest of Ingredients**",
+      "original": "**Rest of Ingredients**"
+    },
+    {
+      "line": "12 Hawaiian Sweet Rolls",
+      "original": "12 Hawaiian Sweet Rolls"
+    },
+    {
+      "line": "Nonstick Cooking Spray (Optional)",
+      "original": "Nonstick Cooking Spray (Optional)"
+    }
   ],
-  "oven_temp_f": "300",
-  "times_min": [
-   "4-5",
-   "5-8"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 140,
-   "fat_g": 3,
-   "carbs_g": 21.9,
-   "protein_g": 7.6
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cool",
+      "toast",
+      "fill",
+      "top",
+      "chill"
+    ],
+    "oven_temp_f": "300",
+    "times_min": [
+      "4-5",
+      "5-8"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Low%20Cal%20Strawberry%20Shortcake%20Donuts",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 140,
+      "fat_g": 3,
+      "carbs_g": 21.9,
+      "protein_g": 7.6
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Low%20Cal%20Strawberry%20Shortcake%20Donuts",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

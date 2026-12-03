@@ -1,59 +1,62 @@
 {
- "slug": "197-cal-strawberry-protein-mousse",
- "name": "197 Cal Strawberry Protein Mousse",
- "paprika_uid": "C0FE2880-3479-48D8-A794-08EA59EDFADA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 10 oz ramekins",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 10oz Ramekins"
-  },
-  {
-   "line": "½ Cup Water",
-   "original": "½ Cup Water"
-  },
-  {
-   "line": "1 Box (10g) Sugar Free Strawberry Jello Mix",
-   "original": "1 Box (10g) Sugar Free Strawberry Jello Mix"
-  },
-  {
-   "line": "275g Plain Non Fat Greek Yogurt",
-   "original": "275g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "60g Flex Brands Vanilla Whey Protein",
-   "original": "60g Flex Brands Vanilla Whey Protein"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "whisk",
-   "mix"
+  "slug": "197-cal-strawberry-protein-mousse",
+  "name": "197 Cal Strawberry Protein Mousse",
+  "paprika_uid": "C0FE2880-3479-48D8-A794-08EA59EDFADA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 10 oz ramekins",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 10oz Ramekins"
+    },
+    {
+      "line": "½ Cup Water",
+      "original": "½ Cup Water"
+    },
+    {
+      "line": "1 Box (10g) Sugar Free Strawberry Jello Mix",
+      "original": "1 Box (10g) Sugar Free Strawberry Jello Mix"
+    },
+    {
+      "line": "275g Plain Non Fat Greek Yogurt",
+      "original": "275g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Brands Vanilla Whey Protein",
+      "original": "60g Flex Brands Vanilla Whey Protein"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 197.0,
-   "fat_g": 1.5,
-   "carbs_g": 8.0,
-   "protein_g": 38.0
+  "method_outline": {
+    "steps": [
+      "whisk",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/197-cal-strawberry-protein-mousse/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 197.0,
+      "fat_g": 1.5,
+      "carbs_g": 8.0,
+      "protein_g": 38.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/197-cal-strawberry-protein-mousse/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

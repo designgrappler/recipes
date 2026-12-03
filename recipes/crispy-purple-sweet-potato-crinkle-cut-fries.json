@@ -1,54 +1,57 @@
 {
- "slug": "crispy-purple-sweet-potato-crinkle-cut-fries",
- "name": "Crispy Purple Sweet Potato Crinkle Cut Fries",
- "paprika_uid": "2538D39A-9F7B-44CD-AC00-A3B6146B817A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Large Purple Sweet Potato (about 600g)",
-   "original": "1 Large Purple Sweet Potato (about 600g)"
-  },
-  {
-   "line": "Non Stick Butter Spray",
-   "original": "Non Stick Butter Spray"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "drain",
-   "spray",
-   "cook"
+  "slug": "crispy-purple-sweet-potato-crinkle-cut-fries",
+  "name": "Crispy Purple Sweet Potato Crinkle Cut Fries",
+  "paprika_uid": "2538D39A-9F7B-44CD-AC00-A3B6146B817A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Large Purple Sweet Potato (about 600g)",
+      "original": "1 Large Purple Sweet Potato (about 600g)"
+    },
+    {
+      "line": "Non Stick Butter Spray",
+      "original": "Non Stick Butter Spray"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "30-60",
-   "17",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 281.0,
-   "fat_g": 1.0,
-   "carbs_g": 64.0,
-   "protein_g": 4.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "drain",
+      "spray",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "30-60",
+      "17",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crispy-purple-sweet-potato-crinkle-cut-fries/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 281.0,
+      "fat_g": 1.0,
+      "carbs_g": 64.0,
+      "protein_g": 4.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crispy-purple-sweet-potato-crinkle-cut-fries/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

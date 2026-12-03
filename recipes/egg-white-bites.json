@@ -119,5 +119,10 @@
     "1 1/2 tbsp everything bagel seasoning → 14 g, with about 65 cal in that amount as noted in Paprika (mostly from sesame seeds)."
   ],
   "unconverted": [],
-  "image": "https://designgrappler.github.io/recipes/egg-white-bites/photo.jpg"
+  "image": "https://designgrappler.github.io/recipes/egg-white-bites/photo.jpg",
+  "categories": [
+    "Snacks"
+  ],
+  "categories_source": "paprika",
+  "meal_plan": true
 }

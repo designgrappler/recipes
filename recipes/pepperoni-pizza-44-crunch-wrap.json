@@ -1,49 +1,52 @@
 {
- "slug": "pepperoni-pizza-44-crunch-wrap",
- "name": "Pepperoni Pizza 4×4 Crunch Wrap",
- "paprika_uid": "667A4355-F2C3-4678-BFF3-EAE79C841633",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)",
-   "original": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)"
-  },
-  {
-   "line": "24 Turkey Pepperonis",
-   "original": "24 Turkey Pepperonis"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "air fry"
+  "slug": "pepperoni-pizza-44-crunch-wrap",
+  "name": "Pepperoni Pizza 4×4 Crunch Wrap",
+  "paprika_uid": "667A4355-F2C3-4678-BFF3-EAE79C841633",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)",
+      "original": "1 Large Tortilla of your choice (I used a standard large tortilla with the macaronis of 34g Carbs, 4.5g Fat, 6g Protein)"
+    },
+    {
+      "line": "24 Turkey Pepperonis",
+      "original": "24 Turkey Pepperonis"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 488.0,
-   "fat_g": 14.0,
-   "carbs_g": 81.0,
-   "protein_g": 14.0
+  "method_outline": {
+    "steps": [
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-4x4-crunch-wrap/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 488.0,
+      "fat_g": 14.0,
+      "carbs_g": 81.0,
+      "protein_g": 14.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-4x4-crunch-wrap/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

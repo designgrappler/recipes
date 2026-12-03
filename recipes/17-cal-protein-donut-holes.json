@@ -1,81 +1,84 @@
 {
- "slug": "17-cal-protein-donut-holes",
- "name": "17 Cal Protein Donut Holes",
- "paprika_uid": "EE870586-181F-4C58-B01C-6B3FC5971B02",
- "category": "Flexible Dieting Lifestyle",
- "servings": 55.0,
- "servings_label": "55",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 55 Donut Holes)"
-  },
-  {
-   "line": "120g Self Rising Flour",
-   "original": "120g Self Rising Flour"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener",
-   "original": "8g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Nutmeg",
-   "original": "3g Nutmeg"
-  },
-  {
-   "line": "280g Plain Non Fat Greek Yogurt",
-   "original": "280g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "heading": "Icing for batch of 20"
-  },
-  {
-   "line": "60g Zero Cal Powdered Sugar",
-   "original": "60g Zero Cal Powdered Sugar"
-  },
-  {
-   "line": "10g Almond Milk",
-   "original": "10g Almond Milk"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool",
-   "roll",
-   "cut",
-   "cook",
-   "air fry",
-   "cook",
-   "coat"
+  "slug": "17-cal-protein-donut-holes",
+  "name": "17 Cal Protein Donut Holes",
+  "paprika_uid": "EE870586-181F-4C58-B01C-6B3FC5971B02",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 55.0,
+  "servings_label": "55",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 55 Donut Holes)"
+    },
+    {
+      "line": "120g Self Rising Flour",
+      "original": "120g Self Rising Flour"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener",
+      "original": "8g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Nutmeg",
+      "original": "3g Nutmeg"
+    },
+    {
+      "line": "280g Plain Non Fat Greek Yogurt",
+      "original": "280g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "heading": "Icing for batch of 20"
+    },
+    {
+      "line": "60g Zero Cal Powdered Sugar",
+      "original": "60g Zero Cal Powdered Sugar"
+    },
+    {
+      "line": "10g Almond Milk",
+      "original": "10g Almond Milk"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 17.0,
-   "fat_g": 0.15,
-   "carbs_g": 2.5,
-   "protein_g": 1.5
+  "method_outline": {
+    "steps": [
+      "cool",
+      "roll",
+      "cut",
+      "cook",
+      "air fry",
+      "cook",
+      "coat"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/17-cal-protein-donut-holes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 17.0,
+      "fat_g": 0.15,
+      "carbs_g": 2.5,
+      "protein_g": 1.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/17-cal-protein-donut-holes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

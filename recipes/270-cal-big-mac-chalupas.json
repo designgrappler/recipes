@@ -1,128 +1,131 @@
 {
- "slug": "270-cal-big-mac-chalupas",
- "name": "270 Cal Big Mac Chalupas",
- "paprika_uid": "43CE4F12-D336-4D38-B740-A31C253B6701",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Low Cal Big Mac Sauce"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "113g 2% Cottage Cheese",
-   "original": "113g 2% Cottage Cheese"
-  },
-  {
-   "line": "65g Sugar Free Ketchup",
-   "original": "65g Sugar Free Ketchup"
-  },
-  {
-   "line": "25g Dijon Mustard",
-   "original": "25g Dijon Mustard"
-  },
-  {
-   "line": "20g Pickle Juice (from jar)",
-   "original": "20g Pickle Juice (from jar)"
-  },
-  {
-   "line": "4g Nutritional Yeast",
-   "original": "4g Nutritional Yeast"
-  },
-  {
-   "line": "2g Paprika",
-   "original": "2g Paprika"
-  },
-  {
-   "line": "1g Sea Salt",
-   "original": "1g Sea Salt"
-  },
-  {
-   "line": "1g Black Pepper",
-   "original": "1g Black Pepper"
-  },
-  {
-   "line": "Rest of Ingredients (makes 1 Chalupa so just scale up if you want to make more):",
-   "original": "Rest of Ingredients (makes 1 Chalupa so just scale up if you want to make more):"
-  },
-  {
-   "line": "1 Josephs Pita",
-   "original": "1 Josephs Pita"
-  },
-  {
-   "line": "113 g 96/4 Lean Ground Beef (weighed raw) (4 oz)",
-   "original": "4oz 96/4 Lean Ground Beef (weighed raw)"
-  },
-  {
-   "line": "Pinch of Sea Salt/Garlic Powder",
-   "original": "Pinch of Sea Salt/Garlic Powder"
-  },
-  {
-   "line": "5g Yellow Mustard",
-   "original": "5g Yellow Mustard"
-  },
-  {
-   "line": "14g 2% Colby Jack Cheese",
-   "original": "14g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "1.5 Slices Roma Tomato",
-   "original": "1.5 Slices Roma Tomato"
-  },
-  {
-   "line": "4 Pieces of Red Onion",
-   "original": "4 Pieces of Red Onion"
-  },
-  {
-   "line": "3 Pickle Slices",
-   "original": "3 Pickle Slices"
-  },
-  {
-   "line": "Tiny Handful of Lettuce",
-   "original": "Tiny Handful of Lettuce"
-  },
-  {
-   "line": "32g Homemade Big Mac Sauce",
-   "original": "32g Homemade Big Mac Sauce"
-  },
-  {
-   "line": "*The video shows me making 4 chalupas but ingredients above make it easier to follow for just one chalupa.",
-   "original": "*The video shows me making 4 chalupas but ingredients above make it easier to follow for just one chalupa."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "pat",
-   "cook",
-   "chop"
+  "slug": "270-cal-big-mac-chalupas",
+  "name": "270 Cal Big Mac Chalupas",
+  "paprika_uid": "43CE4F12-D336-4D38-B740-A31C253B6701",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Low Cal Big Mac Sauce"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "113g 2% Cottage Cheese",
+      "original": "113g 2% Cottage Cheese"
+    },
+    {
+      "line": "65g Sugar Free Ketchup",
+      "original": "65g Sugar Free Ketchup"
+    },
+    {
+      "line": "25g Dijon Mustard",
+      "original": "25g Dijon Mustard"
+    },
+    {
+      "line": "20g Pickle Juice (from jar)",
+      "original": "20g Pickle Juice (from jar)"
+    },
+    {
+      "line": "4g Nutritional Yeast",
+      "original": "4g Nutritional Yeast"
+    },
+    {
+      "line": "2g Paprika",
+      "original": "2g Paprika"
+    },
+    {
+      "line": "1g Sea Salt",
+      "original": "1g Sea Salt"
+    },
+    {
+      "line": "1g Black Pepper",
+      "original": "1g Black Pepper"
+    },
+    {
+      "line": "Rest of Ingredients (makes 1 Chalupa so just scale up if you want to make more):",
+      "original": "Rest of Ingredients (makes 1 Chalupa so just scale up if you want to make more):"
+    },
+    {
+      "line": "1 Josephs Pita",
+      "original": "1 Josephs Pita"
+    },
+    {
+      "line": "113 g 96/4 Lean Ground Beef (weighed raw) (4 oz)",
+      "original": "4oz 96/4 Lean Ground Beef (weighed raw)"
+    },
+    {
+      "line": "Pinch of Sea Salt/Garlic Powder",
+      "original": "Pinch of Sea Salt/Garlic Powder"
+    },
+    {
+      "line": "5g Yellow Mustard",
+      "original": "5g Yellow Mustard"
+    },
+    {
+      "line": "14g 2% Colby Jack Cheese",
+      "original": "14g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "1.5 Slices Roma Tomato",
+      "original": "1.5 Slices Roma Tomato"
+    },
+    {
+      "line": "4 Pieces of Red Onion",
+      "original": "4 Pieces of Red Onion"
+    },
+    {
+      "line": "3 Pickle Slices",
+      "original": "3 Pickle Slices"
+    },
+    {
+      "line": "Tiny Handful of Lettuce",
+      "original": "Tiny Handful of Lettuce"
+    },
+    {
+      "line": "32g Homemade Big Mac Sauce",
+      "original": "32g Homemade Big Mac Sauce"
+    },
+    {
+      "line": "*The video shows me making 4 chalupas but ingredients above make it easier to follow for just one chalupa.",
+      "original": "*The video shows me making 4 chalupas but ingredients above make it easier to follow for just one chalupa."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4",
-   "1-2"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 347,
-   "fat_g": 10.3,
-   "carbs_g": 24.7,
-   "protein_g": 43
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "pat",
+      "cook",
+      "chop"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4",
+      "1-2"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 1 serving; the ingredient list is written for a single portion."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=270%20Cal%20Big%20Mac%20Chalupas",
-  "exact_page": false
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 347,
+      "fat_g": 10.3,
+      "carbs_g": 24.7,
+      "protein_g": 43
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). Assumed 1 serving; the ingredient list is written for a single portion."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=270%20Cal%20Big%20Mac%20Chalupas",
+    "exact_page": false
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,71 +1,74 @@
 {
- "slug": "protein-blueberry-scones",
- "name": "Protein Blueberry Scones",
- "paprika_uid": "E54CC04D-3AE8-4EB2-AB0D-DB75A9947720",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.0,
- "servings_label": "8",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients For Scones"
-  },
-  {
-   "line": "150g Self Rising Flour",
-   "original": "150g Self Rising Flour"
-  },
-  {
-   "line": "60g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "60g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "30g Coconut Flour",
-   "original": "30g Coconut Flour"
-  },
-  {
-   "line": "10g Zero Cal Sweetener",
-   "original": "10g Zero Cal Sweetener"
-  },
-  {
-   "line": "250g Plain Non Fat Greek Yogurt",
-   "original": "250g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "75g Fresh Blueberries",
-   "original": "75g Fresh Blueberries"
-  },
-  {
-   "line": "Non Stick Butter Cooking Spray",
-   "original": "Non Stick Butter Cooking Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "spray",
-   "cool"
+  "slug": "protein-blueberry-scones",
+  "name": "Protein Blueberry Scones",
+  "paprika_uid": "E54CC04D-3AE8-4EB2-AB0D-DB75A9947720",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.0,
+  "servings_label": "8",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients For Scones"
+    },
+    {
+      "line": "150g Self Rising Flour",
+      "original": "150g Self Rising Flour"
+    },
+    {
+      "line": "60g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "60g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "30g Coconut Flour",
+      "original": "30g Coconut Flour"
+    },
+    {
+      "line": "10g Zero Cal Sweetener",
+      "original": "10g Zero Cal Sweetener"
+    },
+    {
+      "line": "250g Plain Non Fat Greek Yogurt",
+      "original": "250g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "75g Fresh Blueberries",
+      "original": "75g Fresh Blueberries"
+    },
+    {
+      "line": "Non Stick Butter Cooking Spray",
+      "original": "Non Stick Butter Cooking Spray"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "12",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 132.0,
-   "fat_g": 1.5,
-   "carbs_g": 19.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "spray",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "12",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-blueberry-scones/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 132.0,
+      "fat_g": 1.5,
+      "carbs_g": 19.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-blueberry-scones/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

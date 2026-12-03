@@ -1,68 +1,71 @@
 {
- "slug": "427-cal-crispy-one-pan-breakfast-quesadilla",
- "name": "427 Cal Crispy One Pan Breakfast Quesadilla",
- "paprika_uid": "F7D63E86-88E5-4F41-B6E1-F7A5D5A756A5",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Quesadilla",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 1 Quesadilla"
-  },
-  {
-   "line": "1 Burrito Size Tortilla (Mine has 35g carbs)",
-   "original": "1 Burrito Size Tortilla (Mine has 35g carbs)"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "85 g 96/4 Lean Ground Beef (Raw weight) (3 oz)",
-   "original": "3oz 96/4 Lean Ground Beef (Raw weight)"
-  },
-  {
-   "line": "21g 2% Colby Jack Cheese",
-   "original": "21g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "Pinch of Fresh Cilantro",
-   "original": "Pinch of Fresh Cilantro"
-  },
-  {
-   "line": "10g Sriracha",
-   "original": "10g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "season",
-   "preheat",
-   "season",
-   "fold",
-   "cook",
-   "slice"
+  "slug": "427-cal-crispy-one-pan-breakfast-quesadilla",
+  "name": "427 Cal Crispy One Pan Breakfast Quesadilla",
+  "paprika_uid": "F7D63E86-88E5-4F41-B6E1-F7A5D5A756A5",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Quesadilla",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 1 Quesadilla"
+    },
+    {
+      "line": "1 Burrito Size Tortilla (Mine has 35g carbs)",
+      "original": "1 Burrito Size Tortilla (Mine has 35g carbs)"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "85 g 96/4 Lean Ground Beef (Raw weight) (3 oz)",
+      "original": "3oz 96/4 Lean Ground Beef (Raw weight)"
+    },
+    {
+      "line": "21g 2% Colby Jack Cheese",
+      "original": "21g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "Pinch of Fresh Cilantro",
+      "original": "Pinch of Fresh Cilantro"
+    },
+    {
+      "line": "10g Sriracha",
+      "original": "10g Sriracha"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 427.0,
-   "fat_g": 11.0,
-   "carbs_g": 38.0,
-   "protein_g": 43.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "season",
+      "preheat",
+      "season",
+      "fold",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/427-cal-crispy-one-pan-breakfast-quesadilla/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 427.0,
+      "fat_g": 11.0,
+      "carbs_g": 38.0,
+      "protein_g": 43.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/427-cal-crispy-one-pan-breakfast-quesadilla/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

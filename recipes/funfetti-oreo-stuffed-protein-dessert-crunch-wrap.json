@@ -1,88 +1,91 @@
 {
- "slug": "funfetti-oreo-stuffed-protein-dessert-crunch-wrap",
- "name": "Funfetti Oreo Stuffed Protein Dessert Crunch Wrap",
- "paprika_uid": "BA561AC9-60BC-4275-9F28-C194E1B58A3F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Crunch Wraps"
-  },
-  {
-   "line": "4 Large Tortillas of your choice",
-   "original": "4 Large Tortillas of your choice"
-  },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "15g Powdered Sugar",
-   "original": "15g Powdered Sugar"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "120g Plain NonFat Greek Yogurt",
-   "original": "120g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "20g Sprinkles",
-   "original": "20g Sprinkles"
-  },
-  {
-   "line": "4 Reduced Fat Oreos",
-   "original": "4 Reduced Fat Oreos"
-  },
-  {
-   "line": "20g Egg Whites for Egg Wash",
-   "original": "20g Egg Whites for Egg Wash"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "wrap",
-   "bake",
-   "fill",
-   "prep",
-   "cover",
-   "wrap",
-   "cool"
+  "slug": "funfetti-oreo-stuffed-protein-dessert-crunch-wrap",
+  "name": "Funfetti Oreo Stuffed Protein Dessert Crunch Wrap",
+  "paprika_uid": "BA561AC9-60BC-4275-9F28-C194E1B58A3F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Crunch Wraps"
+    },
+    {
+      "line": "4 Large Tortillas of your choice",
+      "original": "4 Large Tortillas of your choice"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "15g Powdered Sugar",
+      "original": "15g Powdered Sugar"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "120g Plain NonFat Greek Yogurt",
+      "original": "120g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "20g Sprinkles",
+      "original": "20g Sprinkles"
+    },
+    {
+      "line": "4 Reduced Fat Oreos",
+      "original": "4 Reduced Fat Oreos"
+    },
+    {
+      "line": "20g Egg Whites for Egg Wash",
+      "original": "20g Egg Whites for Egg Wash"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "20-30",
-   "20-30",
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 301.0,
-   "fat_g": 5.0,
-   "carbs_g": 46.0,
-   "protein_g": 18.0
+  "method_outline": {
+    "steps": [
+      "wrap",
+      "bake",
+      "fill",
+      "prep",
+      "cover",
+      "wrap",
+      "cool"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "20-30",
+      "20-30",
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/funfetti-oreo-stuffed-protein-dessert-crunch-wrap/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 301.0,
+      "fat_g": 5.0,
+      "carbs_g": 46.0,
+      "protein_g": 18.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/funfetti-oreo-stuffed-protein-dessert-crunch-wrap/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

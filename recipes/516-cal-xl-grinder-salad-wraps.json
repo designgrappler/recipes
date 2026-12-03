@@ -1,119 +1,122 @@
 {
- "slug": "516-cal-xl-grinder-salad-wraps",
- "name": "516 Cal XL Grinder Salad Wraps",
- "paprika_uid": "D436BC0F-2356-408B-8D5C-D97794FD77F4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Grinder Slaw (1/2 Slaw Per Wrap)"
-  },
-  {
-   "line": "90g Plain Non Fat Greek Yogurt",
-   "original": "90g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "30g Light Mayo",
-   "original": "30g Light Mayo"
-  },
-  {
-   "line": "20g Red Wine Vinaigrette",
-   "original": "20g Red Wine Vinaigrette"
-  },
-  {
-   "line": "3 Cloves Minced Garlic",
-   "original": "3 Cloves Minced Garlic"
-  },
-  {
-   "line": "1 tsp Oregano",
-   "original": "1 tsp Oregano"
-  },
-  {
-   "line": "1/4th tsp Red Pepper Flakes",
-   "original": "1/4th tsp Red Pepper Flakes"
-  },
-  {
-   "line": "Pinch of Kosher Salt",
-   "original": "Pinch of Kosher Salt"
-  },
-  {
-   "line": "Pinch of Black Pepper",
-   "original": "Pinch of Black Pepper"
-  },
-  {
-   "line": "3 Sliced Pepperoncini Peppers",
-   "original": "3 Sliced Pepperoncini Peppers"
-  },
-  {
-   "line": "250g Lettuce",
-   "original": "250g Lettuce"
-  },
-  {
-   "line": "75g Red Onion (soaked in water to take away a little bit of the bite)",
-   "original": "75g Red Onion (soaked in water to take away a little bit of the bite)"
-  },
-  {
-   "heading": "Rest of Ingredients (makes 1 Wrap)"
-  },
-  {
-   "line": "1 Josephs Lavash (game changer for wraps)",
-   "original": "1 Josephs Lavash (game changer for wraps)"
-  },
-  {
-   "line": "Chili Garlic Paste",
-   "original": "Chili Garlic Paste"
-  },
-  {
-   "line": "142 g Deli Oven Roasted Chicken Breast (5 oz)",
-   "original": "5oz Deli Oven Roasted Chicken Breast"
-  },
-  {
-   "line": "12 Turkey Pepperonis",
-   "original": "12 Turkey Pepperonis"
-  },
-  {
-   "line": "14g 2% Colby Jack Cheese",
-   "original": "14g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "3g Parmesan Cheese",
-   "original": "3g Parmesan Cheese"
-  },
-  {
-   "line": "Slice of Tomato",
-   "original": "Slice of Tomato"
-  },
-  {
-   "line": "½ Grinder Slaw",
-   "original": "½ Grinder Slaw"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "wrap",
-   "slice"
+  "slug": "516-cal-xl-grinder-salad-wraps",
+  "name": "516 Cal XL Grinder Salad Wraps",
+  "paprika_uid": "D436BC0F-2356-408B-8D5C-D97794FD77F4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Grinder Slaw (1/2 Slaw Per Wrap)"
+    },
+    {
+      "line": "90g Plain Non Fat Greek Yogurt",
+      "original": "90g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "30g Light Mayo",
+      "original": "30g Light Mayo"
+    },
+    {
+      "line": "20g Red Wine Vinaigrette",
+      "original": "20g Red Wine Vinaigrette"
+    },
+    {
+      "line": "3 Cloves Minced Garlic",
+      "original": "3 Cloves Minced Garlic"
+    },
+    {
+      "line": "1 tsp Oregano",
+      "original": "1 tsp Oregano"
+    },
+    {
+      "line": "1/4th tsp Red Pepper Flakes",
+      "original": "1/4th tsp Red Pepper Flakes"
+    },
+    {
+      "line": "Pinch of Kosher Salt",
+      "original": "Pinch of Kosher Salt"
+    },
+    {
+      "line": "Pinch of Black Pepper",
+      "original": "Pinch of Black Pepper"
+    },
+    {
+      "line": "3 Sliced Pepperoncini Peppers",
+      "original": "3 Sliced Pepperoncini Peppers"
+    },
+    {
+      "line": "250g Lettuce",
+      "original": "250g Lettuce"
+    },
+    {
+      "line": "75g Red Onion (soaked in water to take away a little bit of the bite)",
+      "original": "75g Red Onion (soaked in water to take away a little bit of the bite)"
+    },
+    {
+      "heading": "Rest of Ingredients (makes 1 Wrap)"
+    },
+    {
+      "line": "1 Josephs Lavash (game changer for wraps)",
+      "original": "1 Josephs Lavash (game changer for wraps)"
+    },
+    {
+      "line": "Chili Garlic Paste",
+      "original": "Chili Garlic Paste"
+    },
+    {
+      "line": "142 g Deli Oven Roasted Chicken Breast (5 oz)",
+      "original": "5oz Deli Oven Roasted Chicken Breast"
+    },
+    {
+      "line": "12 Turkey Pepperonis",
+      "original": "12 Turkey Pepperonis"
+    },
+    {
+      "line": "14g 2% Colby Jack Cheese",
+      "original": "14g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "3g Parmesan Cheese",
+      "original": "3g Parmesan Cheese"
+    },
+    {
+      "line": "Slice of Tomato",
+      "original": "Slice of Tomato"
+    },
+    {
+      "line": "½ Grinder Slaw",
+      "original": "½ Grinder Slaw"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 516.0,
-   "fat_g": 20.0,
-   "carbs_g": 26.0,
-   "protein_g": 58.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "wrap",
+      "slice"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/516-cal-xl-grinder-salad-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 516.0,
+      "fat_g": 20.0,
+      "carbs_g": 26.0,
+      "protein_g": 58.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/516-cal-xl-grinder-salad-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,126 +1,129 @@
 {
- "slug": "buffalo-chicken-sandwich",
- "name": "Buffalo Chicken Sandwich",
- "paprika_uid": "F2BF7E9A-B140-400F-BD41-4B3EF7F2EBE2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Sandwich",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 8 Buffalo Chicken Patties"
-  },
-  {
-   "line": "1134 g Chicken Breast (40 oz)",
-   "original": "40oz Chicken Breast"
-  },
-  {
-   "line": "80g All Purpose Flour (50g accounted for in macros)",
-   "original": "80g All Purpose Flour (50g accounted for in macros)"
-  },
-  {
-   "line": "20g Corn Starch (12g accounted for in macros)",
-   "original": "20g Corn Starch (12g accounted for in macros)"
-  },
-  {
-   "line": "Salt",
-   "original": "Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Paprika",
-   "original": "Paprika"
-  },
-  {
-   "line": "Cayenne",
-   "original": "Cayenne"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "25g Egg Whites",
-   "original": "25g Egg Whites"
-  },
-  {
-   "line": "Franks Red Hot Buffalo Sauce",
-   "original": "Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "line": "100g Panko Bread Crumbs",
-   "original": "100g Panko Bread Crumbs"
-  },
-  {
-   "line": "Non Stick Butter Spray (1/2g Fat added per sandwich for the spray)",
-   "original": "Non Stick Butter Spray (1/2g Fat added per sandwich for the spray)"
-  },
-  {
-   "heading": "Ingredients for 1 Sandwich"
-  },
-  {
-   "line": "Brioche Bun",
-   "original": "Brioche Bun"
-  },
-  {
-   "line": "Green Leaf Lettuce",
-   "original": "Green Leaf Lettuce"
-  },
-  {
-   "line": "Tomato",
-   "original": "Tomato"
-  },
-  {
-   "line": "Red Onion",
-   "original": "Red Onion"
-  },
-  {
-   "line": "15g Bolthouse Farms Blue Cheese Dressing",
-   "original": "15g Bolthouse Farms Blue Cheese Dressing"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "coat",
-   "dredge",
-   "line",
-   "dip",
-   "pat",
-   "air fry",
-   "spray",
-   "cook",
-   "brush"
+  "slug": "buffalo-chicken-sandwich",
+  "name": "Buffalo Chicken Sandwich",
+  "paprika_uid": "F2BF7E9A-B140-400F-BD41-4B3EF7F2EBE2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Sandwich",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 8 Buffalo Chicken Patties"
+    },
+    {
+      "line": "1134 g Chicken Breast (40 oz)",
+      "original": "40oz Chicken Breast"
+    },
+    {
+      "line": "80g All Purpose Flour (50g accounted for in macros)",
+      "original": "80g All Purpose Flour (50g accounted for in macros)"
+    },
+    {
+      "line": "20g Corn Starch (12g accounted for in macros)",
+      "original": "20g Corn Starch (12g accounted for in macros)"
+    },
+    {
+      "line": "Salt",
+      "original": "Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Paprika",
+      "original": "Paprika"
+    },
+    {
+      "line": "Cayenne",
+      "original": "Cayenne"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "25g Egg Whites",
+      "original": "25g Egg Whites"
+    },
+    {
+      "line": "Franks Red Hot Buffalo Sauce",
+      "original": "Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "line": "100g Panko Bread Crumbs",
+      "original": "100g Panko Bread Crumbs"
+    },
+    {
+      "line": "Non Stick Butter Spray (1/2g Fat added per sandwich for the spray)",
+      "original": "Non Stick Butter Spray (1/2g Fat added per sandwich for the spray)"
+    },
+    {
+      "heading": "Ingredients for 1 Sandwich"
+    },
+    {
+      "line": "Brioche Bun",
+      "original": "Brioche Bun"
+    },
+    {
+      "line": "Green Leaf Lettuce",
+      "original": "Green Leaf Lettuce"
+    },
+    {
+      "line": "Tomato",
+      "original": "Tomato"
+    },
+    {
+      "line": "Red Onion",
+      "original": "Red Onion"
+    },
+    {
+      "line": "15g Bolthouse Farms Blue Cheese Dressing",
+      "original": "15g Bolthouse Farms Blue Cheese Dressing"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "8",
-   "5",
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 407.0,
-   "fat_g": 7.5,
-   "carbs_g": 45.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "coat",
+      "dredge",
+      "line",
+      "dip",
+      "pat",
+      "air fry",
+      "spray",
+      "cook",
+      "brush"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "8",
+      "5",
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/buffalo-chicken-sandwich/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 407.0,
+      "fat_g": 7.5,
+      "carbs_g": 45.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/buffalo-chicken-sandwich/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

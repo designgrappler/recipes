@@ -1,87 +1,90 @@
 {
- "slug": "chocolate-sea-salt-protein-cookie-butter-oatmeal-543-cals",
- "name": "Chocolate Sea Salt Protein Cookie Butter Oatmeal (543 Cals)",
- "paprika_uid": "79AAD680-FE5F-4992-91E7-42A59C08AF01",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Oatmeal"
-  },
-  {
-   "line": "80g Quick Oats",
-   "original": "80g Quick Oats"
-  },
-  {
-   "line": "32g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "32g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "390ml Cold Water",
-   "original": "390ml Cold Water"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "16g Cookies & Cream Protein Cookie Butter Powder",
-   "original": "16g Cookies & Cream Protein Cookie Butter Powder"
-  },
-  {
-   "line": "20-25 ml Cold Water",
-   "original": "20-25 ml Cold Water"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Other Toppings"
-  },
-  {
-   "line": "8g Crushed Almonds",
-   "original": "8g Crushed Almonds"
-  },
-  {
-   "line": "Sprinkle of Sea Salt Flakes",
-   "original": "Sprinkle of Sea Salt Flakes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "microwave",
-   "mix",
-   "microwave",
-   "cook",
-   "freeze",
-   "cool",
-   "freeze"
+  "slug": "chocolate-sea-salt-protein-cookie-butter-oatmeal-543-cals",
+  "name": "Chocolate Sea Salt Protein Cookie Butter Oatmeal (543 Cals)",
+  "paprika_uid": "79AAD680-FE5F-4992-91E7-42A59C08AF01",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Oatmeal"
+    },
+    {
+      "line": "80g Quick Oats",
+      "original": "80g Quick Oats"
+    },
+    {
+      "line": "32g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "32g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "390ml Cold Water",
+      "original": "390ml Cold Water"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "16g Cookies & Cream Protein Cookie Butter Powder",
+      "original": "16g Cookies & Cream Protein Cookie Butter Powder"
+    },
+    {
+      "line": "20-25 ml Cold Water",
+      "original": "20-25 ml Cold Water"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Other Toppings"
+    },
+    {
+      "line": "8g Crushed Almonds",
+      "original": "8g Crushed Almonds"
+    },
+    {
+      "line": "Sprinkle of Sea Salt Flakes",
+      "original": "Sprinkle of Sea Salt Flakes"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "2",
-   "30",
-   "10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 543.0,
-   "fat_g": 15.0,
-   "carbs_g": 72.0,
-   "protein_g": 30.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "microwave",
+      "mix",
+      "microwave",
+      "cook",
+      "freeze",
+      "cool",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "2",
+      "30",
+      "10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-sea-salt-protein-cookie-butter-oatmeal-543-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 543.0,
+      "fat_g": 15.0,
+      "carbs_g": 72.0,
+      "protein_g": 30.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-sea-salt-protein-cookie-butter-oatmeal-543-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

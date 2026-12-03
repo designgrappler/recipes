@@ -1,106 +1,109 @@
 {
- "slug": "oreo-protein-dunkaroos",
- "name": "Oreo Protein Dunkaroos",
- "paprika_uid": "9EC56F16-4D72-4BEA-A315-C3D37F12D696",
- "category": "Flexible Dieting Lifestyle",
- "servings": 25.0,
- "servings_label": "25",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Dunkaroos (Makes 25 Dunkaroos)"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "18g Black Cocoa Powder",
-   "original": "18g Black Cocoa Powder"
-  },
-  {
-   "line": "6g Coconut Flour",
-   "original": "6g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "6g Baking Soda",
-   "original": "6g Baking Soda"
-  },
-  {
-   "line": "40g Egg Whites",
-   "original": "40g Egg Whites"
-  },
-  {
-   "line": "40g Plain Non Fat Greek Yogurt",
-   "original": "40g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "40g Unsweetened Apple Sauce",
-   "original": "40g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Dunkaroo Dip"
-  },
-  {
-   "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Coconut Flour",
-   "original": "6g Coconut Flour"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "45g Plain Non Fat Greek Yogurt",
-   "original": "45g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "1 Reduced Fat Oreo",
-   "original": "1 Reduced Fat Oreo"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "cook",
-   "bake",
-   "cook",
-   "shape",
-   "cook",
-   "cool",
-   "cook",
-   "bake"
+  "slug": "oreo-protein-dunkaroos",
+  "name": "Oreo Protein Dunkaroos",
+  "paprika_uid": "9EC56F16-4D72-4BEA-A315-C3D37F12D696",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 25.0,
+  "servings_label": "25",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Dunkaroos (Makes 25 Dunkaroos)"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "18g Black Cocoa Powder",
+      "original": "18g Black Cocoa Powder"
+    },
+    {
+      "line": "6g Coconut Flour",
+      "original": "6g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "6g Baking Soda",
+      "original": "6g Baking Soda"
+    },
+    {
+      "line": "40g Egg Whites",
+      "original": "40g Egg Whites"
+    },
+    {
+      "line": "40g Plain Non Fat Greek Yogurt",
+      "original": "40g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "40g Unsweetened Apple Sauce",
+      "original": "40g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Dunkaroo Dip"
+    },
+    {
+      "line": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "20g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Coconut Flour",
+      "original": "6g Coconut Flour"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "45g Plain Non Fat Greek Yogurt",
+      "original": "45g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "1 Reduced Fat Oreo",
+      "original": "1 Reduced Fat Oreo"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "5-7",
-   "3",
-   "3"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 101.5,
-   "fat_g": 1.5,
-   "carbs_g": 7.5,
-   "protein_g": 14.5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "cook",
+      "bake",
+      "cook",
+      "shape",
+      "cook",
+      "cool",
+      "cook",
+      "bake"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "5-7",
+      "3",
+      "3"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/oreo-protein-dunkaroos-101-5-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 101.5,
+      "fat_g": 1.5,
+      "carbs_g": 7.5,
+      "protein_g": 14.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/oreo-protein-dunkaroos-101-5-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

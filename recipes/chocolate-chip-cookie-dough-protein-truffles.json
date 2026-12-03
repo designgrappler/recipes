@@ -1,74 +1,77 @@
 {
- "slug": "chocolate-chip-cookie-dough-protein-truffles",
- "name": "Chocolate Chip Cookie Dough Protein Truffles",
- "paprika_uid": "5CB16990-E03D-4B3A-AC83-55B12A895143",
- "category": "Flexible Dieting Lifestyle",
- "servings": 14,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for makes 14 Cookie Dough Truffles"
-  },
-  {
-   "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "25g Coconut Flour",
-   "original": "25g Coconut Flour"
-  },
-  {
-   "line": "4g Zero Cal Sweetener",
-   "original": "4g Zero Cal Sweetener"
-  },
-  {
-   "line": "115g Plain NonFat Greek Yogurt",
-   "original": "115g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Ingredients for Outside Chocolate Coating"
-  },
-  {
-   "line": "45g Mini Chocolate Chips Melted",
-   "original": "45g Mini Chocolate Chips Melted"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "roll",
-   "melt",
-   "coat",
-   "cook"
+  "slug": "chocolate-chip-cookie-dough-protein-truffles",
+  "name": "Chocolate Chip Cookie Dough Protein Truffles",
+  "paprika_uid": "5CB16990-E03D-4B3A-AC83-55B12A895143",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 14,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for makes 14 Cookie Dough Truffles"
+    },
+    {
+      "line": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "45g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "45g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "45g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "25g Coconut Flour",
+      "original": "25g Coconut Flour"
+    },
+    {
+      "line": "4g Zero Cal Sweetener",
+      "original": "4g Zero Cal Sweetener"
+    },
+    {
+      "line": "115g Plain NonFat Greek Yogurt",
+      "original": "115g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Ingredients for Outside Chocolate Coating"
+    },
+    {
+      "line": "45g Mini Chocolate Chips Melted",
+      "original": "45g Mini Chocolate Chips Melted"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "1"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 58.0,
-   "fat_g": 2.0,
-   "carbs_g": 5.0,
-   "protein_g": 5.0
+  "method_outline": {
+    "steps": [
+      "roll",
+      "melt",
+      "coat",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "1"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-dough-protein-truffles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 58.0,
+      "fat_g": 2.0,
+      "carbs_g": 5.0,
+      "protein_g": 5.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-cookie-dough-protein-truffles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

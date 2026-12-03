@@ -1,75 +1,78 @@
 {
- "slug": "297-cal-cosmic-brownie-protein-ice-cream",
- "name": "297 Cal Cosmic Brownie Protein Ice Cream",
- "paprika_uid": "B8E4D29A-D444-480B-92F1-C1E949BE53B6",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "240g Fat Free Fairlife Milk",
-   "original": "240g Fat Free Fairlife Milk"
-  },
-  {
-   "line": "240g Unsweetened Vanilla Almond Milk",
-   "original": "240g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "30g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
-   "original": "30g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
-  },
-  {
-   "line": "10g Brownie Batter Protein Cookie Butter Powder",
-   "original": "10g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
-   "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
-  },
-  {
-   "line": "5g Black Cocoa Powder",
-   "original": "5g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "I went with the 4 different chocolate powder ingredients to really bring out the dense cosmic brownie flavor. I tried many different variations but this was the one that was the winner.",
-   "original": "I went with the 4 different chocolate powder ingredients to really bring out the dense cosmic brownie flavor. I tried many different variations but this was the one that was the winner."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "blend",
-   "freeze"
+  "slug": "297-cal-cosmic-brownie-protein-ice-cream",
+  "name": "297 Cal Cosmic Brownie Protein Ice Cream",
+  "paprika_uid": "B8E4D29A-D444-480B-92F1-C1E949BE53B6",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "240g Fat Free Fairlife Milk",
+      "original": "240g Fat Free Fairlife Milk"
+    },
+    {
+      "line": "240g Unsweetened Vanilla Almond Milk",
+      "original": "240g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "30g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)",
+      "original": "30g Chocolate Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%)"
+    },
+    {
+      "line": "10g Brownie Batter Protein Cookie Butter Powder",
+      "original": "10g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "8g Sugar Free/Fat Free White Chocolate Pudding Mix",
+      "original": "8g Sugar Free/Fat Free White Chocolate Pudding Mix"
+    },
+    {
+      "line": "5g Black Cocoa Powder",
+      "original": "5g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "I went with the 4 different chocolate powder ingredients to really bring out the dense cosmic brownie flavor. I tried many different variations but this was the one that was the winner.",
+      "original": "I went with the 4 different chocolate powder ingredients to really bring out the dense cosmic brownie flavor. I tried many different variations but this was the one that was the winner."
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 297.0,
-   "fat_g": 5.0,
-   "carbs_g": 21.0,
-   "protein_g": 42.0
+  "method_outline": {
+    "steps": [
+      "blend",
+      "freeze"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/297-cal-cosmic-brownie-protein-ice-cream/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 297.0,
+      "fat_g": 5.0,
+      "carbs_g": 21.0,
+      "protein_g": 42.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/297-cal-cosmic-brownie-protein-ice-cream/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

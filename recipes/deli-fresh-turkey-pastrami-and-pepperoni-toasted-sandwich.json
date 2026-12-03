@@ -1,65 +1,68 @@
 {
- "slug": "deli-fresh-turkey-pastrami-and-pepperoni-toasted-sandwich",
- "name": "Deli Fresh Turkey, Pastrami and Pepperoni Toasted Sandwich",
- "paprika_uid": "E6971869-A6B3-449E-AF1C-85C8D762F306",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Slices Pumpernickel Rye Bread",
-   "original": "2 Slices Pumpernickel Rye Bread"
-  },
-  {
-   "line": "43 g Turkey Pastrami (1.5 oz)",
-   "original": "1.5oz Turkey Pastrami"
-  },
-  {
-   "line": "43 g Oven Roasted Deli Turkey (1.5 oz)",
-   "original": "1.5oz Oven Roasted Deli Turkey"
-  },
-  {
-   "line": "28 g Turkey Pepperonis (1 oz)",
-   "original": "1oz Turkey Pepperonis"
-  },
-  {
-   "line": "2 Slices Fat Free American Cheese",
-   "original": "2 Slices Fat Free American Cheese"
-  },
-  {
-   "line": "30g Creamy Spinach and Kale Greek Yogurt Dip from Trader Joe’s",
-   "original": "30g Creamy Spinach and Kale Greek Yogurt Dip from Trader Joe’s"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice",
-   "layer",
-   "bake",
-   "slice"
+  "slug": "deli-fresh-turkey-pastrami-and-pepperoni-toasted-sandwich",
+  "name": "Deli Fresh Turkey, Pastrami and Pepperoni Toasted Sandwich",
+  "paprika_uid": "E6971869-A6B3-449E-AF1C-85C8D762F306",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Slices Pumpernickel Rye Bread",
+      "original": "2 Slices Pumpernickel Rye Bread"
+    },
+    {
+      "line": "43 g Turkey Pastrami (1.5 oz)",
+      "original": "1.5oz Turkey Pastrami"
+    },
+    {
+      "line": "43 g Oven Roasted Deli Turkey (1.5 oz)",
+      "original": "1.5oz Oven Roasted Deli Turkey"
+    },
+    {
+      "line": "28 g Turkey Pepperonis (1 oz)",
+      "original": "1oz Turkey Pepperonis"
+    },
+    {
+      "line": "2 Slices Fat Free American Cheese",
+      "original": "2 Slices Fat Free American Cheese"
+    },
+    {
+      "line": "30g Creamy Spinach and Kale Greek Yogurt Dip from Trader Joe’s",
+      "original": "30g Creamy Spinach and Kale Greek Yogurt Dip from Trader Joe’s"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "6-8"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 308.0,
-   "fat_g": 11.0,
-   "carbs_g": 36.0,
-   "protein_g": 36.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice",
+      "layer",
+      "bake",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "6-8"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/deli-fresh-turkey-pastrami-and-pepperoni-toasted-sandwich/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 308.0,
+      "fat_g": 11.0,
+      "carbs_g": 36.0,
+      "protein_g": 36.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/deli-fresh-turkey-pastrami-and-pepperoni-toasted-sandwich/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,71 +1,74 @@
 {
- "slug": "200-cal-avocado-tuna-salad-open-face-english-muffins",
- "name": "200 Cal Avocado Tuna Salad Open Face English Muffins",
- "paprika_uid": "C177FDF1-F660-42ED-B0E2-52F65670B822",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 Muffins",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Avocado Tuna Salad"
-  },
-  {
-   "line": "2 Cans Tuna (in water not oil)",
-   "original": "2 Cans Tuna (in water not oil)"
-  },
-  {
-   "line": "1 Medium Avocado (about 4oz)",
-   "original": "1 Medium Avocado (about 4oz)"
-  },
-  {
-   "line": "2 Light Laughing Cow Cheese Wedges",
-   "original": "2 Light Laughing Cow Cheese Wedges"
-  },
-  {
-   "line": "Everything Bagel Seasoning",
-   "original": "Everything Bagel Seasoning"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "2 English Muffins",
-   "original": "2 English Muffins"
-  },
-  {
-   "line": "Homemade Pico",
-   "original": "Homemade Pico"
-  },
-  {
-   "line": "Sriracha",
-   "original": "Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "drain",
-   "mash",
-   "toast"
+  "slug": "200-cal-avocado-tuna-salad-open-face-english-muffins",
+  "name": "200 Cal Avocado Tuna Salad Open Face English Muffins",
+  "paprika_uid": "C177FDF1-F660-42ED-B0E2-52F65670B822",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 Muffins",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Avocado Tuna Salad"
+    },
+    {
+      "line": "2 Cans Tuna (in water not oil)",
+      "original": "2 Cans Tuna (in water not oil)"
+    },
+    {
+      "line": "1 Medium Avocado (about 4oz)",
+      "original": "1 Medium Avocado (about 4oz)"
+    },
+    {
+      "line": "2 Light Laughing Cow Cheese Wedges",
+      "original": "2 Light Laughing Cow Cheese Wedges"
+    },
+    {
+      "line": "Everything Bagel Seasoning",
+      "original": "Everything Bagel Seasoning"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "2 English Muffins",
+      "original": "2 English Muffins"
+    },
+    {
+      "line": "Homemade Pico",
+      "original": "Homemade Pico"
+    },
+    {
+      "line": "Sriracha",
+      "original": "Sriracha"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 200.0,
-   "fat_g": 8.0,
-   "carbs_g": 16.0,
-   "protein_g": 16.0
+  "method_outline": {
+    "steps": [
+      "drain",
+      "mash",
+      "toast"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/200-cal-avocado-tuna-salad-open-face-english-muffins/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 200.0,
+      "fat_g": 8.0,
+      "carbs_g": 16.0,
+      "protein_g": 16.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/200-cal-avocado-tuna-salad-open-face-english-muffins/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

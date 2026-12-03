@@ -1,65 +1,68 @@
 {
- "slug": "no-bake-protein-oatmeal-chocolate-chip-cookie-dough",
- "name": "No Bake Protein Oatmeal Chocolate Chip Cookie Dough",
- "paprika_uid": "0F690D71-C113-4804-BE43-F33AC9EAC43D",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": "Whole Bowl",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "40g Old Fashioned or Quick Oats",
-   "original": "40g Old Fashioned or Quick Oats"
-  },
-  {
-   "line": "30g Flex Brands Vanilla Vegan Protein (“FDL” Save 15%) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Brands Vanilla Vegan Protein (“FDL” Save 15%) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "12g Salted Caramel Vegan Protein Cookie Butter Powder",
-   "original": "12g Salted Caramel Vegan Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Powdered PB",
-   "original": "10g Powdered PB"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "200ml Unsweetened Vanilla Almond Milk",
-   "original": "200ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "mix",
-   "blend"
+  "slug": "no-bake-protein-oatmeal-chocolate-chip-cookie-dough",
+  "name": "No Bake Protein Oatmeal Chocolate Chip Cookie Dough",
+  "paprika_uid": "0F690D71-C113-4804-BE43-F33AC9EAC43D",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": "Whole Bowl",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "40g Old Fashioned or Quick Oats",
+      "original": "40g Old Fashioned or Quick Oats"
+    },
+    {
+      "line": "30g Flex Brands Vanilla Vegan Protein (“FDL” Save 15%) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Brands Vanilla Vegan Protein (“FDL” Save 15%) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "12g Salted Caramel Vegan Protein Cookie Butter Powder",
+      "original": "12g Salted Caramel Vegan Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Powdered PB",
+      "original": "10g Powdered PB"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "200ml Unsweetened Vanilla Almond Milk",
+      "original": "200ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 473.0,
-   "fat_g": 14.0,
-   "carbs_g": 48.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "mix",
+      "blend"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-protein-oatmeal-chocolate-chip-cookie-dough/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 473.0,
+      "fat_g": 14.0,
+      "carbs_g": 48.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-protein-oatmeal-chocolate-chip-cookie-dough/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,107 +1,110 @@
 {
- "slug": "the-316-cal-spicy-thiccc-mcchickens",
- "name": "The 316 Cal Spicy THICCC McChickens",
- "paprika_uid": "4AB296F0-2E67-472D-A110-127064A93114",
- "category": "Flexible Dieting Lifestyle",
- "servings": 3.0,
- "servings_label": "3 Spicy McChicken",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 3 Spicy McChickens)"
-  },
-  {
-   "line": "454 g Lean Ground Chicken Breast (16 oz)",
-   "original": "16oz Lean Ground Chicken Breast"
-  },
-  {
-   "line": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)",
-   "original": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)"
-  },
-  {
-   "line": "1 tsp Sea Salt",
-   "original": "1 tsp Sea Salt"
-  },
-  {
-   "line": "1 tsp Black Pepper",
-   "original": "1 tsp Black Pepper"
-  },
-  {
-   "line": "1 tsp Garlic Powder",
-   "original": "1 tsp Garlic Powder"
-  },
-  {
-   "line": "1 tsp Onion Powder",
-   "original": "1 tsp Onion Powder"
-  },
-  {
-   "line": "1 tsp Chili Powder",
-   "original": "1 tsp Chili Powder"
-  },
-  {
-   "line": "1 tsp Paprika",
-   "original": "1 tsp Paprika"
-  },
-  {
-   "line": "½ tsp Cayenne",
-   "original": "½ tsp Cayenne"
-  },
-  {
-   "line": "30g Panko",
-   "original": "30g Panko"
-  },
-  {
-   "line": "½ tsp Paprika",
-   "original": "½ tsp Paprika"
-  },
-  {
-   "line": "½ tsp Chili Powder",
-   "original": "½ tsp Chili Powder"
-  },
-  {
-   "line": "¼ tsp Cayenne",
-   "original": "¼ tsp Cayenne"
-  },
-  {
-   "line": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)",
-   "original": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)"
-  },
-  {
-   "line": "21g Low Fat Mayo",
-   "original": "21g Low Fat Mayo"
-  },
-  {
-   "line": "Shredded Lettuce",
-   "original": "Shredded Lettuce"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "pat",
-   "air fry",
-   "toast"
+  "slug": "the-316-cal-spicy-thiccc-mcchickens",
+  "name": "The 316 Cal Spicy THICCC McChickens",
+  "paprika_uid": "4AB296F0-2E67-472D-A110-127064A93114",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 3.0,
+  "servings_label": "3 Spicy McChicken",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 3 Spicy McChickens)"
+    },
+    {
+      "line": "454 g Lean Ground Chicken Breast (16 oz)",
+      "original": "16oz Lean Ground Chicken Breast"
+    },
+    {
+      "line": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)",
+      "original": "20-30g Yellow Mustard (won’t taste it. Helps a ton with keeping the juiciness)"
+    },
+    {
+      "line": "1 tsp Sea Salt",
+      "original": "1 tsp Sea Salt"
+    },
+    {
+      "line": "1 tsp Black Pepper",
+      "original": "1 tsp Black Pepper"
+    },
+    {
+      "line": "1 tsp Garlic Powder",
+      "original": "1 tsp Garlic Powder"
+    },
+    {
+      "line": "1 tsp Onion Powder",
+      "original": "1 tsp Onion Powder"
+    },
+    {
+      "line": "1 tsp Chili Powder",
+      "original": "1 tsp Chili Powder"
+    },
+    {
+      "line": "1 tsp Paprika",
+      "original": "1 tsp Paprika"
+    },
+    {
+      "line": "½ tsp Cayenne",
+      "original": "½ tsp Cayenne"
+    },
+    {
+      "line": "30g Panko",
+      "original": "30g Panko"
+    },
+    {
+      "line": "½ tsp Paprika",
+      "original": "½ tsp Paprika"
+    },
+    {
+      "line": "½ tsp Chili Powder",
+      "original": "½ tsp Chili Powder"
+    },
+    {
+      "line": "¼ tsp Cayenne",
+      "original": "¼ tsp Cayenne"
+    },
+    {
+      "line": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)",
+      "original": "3 Lower Cal Burger Buns (used 120 Cal Sara Lee ones)"
+    },
+    {
+      "line": "21g Low Fat Mayo",
+      "original": "21g Low Fat Mayo"
+    },
+    {
+      "line": "Shredded Lettuce",
+      "original": "Shredded Lettuce"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "10-12"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 316.0,
-   "fat_g": 4.0,
-   "carbs_g": 30.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "pat",
+      "air fry",
+      "toast"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "10-12"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/the-316-cal-spicy-thiccc-mcchickens/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 316.0,
+      "fat_g": 4.0,
+      "carbs_g": 30.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/the-316-cal-spicy-thiccc-mcchickens/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

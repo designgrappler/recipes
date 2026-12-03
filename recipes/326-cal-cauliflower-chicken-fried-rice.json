@@ -1,123 +1,126 @@
 {
- "slug": "326-cal-cauliflower-chicken-fried-rice",
- "name": "326 Cal Cauliflower Chicken Fried Rice",
- "paprika_uid": "8DBAD293-8B9A-4CA6-9969-83DEB2266FE4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients"
-  },
-  {
-   "line": "500g Frozen Cauliflower",
-   "original": "500g Frozen Cauliflower"
-  },
-  {
-   "line": "250g Frozen Pea and Carrots",
-   "original": "250g Frozen Pea and Carrots"
-  },
-  {
-   "line": "½ Cup Water",
-   "original": "½ Cup Water"
-  },
-  {
-   "line": "150g Chopped Sweet Onion",
-   "original": "150g Chopped Sweet Onion"
-  },
-  {
-   "line": "3 Clove Minced Garlic",
-   "original": "3 Clove Minced Garlic"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Black Pepper",
-   "original": "Black Pepper"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Ginger Powder",
-   "original": "Ginger Powder"
-  },
-  {
-   "line": "65g Soy Sauce",
-   "original": "65g Soy Sauce"
-  },
-  {
-   "line": "5g Sesame Oil",
-   "original": "5g Sesame Oil"
-  },
-  {
-   "line": "20g Green Onion",
-   "original": "20g Green Onion"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "680 g Chicken Breast (1.5 lb)",
-   "original": "1.5lb Chicken Breast"
-  },
-  {
-   "heading": "Fried Rice Sauce"
-  },
-  {
-   "line": "20g Sriracha",
-   "original": "20g Sriracha"
-  },
-  {
-   "line": "20g Honey",
-   "original": "20g Honey"
-  },
-  {
-   "line": "14g Soy Sauce",
-   "original": "14g Soy Sauce"
-  },
-  {
-   "line": "7g Rice Vinegar",
-   "original": "7g Rice Vinegar"
-  },
-  {
-   "line": "3g Sesame Oil",
-   "original": "3g Sesame Oil"
-  },
-  {
-   "line": "3g Corn Starch",
-   "original": "3g Corn Starch"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "combine",
-   "mix"
+  "slug": "326-cal-cauliflower-chicken-fried-rice",
+  "name": "326 Cal Cauliflower Chicken Fried Rice",
+  "paprika_uid": "8DBAD293-8B9A-4CA6-9969-83DEB2266FE4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients"
+    },
+    {
+      "line": "500g Frozen Cauliflower",
+      "original": "500g Frozen Cauliflower"
+    },
+    {
+      "line": "250g Frozen Pea and Carrots",
+      "original": "250g Frozen Pea and Carrots"
+    },
+    {
+      "line": "½ Cup Water",
+      "original": "½ Cup Water"
+    },
+    {
+      "line": "150g Chopped Sweet Onion",
+      "original": "150g Chopped Sweet Onion"
+    },
+    {
+      "line": "3 Clove Minced Garlic",
+      "original": "3 Clove Minced Garlic"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Black Pepper",
+      "original": "Black Pepper"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Ginger Powder",
+      "original": "Ginger Powder"
+    },
+    {
+      "line": "65g Soy Sauce",
+      "original": "65g Soy Sauce"
+    },
+    {
+      "line": "5g Sesame Oil",
+      "original": "5g Sesame Oil"
+    },
+    {
+      "line": "20g Green Onion",
+      "original": "20g Green Onion"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "680 g Chicken Breast (1.5 lb)",
+      "original": "1.5lb Chicken Breast"
+    },
+    {
+      "heading": "Fried Rice Sauce"
+    },
+    {
+      "line": "20g Sriracha",
+      "original": "20g Sriracha"
+    },
+    {
+      "line": "20g Honey",
+      "original": "20g Honey"
+    },
+    {
+      "line": "14g Soy Sauce",
+      "original": "14g Soy Sauce"
+    },
+    {
+      "line": "7g Rice Vinegar",
+      "original": "7g Rice Vinegar"
+    },
+    {
+      "line": "3g Sesame Oil",
+      "original": "3g Sesame Oil"
+    },
+    {
+      "line": "3g Corn Starch",
+      "original": "3g Corn Starch"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 326.0,
-   "fat_g": 6.5,
-   "carbs_g": 21.0,
-   "protein_g": 46.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "combine",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/326-cal-cauliflower-chicken-fried-rice/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 326.0,
+      "fat_g": 6.5,
+      "carbs_g": 21.0,
+      "protein_g": 46.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/326-cal-cauliflower-chicken-fried-rice/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

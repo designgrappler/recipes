@@ -1,167 +1,170 @@
 {
- "slug": "sausage-egg-cheese-mcgriddles",
- "name": "Sausage, Egg, & Cheese McGriddles",
- "paprika_uid": "E8EFB180-2EF3-4A2C-AD07-D47B1973FF06",
- "category": "Flexible Dieting Lifestyle",
- "servings": 12,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "120g All Purpose Flour",
-   "original": "120g All Purpose Flour"
-  },
-  {
-   "line": "60g Slow Churn Vanilla Ice Cream Whey Protein (Code “FDL save you 15%)",
-   "original": "60g Slow Churn Vanilla Ice Cream Whey Protein (Code “FDL save you 15%)"
-  },
-  {
-   "line": "30g Oatmeal Cream Pie Protein Cookie Butter Powder",
-   "original": "30g Oatmeal Cream Pie Protein Cookie Butter Powder"
-  },
-  {
-   "line": "24g Coconut Flour",
-   "original": "24g Coconut Flour"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Baking Powder",
-   "original": "8g Baking Powder"
-  },
-  {
-   "line": "150g Egg Whites",
-   "original": "150g Egg Whites"
-  },
-  {
-   "line": "300ml Unsweetened Vanilla Almond Milk",
-   "original": "300ml Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "60g Sugar Free Pancake Syrup",
-   "original": "60g Sugar Free Pancake Syrup"
-  },
-  {
-   "line": "4 Large Eggs",
-   "original": "4 Large Eggs"
-  },
-  {
-   "line": "3 Slices Center Cut Bacon",
-   "original": "3 Slices Center Cut Bacon"
-  },
-  {
-   "line": "170 g Reduced Fat Sausage (6 oz)",
-   "original": "6oz Reduced Fat Sausage"
-  },
-  {
-   "line": "2 Slices 2% Sharp Cheddar Cheese",
-   "original": "2 Slices 2% Sharp Cheddar Cheese"
-  },
-  {
-   "line": "12 slices applewood smoked bacon or other thick-cut bacon",
-   "original": "12 slices applewood smoked bacon or other thick-cut bacon"
-  },
-  {
-   "line": "12 (U-10 size) sea scallops",
-   "original": "12 (U-10 size) sea scallops"
-  },
-  {
-   "line": "2 tablespoons Essence, recipe follows",
-   "original": "2 tablespoons Essence, recipe follows"
-  },
-  {
-   "line": "1/2 teaspoon salt",
-   "original": "1/2 teaspoon salt"
-  },
-  {
-   "line": "12 (6-inch) bamboo skewers, soaked in warm water for about 30 minutes",
-   "original": "12 (6-inch) bamboo skewers, soaked in warm water for about 30 minutes"
-  },
-  {
-   "line": "Freshly ground black pepper",
-   "original": "Freshly ground black pepper"
-  },
-  {
-   "line": "2 tablespoons unsalted butter, at room temperature",
-   "original": "2 tablespoons unsalted butter, at room temperature"
-  },
-  {
-   "line": "2 1/2 tablespoons paprika",
-   "original": "2 1/2 tablespoons paprika"
-  },
-  {
-   "line": "2 tablespoons salt",
-   "original": "2 tablespoons salt"
-  },
-  {
-   "line": "2 tablespoons garlic powder",
-   "original": "2 tablespoons garlic powder"
-  },
-  {
-   "line": "1 tablespoon black pepper",
-   "original": "1 tablespoon black pepper"
-  },
-  {
-   "line": "1 tablespoon onion powder",
-   "original": "1 tablespoon onion powder"
-  },
-  {
-   "line": "1 tablespoon cayenne pepper",
-   "original": "1 tablespoon cayenne pepper"
-  },
-  {
-   "line": "1 tablespoon dried oregano",
-   "original": "1 tablespoon dried oregano"
-  },
-  {
-   "line": "1 tablespoon dried thyme",
-   "original": "1 tablespoon dried thyme"
-  },
-  {
-   "line": "Recipe from \"New New Orleans Cooking\", by Emeril Lagasse and Jessie Tirsch",
-   "original": "Recipe from \"New New Orleans Cooking\", by Emeril Lagasse and Jessie Tirsch"
-  },
-  {
-   "line": "Published by William Morrow, 1993.",
-   "original": "Published by William Morrow, 1993."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray",
-   "top",
-   "cook",
-   "spray",
-   "cook",
-   "brush",
-   "preheat",
-   "bake",
-   "preheat"
+  "slug": "sausage-egg-cheese-mcgriddles",
+  "name": "Sausage, Egg, & Cheese McGriddles",
+  "paprika_uid": "E8EFB180-2EF3-4A2C-AD07-D47B1973FF06",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 12,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "120g All Purpose Flour",
+      "original": "120g All Purpose Flour"
+    },
+    {
+      "line": "60g Slow Churn Vanilla Ice Cream Whey Protein (Code “FDL save you 15%)",
+      "original": "60g Slow Churn Vanilla Ice Cream Whey Protein (Code “FDL save you 15%)"
+    },
+    {
+      "line": "30g Oatmeal Cream Pie Protein Cookie Butter Powder",
+      "original": "30g Oatmeal Cream Pie Protein Cookie Butter Powder"
+    },
+    {
+      "line": "24g Coconut Flour",
+      "original": "24g Coconut Flour"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Baking Powder",
+      "original": "8g Baking Powder"
+    },
+    {
+      "line": "150g Egg Whites",
+      "original": "150g Egg Whites"
+    },
+    {
+      "line": "300ml Unsweetened Vanilla Almond Milk",
+      "original": "300ml Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "60g Sugar Free Pancake Syrup",
+      "original": "60g Sugar Free Pancake Syrup"
+    },
+    {
+      "line": "4 Large Eggs",
+      "original": "4 Large Eggs"
+    },
+    {
+      "line": "3 Slices Center Cut Bacon",
+      "original": "3 Slices Center Cut Bacon"
+    },
+    {
+      "line": "170 g Reduced Fat Sausage (6 oz)",
+      "original": "6oz Reduced Fat Sausage"
+    },
+    {
+      "line": "2 Slices 2% Sharp Cheddar Cheese",
+      "original": "2 Slices 2% Sharp Cheddar Cheese"
+    },
+    {
+      "line": "12 slices applewood smoked bacon or other thick-cut bacon",
+      "original": "12 slices applewood smoked bacon or other thick-cut bacon"
+    },
+    {
+      "line": "12 (U-10 size) sea scallops",
+      "original": "12 (U-10 size) sea scallops"
+    },
+    {
+      "line": "2 tablespoons Essence, recipe follows",
+      "original": "2 tablespoons Essence, recipe follows"
+    },
+    {
+      "line": "1/2 teaspoon salt",
+      "original": "1/2 teaspoon salt"
+    },
+    {
+      "line": "12 (6-inch) bamboo skewers, soaked in warm water for about 30 minutes",
+      "original": "12 (6-inch) bamboo skewers, soaked in warm water for about 30 minutes"
+    },
+    {
+      "line": "Freshly ground black pepper",
+      "original": "Freshly ground black pepper"
+    },
+    {
+      "line": "2 tablespoons unsalted butter, at room temperature",
+      "original": "2 tablespoons unsalted butter, at room temperature"
+    },
+    {
+      "line": "2 1/2 tablespoons paprika",
+      "original": "2 1/2 tablespoons paprika"
+    },
+    {
+      "line": "2 tablespoons salt",
+      "original": "2 tablespoons salt"
+    },
+    {
+      "line": "2 tablespoons garlic powder",
+      "original": "2 tablespoons garlic powder"
+    },
+    {
+      "line": "1 tablespoon black pepper",
+      "original": "1 tablespoon black pepper"
+    },
+    {
+      "line": "1 tablespoon onion powder",
+      "original": "1 tablespoon onion powder"
+    },
+    {
+      "line": "1 tablespoon cayenne pepper",
+      "original": "1 tablespoon cayenne pepper"
+    },
+    {
+      "line": "1 tablespoon dried oregano",
+      "original": "1 tablespoon dried oregano"
+    },
+    {
+      "line": "1 tablespoon dried thyme",
+      "original": "1 tablespoon dried thyme"
+    },
+    {
+      "line": "Recipe from \"New New Orleans Cooking\", by Emeril Lagasse and Jessie Tirsch",
+      "original": "Recipe from \"New New Orleans Cooking\", by Emeril Lagasse and Jessie Tirsch"
+    },
+    {
+      "line": "Published by William Morrow, 1993.",
+      "original": "Published by William Morrow, 1993."
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "15",
-   "7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 277.0,
-   "fat_g": 12.0,
-   "carbs_g": 17.0,
-   "protein_g": 26.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray",
+      "top",
+      "cook",
+      "spray",
+      "cook",
+      "brush",
+      "preheat",
+      "bake",
+      "preheat"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "15",
+      "7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/sausage-egg-cheese-mcgriddles/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 277.0,
+      "fat_g": 12.0,
+      "carbs_g": 17.0,
+      "protein_g": 26.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/sausage-egg-cheese-mcgriddles/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

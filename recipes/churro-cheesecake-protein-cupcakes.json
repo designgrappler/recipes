@@ -1,93 +1,96 @@
 {
- "slug": "churro-cheesecake-protein-cupcakes",
- "name": "Churro Cheesecake Protein Cupcakes",
- "paprika_uid": "53A34D73-09EB-40CE-BED4-13985F27FBA7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "Makes 16",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 16 Cupcakes"
-  },
-  {
-   "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "50g All Purpose Flour",
-   "original": "50g All Purpose Flour"
-  },
-  {
-   "line": "25g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "25g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "36g Coconut Flour",
-   "original": "36g Coconut Flour"
-  },
-  {
-   "line": "10g Zero Cal Sweetener of your choice",
-   "original": "10g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "8g Ground Cinnamon",
-   "original": "8g Ground Cinnamon"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "275g Plain Nonfat Greek Yogurt",
-   "original": "275g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "275g Egg Whites",
-   "original": "275g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Apple Sauce",
-   "original": "100g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "320g Protein Cheesecake Frosting",
-   "original": "320g Protein Cheesecake Frosting"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "spray",
-   "air fry",
-   "cool",
-   "cook",
-   "mix",
-   "cool"
+  "slug": "churro-cheesecake-protein-cupcakes",
+  "name": "Churro Cheesecake Protein Cupcakes",
+  "paprika_uid": "53A34D73-09EB-40CE-BED4-13985F27FBA7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "Makes 16",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 16 Cupcakes"
+    },
+    {
+      "line": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "50g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "50g All Purpose Flour",
+      "original": "50g All Purpose Flour"
+    },
+    {
+      "line": "25g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "25g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "36g Coconut Flour",
+      "original": "36g Coconut Flour"
+    },
+    {
+      "line": "10g Zero Cal Sweetener of your choice",
+      "original": "10g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "8g Ground Cinnamon",
+      "original": "8g Ground Cinnamon"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "275g Plain Nonfat Greek Yogurt",
+      "original": "275g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "275g Egg Whites",
+      "original": "275g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Apple Sauce",
+      "original": "100g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "320g Protein Cheesecake Frosting",
+      "original": "320g Protein Cheesecake Frosting"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "18"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 85.0,
-   "fat_g": 1.0,
-   "carbs_g": 7.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "spray",
+      "air fry",
+      "cool",
+      "cook",
+      "mix",
+      "cool"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "18"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/churro-cheesecake-protein-cupcakes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 85.0,
+      "fat_g": 1.0,
+      "carbs_g": 7.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/churro-cheesecake-protein-cupcakes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

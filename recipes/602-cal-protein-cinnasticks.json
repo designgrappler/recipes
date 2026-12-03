@@ -1,106 +1,109 @@
 {
- "slug": "602-cal-protein-cinnasticks",
- "name": "602 Cal Protein Cinnasticks",
- "paprika_uid": "D3996B76-794C-4047-B02A-ACFF581F4D54",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 serving",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Dessert Crust"
-  },
-  {
-   "line": "40g Self Rising Flour",
-   "original": "40g Self Rising Flour"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "12g Coconut Flour",
-   "original": "12g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "75g Egg Whites",
-   "original": "75g Egg Whites"
-  },
-  {
-   "heading": "Cinnamon Brown Sugar Outside Coating"
-  },
-  {
-   "line": "20g Brown Sugar (can sub zero cal brown sugar to bring the calories down!)",
-   "original": "20g Brown Sugar (can sub zero cal brown sugar to bring the calories down!)"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Ground Cinnamon",
-   "original": "3g Ground Cinnamon"
-  },
-  {
-   "heading": "Ingredients for Protein Icing (only used half of this)"
-  },
-  {
-   "line": "30g Whey/Casein Blend Vanilla Protein Powder",
-   "original": "30g Whey/Casein Blend Vanilla Protein Powder"
-  },
-  {
-   "line": "15g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)",
-   "original": "15g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  },
-  {
-   "line": "*Added 2g of Fat for the Non Stick Butter Spray on top of crust.",
-   "original": "*Added 2g of Fat for the Non Stick Butter Spray on top of crust."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spread",
-   "cook",
-   "spray",
-   "slice",
-   "drizzle"
+  "slug": "602-cal-protein-cinnasticks",
+  "name": "602 Cal Protein Cinnasticks",
+  "paprika_uid": "D3996B76-794C-4047-B02A-ACFF581F4D54",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 serving",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Dessert Crust"
+    },
+    {
+      "line": "40g Self Rising Flour",
+      "original": "40g Self Rising Flour"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "12g Coconut Flour",
+      "original": "12g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "75g Egg Whites",
+      "original": "75g Egg Whites"
+    },
+    {
+      "heading": "Cinnamon Brown Sugar Outside Coating"
+    },
+    {
+      "line": "20g Brown Sugar (can sub zero cal brown sugar to bring the calories down!)",
+      "original": "20g Brown Sugar (can sub zero cal brown sugar to bring the calories down!)"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Ground Cinnamon",
+      "original": "3g Ground Cinnamon"
+    },
+    {
+      "heading": "Ingredients for Protein Icing (only used half of this)"
+    },
+    {
+      "line": "30g Whey/Casein Blend Vanilla Protein Powder",
+      "original": "30g Whey/Casein Blend Vanilla Protein Powder"
+    },
+    {
+      "line": "15g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)",
+      "original": "15g Powdered Sugar (can sub with zero cal powdered sugar to bring the calories down)"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    },
+    {
+      "line": "*Added 2g of Fat for the Non Stick Butter Spray on top of crust.",
+      "original": "*Added 2g of Fat for the Non Stick Butter Spray on top of crust."
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 602.0,
-   "fat_g": 6.0,
-   "carbs_g": 74.0,
-   "protein_g": 63.0
+  "method_outline": {
+    "steps": [
+      "spread",
+      "cook",
+      "spray",
+      "slice",
+      "drizzle"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/602-cal-protein-cinnasticks/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 602.0,
+      "fat_g": 6.0,
+      "carbs_g": 74.0,
+      "protein_g": 63.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/602-cal-protein-cinnasticks/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

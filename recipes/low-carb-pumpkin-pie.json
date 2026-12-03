@@ -1,86 +1,89 @@
 {
- "slug": "low-carb-pumpkin-pie",
- "name": "Low Carb Pumpkin Pie",
- "paprika_uid": "64451358-15D9-43D1-A979-D0254D6B8C65",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 3 Pies"
-  },
-  {
-   "line": "1 Lavash Bread",
-   "original": "1 Lavash Bread"
-  },
-  {
-   "line": "100g Pure Pumpkin",
-   "original": "100g Pure Pumpkin"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "45g Plain NonFat Greek Yogurt",
-   "original": "45g Plain NonFat Greek Yogurt"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "Dash of Ground Cinnamon",
-   "original": "Dash of Ground Cinnamon"
-  },
-  {
-   "line": "Dash of Pumpkin Spice",
-   "original": "Dash of Pumpkin Spice"
-  },
-  {
-   "line": "10g Egg Whites",
-   "original": "10g Egg Whites"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "slice",
-   "dip",
-   "rest",
-   "spread",
-   "bake",
-   "top",
-   "broil",
-   "cool"
+  "slug": "low-carb-pumpkin-pie",
+  "name": "Low Carb Pumpkin Pie",
+  "paprika_uid": "64451358-15D9-43D1-A979-D0254D6B8C65",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 3 Pies"
+    },
+    {
+      "line": "1 Lavash Bread",
+      "original": "1 Lavash Bread"
+    },
+    {
+      "line": "100g Pure Pumpkin",
+      "original": "100g Pure Pumpkin"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "45g Plain NonFat Greek Yogurt",
+      "original": "45g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "Dash of Ground Cinnamon",
+      "original": "Dash of Ground Cinnamon"
+    },
+    {
+      "line": "Dash of Pumpkin Spice",
+      "original": "Dash of Pumpkin Spice"
+    },
+    {
+      "line": "10g Egg Whites",
+      "original": "10g Egg Whites"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6-8",
-   "1-2"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 85.0,
-   "fat_g": 1.0,
-   "carbs_g": 10.0,
-   "protein_g": 9.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "slice",
+      "dip",
+      "rest",
+      "spread",
+      "bake",
+      "top",
+      "broil",
+      "cool"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6-8",
+      "1-2"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-carb-pumpkin-pie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 85.0,
+      "fat_g": 1.0,
+      "carbs_g": 10.0,
+      "protein_g": 9.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-carb-pumpkin-pie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

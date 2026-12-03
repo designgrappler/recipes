@@ -1,59 +1,62 @@
 {
- "slug": "crumpet-pizza",
- "name": "Crumpet Pizza",
- "paprika_uid": "67D5D968-724D-4E7B-9FEB-31026A2196F8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "2 Crumpets (18g Carbs per)",
-   "original": "2 Crumpets (18g Carbs per)"
-  },
-  {
-   "line": "60g Pizza Sauce of Choice",
-   "original": "60g Pizza Sauce of Choice"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "6 Turkey Pepperonis",
-   "original": "6 Turkey Pepperonis"
-  },
-  {
-   "line": "Nonstick Butter Spray",
-   "original": "Nonstick Butter Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "spray"
+  "slug": "crumpet-pizza",
+  "name": "Crumpet Pizza",
+  "paprika_uid": "67D5D968-724D-4E7B-9FEB-31026A2196F8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "2 Crumpets (18g Carbs per)",
+      "original": "2 Crumpets (18g Carbs per)"
+    },
+    {
+      "line": "60g Pizza Sauce of Choice",
+      "original": "60g Pizza Sauce of Choice"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "6 Turkey Pepperonis",
+      "original": "6 Turkey Pepperonis"
+    },
+    {
+      "line": "Nonstick Butter Spray",
+      "original": "Nonstick Butter Spray"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "6-8",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 141.0,
-   "fat_g": 3.0,
-   "carbs_g": 20.0,
-   "protein_g": 8.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "spray"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "6-8",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/crumpet-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 141.0,
+      "fat_g": 3.0,
+      "carbs_g": 20.0,
+      "protein_g": 8.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/crumpet-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

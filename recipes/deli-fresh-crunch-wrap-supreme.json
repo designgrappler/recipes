@@ -1,75 +1,78 @@
 {
- "slug": "deli-fresh-crunch-wrap-supreme",
- "name": "Deli Fresh Crunch Wrap Supreme",
- "paprika_uid": "93F232AE-4922-4F9C-A177-847FE4D9DBEA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "Makes 2 Sandwiches",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "2 Large Flour Tortillas (mine had 34g carbs per)",
-   "original": "2 Large Flour Tortillas (mine had 34g carbs per)"
-  },
-  {
-   "line": "2 Tostadas",
-   "original": "2 Tostadas"
-  },
-  {
-   "line": "284 g Boars Head Oven Roasted Turkey Breast (10 oz)",
-   "original": "10oz Boars Head Oven Roasted Turkey Breast"
-  },
-  {
-   "line": "42g 2% Mexican Cheese",
-   "original": "42g 2% Mexican Cheese"
-  },
-  {
-   "line": "42g Avocado",
-   "original": "42g Avocado"
-  },
-  {
-   "line": "Lettuce",
-   "original": "Lettuce"
-  },
-  {
-   "line": "Roasted Red Peppers",
-   "original": "Roasted Red Peppers"
-  },
-  {
-   "line": "10g Sriracha",
-   "original": "10g Sriracha"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "heat",
-   "roast",
-   "wrap",
-   "air fry",
-   "top",
-   "cook",
-   "slice"
+  "slug": "deli-fresh-crunch-wrap-supreme",
+  "name": "Deli Fresh Crunch Wrap Supreme",
+  "paprika_uid": "93F232AE-4922-4F9C-A177-847FE4D9DBEA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "Makes 2 Sandwiches",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "2 Large Flour Tortillas (mine had 34g carbs per)",
+      "original": "2 Large Flour Tortillas (mine had 34g carbs per)"
+    },
+    {
+      "line": "2 Tostadas",
+      "original": "2 Tostadas"
+    },
+    {
+      "line": "284 g Boars Head Oven Roasted Turkey Breast (10 oz)",
+      "original": "10oz Boars Head Oven Roasted Turkey Breast"
+    },
+    {
+      "line": "42g 2% Mexican Cheese",
+      "original": "42g 2% Mexican Cheese"
+    },
+    {
+      "line": "42g Avocado",
+      "original": "42g Avocado"
+    },
+    {
+      "line": "Lettuce",
+      "original": "Lettuce"
+    },
+    {
+      "line": "Roasted Red Peppers",
+      "original": "Roasted Red Peppers"
+    },
+    {
+      "line": "10g Sriracha",
+      "original": "10g Sriracha"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "4-6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 508.0,
-   "fat_g": 17.0,
-   "carbs_g": 47.0,
-   "protein_g": 44.0
+  "method_outline": {
+    "steps": [
+      "heat",
+      "roast",
+      "wrap",
+      "air fry",
+      "top",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "4-6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/deli-fresh-crunch-wrap-supreme/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 508.0,
+      "fat_g": 17.0,
+      "carbs_g": 47.0,
+      "protein_g": 44.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/deli-fresh-crunch-wrap-supreme/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

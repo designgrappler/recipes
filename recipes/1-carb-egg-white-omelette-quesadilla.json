@@ -1,68 +1,71 @@
 {
- "slug": "1-carb-egg-white-omelette-quesadilla",
- "name": "1 Carb Egg White Omelette Quesadilla",
- "paprika_uid": "861094D4-6737-4D45-A4FB-4C1C73F1777A",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "250g Egg Whites",
-   "original": "250g Egg Whites"
-  },
-  {
-   "line": "30g Green Onion",
-   "original": "30g Green Onion"
-  },
-  {
-   "line": "1 Clove Garlic",
-   "original": "1 Clove Garlic"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "42g Part Skim Mozzarella",
-   "original": "42g Part Skim Mozzarella"
-  },
-  {
-   "line": "10g Sriracha (Optional)",
-   "original": "10g Sriracha (Optional)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "cook",
-   "saute",
-   "cook",
-   "top",
-   "cook",
-   "slice"
+  "slug": "1-carb-egg-white-omelette-quesadilla",
+  "name": "1 Carb Egg White Omelette Quesadilla",
+  "paprika_uid": "861094D4-6737-4D45-A4FB-4C1C73F1777A",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "250g Egg Whites",
+      "original": "250g Egg Whites"
+    },
+    {
+      "line": "30g Green Onion",
+      "original": "30g Green Onion"
+    },
+    {
+      "line": "1 Clove Garlic",
+      "original": "1 Clove Garlic"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "42g Part Skim Mozzarella",
+      "original": "42g Part Skim Mozzarella"
+    },
+    {
+      "line": "10g Sriracha (Optional)",
+      "original": "10g Sriracha (Optional)"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": [
-   "3-4",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 223.0,
-   "fat_g": 7.0,
-   "carbs_g": 1.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "cook",
+      "saute",
+      "cook",
+      "top",
+      "cook",
+      "slice"
+    ],
+    "oven_temp_f": null,
+    "times_min": [
+      "3-4",
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/1-carb-egg-white-omelette-quesadilla/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 223.0,
+      "fat_g": 7.0,
+      "carbs_g": 1.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/1-carb-egg-white-omelette-quesadilla/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

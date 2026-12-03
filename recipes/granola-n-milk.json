@@ -1,49 +1,52 @@
 {
- "slug": "granola-n-milk",
- "name": "Granola N Milk",
- "paprika_uid": "FF58C0E0-D474-4564-A73E-3EAEC60AC8CE",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "0.25 cup Gluten Free Real Cocoa Sunflower Cereal",
-   "original": "0.25 cup Gluten Free Real Cocoa Sunflower Cereal"
+  "slug": "granola-n-milk",
+  "name": "Granola N Milk",
+  "paprika_uid": "FF58C0E0-D474-4564-A73E-3EAEC60AC8CE",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "0.25 cup Gluten Free Real Cocoa Sunflower Cereal",
+      "original": "0.25 cup Gluten Free Real Cocoa Sunflower Cereal"
+    },
+    {
+      "line": "0.25 cup Rice & Shine Mix",
+      "original": "0.25 cup Rice & Shine Mix"
+    },
+    {
+      "line": "0.5 cup cereal Flax Plus Pumpkin Flax Granola",
+      "original": "0.5 cup cereal Flax Plus Pumpkin Flax Granola"
+    },
+    {
+      "line": "0.5 cup A2 Protein Organic whole Milk",
+      "original": "0.5 cup A2 Protein Organic whole Milk"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "0.25 cup Rice & Shine Mix",
-   "original": "0.25 cup Rice & Shine Mix"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 422.0,
+      "fat_g": 24.0,
+      "carbs_g": 43.0,
+      "protein_g": 13.0
+    },
+    "note": null
   },
-  {
-   "line": "0.5 cup cereal Flax Plus Pumpkin Flax Granola",
-   "original": "0.5 cup cereal Flax Plus Pumpkin Flax Granola"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/?s=Granola%20N%20Milk",
+    "exact_page": false
   },
-  {
-   "line": "0.5 cup A2 Protein Organic whole Milk",
-   "original": "0.5 cup A2 Protein Organic whole Milk"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 422.0,
-   "fat_g": 24.0,
-   "carbs_g": 43.0,
-   "protein_g": 13.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/?s=Granola%20N%20Milk",
-  "exact_page": false
- },
- "photo": false
+  "photo": false,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

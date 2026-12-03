@@ -1,228 +1,231 @@
 {
- "slug": "spinach-and-alfredo-white-pizza",
- "name": "Spinach and Alfredo White Pizza",
- "paprika_uid": "131328BB-1A28-4EF6-8BF6-A0AED70EE9DA",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Pizza Dough"
-  },
-  {
-   "line": "45g All Purpose Flour",
-   "original": "45g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder",
-   "original": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder"
-  },
-  {
-   "line": "100g Plain Non-Fat Greek Yogurt",
-   "original": "100g Plain Non-Fat Greek Yogurt"
-  },
-  {
-   "line": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)",
-   "original": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)"
-  },
-  {
-   "heading": "Toppings"
-  },
-  {
-   "line": "60g Light Alfredo Sauce",
-   "original": "60g Light Alfredo Sauce"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "30g Reduced Guilt Creamy Spinach & Kale Dip from Trader Joes",
-   "original": "30g Reduced Guilt Creamy Spinach & Kale Dip from Trader Joes"
-  },
-  {
-   "line": "1/4 cup plus 2 tablespoons sugar",
-   "original": "1/4 cup plus 2 tablespoons sugar"
-  },
-  {
-   "line": "1 tablespoon water",
-   "original": "1 tablespoon water"
-  },
-  {
-   "line": "1/2 cup sliced almonds",
-   "original": "1/2 cup sliced almonds"
-  },
-  {
-   "line": "4 oranges",
-   "original": "4 oranges"
-  },
-  {
-   "line": "1/4 cup Champagne or white wine vinegar",
-   "original": "1/4 cup Champagne or white wine vinegar"
-  },
-  {
-   "line": "1/4 cup extra-virgin olive oil",
-   "original": "1/4 cup extra-virgin olive oil"
-  },
-  {
-   "line": "1/2 teaspoon orange zest",
-   "original": "1/2 teaspoon orange zest"
-  },
-  {
-   "line": "1/4 teaspoon salt, plus more for seasoning salad",
-   "original": "1/4 teaspoon salt, plus more for seasoning salad"
-  },
-  {
-   "line": "1/8 teaspoon cayenne pepper",
-   "original": "1/8 teaspoon cayenne pepper"
-  },
-  {
-   "line": "284 g baby spinach (6 cups), washed and dried (10 oz)",
-   "original": "10 ounces baby spinach (6 cups), washed and dried"
-  },
-  {
-   "line": "1 cup thinly sliced celery",
-   "original": "1 cup thinly sliced celery"
-  },
-  {
-   "line": "1/2 cup thinly sliced red onions",
-   "original": "1/2 cup thinly sliced red onions"
-  },
-  {
-   "line": "Freshly ground black pepper",
-   "original": "Freshly ground black pepper"
-  },
-  {
-   "line": "1 tablespoon extra-virgin olive oil",
-   "original": "1 tablespoon extra-virgin olive oil"
-  },
-  {
-   "line": "2 garlic cloves, thinly sliced",
-   "original": "2 garlic cloves, thinly sliced"
-  },
-  {
-   "line": "2 tablespoons chopped fresh tarragon",
-   "original": "2 tablespoons chopped fresh tarragon"
-  },
-  {
-   "line": "2 ½ pounds littleneck clams (about 30 clams), scrubbed",
-   "original": "2 ½ pounds littleneck clams (about 30 clams), scrubbed"
-  },
-  {
-   "line": "¼ cup minced chives",
-   "original": "¼ cup minced chives"
-  },
-  {
-   "line": "Grated zest of 1 lime",
-   "original": "Grated zest of 1 lime"
-  },
-  {
-   "line": "Pinch red pepper flakes",
-   "original": "Pinch red pepper flakes"
-  },
-  {
-   "line": "2 tablespoons unsalted butter",
-   "original": "2 tablespoons unsalted butter"
-  },
-  {
-   "line": "1 ½ tablespoons lime juice",
-   "original": "1 ½ tablespoons lime juice"
-  },
-  {
-   "heading": "For ribs"
-  },
-  {
-   "line": "8 large garlic cloves",
-   "original": "8 large garlic cloves"
-  },
-  {
-   "line": "2 tablespoons finely chopped rosemary",
-   "original": "2 tablespoons finely chopped rosemary"
-  },
-  {
-   "line": "2 tablespoons packed dark brown sugar",
-   "original": "2 tablespoons packed dark brown sugar"
-  },
-  {
-   "line": "2 tablespoons balsamic vinegar",
-   "original": "2 tablespoons balsamic vinegar"
-  },
-  {
-   "line": "1 teaspoon cayenne",
-   "original": "1 teaspoon cayenne"
-  },
-  {
-   "line": "3629 g baby back pork ribs (8 racks; see cooks' note, below) (8 lb)",
-   "original": "8 pounds baby back pork ribs (8 racks; see cooks' note, below)"
-  },
-  {
-   "line": "1 cup water",
-   "original": "1 cup water"
-  },
-  {
-   "heading": "For glaze"
-  },
-  {
-   "line": "2 cups hot water",
-   "original": "2 cups hot water"
-  },
-  {
-   "line": "1 cup balsamic vinegar",
-   "original": "1 cup balsamic vinegar"
-  },
-  {
-   "line": "1/2 cup packed dark brown sugar",
-   "original": "1/2 cup packed dark brown sugar"
-  },
-  {
-   "line": "Equipment: 2 large roasting pans",
-   "original": "Equipment: 2 large roasting pans"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "bake",
-   "top",
-   "grease",
-   "combine",
-   "cook"
+  "slug": "spinach-and-alfredo-white-pizza",
+  "name": "Spinach and Alfredo White Pizza",
+  "paprika_uid": "131328BB-1A28-4EF6-8BF6-A0AED70EE9DA",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Pizza Dough"
+    },
+    {
+      "line": "45g All Purpose Flour",
+      "original": "45g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder",
+      "original": "Dash of Oregano, Sea Salt, Basil, and Garlic Powder"
+    },
+    {
+      "line": "100g Plain Non-Fat Greek Yogurt",
+      "original": "100g Plain Non-Fat Greek Yogurt"
+    },
+    {
+      "line": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)",
+      "original": "70g Egg Whites (can sub 1 whole large egg if you want for the egg whites)"
+    },
+    {
+      "heading": "Toppings"
+    },
+    {
+      "line": "60g Light Alfredo Sauce",
+      "original": "60g Light Alfredo Sauce"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "30g Reduced Guilt Creamy Spinach & Kale Dip from Trader Joes",
+      "original": "30g Reduced Guilt Creamy Spinach & Kale Dip from Trader Joes"
+    },
+    {
+      "line": "1/4 cup plus 2 tablespoons sugar",
+      "original": "1/4 cup plus 2 tablespoons sugar"
+    },
+    {
+      "line": "1 tablespoon water",
+      "original": "1 tablespoon water"
+    },
+    {
+      "line": "1/2 cup sliced almonds",
+      "original": "1/2 cup sliced almonds"
+    },
+    {
+      "line": "4 oranges",
+      "original": "4 oranges"
+    },
+    {
+      "line": "1/4 cup Champagne or white wine vinegar",
+      "original": "1/4 cup Champagne or white wine vinegar"
+    },
+    {
+      "line": "1/4 cup extra-virgin olive oil",
+      "original": "1/4 cup extra-virgin olive oil"
+    },
+    {
+      "line": "1/2 teaspoon orange zest",
+      "original": "1/2 teaspoon orange zest"
+    },
+    {
+      "line": "1/4 teaspoon salt, plus more for seasoning salad",
+      "original": "1/4 teaspoon salt, plus more for seasoning salad"
+    },
+    {
+      "line": "1/8 teaspoon cayenne pepper",
+      "original": "1/8 teaspoon cayenne pepper"
+    },
+    {
+      "line": "284 g baby spinach (6 cups), washed and dried (10 oz)",
+      "original": "10 ounces baby spinach (6 cups), washed and dried"
+    },
+    {
+      "line": "1 cup thinly sliced celery",
+      "original": "1 cup thinly sliced celery"
+    },
+    {
+      "line": "1/2 cup thinly sliced red onions",
+      "original": "1/2 cup thinly sliced red onions"
+    },
+    {
+      "line": "Freshly ground black pepper",
+      "original": "Freshly ground black pepper"
+    },
+    {
+      "line": "1 tablespoon extra-virgin olive oil",
+      "original": "1 tablespoon extra-virgin olive oil"
+    },
+    {
+      "line": "2 garlic cloves, thinly sliced",
+      "original": "2 garlic cloves, thinly sliced"
+    },
+    {
+      "line": "2 tablespoons chopped fresh tarragon",
+      "original": "2 tablespoons chopped fresh tarragon"
+    },
+    {
+      "line": "2 ½ pounds littleneck clams (about 30 clams), scrubbed",
+      "original": "2 ½ pounds littleneck clams (about 30 clams), scrubbed"
+    },
+    {
+      "line": "¼ cup minced chives",
+      "original": "¼ cup minced chives"
+    },
+    {
+      "line": "Grated zest of 1 lime",
+      "original": "Grated zest of 1 lime"
+    },
+    {
+      "line": "Pinch red pepper flakes",
+      "original": "Pinch red pepper flakes"
+    },
+    {
+      "line": "2 tablespoons unsalted butter",
+      "original": "2 tablespoons unsalted butter"
+    },
+    {
+      "line": "1 ½ tablespoons lime juice",
+      "original": "1 ½ tablespoons lime juice"
+    },
+    {
+      "heading": "For ribs"
+    },
+    {
+      "line": "8 large garlic cloves",
+      "original": "8 large garlic cloves"
+    },
+    {
+      "line": "2 tablespoons finely chopped rosemary",
+      "original": "2 tablespoons finely chopped rosemary"
+    },
+    {
+      "line": "2 tablespoons packed dark brown sugar",
+      "original": "2 tablespoons packed dark brown sugar"
+    },
+    {
+      "line": "2 tablespoons balsamic vinegar",
+      "original": "2 tablespoons balsamic vinegar"
+    },
+    {
+      "line": "1 teaspoon cayenne",
+      "original": "1 teaspoon cayenne"
+    },
+    {
+      "line": "3629 g baby back pork ribs (8 racks; see cooks' note, below) (8 lb)",
+      "original": "8 pounds baby back pork ribs (8 racks; see cooks' note, below)"
+    },
+    {
+      "line": "1 cup water",
+      "original": "1 cup water"
+    },
+    {
+      "heading": "For glaze"
+    },
+    {
+      "line": "2 cups hot water",
+      "original": "2 cups hot water"
+    },
+    {
+      "line": "1 cup balsamic vinegar",
+      "original": "1 cup balsamic vinegar"
+    },
+    {
+      "line": "1/2 cup packed dark brown sugar",
+      "original": "1/2 cup packed dark brown sugar"
+    },
+    {
+      "line": "Equipment: 2 large roasting pans",
+      "original": "Equipment: 2 large roasting pans"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "3-5",
-   "4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 411.0,
-   "fat_g": 11.0,
-   "carbs_g": 47.0,
-   "protein_g": 31.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "bake",
+      "top",
+      "grease",
+      "combine",
+      "cook"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "3-5",
+      "4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/spinach-and-alfredo-white-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 411.0,
+      "fat_g": 11.0,
+      "carbs_g": 47.0,
+      "protein_g": 31.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/spinach-and-alfredo-white-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,59 +1,62 @@
 {
- "slug": "english-muffin-pizza",
- "name": "English Muffin Pizza",
- "paprika_uid": "4450170A-C6D0-40C3-9043-A213D605123C",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "1 English Muffin",
-   "original": "1 English Muffin"
-  },
-  {
-   "line": "60g Pizza Sauce of Choice",
-   "original": "60g Pizza Sauce of Choice"
-  },
-  {
-   "line": "28g Light Shredded Mozzarella",
-   "original": "28g Light Shredded Mozzarella"
-  },
-  {
-   "line": "6 Turkey Pepperonis",
-   "original": "6 Turkey Pepperonis"
-  },
-  {
-   "line": "Nonstick Butter Spray",
-   "original": "Nonstick Butter Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "slice"
+  "slug": "english-muffin-pizza",
+  "name": "English Muffin Pizza",
+  "paprika_uid": "4450170A-C6D0-40C3-9043-A213D605123C",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "1 English Muffin",
+      "original": "1 English Muffin"
+    },
+    {
+      "line": "60g Pizza Sauce of Choice",
+      "original": "60g Pizza Sauce of Choice"
+    },
+    {
+      "line": "28g Light Shredded Mozzarella",
+      "original": "28g Light Shredded Mozzarella"
+    },
+    {
+      "line": "6 Turkey Pepperonis",
+      "original": "6 Turkey Pepperonis"
+    },
+    {
+      "line": "Nonstick Butter Spray",
+      "original": "Nonstick Butter Spray"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "6-8",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 215.0,
-   "fat_g": 6.0,
-   "carbs_g": 29.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "6-8",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/english-muffin-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 215.0,
+      "fat_g": 6.0,
+      "carbs_g": 29.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/english-muffin-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

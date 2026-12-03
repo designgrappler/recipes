@@ -1,55 +1,58 @@
 {
- "slug": "english-muffin-pizzas",
- "name": "English Muffin Pizzas",
- "paprika_uid": "79B81FC8-9AF5-491E-B8A5-77F91BB52FC1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 6.0,
- "servings_label": "Makes 6",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "3 English Muffins",
-   "original": "3 English Muffins"
-  },
-  {
-   "line": "180g Pizza Sauce of Choice",
-   "original": "180g Pizza Sauce of Choice"
-  },
-  {
-   "line": "84g Light Shredded Mozzarella",
-   "original": "84g Light Shredded Mozzarella"
-  },
-  {
-   "line": "9 Turkey Pepperonis",
-   "original": "9 Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "air fry"
+  "slug": "english-muffin-pizzas",
+  "name": "English Muffin Pizzas",
+  "paprika_uid": "79B81FC8-9AF5-491E-B8A5-77F91BB52FC1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 6.0,
+  "servings_label": "Makes 6",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "3 English Muffins",
+      "original": "3 English Muffins"
+    },
+    {
+      "line": "180g Pizza Sauce of Choice",
+      "original": "180g Pizza Sauce of Choice"
+    },
+    {
+      "line": "84g Light Shredded Mozzarella",
+      "original": "84g Light Shredded Mozzarella"
+    },
+    {
+      "line": "9 Turkey Pepperonis",
+      "original": "9 Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "6",
-   "5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 215.0,
-   "fat_g": 6.0,
-   "carbs_g": 29.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "6",
+      "5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/english-muffin-pizzas/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 215.0,
+      "fat_g": 6.0,
+      "carbs_g": 29.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/english-muffin-pizzas/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

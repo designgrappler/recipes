@@ -1,197 +1,200 @@
 {
- "slug": "butterfinger-lovers-protein-cake",
- "name": "Butterfinger Lovers Protein Cake!",
- "paprika_uid": "7AF1FEE8-C810-4DA4-8624-167FE45285E6",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10,
- "servings_label": "Makes 2 8in Cakes, 5 slices",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for PB Layer (makes 2 8in Cakes)"
-  },
-  {
-   "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "25g All Purpose Flour",
-   "original": "25g All Purpose Flour"
-  },
-  {
-   "line": "12g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "12g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "18g Coconut Flour",
-   "original": "18g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "130g Plain Nonfat Greek Yogurt",
-   "original": "130g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "130g Egg Whites",
-   "original": "130g Egg Whites"
-  },
-  {
-   "line": "50g Unsweetened Apple Sauce",
-   "original": "50g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Chocolate Layer (makes 2 8in Cakes)"
-  },
-  {
-   "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "25g All Purpose Flour",
-   "original": "25g All Purpose Flour"
-  },
-  {
-   "line": "15g Brownie Batter Protein Cookie Butter Powder",
-   "original": "15g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "15g Black Cocoa Powder",
-   "original": "15g Black Cocoa Powder"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "5g Baking Powder",
-   "original": "5g Baking Powder"
-  },
-  {
-   "line": "130g Plain Nonfat Greek Yogurt",
-   "original": "130g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "130g Egg Whites",
-   "original": "130g Egg Whites"
-  },
-  {
-   "line": "50g Unsweetened Apple Sauce",
-   "original": "50g Unsweetened Apple Sauce"
-  },
-  {
-   "heading": "Ingredients for Protein Frosting"
-  },
-  {
-   "line": "128g Protein Cheesecake Frosting",
-   "original": "128g Protein Cheesecake Frosting"
-  },
-  {
-   "line": "1/2 cup Spanish paprika",
-   "original": "1/2 cup Spanish paprika"
-  },
-  {
-   "line": "1/4 cup New Mexican chile powder",
-   "original": "1/4 cup New Mexican chile powder"
-  },
-  {
-   "line": "1 tablespoon garlic powder",
-   "original": "1 tablespoon garlic powder"
-  },
-  {
-   "line": "1 tablespoon onion powder",
-   "original": "1 tablespoon onion powder"
-  },
-  {
-   "line": "1 tablespoon dried oregano",
-   "original": "1 tablespoon dried oregano"
-  },
-  {
-   "line": "1 tablespoon dried thyme",
-   "original": "1 tablespoon dried thyme"
-  },
-  {
-   "line": "1 1/2 teaspoons chile de arbol",
-   "original": "1 1/2 teaspoons chile de arbol"
-  },
-  {
-   "line": "1/4 to 1/2 teaspoon cayenne powder",
-   "original": "1/4 to 1/2 teaspoon cayenne powder"
-  },
-  {
-   "line": "1 1/2 cups kosher salt",
-   "original": "1 1/2 cups kosher salt"
-  },
-  {
-   "line": "1/4 cup light brown sugar",
-   "original": "1/4 cup light brown sugar"
-  },
-  {
-   "line": "4 whole cloves garlic",
-   "original": "4 whole cloves garlic"
-  },
-  {
-   "line": "2 fresh bay leaves",
-   "original": "2 fresh bay leaves"
-  },
-  {
-   "line": "1 large Spanish onion, quartered",
-   "original": "1 large Spanish onion, quartered"
-  },
-  {
-   "line": "One 18-20 pound fresh turkey",
-   "original": "One 18-20 pound fresh turkey"
-  },
-  {
-   "line": "1/4 cup canola oil",
-   "original": "1/4 cup canola oil"
-  },
-  {
-   "line": "Special equipment: 3 cups hickory or apple chips if desired, soaked in cold water for 1 hour",
-   "original": "Special equipment: 3 cups hickory or apple chips if desired, soaked in cold water for 1 hour"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "layer",
-   "spray",
-   "bake",
-   "cool",
-   "cook",
-   "whisk",
-   "rinse",
-   "fill",
-   "grill",
-   "top"
+  "slug": "butterfinger-lovers-protein-cake",
+  "name": "Butterfinger Lovers Protein Cake!",
+  "paprika_uid": "7AF1FEE8-C810-4DA4-8624-167FE45285E6",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10,
+  "servings_label": "Makes 2 8in Cakes, 5 slices",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for PB Layer (makes 2 8in Cakes)"
+    },
+    {
+      "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "25g All Purpose Flour",
+      "original": "25g All Purpose Flour"
+    },
+    {
+      "line": "12g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "12g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "18g Coconut Flour",
+      "original": "18g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "130g Plain Nonfat Greek Yogurt",
+      "original": "130g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "130g Egg Whites",
+      "original": "130g Egg Whites"
+    },
+    {
+      "line": "50g Unsweetened Apple Sauce",
+      "original": "50g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Chocolate Layer (makes 2 8in Cakes)"
+    },
+    {
+      "line": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "25g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "25g All Purpose Flour",
+      "original": "25g All Purpose Flour"
+    },
+    {
+      "line": "15g Brownie Batter Protein Cookie Butter Powder",
+      "original": "15g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "15g Black Cocoa Powder",
+      "original": "15g Black Cocoa Powder"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "5g Baking Powder",
+      "original": "5g Baking Powder"
+    },
+    {
+      "line": "130g Plain Nonfat Greek Yogurt",
+      "original": "130g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "130g Egg Whites",
+      "original": "130g Egg Whites"
+    },
+    {
+      "line": "50g Unsweetened Apple Sauce",
+      "original": "50g Unsweetened Apple Sauce"
+    },
+    {
+      "heading": "Ingredients for Protein Frosting"
+    },
+    {
+      "line": "128g Protein Cheesecake Frosting",
+      "original": "128g Protein Cheesecake Frosting"
+    },
+    {
+      "line": "1/2 cup Spanish paprika",
+      "original": "1/2 cup Spanish paprika"
+    },
+    {
+      "line": "1/4 cup New Mexican chile powder",
+      "original": "1/4 cup New Mexican chile powder"
+    },
+    {
+      "line": "1 tablespoon garlic powder",
+      "original": "1 tablespoon garlic powder"
+    },
+    {
+      "line": "1 tablespoon onion powder",
+      "original": "1 tablespoon onion powder"
+    },
+    {
+      "line": "1 tablespoon dried oregano",
+      "original": "1 tablespoon dried oregano"
+    },
+    {
+      "line": "1 tablespoon dried thyme",
+      "original": "1 tablespoon dried thyme"
+    },
+    {
+      "line": "1 1/2 teaspoons chile de arbol",
+      "original": "1 1/2 teaspoons chile de arbol"
+    },
+    {
+      "line": "1/4 to 1/2 teaspoon cayenne powder",
+      "original": "1/4 to 1/2 teaspoon cayenne powder"
+    },
+    {
+      "line": "1 1/2 cups kosher salt",
+      "original": "1 1/2 cups kosher salt"
+    },
+    {
+      "line": "1/4 cup light brown sugar",
+      "original": "1/4 cup light brown sugar"
+    },
+    {
+      "line": "4 whole cloves garlic",
+      "original": "4 whole cloves garlic"
+    },
+    {
+      "line": "2 fresh bay leaves",
+      "original": "2 fresh bay leaves"
+    },
+    {
+      "line": "1 large Spanish onion, quartered",
+      "original": "1 large Spanish onion, quartered"
+    },
+    {
+      "line": "One 18-20 pound fresh turkey",
+      "original": "One 18-20 pound fresh turkey"
+    },
+    {
+      "line": "1/4 cup canola oil",
+      "original": "1/4 cup canola oil"
+    },
+    {
+      "line": "Special equipment: 3 cups hickory or apple chips if desired, soaked in cold water for 1 hour",
+      "original": "Special equipment: 3 cups hickory or apple chips if desired, soaked in cold water for 1 hour"
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "20",
-   "18-20",
-   "15"
-  ]
- },
- "macros": {
-  "status": "estimate",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 103,
-   "fat_g": 1.1,
-   "carbs_g": 10.5,
-   "protein_g": 14.2
+  "method_outline": {
+    "steps": [
+      "layer",
+      "spray",
+      "bake",
+      "cool",
+      "cook",
+      "whisk",
+      "rinse",
+      "fill",
+      "grill",
+      "top"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "20",
+      "18-20",
+      "15"
+    ]
   },
-  "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/butterfinger-lovers-protein-cake/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 103,
+      "fat_g": 1.1,
+      "carbs_g": 10.5,
+      "protein_g": 14.2
+    },
+    "note": "Estimated from ingredients with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein)."
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/butterfinger-lovers-protein-cake/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

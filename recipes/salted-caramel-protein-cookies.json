@@ -1,211 +1,214 @@
 {
- "slug": "salted-caramel-protein-cookies",
- "name": "Salted Caramel Protein Cookies",
- "paprika_uid": "964311BC-9952-4682-82BC-4C68A37EF584",
- "category": "Flexible Dieting Lifestyle",
- "servings": 18.0,
- "servings_label": "Makes 18 Cookies",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 18 Cookies"
-  },
-  {
-   "line": "60g Flex Brands Vanilla Whey Protein Powder (“FDL” Save 15%)",
-   "original": "60g Flex Brands Vanilla Whey Protein Powder (“FDL” Save 15%)"
-  },
-  {
-   "line": "40g Salted Caramel Protein Cookie Butter Powder*",
-   "original": "40g Salted Caramel Protein Cookie Butter Powder*"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "20g Almond Flour",
-   "original": "20g Almond Flour"
-  },
-  {
-   "line": "10g Coconut Flour",
-   "original": "10g Coconut Flour"
-  },
-  {
-   "line": "5g Zero Cal Sweetener of your choice",
-   "original": "5g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Soda",
-   "original": "4g Baking Soda"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "100g Plain Non Fat Greek Yogurt",
-   "original": "100g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "60g Sugar Free Maple Syrup",
-   "original": "60g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "2 Large Egg",
-   "original": "2 Large Egg"
-  },
-  {
-   "line": "30g Butterscotch Chips",
-   "original": "30g Butterscotch Chips"
-  },
-  {
-   "line": "* Caramel Sauce (macros are without caramel sauce)",
-   "original": "* Caramel Sauce (macros are without caramel sauce)"
-  },
-  {
-   "line": "Sea Salt Flakes",
-   "original": "Sea Salt Flakes"
-  },
-  {
-   "line": "*Macros are without Caramel drizzle to make it easier for you to track and customize.",
-   "original": "*Macros are without Caramel drizzle to make it easier for you to track and customize."
-  },
-  {
-   "line": "¼ cup (½ stick) salted butter",
-   "original": "¼ cup (½ stick) salted butter"
-  },
-  {
-   "line": "½ vanilla bean, split lengthwise",
-   "original": "½ vanilla bean, split lengthwise"
-  },
-  {
-   "line": "Basic Tart Dough [Click for recipe](https://www.bonappetit.com/recipe/extra-flaky-pastry-dough)",
-   "original": "Basic Tart Dough [Click for recipe](https://www.bonappetit.com/recipe/extra-flaky-pastry-dough)"
-  },
-  {
-   "line": "All-purpose flour (for dusting)",
-   "original": "All-purpose flour (for dusting)"
-  },
-  {
-   "line": "454 g baking apples (such as Pink Lady; about 2 large), scrubbed, sliced ⅛” thick (1 lb)",
-   "original": "1 pound baking apples (such as Pink Lady; about 2 large), scrubbed, sliced ⅛” thick"
-  },
-  {
-   "line": "3 tablespoons dark muscovado or dark brown sugar",
-   "original": "3 tablespoons dark muscovado or dark brown sugar"
-  },
-  {
-   "line": "1 large egg",
-   "original": "1 large egg"
-  },
-  {
-   "line": "1 tablespoon granulated sugar",
-   "original": "1 tablespoon granulated sugar"
-  },
-  {
-   "line": "2 tablespoons pure maple syrup",
-   "original": "2 tablespoons pure maple syrup"
-  },
-  {
-   "line": "**Flaky tart dough (1 galette/pie)**",
-   "original": "**Flaky tart dough (1 galette/pie)**"
-  },
-  {
-   "line": "1½ tsp. sugar",
-   "original": "1½ tsp. sugar"
-  },
-  {
-   "line": "¾ tsp. kosher salt",
-   "original": "¾ tsp. kosher salt"
-  },
-  {
-   "line": "1⅓ cups (180 g) all-purpose flour, plus more for surface",
-   "original": "1⅓ cups (180 g) all-purpose flour, plus more for surface"
-  },
-  {
-   "line": "¾ cup (1½ sticks) chilled unsalted butter",
-   "original": "¾ cup (1½ sticks) chilled unsalted butter"
-  },
-  {
-   "line": "16 cups 1-inch bread cubes, white or sourdough (1 1/2 pound loaf)",
-   "original": "16 cups 1-inch bread cubes, white or sourdough (1 1/2 pound loaf)"
-  },
-  {
-   "line": "8 tablespoons (1 stick) unsalted butter",
-   "original": "8 tablespoons (1 stick) unsalted butter"
-  },
-  {
-   "line": "2 cups medium-diced yellow onion (2 onions)",
-   "original": "2 cups medium-diced yellow onion (2 onions)"
-  },
-  {
-   "line": "1 cup medium-diced celery (2 stalks)",
-   "original": "1 cup medium-diced celery (2 stalks)"
-  },
-  {
-   "line": "2 Granny Smith apples, unpeeled, cored and large-diced",
-   "original": "2 Granny Smith apples, unpeeled, cored and large-diced"
-  },
-  {
-   "line": "2 tablespoons chopped flat-leaf parsley",
-   "original": "2 tablespoons chopped flat-leaf parsley"
-  },
-  {
-   "line": "1 tablespoon kosher salt",
-   "original": "1 tablespoon kosher salt"
-  },
-  {
-   "line": "1 teaspoon freshly ground black pepper",
-   "original": "1 teaspoon freshly ground black pepper"
-  },
-  {
-   "line": "340 g sweet or spicy Italian sausage, casings removed (3/4 lb)",
-   "original": "3/4 pound sweet or spicy Italian sausage, casings removed"
-  },
-  {
-   "line": "1 cup chicken stock",
-   "original": "1 cup chicken stock"
-  },
-  {
-   "line": "1 cup dried cranberries",
-   "original": "1 cup dried cranberries"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "fold",
-   "line",
-   "cook",
-   "bake",
-   "dip",
-   "cool",
-   "whisk",
-   "cut",
-   "toss"
+  "slug": "salted-caramel-protein-cookies",
+  "name": "Salted Caramel Protein Cookies",
+  "paprika_uid": "964311BC-9952-4682-82BC-4C68A37EF584",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 18.0,
+  "servings_label": "Makes 18 Cookies",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 18 Cookies"
+    },
+    {
+      "line": "60g Flex Brands Vanilla Whey Protein Powder (“FDL” Save 15%)",
+      "original": "60g Flex Brands Vanilla Whey Protein Powder (“FDL” Save 15%)"
+    },
+    {
+      "line": "40g Salted Caramel Protein Cookie Butter Powder*",
+      "original": "40g Salted Caramel Protein Cookie Butter Powder*"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "20g Almond Flour",
+      "original": "20g Almond Flour"
+    },
+    {
+      "line": "10g Coconut Flour",
+      "original": "10g Coconut Flour"
+    },
+    {
+      "line": "5g Zero Cal Sweetener of your choice",
+      "original": "5g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Soda",
+      "original": "4g Baking Soda"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "100g Plain Non Fat Greek Yogurt",
+      "original": "100g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "60g Sugar Free Maple Syrup",
+      "original": "60g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "2 Large Egg",
+      "original": "2 Large Egg"
+    },
+    {
+      "line": "30g Butterscotch Chips",
+      "original": "30g Butterscotch Chips"
+    },
+    {
+      "line": "* Caramel Sauce (macros are without caramel sauce)",
+      "original": "* Caramel Sauce (macros are without caramel sauce)"
+    },
+    {
+      "line": "Sea Salt Flakes",
+      "original": "Sea Salt Flakes"
+    },
+    {
+      "line": "*Macros are without Caramel drizzle to make it easier for you to track and customize.",
+      "original": "*Macros are without Caramel drizzle to make it easier for you to track and customize."
+    },
+    {
+      "line": "¼ cup (½ stick) salted butter",
+      "original": "¼ cup (½ stick) salted butter"
+    },
+    {
+      "line": "½ vanilla bean, split lengthwise",
+      "original": "½ vanilla bean, split lengthwise"
+    },
+    {
+      "line": "Basic Tart Dough [Click for recipe](https://www.bonappetit.com/recipe/extra-flaky-pastry-dough)",
+      "original": "Basic Tart Dough [Click for recipe](https://www.bonappetit.com/recipe/extra-flaky-pastry-dough)"
+    },
+    {
+      "line": "All-purpose flour (for dusting)",
+      "original": "All-purpose flour (for dusting)"
+    },
+    {
+      "line": "454 g baking apples (such as Pink Lady; about 2 large), scrubbed, sliced ⅛” thick (1 lb)",
+      "original": "1 pound baking apples (such as Pink Lady; about 2 large), scrubbed, sliced ⅛” thick"
+    },
+    {
+      "line": "3 tablespoons dark muscovado or dark brown sugar",
+      "original": "3 tablespoons dark muscovado or dark brown sugar"
+    },
+    {
+      "line": "1 large egg",
+      "original": "1 large egg"
+    },
+    {
+      "line": "1 tablespoon granulated sugar",
+      "original": "1 tablespoon granulated sugar"
+    },
+    {
+      "line": "2 tablespoons pure maple syrup",
+      "original": "2 tablespoons pure maple syrup"
+    },
+    {
+      "line": "**Flaky tart dough (1 galette/pie)**",
+      "original": "**Flaky tart dough (1 galette/pie)**"
+    },
+    {
+      "line": "1½ tsp. sugar",
+      "original": "1½ tsp. sugar"
+    },
+    {
+      "line": "¾ tsp. kosher salt",
+      "original": "¾ tsp. kosher salt"
+    },
+    {
+      "line": "1⅓ cups (180 g) all-purpose flour, plus more for surface",
+      "original": "1⅓ cups (180 g) all-purpose flour, plus more for surface"
+    },
+    {
+      "line": "¾ cup (1½ sticks) chilled unsalted butter",
+      "original": "¾ cup (1½ sticks) chilled unsalted butter"
+    },
+    {
+      "line": "16 cups 1-inch bread cubes, white or sourdough (1 1/2 pound loaf)",
+      "original": "16 cups 1-inch bread cubes, white or sourdough (1 1/2 pound loaf)"
+    },
+    {
+      "line": "8 tablespoons (1 stick) unsalted butter",
+      "original": "8 tablespoons (1 stick) unsalted butter"
+    },
+    {
+      "line": "2 cups medium-diced yellow onion (2 onions)",
+      "original": "2 cups medium-diced yellow onion (2 onions)"
+    },
+    {
+      "line": "1 cup medium-diced celery (2 stalks)",
+      "original": "1 cup medium-diced celery (2 stalks)"
+    },
+    {
+      "line": "2 Granny Smith apples, unpeeled, cored and large-diced",
+      "original": "2 Granny Smith apples, unpeeled, cored and large-diced"
+    },
+    {
+      "line": "2 tablespoons chopped flat-leaf parsley",
+      "original": "2 tablespoons chopped flat-leaf parsley"
+    },
+    {
+      "line": "1 tablespoon kosher salt",
+      "original": "1 tablespoon kosher salt"
+    },
+    {
+      "line": "1 teaspoon freshly ground black pepper",
+      "original": "1 teaspoon freshly ground black pepper"
+    },
+    {
+      "line": "340 g sweet or spicy Italian sausage, casings removed (3/4 lb)",
+      "original": "3/4 pound sweet or spicy Italian sausage, casings removed"
+    },
+    {
+      "line": "1 cup chicken stock",
+      "original": "1 cup chicken stock"
+    },
+    {
+      "line": "1 cup dried cranberries",
+      "original": "1 cup dried cranberries"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "4",
-   "15",
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 44.0,
-   "fat_g": 1.75,
-   "carbs_g": 4.25,
-   "protein_g": 5.5
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "fold",
+      "line",
+      "cook",
+      "bake",
+      "dip",
+      "cool",
+      "whisk",
+      "cut",
+      "toss"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "4",
+      "15",
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/salted-caramel-protein-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 44.0,
+      "fat_g": 1.75,
+      "carbs_g": 4.25,
+      "protein_g": 5.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/salted-caramel-protein-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

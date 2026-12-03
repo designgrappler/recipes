@@ -1,133 +1,136 @@
 {
- "slug": "526-cal-sausage-egg-cheese-breakfast-crunch-wraps",
- "name": "526 Cal Sausage, Egg & Cheese Breakfast Crunch Wraps",
- "paprika_uid": "EBC64ED9-FB34-4554-AF68-CC6968E479C9",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "4 Crunch Wrap",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "(makes 4 Crunch Wraps)"
-  },
-  {
-   "line": "4 Large Flour Tortillas (mine had 35g carbs per)",
-   "original": "4 Large Flour Tortillas (mine had 35g carbs per)"
-  },
-  {
-   "line": "1 Large Flour Tortilla cut into 4",
-   "original": "1 Large Flour Tortilla cut into 4"
-  },
-  {
-   "line": "227 g 96/4 Lean Ground Beef (8 oz)",
-   "original": "8oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "227 g Reduced Fat Turkey Sausage (8 oz)",
-   "original": "8oz Reduced Fat Turkey Sausage"
-  },
-  {
-   "line": "600g Egg Whites",
-   "original": "600g Egg Whites"
-  },
-  {
-   "line": "Everything Bagel Seasoning",
-   "original": "Everything Bagel Seasoning"
-  },
-  {
-   "line": "70g 2% Colby Jack Cheese",
-   "original": "70g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "½ Packet Taco Seasoning",
-   "original": "½ Packet Taco Seasoning"
-  },
-  {
-   "line": "12 Tortilla Chips (used Santitas brand)",
-   "original": "12 Tortilla Chips (used Santitas brand)"
-  },
-  {
-   "line": "80g Plain Non Fat Greek Yogurt",
-   "original": "80g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "40g Shredded Lettuce",
-   "original": "40g Shredded Lettuce"
-  },
-  {
-   "line": "80g Pico (used my pico recipe. I’ll list it below)",
-   "original": "80g Pico (used my pico recipe. I’ll list it below)"
-  },
-  {
-   "heading": "Ingredients for Pico"
-  },
-  {
-   "line": "4 Roma Tomatoes",
-   "original": "4 Roma Tomatoes"
-  },
-  {
-   "line": "1 Jalapeno Seeded and Minced",
-   "original": "1 Jalapeno Seeded and Minced"
-  },
-  {
-   "line": "2 Limes Juiced",
-   "original": "2 Limes Juiced"
-  },
-  {
-   "line": "2 Clove Garlic Minced",
-   "original": "2 Clove Garlic Minced"
-  },
-  {
-   "line": "Pinch Sea Salt",
-   "original": "Pinch Sea Salt"
-  },
-  {
-   "line": "Pinch of Pepper",
-   "original": "Pinch of Pepper"
-  },
-  {
-   "line": "½ Red Onion Minced",
-   "original": "½ Red Onion Minced"
-  },
-  {
-   "line": "16g Cilantro Minced",
-   "original": "16g Cilantro Minced"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "mix",
-   "preheat",
-   "wrap",
-   "slice",
-   "wrap",
-   "fold",
-   "rest",
-   "season",
-   "air fry"
+  "slug": "526-cal-sausage-egg-cheese-breakfast-crunch-wraps",
+  "name": "526 Cal Sausage, Egg & Cheese Breakfast Crunch Wraps",
+  "paprika_uid": "EBC64ED9-FB34-4554-AF68-CC6968E479C9",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "4 Crunch Wrap",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "(makes 4 Crunch Wraps)"
+    },
+    {
+      "line": "4 Large Flour Tortillas (mine had 35g carbs per)",
+      "original": "4 Large Flour Tortillas (mine had 35g carbs per)"
+    },
+    {
+      "line": "1 Large Flour Tortilla cut into 4",
+      "original": "1 Large Flour Tortilla cut into 4"
+    },
+    {
+      "line": "227 g 96/4 Lean Ground Beef (8 oz)",
+      "original": "8oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "227 g Reduced Fat Turkey Sausage (8 oz)",
+      "original": "8oz Reduced Fat Turkey Sausage"
+    },
+    {
+      "line": "600g Egg Whites",
+      "original": "600g Egg Whites"
+    },
+    {
+      "line": "Everything Bagel Seasoning",
+      "original": "Everything Bagel Seasoning"
+    },
+    {
+      "line": "70g 2% Colby Jack Cheese",
+      "original": "70g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "½ Packet Taco Seasoning",
+      "original": "½ Packet Taco Seasoning"
+    },
+    {
+      "line": "12 Tortilla Chips (used Santitas brand)",
+      "original": "12 Tortilla Chips (used Santitas brand)"
+    },
+    {
+      "line": "80g Plain Non Fat Greek Yogurt",
+      "original": "80g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "40g Shredded Lettuce",
+      "original": "40g Shredded Lettuce"
+    },
+    {
+      "line": "80g Pico (used my pico recipe. I’ll list it below)",
+      "original": "80g Pico (used my pico recipe. I’ll list it below)"
+    },
+    {
+      "heading": "Ingredients for Pico"
+    },
+    {
+      "line": "4 Roma Tomatoes",
+      "original": "4 Roma Tomatoes"
+    },
+    {
+      "line": "1 Jalapeno Seeded and Minced",
+      "original": "1 Jalapeno Seeded and Minced"
+    },
+    {
+      "line": "2 Limes Juiced",
+      "original": "2 Limes Juiced"
+    },
+    {
+      "line": "2 Clove Garlic Minced",
+      "original": "2 Clove Garlic Minced"
+    },
+    {
+      "line": "Pinch Sea Salt",
+      "original": "Pinch Sea Salt"
+    },
+    {
+      "line": "Pinch of Pepper",
+      "original": "Pinch of Pepper"
+    },
+    {
+      "line": "½ Red Onion Minced",
+      "original": "½ Red Onion Minced"
+    },
+    {
+      "line": "16g Cilantro Minced",
+      "original": "16g Cilantro Minced"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5-6",
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 526.0,
-   "fat_g": 14.0,
-   "carbs_g": 51.0,
-   "protein_g": 49.0
+  "method_outline": {
+    "steps": [
+      "season",
+      "mix",
+      "preheat",
+      "wrap",
+      "slice",
+      "wrap",
+      "fold",
+      "rest",
+      "season",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5-6",
+      "4-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/526-cal-sausage-egg-cheese-breakfast-crunch-wraps/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 526.0,
+      "fat_g": 14.0,
+      "carbs_g": 51.0,
+      "protein_g": 49.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/526-cal-sausage-egg-cheese-breakfast-crunch-wraps/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

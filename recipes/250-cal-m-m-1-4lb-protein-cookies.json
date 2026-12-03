@@ -1,97 +1,100 @@
 {
- "slug": "250-cal-m-m-1-4lb-protein-cookies",
- "name": "250 Cal M&M 1/4lb Protein Cookies",
- "paprika_uid": "84A5CFB3-A39F-432F-A9F4-6D4642FF7B78",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "(makes 2 Cookies)"
-  },
-  {
-   "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
-   "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
-  },
-  {
-   "line": "20g PB Party @ProteinCookieButter Powder",
-   "original": "20g PB Party @ProteinCookieButter Powder"
-  },
-  {
-   "line": "15g All Purpose Flour",
-   "original": "15g All Purpose Flour"
-  },
-  {
-   "line": "10g Almond Flour",
-   "original": "10g Almond Flour"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "6g Zero Cal Sweetener of your choice",
-   "original": "6g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "3g Baking Soda",
-   "original": "3g Baking Soda"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Eggs",
-   "original": "1 Large Eggs"
-  },
-  {
-   "line": "15g Mini Chocolate Chips",
-   "original": "15g Mini Chocolate Chips"
-  },
-  {
-   "line": "10 M&M Chips",
-   "original": "10 M&M Chips"
-  },
-  {
-   "line": "*I use the different flours to help achieve the cookie density/texture with as little calories as possible. Each has their own strengths and attributes so if you sub them, obviously the end product will not be the same.",
-   "original": "*I use the different flours to help achieve the cookie density/texture with as little calories as possible. Each has their own strengths and attributes so if you sub them, obviously the end product will not be the same."
-  }
- ],
- "method_outline": {
-  "steps": [
-   "fold",
-   "spray",
-   "cook",
-   "bake",
-   "air fry"
+  "slug": "250-cal-m-m-1-4lb-protein-cookies",
+  "name": "250 Cal M&M 1/4lb Protein Cookies",
+  "paprika_uid": "84A5CFB3-A39F-432F-A9F4-6D4642FF7B78",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "(makes 2 Cookies)"
+    },
+    {
+      "line": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)",
+      "original": "30g Vanilla Whey/Casein Blend Protein Powder (I use my brand aka @flex_brands aka the best protein for recipes in the game! “FDL” saves you 15%!)"
+    },
+    {
+      "line": "20g PB Party @ProteinCookieButter Powder",
+      "original": "20g PB Party @ProteinCookieButter Powder"
+    },
+    {
+      "line": "15g All Purpose Flour",
+      "original": "15g All Purpose Flour"
+    },
+    {
+      "line": "10g Almond Flour",
+      "original": "10g Almond Flour"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "6g Zero Cal Sweetener of your choice",
+      "original": "6g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "3g Baking Soda",
+      "original": "3g Baking Soda"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Eggs",
+      "original": "1 Large Eggs"
+    },
+    {
+      "line": "15g Mini Chocolate Chips",
+      "original": "15g Mini Chocolate Chips"
+    },
+    {
+      "line": "10 M&M Chips",
+      "original": "10 M&M Chips"
+    },
+    {
+      "line": "*I use the different flours to help achieve the cookie density/texture with as little calories as possible. Each has their own strengths and attributes so if you sub them, obviously the end product will not be the same.",
+      "original": "*I use the different flours to help achieve the cookie density/texture with as little calories as possible. Each has their own strengths and attributes so if you sub them, obviously the end product will not be the same."
+    }
   ],
-  "oven_temp_f": "250",
-  "times_min": [
-   "6",
-   "6"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 252.0,
-   "fat_g": 8.5,
-   "carbs_g": 19.0,
-   "protein_g": 25.0
+  "method_outline": {
+    "steps": [
+      "fold",
+      "spray",
+      "cook",
+      "bake",
+      "air fry"
+    ],
+    "oven_temp_f": "250",
+    "times_min": [
+      "6",
+      "6"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/250-cal-mm-1-4lb-protein-cookies/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 252.0,
+      "fat_g": 8.5,
+      "carbs_g": 19.0,
+      "protein_g": 25.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/250-cal-mm-1-4lb-protein-cookies/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

@@ -1,52 +1,55 @@
 {
- "slug": "protein-cheesecake-frosting",
- "name": "Protein Cheesecake Frosting",
- "paprika_uid": "80760F70-E70B-49A2-8BC4-8C66D1835A47",
- "category": "Flexible Dieting Lifestyle",
- "servings": 16.0,
- "servings_label": "16",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 16 2Tbs Servings"
+  "slug": "protein-cheesecake-frosting",
+  "name": "Protein Cheesecake Frosting",
+  "paprika_uid": "80760F70-E70B-49A2-8BC4-8C66D1835A47",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 16.0,
+  "servings_label": "16",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 16 2Tbs Servings"
+    },
+    {
+      "line": "220g Fat Free Cream Cheese",
+      "original": "220g Fat Free Cream Cheese"
+    },
+    {
+      "line": "227g Plain NonFat Greek Yogurt",
+      "original": "227g Plain NonFat Greek Yogurt"
+    },
+    {
+      "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "8g Zero Cal Sweetener of your choice",
+      "original": "8g Zero Cal Sweetener of your choice"
+    }
+  ],
+  "method_outline": {
+    "steps": [],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  {
-   "line": "220g Fat Free Cream Cheese",
-   "original": "220g Fat Free Cream Cheese"
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 36.0,
+      "fat_g": 0.0,
+      "carbs_g": 2.0,
+      "protein_g": 7.0
+    },
+    "note": null
   },
-  {
-   "line": "227g Plain NonFat Greek Yogurt",
-   "original": "227g Plain NonFat Greek Yogurt"
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/protein-cheesecake-frosting/",
+    "exact_page": true
   },
-  {
-   "line": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "60g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "8g Zero Cal Sweetener of your choice",
-   "original": "8g Zero Cal Sweetener of your choice"
-  }
- ],
- "method_outline": {
-  "steps": [],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 36.0,
-   "fat_g": 0.0,
-   "carbs_g": 2.0,
-   "protein_g": 7.0
-  },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/protein-cheesecake-frosting/",
-  "exact_page": true
- },
- "photo": true
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

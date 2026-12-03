@@ -1,83 +1,86 @@
 {
- "slug": "551-cal-loaded-garlic-parmesan-sweet-potatoes",
- "name": "551 Cal Loaded Garlic Parmesan Sweet Potatoes",
- "paprika_uid": "040CDE07-9E09-4B38-B51B-61CD716E1AD7",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Skillets",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (makes 2 Skillets)"
-  },
-  {
-   "line": "500g Sweet Potatoes",
-   "original": "500g Sweet Potatoes"
-  },
-  {
-   "line": "454 g 96/4 Lean Ground Beef (16 oz)",
-   "original": "16oz 96/4 Lean Ground Beef"
-  },
-  {
-   "line": "42g 2% Colby Jack Cheese",
-   "original": "42g 2% Colby Jack Cheese"
-  },
-  {
-   "line": "10g Parmesan Cheese",
-   "original": "10g Parmesan Cheese"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  },
-  {
-   "line": "Ketchup",
-   "original": "Ketchup"
-  },
-  {
-   "line": "Parsley",
-   "original": "Parsley"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cut",
-   "spray",
-   "coat",
-   "heat",
-   "season",
-   "cook",
-   "top"
+  "slug": "551-cal-loaded-garlic-parmesan-sweet-potatoes",
+  "name": "551 Cal Loaded Garlic Parmesan Sweet Potatoes",
+  "paprika_uid": "040CDE07-9E09-4B38-B51B-61CD716E1AD7",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Skillets",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (makes 2 Skillets)"
+    },
+    {
+      "line": "500g Sweet Potatoes",
+      "original": "500g Sweet Potatoes"
+    },
+    {
+      "line": "454 g 96/4 Lean Ground Beef (16 oz)",
+      "original": "16oz 96/4 Lean Ground Beef"
+    },
+    {
+      "line": "42g 2% Colby Jack Cheese",
+      "original": "42g 2% Colby Jack Cheese"
+    },
+    {
+      "line": "10g Parmesan Cheese",
+      "original": "10g Parmesan Cheese"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    },
+    {
+      "line": "Ketchup",
+      "original": "Ketchup"
+    },
+    {
+      "line": "Parsley",
+      "original": "Parsley"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "20",
-   "3-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 551.0,
-   "fat_g": 15.0,
-   "carbs_g": 51.0,
-   "protein_g": 53.0
+  "method_outline": {
+    "steps": [
+      "cut",
+      "spray",
+      "coat",
+      "heat",
+      "season",
+      "cook",
+      "top"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "20",
+      "3-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/551-cal-loaded-garlic-parmesan-sweet-potatoes/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 551.0,
+      "fat_g": 15.0,
+      "carbs_g": 51.0,
+      "protein_g": 53.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/551-cal-loaded-garlic-parmesan-sweet-potatoes/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

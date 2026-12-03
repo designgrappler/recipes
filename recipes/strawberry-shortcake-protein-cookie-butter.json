@@ -1,99 +1,102 @@
 {
- "slug": "strawberry-shortcake-protein-cookie-butter",
- "name": "Strawberry Shortcake Protein Cookie Butter",
- "paprika_uid": "FB470665-C1F2-4C1D-9D26-5B23F29518E2",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8.5,
- "servings_label": "8.5",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Strawberry Layer"
-  },
-  {
-   "line": "30g PEScience Strawberry Shortcake Select Protein (“FDL” saves you 15%)",
-   "original": "30g PEScience Strawberry Shortcake Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "9g Powdered PB",
-   "original": "9g Powdered PB"
-  },
-  {
-   "line": "9g Coconut Flour",
-   "original": "9g Coconut Flour"
-  },
-  {
-   "line": "3g Stevia",
-   "original": "3g Stevia"
-  },
-  {
-   "line": "75ml Cold Water",
-   "original": "75ml Cold Water"
-  },
-  {
-   "line": "4-6 Drops Natural Red Food Coloring",
-   "original": "4-6 Drops Natural Red Food Coloring"
-  },
-  {
-   "line": "Ingredient for Shortcake Layer",
-   "original": "Ingredient for Shortcake Layer"
-  },
-  {
-   "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
-   "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "10g PEScience PB Cookie Select Protein (“FDL” saves you 15%)",
-   "original": "10g PEScience PB Cookie Select Protein (“FDL” saves you 15%)"
-  },
-  {
-   "line": "9g Powdered PB",
-   "original": "9g Powdered PB"
-  },
-  {
-   "line": "9g Coconut Flour",
-   "original": "9g Coconut Flour"
-  },
-  {
-   "line": "3g Stevia",
-   "original": "3g Stevia"
-  },
-  {
-   "line": "75ml Cold Water",
-   "original": "75ml Cold Water"
-  },
-  {
-   "heading": "Extra Toppings"
-  },
-  {
-   "line": "2 Strawberry Shortcake Oreos",
-   "original": "2 Strawberry Shortcake Oreos"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "layer",
-   "cook"
+  "slug": "strawberry-shortcake-protein-cookie-butter",
+  "name": "Strawberry Shortcake Protein Cookie Butter",
+  "paprika_uid": "FB470665-C1F2-4C1D-9D26-5B23F29518E2",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8.5,
+  "servings_label": "8.5",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Strawberry Layer"
+    },
+    {
+      "line": "30g PEScience Strawberry Shortcake Select Protein (“FDL” saves you 15%)",
+      "original": "30g PEScience Strawberry Shortcake Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "9g Powdered PB",
+      "original": "9g Powdered PB"
+    },
+    {
+      "line": "9g Coconut Flour",
+      "original": "9g Coconut Flour"
+    },
+    {
+      "line": "3g Stevia",
+      "original": "3g Stevia"
+    },
+    {
+      "line": "75ml Cold Water",
+      "original": "75ml Cold Water"
+    },
+    {
+      "line": "4-6 Drops Natural Red Food Coloring",
+      "original": "4-6 Drops Natural Red Food Coloring"
+    },
+    {
+      "line": "Ingredient for Shortcake Layer",
+      "original": "Ingredient for Shortcake Layer"
+    },
+    {
+      "line": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)",
+      "original": "20g PEScience Gourmet Vanilla Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "10g PEScience PB Cookie Select Protein (“FDL” saves you 15%)",
+      "original": "10g PEScience PB Cookie Select Protein (“FDL” saves you 15%)"
+    },
+    {
+      "line": "9g Powdered PB",
+      "original": "9g Powdered PB"
+    },
+    {
+      "line": "9g Coconut Flour",
+      "original": "9g Coconut Flour"
+    },
+    {
+      "line": "3g Stevia",
+      "original": "3g Stevia"
+    },
+    {
+      "line": "75ml Cold Water",
+      "original": "75ml Cold Water"
+    },
+    {
+      "heading": "Extra Toppings"
+    },
+    {
+      "line": "2 Strawberry Shortcake Oreos",
+      "original": "2 Strawberry Shortcake Oreos"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 66.0,
-   "fat_g": 2.0,
-   "carbs_g": 5.0,
-   "protein_g": 7.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "layer",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/strawberry-shortcake-protein-cookie-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 66.0,
+      "fat_g": 2.0,
+      "carbs_g": 5.0,
+      "protein_g": 7.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/strawberry-shortcake-protein-cookie-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

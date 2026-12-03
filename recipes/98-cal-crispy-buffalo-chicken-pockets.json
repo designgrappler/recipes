@@ -1,85 +1,88 @@
 {
- "slug": "98-cal-crispy-buffalo-chicken-pockets",
- "name": "98 Cal Crispy Buffalo Chicken Pockets",
- "paprika_uid": "39C5F70E-D0CC-417C-BF55-9022F2B597E4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 10.0,
- "servings_label": "10 Pockets",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Buffalo Chicken"
-  },
-  {
-   "line": "680 g Chicken Tenders (24 oz)",
-   "original": "24oz Chicken Tenders"
-  },
-  {
-   "line": "Seasoned with Blackened Seasoning",
-   "original": "Seasoned with Blackened Seasoning"
-  },
-  {
-   "line": "170g Plain Non Fat Greek Yogurt",
-   "original": "170g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "113g Fat Free Cottage Cheese",
-   "original": "113g Fat Free Cottage Cheese"
-  },
-  {
-   "line": "113g Franks Red Hot Buffalo Sauce",
-   "original": "113g Franks Red Hot Buffalo Sauce"
-  },
-  {
-   "line": "½ Packet Ranch Seasoning",
-   "original": "½ Packet Ranch Seasoning"
-  },
-  {
-   "heading": "Rest of ingredients"
-  },
-  {
-   "line": "5 Low Carb Tortillas (I used La Banderita Carb Counter)",
-   "original": "5 Low Carb Tortillas (I used La Banderita Carb Counter)"
-  },
-  {
-   "line": "10g AP Flour",
-   "original": "10g AP Flour"
-  },
-  {
-   "line": "Water",
-   "original": "Water"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "season",
-   "air fry",
-   "blend",
-   "mix",
-   "air fry"
+  "slug": "98-cal-crispy-buffalo-chicken-pockets",
+  "name": "98 Cal Crispy Buffalo Chicken Pockets",
+  "paprika_uid": "39C5F70E-D0CC-417C-BF55-9022F2B597E4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 10.0,
+  "servings_label": "10 Pockets",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Buffalo Chicken"
+    },
+    {
+      "line": "680 g Chicken Tenders (24 oz)",
+      "original": "24oz Chicken Tenders"
+    },
+    {
+      "line": "Seasoned with Blackened Seasoning",
+      "original": "Seasoned with Blackened Seasoning"
+    },
+    {
+      "line": "170g Plain Non Fat Greek Yogurt",
+      "original": "170g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "113g Fat Free Cottage Cheese",
+      "original": "113g Fat Free Cottage Cheese"
+    },
+    {
+      "line": "113g Franks Red Hot Buffalo Sauce",
+      "original": "113g Franks Red Hot Buffalo Sauce"
+    },
+    {
+      "line": "½ Packet Ranch Seasoning",
+      "original": "½ Packet Ranch Seasoning"
+    },
+    {
+      "heading": "Rest of ingredients"
+    },
+    {
+      "line": "5 Low Carb Tortillas (I used La Banderita Carb Counter)",
+      "original": "5 Low Carb Tortillas (I used La Banderita Carb Counter)"
+    },
+    {
+      "line": "10g AP Flour",
+      "original": "10g AP Flour"
+    },
+    {
+      "line": "Water",
+      "original": "Water"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "9",
-   "10",
-   "4-5"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 98.0,
-   "fat_g": 2.0,
-   "carbs_g": 8.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "season",
+      "air fry",
+      "blend",
+      "mix",
+      "air fry"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "9",
+      "10",
+      "4-5"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/98-cal-crispy-buffalo-chicken-pockets/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 98.0,
+      "fat_g": 2.0,
+      "carbs_g": 8.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/98-cal-crispy-buffalo-chicken-pockets/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

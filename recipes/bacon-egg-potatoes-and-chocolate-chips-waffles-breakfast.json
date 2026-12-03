@@ -1,89 +1,92 @@
 {
- "slug": "bacon-egg-potatoes-and-chocolate-chips-waffles-breakfast",
- "name": "Bacon, Egg, Potatoes and Chocolate Chips Waffles Breakfast",
- "paprika_uid": "B15E98C9-F8C2-458A-9F38-64576B2FFA19",
- "category": "Flexible Dieting Lifestyle",
- "servings": 8,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Protein Waffles (makes 8 Protein Waffles)"
-  },
-  {
-   "line": "20g Pancake Mix of your Choice",
-   "original": "20g Pancake Mix of your Choice"
-  },
-  {
-   "line": "10g PEScience Gourmet Vanilla Select Protein",
-   "original": "10g PEScience Gourmet Vanilla Select Protein"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your Choice",
-   "original": "2g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "50g Egg Whites",
-   "original": "50g Egg Whites"
-  },
-  {
-   "line": "8g Mini Chocolate Chips",
-   "original": "8g Mini Chocolate Chips"
-  },
-  {
-   "heading": "Rest of Ingredients"
-  },
-  {
-   "line": "3 Slices Center Cut Bacon",
-   "original": "3 Slices Center Cut Bacon"
-  },
-  {
-   "line": "2 Large Eggs",
-   "original": "2 Large Eggs"
-  },
-  {
-   "line": "100g Russet Potatoes",
-   "original": "100g Russet Potatoes"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "stir",
-   "chop",
-   "spray",
-   "mix",
-   "season",
-   "cook"
+  "slug": "bacon-egg-potatoes-and-chocolate-chips-waffles-breakfast",
+  "name": "Bacon, Egg, Potatoes and Chocolate Chips Waffles Breakfast",
+  "paprika_uid": "B15E98C9-F8C2-458A-9F38-64576B2FFA19",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 8,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Protein Waffles (makes 8 Protein Waffles)"
+    },
+    {
+      "line": "20g Pancake Mix of your Choice",
+      "original": "20g Pancake Mix of your Choice"
+    },
+    {
+      "line": "10g PEScience Gourmet Vanilla Select Protein",
+      "original": "10g PEScience Gourmet Vanilla Select Protein"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your Choice",
+      "original": "2g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "50g Egg Whites",
+      "original": "50g Egg Whites"
+    },
+    {
+      "line": "8g Mini Chocolate Chips",
+      "original": "8g Mini Chocolate Chips"
+    },
+    {
+      "heading": "Rest of Ingredients"
+    },
+    {
+      "line": "3 Slices Center Cut Bacon",
+      "original": "3 Slices Center Cut Bacon"
+    },
+    {
+      "line": "2 Large Eggs",
+      "original": "2 Large Eggs"
+    },
+    {
+      "line": "100g Russet Potatoes",
+      "original": "100g Russet Potatoes"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "5-10",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 491.0,
-   "fat_g": 19.0,
-   "carbs_g": 42.0,
-   "protein_g": 38.0
+  "method_outline": {
+    "steps": [
+      "stir",
+      "chop",
+      "spray",
+      "mix",
+      "season",
+      "cook"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "5-10",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/bacon-egg-potatoes-and-chocolate-chips-waffles-breakfast/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 491.0,
+      "fat_g": 19.0,
+      "carbs_g": 42.0,
+      "protein_g": 38.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/bacon-egg-potatoes-and-chocolate-chips-waffles-breakfast/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

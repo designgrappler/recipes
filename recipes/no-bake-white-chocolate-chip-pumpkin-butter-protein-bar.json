@@ -1,61 +1,64 @@
 {
- "slug": "no-bake-white-chocolate-chip-pumpkin-butter-protein-bar",
- "name": "No Bake White Chocolate Chip Pumpkin Butter Protein Bar",
- "paprika_uid": "41EA9608-AEBC-49E1-A032-B59AF4A72FD1",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "4g Powdered PB",
-   "original": "4g Powdered PB"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "1g Stevia",
-   "original": "1g Stevia"
-  },
-  {
-   "line": "20g Pure Pumpkin",
-   "original": "20g Pure Pumpkin"
-  },
-  {
-   "line": "5g White Mini Chocolate Chips",
-   "original": "5g White Mini Chocolate Chips"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "freeze",
-   "top",
-   "mix"
+  "slug": "no-bake-white-chocolate-chip-pumpkin-butter-protein-bar",
+  "name": "No Bake White Chocolate Chip Pumpkin Butter Protein Bar",
+  "paprika_uid": "41EA9608-AEBC-49E1-A032-B59AF4A72FD1",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "12g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "4g Powdered PB",
+      "original": "4g Powdered PB"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "1g Stevia",
+      "original": "1g Stevia"
+    },
+    {
+      "line": "20g Pure Pumpkin",
+      "original": "20g Pure Pumpkin"
+    },
+    {
+      "line": "5g White Mini Chocolate Chips",
+      "original": "5g White Mini Chocolate Chips"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 107.0,
-   "fat_g": 3.0,
-   "carbs_g": 9.0,
-   "protein_g": 11.0
+  "method_outline": {
+    "steps": [
+      "freeze",
+      "top",
+      "mix"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-chocolate-chip-pumpkin-butter-protein-bar/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 107.0,
+      "fat_g": 3.0,
+      "carbs_g": 9.0,
+      "protein_g": 11.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-chocolate-chip-pumpkin-butter-protein-bar/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

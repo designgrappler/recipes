@@ -1,77 +1,80 @@
 {
- "slug": "chocolate-chip-banana-bread-jumbo-protein-muffins-recipe",
- "name": "Chocolate Chip Banana Bread Jumbo Protein Muffins Recipe",
- "paprika_uid": "0084BD2F-5A80-480C-B1F2-64F422BC10A0",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Jumbo Muffins"
-  },
-  {
-   "line": "400g Banana",
-   "original": "400g Banana"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Vanilla Almond Milk",
-   "original": "100g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "120g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "120g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "60g Coconut Flour",
-   "original": "60g Coconut Flour"
-  },
-  {
-   "line": "12g Zero Cal Sweetener of your Choice",
-   "original": "12g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "6g Ground Cinnamon",
-   "original": "6g Ground Cinnamon"
-  },
-  {
-   "line": "12g Baking Powder",
-   "original": "12g Baking Powder"
-  },
-  {
-   "line": "30g Mini Chocolate Chips (can add more if you’d like!)",
-   "original": "30g Mini Chocolate Chips (can add more if you’d like!)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine"
+  "slug": "chocolate-chip-banana-bread-jumbo-protein-muffins-recipe",
+  "name": "Chocolate Chip Banana Bread Jumbo Protein Muffins Recipe",
+  "paprika_uid": "0084BD2F-5A80-480C-B1F2-64F422BC10A0",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Jumbo Muffins"
+    },
+    {
+      "line": "400g Banana",
+      "original": "400g Banana"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Vanilla Almond Milk",
+      "original": "100g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "120g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "120g Flex Vanilla Vegan Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "60g Coconut Flour",
+      "original": "60g Coconut Flour"
+    },
+    {
+      "line": "12g Zero Cal Sweetener of your Choice",
+      "original": "12g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "6g Ground Cinnamon",
+      "original": "6g Ground Cinnamon"
+    },
+    {
+      "line": "12g Baking Powder",
+      "original": "12g Baking Powder"
+    },
+    {
+      "line": "30g Mini Chocolate Chips (can add more if you’d like!)",
+      "original": "30g Mini Chocolate Chips (can add more if you’d like!)"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 224.0,
-   "fat_g": 4.0,
-   "carbs_g": 26.0,
-   "protein_g": 21.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/chocolate-chip-banana-bread-jumbo-protein-muffins-recipe/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 224.0,
+      "fat_g": 4.0,
+      "carbs_g": 26.0,
+      "protein_g": 21.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/chocolate-chip-banana-bread-jumbo-protein-muffins-recipe/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

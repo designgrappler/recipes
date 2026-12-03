@@ -1,168 +1,171 @@
 {
- "slug": "no-bake-white-chocolate-sugar-cookie-protein-bar",
- "name": "No Bake White Chocolate Sugar Cookie Protein Bar",
- "paprika_uid": "1089DB09-2070-41D7-8F31-0AC85E1EB359",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for. 9 Bars"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "6g Powdered PB",
-   "original": "6g Powdered PB"
-  },
-  {
-   "line": "3g Coconut Flour",
-   "original": "3g Coconut Flour"
-  },
-  {
-   "line": "2g Stevia",
-   "original": "2g Stevia"
-  },
-  {
-   "line": "4g Sprinkles",
-   "original": "4g Sprinkles"
-  },
-  {
-   "line": "62g Plain Non Fat Greek Yogurt (optional. Can sub water)",
-   "original": "62g Plain Non Fat Greek Yogurt (optional. Can sub water)"
-  },
-  {
-   "line": "8g White Chocolate",
-   "original": "8g White Chocolate"
-  },
-  {
-   "heading": "Brine"
-  },
-  {
-   "line": "Kosher salt",
-   "original": "Kosher salt"
-  },
-  {
-   "line": "3/4 cup light brown sugar",
-   "original": "3/4 cup light brown sugar"
-  },
-  {
-   "line": "1/4 cup coriander seeds",
-   "original": "1/4 cup coriander seeds"
-  },
-  {
-   "line": "1 (2-inch) piece fresh ginger, sliced (about 1 1/4 cups)",
-   "original": "1 (2-inch) piece fresh ginger, sliced (about 1 1/4 cups)"
-  },
-  {
-   "line": "2 bay leaves",
-   "original": "2 bay leaves"
-  },
-  {
-   "line": "1 gallon ice",
-   "original": "1 gallon ice"
-  },
-  {
-   "line": "1 (16 to 18-pound) turkey, cleaned and gizzards removed",
-   "original": "1 (16 to 18-pound) turkey, cleaned and gizzards removed"
-  },
-  {
-   "heading": "BBQ Sauce"
-  },
-  {
-   "line": "3 cups cider vinegar",
-   "original": "3 cups cider vinegar"
-  },
-  {
-   "line": "3/4 cup granulated sugar",
-   "original": "3/4 cup granulated sugar"
-  },
-  {
-   "line": "1/3 cup ketchup",
-   "original": "1/3 cup ketchup"
-  },
-  {
-   "line": "1/4 cup honey",
-   "original": "1/4 cup honey"
-  },
-  {
-   "line": "Kosher salt",
-   "original": "Kosher salt"
-  },
-  {
-   "line": "2 tablespoons crushed red pepper",
-   "original": "2 tablespoons crushed red pepper"
-  },
-  {
-   "line": "1 1/2 teaspoons freshly ground black pepper",
-   "original": "1 1/2 teaspoons freshly ground black pepper"
-  },
-  {
-   "heading": "Turkey"
-  },
-  {
-   "line": "Kosher salt",
-   "original": "Kosher salt"
-  },
-  {
-   "line": "2 celery stalks, quartered",
-   "original": "2 celery stalks, quartered"
-  },
-  {
-   "line": "1 lemon, quartered",
-   "original": "1 lemon, quartered"
-  },
-  {
-   "line": "1 onion, quartered",
-   "original": "1 onion, quartered"
-  },
-  {
-   "line": "4 sprigs fresh parsley",
-   "original": "4 sprigs fresh parsley"
-  },
-  {
-   "line": "4 cups wood chips, such as hickory or mesquite, soaked in water for 30 minutes and drained",
-   "original": "4 cups wood chips, such as hickory or mesquite, soaked in water for 30 minutes and drained"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "pulse",
-   "shape",
-   "brown",
-   "heat",
-   "simmer",
-   "pour",
-   "cool",
-   "top",
-   "heat",
-   "prep"
+  "slug": "no-bake-white-chocolate-sugar-cookie-protein-bar",
+  "name": "No Bake White Chocolate Sugar Cookie Protein Bar",
+  "paprika_uid": "1089DB09-2070-41D7-8F31-0AC85E1EB359",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for. 9 Bars"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "6g Powdered PB",
+      "original": "6g Powdered PB"
+    },
+    {
+      "line": "3g Coconut Flour",
+      "original": "3g Coconut Flour"
+    },
+    {
+      "line": "2g Stevia",
+      "original": "2g Stevia"
+    },
+    {
+      "line": "4g Sprinkles",
+      "original": "4g Sprinkles"
+    },
+    {
+      "line": "62g Plain Non Fat Greek Yogurt (optional. Can sub water)",
+      "original": "62g Plain Non Fat Greek Yogurt (optional. Can sub water)"
+    },
+    {
+      "line": "8g White Chocolate",
+      "original": "8g White Chocolate"
+    },
+    {
+      "heading": "Brine"
+    },
+    {
+      "line": "Kosher salt",
+      "original": "Kosher salt"
+    },
+    {
+      "line": "3/4 cup light brown sugar",
+      "original": "3/4 cup light brown sugar"
+    },
+    {
+      "line": "1/4 cup coriander seeds",
+      "original": "1/4 cup coriander seeds"
+    },
+    {
+      "line": "1 (2-inch) piece fresh ginger, sliced (about 1 1/4 cups)",
+      "original": "1 (2-inch) piece fresh ginger, sliced (about 1 1/4 cups)"
+    },
+    {
+      "line": "2 bay leaves",
+      "original": "2 bay leaves"
+    },
+    {
+      "line": "1 gallon ice",
+      "original": "1 gallon ice"
+    },
+    {
+      "line": "1 (16 to 18-pound) turkey, cleaned and gizzards removed",
+      "original": "1 (16 to 18-pound) turkey, cleaned and gizzards removed"
+    },
+    {
+      "heading": "BBQ Sauce"
+    },
+    {
+      "line": "3 cups cider vinegar",
+      "original": "3 cups cider vinegar"
+    },
+    {
+      "line": "3/4 cup granulated sugar",
+      "original": "3/4 cup granulated sugar"
+    },
+    {
+      "line": "1/3 cup ketchup",
+      "original": "1/3 cup ketchup"
+    },
+    {
+      "line": "1/4 cup honey",
+      "original": "1/4 cup honey"
+    },
+    {
+      "line": "Kosher salt",
+      "original": "Kosher salt"
+    },
+    {
+      "line": "2 tablespoons crushed red pepper",
+      "original": "2 tablespoons crushed red pepper"
+    },
+    {
+      "line": "1 1/2 teaspoons freshly ground black pepper",
+      "original": "1 1/2 teaspoons freshly ground black pepper"
+    },
+    {
+      "heading": "Turkey"
+    },
+    {
+      "line": "Kosher salt",
+      "original": "Kosher salt"
+    },
+    {
+      "line": "2 celery stalks, quartered",
+      "original": "2 celery stalks, quartered"
+    },
+    {
+      "line": "1 lemon, quartered",
+      "original": "1 lemon, quartered"
+    },
+    {
+      "line": "1 onion, quartered",
+      "original": "1 onion, quartered"
+    },
+    {
+      "line": "4 sprigs fresh parsley",
+      "original": "4 sprigs fresh parsley"
+    },
+    {
+      "line": "4 cups wood chips, such as hickory or mesquite, soaked in water for 30 minutes and drained",
+      "original": "4 cups wood chips, such as hickory or mesquite, soaked in water for 30 minutes and drained"
+    }
   ],
-  "oven_temp_f": "165",
-  "times_min": [
-   "20",
-   "10",
-   "45"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 189.0,
-   "fat_g": 5.0,
-   "carbs_g": 16.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "pulse",
+      "shape",
+      "brown",
+      "heat",
+      "simmer",
+      "pour",
+      "cool",
+      "top",
+      "heat",
+      "prep"
+    ],
+    "oven_temp_f": "165",
+    "times_min": [
+      "20",
+      "10",
+      "45"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/no-bake-white-chocolate-sugar-cookie-protein-bar-189-cals/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 189.0,
+      "fat_g": 5.0,
+      "carbs_g": 16.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/no-bake-white-chocolate-sugar-cookie-protein-bar-189-cals/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

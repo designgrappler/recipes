@@ -1,75 +1,78 @@
 {
- "slug": "hard-shell-protein-brownie-batter-bowl",
- "name": "Hard Shell Protein Brownie Batter Bowl",
- "paprika_uid": "F88A9E45-DB5D-4007-8D32-ABEA2FD4E231",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2.0,
- "servings_label": "2 Bowls",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients (Makes 2 Bowls)"
-  },
-  {
-   "line": "40g Vegan Chocolate Protein Powder (Can be whey/casein as well)",
-   "original": "40g Vegan Chocolate Protein Powder (Can be whey/casein as well)"
-  },
-  {
-   "line": "25g Brownie Batter Protein Cookie Butter Powder",
-   "original": "25g Brownie Batter Protein Cookie Butter Powder"
-  },
-  {
-   "line": "14g Unsweetened Cocoa Powder (I used special dark)",
-   "original": "14g Unsweetened Cocoa Powder (I used special dark)"
-  },
-  {
-   "line": "6g Zero Cal Sweetener",
-   "original": "6g Zero Cal Sweetener"
-  },
-  {
-   "line": "Pinch of Sea Salt",
-   "original": "Pinch of Sea Salt"
-  },
-  {
-   "line": "150g Plain Non Fat Greek Yogurt",
-   "original": "150g Plain Non Fat Greek Yogurt"
-  },
-  {
-   "line": "Cold Water to consistency",
-   "original": "Cold Water to consistency"
-  },
-  {
-   "line": "30g Mini Chocolate Chips",
-   "original": "30g Mini Chocolate Chips"
-  },
-  {
-   "line": "Coconut Oil Cooking Spray",
-   "original": "Coconut Oil Cooking Spray"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "spray",
-   "microwave"
+  "slug": "hard-shell-protein-brownie-batter-bowl",
+  "name": "Hard Shell Protein Brownie Batter Bowl",
+  "paprika_uid": "F88A9E45-DB5D-4007-8D32-ABEA2FD4E231",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2.0,
+  "servings_label": "2 Bowls",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients (Makes 2 Bowls)"
+    },
+    {
+      "line": "40g Vegan Chocolate Protein Powder (Can be whey/casein as well)",
+      "original": "40g Vegan Chocolate Protein Powder (Can be whey/casein as well)"
+    },
+    {
+      "line": "25g Brownie Batter Protein Cookie Butter Powder",
+      "original": "25g Brownie Batter Protein Cookie Butter Powder"
+    },
+    {
+      "line": "14g Unsweetened Cocoa Powder (I used special dark)",
+      "original": "14g Unsweetened Cocoa Powder (I used special dark)"
+    },
+    {
+      "line": "6g Zero Cal Sweetener",
+      "original": "6g Zero Cal Sweetener"
+    },
+    {
+      "line": "Pinch of Sea Salt",
+      "original": "Pinch of Sea Salt"
+    },
+    {
+      "line": "150g Plain Non Fat Greek Yogurt",
+      "original": "150g Plain Non Fat Greek Yogurt"
+    },
+    {
+      "line": "Cold Water to consistency",
+      "original": "Cold Water to consistency"
+    },
+    {
+      "line": "30g Mini Chocolate Chips",
+      "original": "30g Mini Chocolate Chips"
+    },
+    {
+      "line": "Coconut Oil Cooking Spray",
+      "original": "Coconut Oil Cooking Spray"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 262.0,
-   "fat_g": 7.5,
-   "carbs_g": 20.0,
-   "protein_g": 31.0
+  "method_outline": {
+    "steps": [
+      "spray",
+      "microwave"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/hard-shell-protein-brownie-batter-bowl/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 262.0,
+      "fat_g": 7.5,
+      "carbs_g": 20.0,
+      "protein_g": 31.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/hard-shell-protein-brownie-batter-bowl/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

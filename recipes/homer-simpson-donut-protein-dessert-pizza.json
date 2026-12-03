@@ -1,165 +1,168 @@
 {
- "slug": "homer-simpson-donut-protein-dessert-pizza",
- "name": "Homer Simpson Donut Protein Dessert Pizza",
- "paprika_uid": "A0B18639-AE07-4A52-B9EB-45D0043072D8",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for Birthday Cake Pizza Dough"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "8g Coconut Flour",
-   "original": "8g Coconut Flour"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "3g Zero Cal Sweetener of your choice",
-   "original": "3g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "4g Baking Powder",
-   "original": "4g Baking Powder"
-  },
-  {
-   "line": "100g Plain Nonfat Greek Yogurt",
-   "original": "100g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "70g Egg Whites",
-   "original": "70g Egg Whites"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  },
-  {
-   "heading": "Ingredients for Frosting"
-  },
-  {
-   "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "5g Coconut Flour",
-   "original": "5g Coconut Flour"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "45g Plain Nonfat Greek Yogurt",
-   "original": "45g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "20-30ml of Cold Water",
-   "original": "20-30ml of Cold Water"
-  },
-  {
-   "line": "10 Drops Red Food Coloring (Can use natural or regular food coloring)",
-   "original": "10 Drops Red Food Coloring (Can use natural or regular food coloring)"
-  },
-  {
-   "heading": "Ingredients for Toppings"
-  },
-  {
-   "line": "10g Sprinkles",
-   "original": "10g Sprinkles"
-  },
-  {
-   "line": "3 tablespoons soy sauce (use gluten-free if needed)",
-   "original": "3 tablespoons soy sauce (use gluten-free if needed)"
-  },
-  {
-   "line": "1/4 cup plus 2 tablespoons honey",
-   "original": "1/4 cup plus 2 tablespoons honey"
-  },
-  {
-   "line": "1 tablespoon vegetable oil",
-   "original": "1 tablespoon vegetable oil"
-  },
-  {
-   "line": "1 teaspoon lime zest, from one lime",
-   "original": "1 teaspoon lime zest, from one lime"
-  },
-  {
-   "line": "3 tablespoons fresh lime juice, from 2 limes",
-   "original": "3 tablespoons fresh lime juice, from 2 limes"
-  },
-  {
-   "line": "4 garlic cloves, peeled and roughly chopped",
-   "original": "4 garlic cloves, peeled and roughly chopped"
-  },
-  {
-   "line": "1-1/2 square inch piece fresh ginger, peeled and roughly chopped",
-   "original": "1-1/2 square inch piece fresh ginger, peeled and roughly chopped"
-  },
-  {
-   "line": "1-1/2 tablespoons Sriracha sauce",
-   "original": "1-1/2 tablespoons Sriracha sauce"
-  },
-  {
-   "line": "1-1/4 teaspoon salt",
-   "original": "1-1/4 teaspoon salt"
-  },
-  {
-   "line": "2-1/2 pounds boneless skinless chicken thighs (between 8-10), trimmed and cut into 2-inch chunks",
-   "original": "2-1/2 pounds boneless skinless chicken thighs (between 8-10), trimmed and cut into 2-inch chunks"
-  },
-  {
-   "line": "2 tablespoons chopped cilantro, plus a few whole sprigs for garnish",
-   "original": "2 tablespoons chopped cilantro, plus a few whole sprigs for garnish"
-  },
-  {
-   "line": "Limes, sliced into wedges, for garnishing platter (optional)",
-   "original": "Limes, sliced into wedges, for garnishing platter (optional)"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "mix",
-   "combine",
-   "cover",
-   "spread",
-   "cool",
-   "mix",
-   "freeze",
-   "blend",
-   "pour"
+  "slug": "homer-simpson-donut-protein-dessert-pizza",
+  "name": "Homer Simpson Donut Protein Dessert Pizza",
+  "paprika_uid": "A0B18639-AE07-4A52-B9EB-45D0043072D8",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Birthday Cake Pizza Dough"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "8g Coconut Flour",
+      "original": "8g Coconut Flour"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "3g Zero Cal Sweetener of your choice",
+      "original": "3g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "4g Baking Powder",
+      "original": "4g Baking Powder"
+    },
+    {
+      "line": "100g Plain Nonfat Greek Yogurt",
+      "original": "100g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "70g Egg Whites",
+      "original": "70g Egg Whites"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    },
+    {
+      "heading": "Ingredients for Frosting"
+    },
+    {
+      "line": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "15g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "5g Coconut Flour",
+      "original": "5g Coconut Flour"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "45g Plain Nonfat Greek Yogurt",
+      "original": "45g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "20-30ml of Cold Water",
+      "original": "20-30ml of Cold Water"
+    },
+    {
+      "line": "10 Drops Red Food Coloring (Can use natural or regular food coloring)",
+      "original": "10 Drops Red Food Coloring (Can use natural or regular food coloring)"
+    },
+    {
+      "heading": "Ingredients for Toppings"
+    },
+    {
+      "line": "10g Sprinkles",
+      "original": "10g Sprinkles"
+    },
+    {
+      "line": "3 tablespoons soy sauce (use gluten-free if needed)",
+      "original": "3 tablespoons soy sauce (use gluten-free if needed)"
+    },
+    {
+      "line": "1/4 cup plus 2 tablespoons honey",
+      "original": "1/4 cup plus 2 tablespoons honey"
+    },
+    {
+      "line": "1 tablespoon vegetable oil",
+      "original": "1 tablespoon vegetable oil"
+    },
+    {
+      "line": "1 teaspoon lime zest, from one lime",
+      "original": "1 teaspoon lime zest, from one lime"
+    },
+    {
+      "line": "3 tablespoons fresh lime juice, from 2 limes",
+      "original": "3 tablespoons fresh lime juice, from 2 limes"
+    },
+    {
+      "line": "4 garlic cloves, peeled and roughly chopped",
+      "original": "4 garlic cloves, peeled and roughly chopped"
+    },
+    {
+      "line": "1-1/2 square inch piece fresh ginger, peeled and roughly chopped",
+      "original": "1-1/2 square inch piece fresh ginger, peeled and roughly chopped"
+    },
+    {
+      "line": "1-1/2 tablespoons Sriracha sauce",
+      "original": "1-1/2 tablespoons Sriracha sauce"
+    },
+    {
+      "line": "1-1/4 teaspoon salt",
+      "original": "1-1/4 teaspoon salt"
+    },
+    {
+      "line": "2-1/2 pounds boneless skinless chicken thighs (between 8-10), trimmed and cut into 2-inch chunks",
+      "original": "2-1/2 pounds boneless skinless chicken thighs (between 8-10), trimmed and cut into 2-inch chunks"
+    },
+    {
+      "line": "2 tablespoons chopped cilantro, plus a few whole sprigs for garnish",
+      "original": "2 tablespoons chopped cilantro, plus a few whole sprigs for garnish"
+    },
+    {
+      "line": "Limes, sliced into wedges, for garnishing platter (optional)",
+      "original": "Limes, sliced into wedges, for garnishing platter (optional)"
+    }
   ],
-  "oven_temp_f": "500",
-  "times_min": [
-   "8-10",
-   "10",
-   "15"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 269.0,
-   "fat_g": 1.0,
-   "carbs_g": 42.0,
-   "protein_g": 26.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "mix",
+      "combine",
+      "cover",
+      "spread",
+      "cool",
+      "mix",
+      "freeze",
+      "blend",
+      "pour"
+    ],
+    "oven_temp_f": "500",
+    "times_min": [
+      "8-10",
+      "10",
+      "15"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/homer-simpson-donut-protein-dessert-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 269.0,
+      "fat_g": 1.0,
+      "carbs_g": 42.0,
+      "protein_g": 26.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/homer-simpson-donut-protein-dessert-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

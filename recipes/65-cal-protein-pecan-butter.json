@@ -1,69 +1,72 @@
 {
- "slug": "65-cal-protein-pecan-butter",
- "name": "65 Cal Protein Pecan Butter",
- "paprika_uid": "0DDB28F3-4689-4AA9-A28C-B8C679CA0E43",
- "category": "Flexible Dieting Lifestyle",
- "servings": 20.0,
- "servings_label": "20",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for Homemade Creamy Pecan Butter"
-  },
-  {
-   "line": "284 g Natural Pecans (10 oz)",
-   "original": "10oz Natural Pecans"
-  },
-  {
-   "line": "Dash of Salt",
-   "original": "Dash of Salt"
-  },
-  {
-   "line": "Dash of Cinnamon",
-   "original": "Dash of Cinnamon"
-  },
-  {
-   "heading": "Ingredients for Protein Pecan Butter"
-  },
-  {
-   "line": "400ml Unsweetened Almond Milk",
-   "original": "400ml Unsweetened Almond Milk"
-  },
-  {
-   "line": "60g Flex Brands Vegan Vanilla Protein Powder",
-   "original": "60g Flex Brands Vegan Vanilla Protein Powder"
-  },
-  {
-   "line": "60g PB Party Protein Cookie Butter Powder",
-   "original": "60g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "120g Homemade Creamy Pecan Butter",
-   "original": "120g Homemade Creamy Pecan Butter"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cool"
+  "slug": "65-cal-protein-pecan-butter",
+  "name": "65 Cal Protein Pecan Butter",
+  "paprika_uid": "0DDB28F3-4689-4AA9-A28C-B8C679CA0E43",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 20.0,
+  "servings_label": "20",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for Homemade Creamy Pecan Butter"
+    },
+    {
+      "line": "284 g Natural Pecans (10 oz)",
+      "original": "10oz Natural Pecans"
+    },
+    {
+      "line": "Dash of Salt",
+      "original": "Dash of Salt"
+    },
+    {
+      "line": "Dash of Cinnamon",
+      "original": "Dash of Cinnamon"
+    },
+    {
+      "heading": "Ingredients for Protein Pecan Butter"
+    },
+    {
+      "line": "400ml Unsweetened Almond Milk",
+      "original": "400ml Unsweetened Almond Milk"
+    },
+    {
+      "line": "60g Flex Brands Vegan Vanilla Protein Powder",
+      "original": "60g Flex Brands Vegan Vanilla Protein Powder"
+    },
+    {
+      "line": "60g PB Party Protein Cookie Butter Powder",
+      "original": "60g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "120g Homemade Creamy Pecan Butter",
+      "original": "120g Homemade Creamy Pecan Butter"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 65.0,
-   "fat_g": 3.5,
-   "carbs_g": 1.75,
-   "protein_g": 4.5
+  "method_outline": {
+    "steps": [
+      "cool"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/65-cal-protein-pecan-butter/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 65.0,
+      "fat_g": 3.5,
+      "carbs_g": 1.75,
+      "protein_g": 4.5
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/65-cal-protein-pecan-butter/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

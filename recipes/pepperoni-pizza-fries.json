@@ -1,68 +1,71 @@
 {
- "slug": "pepperoni-pizza-fries",
- "name": "Pepperoni Pizza Fries",
- "paprika_uid": "EB7DC741-E708-46D5-B405-01E43D063C88",
- "category": "Flexible Dieting Lifestyle",
- "servings": 2,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "line": "4 Medium Sized Russet Potatoes (about 1000g in total)",
-   "original": "4 Medium Sized Russet Potatoes (about 1000g in total)"
-  },
-  {
-   "line": "Non Stick Cooking Spray",
-   "original": "Non Stick Cooking Spray"
-  },
-  {
-   "line": "Sea Salt, Garlic Powder, Black Pepper",
-   "original": "Sea Salt, Garlic Powder, Black Pepper"
-  },
-  {
-   "line": "Bowl of Cold Water",
-   "original": "Bowl of Cold Water"
-  },
-  {
-   "line": "120g Marinara",
-   "original": "120g Marinara"
-  },
-  {
-   "line": "56g Part Skim Mozzarella",
-   "original": "56g Part Skim Mozzarella"
-  },
-  {
-   "line": "28 g Turkey Pepperonis (1 oz)",
-   "original": "1oz Turkey Pepperonis"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "slice",
-   "spray",
-   "toss"
+  "slug": "pepperoni-pizza-fries",
+  "name": "Pepperoni Pizza Fries",
+  "paprika_uid": "EB7DC741-E708-46D5-B405-01E43D063C88",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 2,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "line": "4 Medium Sized Russet Potatoes (about 1000g in total)",
+      "original": "4 Medium Sized Russet Potatoes (about 1000g in total)"
+    },
+    {
+      "line": "Non Stick Cooking Spray",
+      "original": "Non Stick Cooking Spray"
+    },
+    {
+      "line": "Sea Salt, Garlic Powder, Black Pepper",
+      "original": "Sea Salt, Garlic Powder, Black Pepper"
+    },
+    {
+      "line": "Bowl of Cold Water",
+      "original": "Bowl of Cold Water"
+    },
+    {
+      "line": "120g Marinara",
+      "original": "120g Marinara"
+    },
+    {
+      "line": "56g Part Skim Mozzarella",
+      "original": "56g Part Skim Mozzarella"
+    },
+    {
+      "line": "28 g Turkey Pepperonis (1 oz)",
+      "original": "1oz Turkey Pepperonis"
+    }
   ],
-  "oven_temp_f": "400",
-  "times_min": [
-   "15",
-   "7"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 267.0,
-   "fat_g": 4.0,
-   "carbs_g": 47.0,
-   "protein_g": 12.0
+  "method_outline": {
+    "steps": [
+      "slice",
+      "spray",
+      "toss"
+    ],
+    "oven_temp_f": "400",
+    "times_min": [
+      "15",
+      "7"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-fries/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 267.0,
+      "fat_g": 4.0,
+      "carbs_g": 47.0,
+      "protein_g": 12.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/pepperoni-pizza-fries/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

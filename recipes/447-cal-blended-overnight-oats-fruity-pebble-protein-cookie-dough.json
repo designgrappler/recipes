@@ -1,69 +1,72 @@
 {
- "slug": "447-cal-blended-overnight-oats-fruity-pebble-protein-cookie-dough",
- "name": "447 Cal Blended Overnight Oats Fruity Pebble Protein Cookie Dough",
- "paprika_uid": "D96BF26A-DDFC-4890-910E-C6B0280AAA7E",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "line": "40g Oats",
-   "original": "40g Oats"
-  },
-  {
-   "line": "8g Fruity Pebbles",
-   "original": "8g Fruity Pebbles"
-  },
-  {
-   "line": "30g Vanilla Vegan Protein Powder",
-   "original": "30g Vanilla Vegan Protein Powder"
-  },
-  {
-   "line": "12g Fruity Cereal Protein Cookie Butter Powder",
-   "original": "12g Fruity Cereal Protein Cookie Butter Powder"
-  },
-  {
-   "line": "10g Powdered PB",
-   "original": "10g Powdered PB"
-  },
-  {
-   "line": "5g Zero Cal Sweetener",
-   "original": "5g Zero Cal Sweetener"
-  },
-  {
-   "line": "Baby Pinch of Sea Salt",
-   "original": "Baby Pinch of Sea Salt"
-  },
-  {
-   "line": "Mix-ins: 15g Fruity Pebbles",
-   "original": "Mix-ins: 15g Fruity Pebbles"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "cook",
-   "blend",
-   "cook"
+  "slug": "447-cal-blended-overnight-oats-fruity-pebble-protein-cookie-dough",
+  "name": "447 Cal Blended Overnight Oats Fruity Pebble Protein Cookie Dough",
+  "paprika_uid": "D96BF26A-DDFC-4890-910E-C6B0280AAA7E",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "line": "40g Oats",
+      "original": "40g Oats"
+    },
+    {
+      "line": "8g Fruity Pebbles",
+      "original": "8g Fruity Pebbles"
+    },
+    {
+      "line": "30g Vanilla Vegan Protein Powder",
+      "original": "30g Vanilla Vegan Protein Powder"
+    },
+    {
+      "line": "12g Fruity Cereal Protein Cookie Butter Powder",
+      "original": "12g Fruity Cereal Protein Cookie Butter Powder"
+    },
+    {
+      "line": "10g Powdered PB",
+      "original": "10g Powdered PB"
+    },
+    {
+      "line": "5g Zero Cal Sweetener",
+      "original": "5g Zero Cal Sweetener"
+    },
+    {
+      "line": "Baby Pinch of Sea Salt",
+      "original": "Baby Pinch of Sea Salt"
+    },
+    {
+      "line": "Mix-ins: 15g Fruity Pebbles",
+      "original": "Mix-ins: 15g Fruity Pebbles"
+    }
   ],
-  "oven_temp_f": null,
-  "times_min": []
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 447.0,
-   "fat_g": 7.0,
-   "carbs_g": 56.0,
-   "protein_g": 40.0
+  "method_outline": {
+    "steps": [
+      "cook",
+      "blend",
+      "cook"
+    ],
+    "oven_temp_f": null,
+    "times_min": []
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/447-cal-blended-overnight-oats-fruity-pebble-protein-cookie-dough/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 447.0,
+      "fat_g": 7.0,
+      "carbs_g": 56.0,
+      "protein_g": 40.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/447-cal-blended-overnight-oats-fruity-pebble-protein-cookie-dough/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

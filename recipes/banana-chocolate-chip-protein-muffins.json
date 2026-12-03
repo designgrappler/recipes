@@ -1,81 +1,84 @@
 {
- "slug": "banana-chocolate-chip-protein-muffins",
- "name": "Banana Chocolate Chip Protein Muffins",
- "paprika_uid": "9E29A70F-2EA7-4D1E-82D9-EACEE3AD0F0F",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1.0,
- "servings_label": "1 Jumbo Muffin",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 6 Jumbo Muffins"
-  },
-  {
-   "line": "400g Banana",
-   "original": "400g Banana"
-  },
-  {
-   "line": "200g Egg Whites",
-   "original": "200g Egg Whites"
-  },
-  {
-   "line": "100g Unsweetened Vanilla Almond Milk",
-   "original": "100g Unsweetened Vanilla Almond Milk"
-  },
-  {
-   "line": "90g Vanilla Whey/Casein Blend Protein Powder",
-   "original": "90g Vanilla Whey/Casein Blend Protein Powder"
-  },
-  {
-   "line": "45g PB Party Protein Cookie Butter Powder",
-   "original": "45g PB Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "45g Coconut Flour",
-   "original": "45g Coconut Flour"
-  },
-  {
-   "line": "12g Zero Cal Sweetener of your Choice",
-   "original": "12g Zero Cal Sweetener of your Choice"
-  },
-  {
-   "line": "5g Ground Cinnamon",
-   "original": "5g Ground Cinnamon"
-  },
-  {
-   "line": "10g Baking Powder",
-   "original": "10g Baking Powder"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "preheat",
-   "combine",
-   "mix",
-   "bake",
-   "cool"
+  "slug": "banana-chocolate-chip-protein-muffins",
+  "name": "Banana Chocolate Chip Protein Muffins",
+  "paprika_uid": "9E29A70F-2EA7-4D1E-82D9-EACEE3AD0F0F",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1.0,
+  "servings_label": "1 Jumbo Muffin",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 6 Jumbo Muffins"
+    },
+    {
+      "line": "400g Banana",
+      "original": "400g Banana"
+    },
+    {
+      "line": "200g Egg Whites",
+      "original": "200g Egg Whites"
+    },
+    {
+      "line": "100g Unsweetened Vanilla Almond Milk",
+      "original": "100g Unsweetened Vanilla Almond Milk"
+    },
+    {
+      "line": "90g Vanilla Whey/Casein Blend Protein Powder",
+      "original": "90g Vanilla Whey/Casein Blend Protein Powder"
+    },
+    {
+      "line": "45g PB Party Protein Cookie Butter Powder",
+      "original": "45g PB Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "45g Coconut Flour",
+      "original": "45g Coconut Flour"
+    },
+    {
+      "line": "12g Zero Cal Sweetener of your Choice",
+      "original": "12g Zero Cal Sweetener of your Choice"
+    },
+    {
+      "line": "5g Ground Cinnamon",
+      "original": "5g Ground Cinnamon"
+    },
+    {
+      "line": "10g Baking Powder",
+      "original": "10g Baking Powder"
+    }
   ],
-  "oven_temp_f": "350",
-  "times_min": [
-   "25-30",
-   "30"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 240.0,
-   "fat_g": 4.0,
-   "carbs_g": 26.0,
-   "protein_g": 20.0
+  "method_outline": {
+    "steps": [
+      "preheat",
+      "combine",
+      "mix",
+      "bake",
+      "cool"
+    ],
+    "oven_temp_f": "350",
+    "times_min": [
+      "25-30",
+      "30"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/banana-chocolate-chip-protein-muffins/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 240.0,
+      "fat_g": 4.0,
+      "carbs_g": 26.0,
+      "protein_g": 20.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/banana-chocolate-chip-protein-muffins/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

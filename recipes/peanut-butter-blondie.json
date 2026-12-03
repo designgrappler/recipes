@@ -1,80 +1,83 @@
 {
- "slug": "peanut-butter-blondie",
- "name": "Peanut Butter Blondie",
- "paprika_uid": "DBB743F8-1A13-4C37-8D09-6D523AB00EE4",
- "category": "Flexible Dieting Lifestyle",
- "servings": 4.0,
- "servings_label": "Makes 4",
- "servings_assumed": false,
- "ingredients": [
-  {
-   "heading": "Ingredients for 4 Blondies"
-  },
-  {
-   "line": "30g All Purpose Flour",
-   "original": "30g All Purpose Flour"
-  },
-  {
-   "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
-   "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
-  },
-  {
-   "line": "20g Peanut Butter Party Protein Cookie Butter Powder",
-   "original": "20g Peanut Butter Party Protein Cookie Butter Powder"
-  },
-  {
-   "line": "2g Zero Cal Sweetener of your choice",
-   "original": "2g Zero Cal Sweetener of your choice"
-  },
-  {
-   "line": "2g Baking Powder",
-   "original": "2g Baking Powder"
-  },
-  {
-   "line": "50g Plain Nonfat Greek Yogurt",
-   "original": "50g Plain Nonfat Greek Yogurt"
-  },
-  {
-   "line": "30g Sugar Free Maple Syrup",
-   "original": "30g Sugar Free Maple Syrup"
-  },
-  {
-   "line": "1 Large Egg",
-   "original": "1 Large Egg"
-  },
-  {
-   "line": "15g Creamy Peanut Butter",
-   "original": "15g Creamy Peanut Butter"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "melt",
-   "spray",
-   "cool",
-   "bake"
+  "slug": "peanut-butter-blondie",
+  "name": "Peanut Butter Blondie",
+  "paprika_uid": "DBB743F8-1A13-4C37-8D09-6D523AB00EE4",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 4.0,
+  "servings_label": "Makes 4",
+  "servings_assumed": false,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 4 Blondies"
+    },
+    {
+      "line": "30g All Purpose Flour",
+      "original": "30g All Purpose Flour"
+    },
+    {
+      "line": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com",
+      "original": "30g Flex Vanilla Whey Protein Powder (or protein of your choice) Code “FDL” saves you 15% on proteincookiebutter.com"
+    },
+    {
+      "line": "20g Peanut Butter Party Protein Cookie Butter Powder",
+      "original": "20g Peanut Butter Party Protein Cookie Butter Powder"
+    },
+    {
+      "line": "2g Zero Cal Sweetener of your choice",
+      "original": "2g Zero Cal Sweetener of your choice"
+    },
+    {
+      "line": "2g Baking Powder",
+      "original": "2g Baking Powder"
+    },
+    {
+      "line": "50g Plain Nonfat Greek Yogurt",
+      "original": "50g Plain Nonfat Greek Yogurt"
+    },
+    {
+      "line": "30g Sugar Free Maple Syrup",
+      "original": "30g Sugar Free Maple Syrup"
+    },
+    {
+      "line": "1 Large Egg",
+      "original": "1 Large Egg"
+    },
+    {
+      "line": "15g Creamy Peanut Butter",
+      "original": "15g Creamy Peanut Butter"
+    }
   ],
-  "oven_temp_f": "275",
-  "times_min": [
-   "6",
-   "8-10"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 119.0,
-   "fat_g": 3.0,
-   "carbs_g": 10.0,
-   "protein_g": 13.0
+  "method_outline": {
+    "steps": [
+      "melt",
+      "spray",
+      "cool",
+      "bake"
+    ],
+    "oven_temp_f": "275",
+    "times_min": [
+      "6",
+      "8-10"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/peanut-butter-blondie/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 119.0,
+      "fat_g": 3.0,
+      "carbs_g": 10.0,
+      "protein_g": 13.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/peanut-butter-blondie/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }

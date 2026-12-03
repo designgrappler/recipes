@@ -1,76 +1,79 @@
 {
- "slug": "8g-carbs-pizza-crust",
- "name": "8g Carbs Pizza Crust",
- "paprika_uid": "409CEC96-A492-4104-B080-FCEFEA75705B",
- "category": "Flexible Dieting Lifestyle",
- "servings": 1,
- "servings_label": null,
- "servings_assumed": true,
- "ingredients": [
-  {
-   "heading": "Ingredients for 2 Pizzas"
-  },
-  {
-   "line": "250g Egg Whites",
-   "original": "250g Egg Whites"
-  },
-  {
-   "line": "28g Coconut Flour",
-   "original": "28g Coconut Flour"
-  },
-  {
-   "line": "Sea Salt",
-   "original": "Sea Salt"
-  },
-  {
-   "line": "Garlic Powder",
-   "original": "Garlic Powder"
-  },
-  {
-   "line": "Fresh Chopped Basil",
-   "original": "Fresh Chopped Basil"
-  },
-  {
-   "line": "90g Pizza Sauce",
-   "original": "90g Pizza Sauce"
-  },
-  {
-   "line": "56g Light Shredded Mozzarella",
-   "original": "56g Light Shredded Mozzarella"
-  }
- ],
- "method_outline": {
-  "steps": [
-   "mix",
-   "preheat",
-   "shape",
-   "top",
-   "cook",
-   "bake",
-   "air fry",
-   "slice"
+  "slug": "8g-carbs-pizza-crust",
+  "name": "8g Carbs Pizza Crust",
+  "paprika_uid": "409CEC96-A492-4104-B080-FCEFEA75705B",
+  "category": "Flexible Dieting Lifestyle",
+  "servings": 1,
+  "servings_label": null,
+  "servings_assumed": true,
+  "ingredients": [
+    {
+      "heading": "Ingredients for 2 Pizzas"
+    },
+    {
+      "line": "250g Egg Whites",
+      "original": "250g Egg Whites"
+    },
+    {
+      "line": "28g Coconut Flour",
+      "original": "28g Coconut Flour"
+    },
+    {
+      "line": "Sea Salt",
+      "original": "Sea Salt"
+    },
+    {
+      "line": "Garlic Powder",
+      "original": "Garlic Powder"
+    },
+    {
+      "line": "Fresh Chopped Basil",
+      "original": "Fresh Chopped Basil"
+    },
+    {
+      "line": "90g Pizza Sauce",
+      "original": "90g Pizza Sauce"
+    },
+    {
+      "line": "56g Light Shredded Mozzarella",
+      "original": "56g Light Shredded Mozzarella"
+    }
   ],
-  "oven_temp_f": "450",
-  "times_min": [
-   "5-6",
-   "3-4"
-  ]
- },
- "macros": {
-  "status": "parsed",
-  "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
-  "per_serving": {
-   "calories": 114.0,
-   "fat_g": 2.0,
-   "carbs_g": 8.0,
-   "protein_g": 16.0
+  "method_outline": {
+    "steps": [
+      "mix",
+      "preheat",
+      "shape",
+      "top",
+      "cook",
+      "bake",
+      "air fry",
+      "slice"
+    ],
+    "oven_temp_f": "450",
+    "times_min": [
+      "5-6",
+      "3-4"
+    ]
   },
-  "note": null
- },
- "source": {
-  "name": "The Flexible Dieting Lifestyle",
-  "url": "https://flexibledietinglifestyle.com/low-carb-egg-white-crust-pizza/",
-  "exact_page": true
- },
- "photo": true
+  "macros": {
+    "status": "parsed",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 114.0,
+      "fat_g": 2.0,
+      "carbs_g": 8.0,
+      "protein_g": 16.0
+    },
+    "note": null
+  },
+  "source": {
+    "name": "The Flexible Dieting Lifestyle",
+    "url": "https://flexibledietinglifestyle.com/low-carb-egg-white-crust-pizza/",
+    "exact_page": true
+  },
+  "photo": true,
+  "categories": [],
+  "categories_source": "inferred",
+  "meal_plan": false
 }
