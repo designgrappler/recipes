@@ -116,7 +116,8 @@
     "Nutrition excludes dusting flour. Each 5 g of dusting flour adds about 18 calories and 4 g carbs.",
     "Oil spray and fresh basil have no gram amount in the video, so they are unquantified lines."
   ],
-  "photo": false,
+  "image": "https://designgrappler.github.io/recipes/protein-pizza-high-protein-margherita/photo.jpg",
+  "photo": true,
   "categories": ["Dinner"],
   "categories_source": "manual",
   "meal_plan": false
