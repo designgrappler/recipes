@@ -1,0 +1,123 @@
+{
+  "slug": "protein-pizza-high-protein-margherita",
+  "name": "Protein Pizza (High-Protein Margherita)",
+  "paprika_uid": null,
+  "servings": 2,
+  "servings_label": "2 pizzas (1 serving = 1 pizza)",
+  "ingredients": [
+    {
+      "line": "190 g 00 flour (about 1½ cups; all-purpose flour works)",
+      "grams": 190,
+      "name": "00 flour",
+      "original": "190 g 00 flour (about 1½ cups; all-purpose works)",
+      "group": "dough"
+    },
+    {
+      "line": "40 g vital wheat gluten (about ⅓ cup)",
+      "grams": 40,
+      "name": "vital wheat gluten",
+      "original": "40 g vital wheat gluten (about ⅓ cup)",
+      "group": "dough"
+    },
+    {
+      "line": "5 g salt (about 1 tsp)",
+      "grams": 5,
+      "name": "salt",
+      "original": "5 g salt (about 1 tsp)",
+      "group": "dough"
+    },
+    {
+      "line": "3 g instant yeast (about 1 tsp)",
+      "grams": 3,
+      "name": "instant yeast",
+      "original": "3 g instant yeast (about 1 tsp)",
+      "group": "dough"
+    },
+    {
+      "line": "170 g water (about ¾ cup)",
+      "grams": 170,
+      "name": "water",
+      "original": "170 g water (about ¾ cup)",
+      "group": "dough"
+    },
+    {
+      "line": "Oil spray, for the containers",
+      "name": "oil spray",
+      "original": "Oil spray for the containers",
+      "group": "dough"
+    },
+    {
+      "line": "Flour, for dusting (not included in the nutrition estimate)",
+      "name": "flour, for dusting",
+      "original": "flour for dusting",
+      "group": "dough"
+    },
+    {
+      "line": "140 g pizza sauce or crushed tomatoes (70 g per pizza; about ⅓ cup each; the video prefers 6-in-1)",
+      "grams": 140,
+      "name": "pizza sauce or crushed tomatoes",
+      "original": "70 g pizza sauce or crushed tomatoes per pizza (about ⅓ cup; the video prefers 6-in-1)",
+      "group": "toppings"
+    },
+    {
+      "line": "120 g fresh mozzarella, sliced (60 g per pizza; about 2 oz each)",
+      "grams": 120,
+      "name": "fresh mozzarella",
+      "original": "60 g fresh mozzarella, sliced, per pizza (about 2 oz)",
+      "group": "toppings"
+    },
+    {
+      "line": "10 g Parmigiano Reggiano (5 g per pizza; about 1 tbsp each)",
+      "grams": 10,
+      "name": "Parmigiano Reggiano",
+      "original": "5 g Parmigiano Reggiano per pizza (about 1 tbsp)",
+      "group": "toppings"
+    },
+    {
+      "line": "Fresh basil, to taste",
+      "name": "fresh basil",
+      "original": "Fresh basil, to taste",
+      "group": "toppings"
+    },
+    {
+      "line": "10 g olive oil (5 g per pizza; about 1 tsp each)",
+      "grams": 10,
+      "name": "olive oil",
+      "original": "5 g olive oil per pizza (about 1 tsp)",
+      "group": "toppings"
+    }
+  ],
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 685,
+      "fat_g": 22,
+      "carbs_g": 81,
+      "protein_g": 43
+    },
+    "note": "Estimated from USDA values, per pizza, in MyFitnessPal order (calories, fat, carbs, protein). Excludes dusting flour (each 5 g adds about 18 cal and 4 g carbs). Cup conversions, the par-bake time, and these macros are estimates. Gram amounts and the other times are from the video."
+  },
+  "source": {
+    "name": "Exercise4CheatMeals",
+    "title": "The Protein Pizza We're Obsessed With",
+    "url": "https://youtu.be/_jxpLiSAopc",
+    "exact_page": true,
+    "note": "Built from the video's transcript by Tim's Diet & Fitness assistant."
+  },
+  "prep_time": "PT1H",
+  "cook_time": "PT7M",
+  "total_time": "PT2H37M",
+  "time_note": "Prep is 1 hour active, plus 90 min to 48 hr proof. Cook is 6-7 min per pizza. Structured durations use the short path: 1 hour active, 90 minutes proof, and 7 minutes cook (PT2H37M).",
+  "assumptions": [
+    "Yield is 2 pizzas, and 1 serving is 1 pizza. Topping gram lines are doubled so the full ingredient list matches both pizzas; each pizza uses half.",
+    "Cup amounts are approximate conversions of the gram weights.",
+    "Par-bake time (about 3-4 min) is an estimate; the video does not state it.",
+    "Nutrition excludes dusting flour. Each 5 g of dusting flour adds about 18 calories and 4 g carbs.",
+    "Oil spray and fresh basil have no gram amount in the video, so they are unquantified lines."
+  ],
+  "photo": false,
+  "categories": ["Dinner"],
+  "categories_source": "manual",
+  "meal_plan": false
+}
