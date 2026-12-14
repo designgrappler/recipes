@@ -3,9 +3,9 @@
   "name": "347 Cal Spicy Street Corn Pasta Salad",
   "paprika_uid": "BBB8BF93-D288-4A28-9D03-571241EE613D",
   "category": "Flexible Dieting Lifestyle",
-  "servings": 4,
-  "servings_label": null,
-  "servings_assumed": true,
+  "servings": 6,
+  "servings_label": "6",
+  "servings_assumed": false,
   "ingredients": [
     {
       "heading": "✳️ Ingredients for Dressing"
@@ -110,7 +110,7 @@
       "carbs_g": 42.0,
       "protein_g": 39.0
     },
-    "note": null
+    "note": "Serving count set to 6 from the source. The source lists these macros per 1/6, and the directions say the recipe makes about 5-6 servings. Per-serving macros are the author's."
   },
   "source": {
     "name": "The Flexible Dieting Lifestyle",

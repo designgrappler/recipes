@@ -4,8 +4,8 @@
   "paprika_uid": "CD86CDA0-A0CF-44A4-9E9A-45468DC655FA",
   "category": "Flexible Dieting Lifestyle",
   "servings": 1,
-  "servings_label": null,
-  "servings_assumed": true,
+  "servings_label": "6 brussels sprouts",
+  "servings_assumed": false,
   "ingredients": [
     {
       "line": "1 Bag Brussel Sprouts",
@@ -52,7 +52,7 @@
       "carbs_g": 7.0,
       "protein_g": 8.0
     },
-    "note": null
+    "note": "Author's macros are for 6 brussels sprouts, not the whole bag. The recipe cooks 1 bag; the source leaves Recipe Makes blank and does not say how many sprouts are in the bag."
   },
   "source": {
     "name": "The Flexible Dieting Lifestyle",

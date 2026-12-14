@@ -112,15 +112,15 @@
     ]
   },
   "macros": {
-    "status": "parsed",
+    "status": "estimate",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 374.0,
-      "fat_g": 6.0,
-      "carbs_g": 30.0,
-      "protein_g": 50.0
+      "calories": 742,
+      "fat_g": 10.2,
+      "carbs_g": 89.8,
+      "protein_g": 72.1
     },
-    "note": null
+    "note": "Estimated from the listed amounts with USDA values, per serving, in MyFitnessPal order (calories, fat, carbs, protein). The source publishes 374 calories, 6 g fat, 30 g carbs, and 50 g protein for 1/3 of the recipe; those figures do not fit the amounts (224 g dry pasta alone is about 167 g carbohydrate). Seasonings without amounts, lime zest, and water were left out. Lime juice is assumed at 30 g, and the 2 garlic cloves at 6 g. Basis per 100 g: chicken breast, raw, boneless skinless (FDC 171077) 120 kcal, 2.62 g fat, 0 g carb, 22.5 g protein; dry enriched pasta (FDC 169736) 371 kcal, 1.51 g fat, 74.7 g carb, 13.0 g protein; frozen yellow corn kernels (FDC 168398) 88 kcal, 0.78 g fat, 20.7 g carb, 3.02 g protein; plain nonfat Greek yogurt (FDC 330137) 61 kcal, 0.37 g fat, 3.64 g carb, 10.3 g protein; sriracha (FDC 171186) 93 kcal, 0.93 g fat, 19.2 g carb, 1.93 g protein; lime juice (FDC 168156) 25 kcal, 0.07 g fat, 8.42 g carb, 0.42 g protein; red onion (FDC 790577) 44 kcal, 0.1 g fat, 9.93 g carb, 0.94 g protein; jalapeno (FDC 168576) 29 kcal, 0.37 g fat, 6.5 g carb, 0.91 g protein; cilantro (FDC 169997) 23 kcal, 0.52 g fat, 3.67 g carb, 2.13 g protein; garlic (FDC 169230) 149 kcal, 0.5 g fat, 33.1 g carb, 6.36 g protein; grated parmesan (FDC 171247) 421 kcal, 27.8 g fat, 13.9 g carb, 28.4 g protein."
   },
   "source": {
     "name": "The Flexible Dieting Lifestyle",

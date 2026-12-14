@@ -109,21 +109,22 @@
     }
   ],
   "macros": {
-    "source": "estimate",
+    "source": "author",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 558,
-      "fat_g": 9.8,
-      "carbs_g": 59.6,
-      "protein_g": 57.8
+      "calories": 531,
+      "fat_g": 7,
+      "carbs_g": 59,
+      "protein_g": 58
     },
     "parseable": true,
-    "estimate": true,
-    "note": "Estimated from the gram ingredient lines with USDA-type values, per serving, in MyFitnessPal order (calories, fat, carbs, protein).",
-    "status": "estimate"
+    "estimate": false,
+    "note": "Author's macros from The Flexible Dieting Lifestyle for 1/4 of the salad: 531 calories, 59 g carbs, 7 g fat, 58 g protein. The display name already said 531 cal. A previous USDA estimate (558 calories, 9.8 g fat, 59.6 g carbs, 57.8 g protein) was replaced by these figures.",
+    "status": "parsed"
   },
   "estimated_macros": {
-    "basis": "USDA-ish values on the gram ingredient lines, per serving",
+    "superseded": true,
+    "basis": "USDA-ish values on the gram ingredient lines, per serving. Not the displayed nutrition. Displayed macros are the author's 531 calories, 7 g fat, 59 g carbs, 58 g protein.",
     "per_serving": {
       "calories": 558,
       "protein_g": 57.8,

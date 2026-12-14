@@ -8,70 +8,6 @@
   "servings_assumed": false,
   "ingredients": [
     {
-      "line": "1 tsp Coriander, ground",
-      "original": "1 tsp Coriander, ground"
-    },
-    {
-      "line": "1 tsp Garam Masala",
-      "original": "1 tsp Garam Masala"
-    },
-    {
-      "line": "1 tsp Ground Nutmeg- Ca",
-      "original": "1 tsp Ground Nutmeg- Ca"
-    },
-    {
-      "line": "3 tsp Red Chili Powder (Kashmiri)",
-      "original": "3 tsp Red Chili Powder (Kashmiri)"
-    },
-    {
-      "line": "1 lemon Juice of 1 Lemon",
-      "original": "1 lemon Juice of 1 Lemon"
-    },
-    {
-      "line": "2 teaspoon Salt",
-      "original": "2 teaspoon Salt"
-    },
-    {
-      "line": "1 teaspoon Ginger, raw",
-      "original": "1 teaspoon Ginger, raw"
-    },
-    {
-      "line": "1 clove Garlic",
-      "original": "1 clove Garlic"
-    },
-    {
-      "line": "4 tbsp Greek yogurt, plain, low fat, 2%",
-      "original": "4 tbsp Greek yogurt, plain, low fat, 2%"
-    },
-    {
-      "line": "2 tablespoon Vegetable Oil",
-      "original": "2 tablespoon Vegetable Oil"
-    },
-    {
-      "line": "1 tsp ground Cardamom",
-      "original": "1 tsp ground Cardamom"
-    },
-    {
-      "line": "1 tsp Red Chili Powder (Kashmiri)",
-      "original": "1 tsp Red Chili Powder (Kashmiri)"
-    },
-    {
-      "line": "4 breast Boneless Skinless Chicken Breast",
-      "original": "4 breast Boneless Skinless Chicken Breast"
-    },
-    {
-      "line": "1 tsp Ground cinnamon",
-      "original": "1 tsp Ground cinnamon"
-    },
-    {
-      "line": "1 tsp whole Cumin",
-      "original": "1 tsp whole Cumin"
-    },
-    {
-      "line": "1 tsp Turmeric",
-      "original": "1 tsp Turmeric"
-    },
-    {
       "line": "3 teaspoons Indian red chili powder (kashmiri chili powder)",
       "original": "3 teaspoons Indian red chili powder (kashmiri chili powder)"
     },
@@ -145,17 +81,17 @@
     "status": "parsed",
     "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
     "per_serving": {
-      "calories": 292.0,
+      "calories": 285.0,
       "fat_g": 12.0,
-      "carbs_g": 5.0,
+      "carbs_g": 4.0,
       "protein_g": 39.0
     },
-    "note": null
+    "note": "Culinary Ginger lists 285 calories, 12 g fat, 4 g carbs, and 39 g protein per skewer. The ingredient list had been duplicated; the garbled first copy (including \"1 tsp Ground Nutmeg- Ca\") was removed. The kept lines match the source."
   },
   "source": {
-    "name": "The Flexible Dieting Lifestyle",
-    "url": "https://flexibledietinglifestyle.com/?s=Grilled%20Tandoori%20Chicken",
-    "exact_page": false
+    "name": "Culinary Ginger",
+    "url": "https://culinaryginger.com/grilled-tandoori-chicken-kebabs/",
+    "exact_page": true
   },
   "photo": false,
   "categories": [],
