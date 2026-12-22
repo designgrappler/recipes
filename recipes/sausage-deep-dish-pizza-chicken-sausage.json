@@ -1,0 +1,147 @@
+{
+  "slug": "sausage-deep-dish-pizza-chicken-sausage",
+  "name": "Sausage Deep Dish Pizza (Chicken Sausage)",
+  "paprika_uid": null,
+  "servings": 6,
+  "servings_label": "6 slices (1 serving = 1 slice)",
+  "ingredients": [
+    {
+      "line": "190 g all-purpose flour",
+      "grams": 190,
+      "name": "all-purpose flour",
+      "original": "190 g all-purpose flour",
+      "group": "dough"
+    },
+    {
+      "line": "30 g vital wheat gluten (or use 220 g all-purpose flour)",
+      "grams": 30,
+      "name": "vital wheat gluten",
+      "original": "30 g vital wheat gluten (or use 220 g all-purpose flour)",
+      "group": "dough"
+    },
+    {
+      "line": "1 g instant yeast",
+      "grams": 1,
+      "name": "instant yeast",
+      "original": "1 g instant yeast",
+      "group": "dough"
+    },
+    {
+      "line": "2 g salt (optional)",
+      "grams": 2,
+      "name": "salt",
+      "original": "2 g salt (optional)",
+      "group": "dough"
+    },
+    {
+      "line": "25 g corn oil (avocado oil works as a substitute)",
+      "grams": 25,
+      "name": "corn oil",
+      "original": "25 g corn oil (avocado oil works as a substitute)",
+      "group": "dough"
+    },
+    {
+      "line": "5 g olive oil",
+      "grams": 5,
+      "name": "olive oil",
+      "original": "5 g olive oil",
+      "group": "dough"
+    },
+    {
+      "line": "90 g water",
+      "grams": 90,
+      "name": "water",
+      "original": "90 g water",
+      "group": "dough"
+    },
+    {
+      "line": "280 g chicken sausage, casings removed (for example Gilbert's Caprese Chicken Sausage, about 4 links)",
+      "grams": 280,
+      "name": "chicken sausage",
+      "original": "280 g chicken sausage, casings removed (for example Gilbert's Caprese Chicken Sausage, about 4 links)",
+      "group": "sausage"
+    },
+    {
+      "line": "1.5 g Crisco, or a high-smoke-point oil, for the pan",
+      "grams": 1.5,
+      "name": "Crisco or high-smoke-point oil",
+      "original": "1.5 g Crisco, or a high-smoke-point oil, for the pan",
+      "group": "toppings"
+    },
+    {
+      "line": "140 g shredded fat-free mozzarella",
+      "grams": 140,
+      "name": "fat-free mozzarella",
+      "original": "140 g shredded fat-free mozzarella",
+      "group": "toppings"
+    },
+    {
+      "line": "168 g thinly sliced whole-milk, low-moisture mozzarella",
+      "grams": 168,
+      "name": "whole-milk low-moisture mozzarella",
+      "original": "168 g thinly sliced whole-milk, low-moisture mozzarella",
+      "group": "toppings"
+    },
+    {
+      "line": "180 g Escalon 6-in-1 ground tomatoes",
+      "grams": 180,
+      "name": "Escalon 6-in-1 ground tomatoes",
+      "original": "180 g Escalon 6-in-1 ground tomatoes",
+      "group": "toppings"
+    },
+    {
+      "line": "5 g grated Parmesan",
+      "grams": 5,
+      "name": "Parmesan",
+      "original": "5 g grated Parmesan",
+      "group": "toppings"
+    },
+    {
+      "line": "5 g grated Romano",
+      "grams": 5,
+      "name": "Romano",
+      "original": "5 g grated Romano",
+      "group": "toppings"
+    },
+    {
+      "line": "A small pinch of oregano",
+      "name": "oregano",
+      "original": "A small pinch of oregano",
+      "group": "toppings"
+    }
+  ],
+  "macros": {
+    "status": "estimate",
+    "format": "Per serving; Calories, Fat, Carbs, Protein (MyFitnessPal order)",
+    "per_serving": {
+      "calories": 410,
+      "fat_g": 17.8,
+      "carbs_g": 31.3,
+      "protein_g": 30.2
+    },
+    "note": "Estimated from USDA values and product labels, per slice, in MyFitnessPal order (calories, fat, carbs, protein). Per 2 slices: 821 calories, 35.5 g fat, 62.6 g carbs, 60.5 g protein. Whole pizza: 2,462 calories, 106.5 g fat, 187.8 g carbs, 181.5 g protein. Chicken sausage macros use the Gilbert's Caprese Chicken Sausage label. The sauce is assumed to be Escalon 6-in-1."
+  },
+  "source": {
+    "name": "Exercise4CheatMeals",
+    "title": "Deep Dish Pizza is Actually Great for Weight Loss",
+    "url": "https://www.youtube.com/watch?v=sTNnn948WxU",
+    "exact_page": true,
+    "note": "Built from the video transcript. The video's 90% lean ground pork is replaced with chicken sausage, same 280 g per pizza. Chicken sausage macros use the Gilbert's Caprese Chicken Sausage label."
+  },
+  "cook_time": "PT30M",
+  "time_note": "Make the dough 24-48 hours ahead. Take the dough out of the fridge 2-3 hours before baking. Bake 25-30 minutes at 450°F (the video's took 25). Cool 3-5 minutes. Structured cook time uses the 30 minute upper bound.",
+  "assumptions": [
+    "Yield is 1 pizza in a 10-inch springform pan, cut into 6 slices. 1 serving is 1 slice. A typical portion is 2 slices, and the pizza serves 2-3.",
+    "The video's 90% lean ground pork is replaced with 280 g chicken sausage, casings removed.",
+    "Chicken sausage macros use the Gilbert's Caprese Chicken Sausage label.",
+    "The sauce is assumed to be Escalon 6-in-1.",
+    "The video seasons raw pork with 9 g salt, 2 g black pepper, and 1.5 g garlic powder, then refrigerates it 24-48 hours. That step is left out because the chicken sausage is already seasoned.",
+    "Macros are estimates from USDA values and product labels.",
+    "Oregano is a small pinch and has no gram amount, so it is an unquantified line.",
+    "If vital wheat gluten is omitted, use 220 g all-purpose flour in place of 190 g flour plus 30 g vital wheat gluten."
+  ],
+  "photo": false,
+  "categories": ["Dinner"],
+  "categories_source": "manual",
+  "meal_plan": false
+}
